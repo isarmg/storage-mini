@@ -29,13 +29,14 @@ def pad(f,num,x,y,w,h,ep=False):
     f.Add(q)
     return q
 
-def fp_base(board,name,body,holding=False):
+def fp_base(board,name,body,holding=False,courtyard_envelope=None):
     w,h=body
     f=p.FOOTPRINT(board)
     f.SetFPID(p.LIB_ID('StorageMini_Placement',name))
     f.SetAttributes((p.FP_EXCLUDE_FROM_BOM|p.FP_EXCLUDE_FROM_POS_FILES) if holding else p.FP_SMD)
     rect(f,-w/2,-h/2,w/2,h/2,p.F_Fab)
-    rect(f,-w/2-.25,-h/2-.25,w/2+.25,h/2+.25,p.F_CrtYd,.05)
+    cw,ch=courtyard_envelope or body
+    rect(f,-cw/2-.25,-ch/2-.25,cw/2+.25,ch/2+.25,p.F_CrtYd,.05)
     if not holding:
         # Pin-1 locator is on Fab, not a new signal or copper element.
         s=p.PCB_SHAPE(f);s.SetShape(p.SHAPE_T_SEGMENT);s.SetStart(v(-w/2,-h/2+.45))
@@ -133,10 +134,10 @@ def generate(args):
         return f
     for ref,value,x,y,body,mdl,why in [
         ('U_CPU','Intel Core Ultra 9 386H',90.,85.,(50,25),'386H-Intel-mechanical-envelope','mechanical OEM envelope, no ball map'),
-        ('U_MEM_A','192Gbit x32 LPDDR5X candidate',43.5,93.5,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_B','192Gbit x32 LPDDR5X candidate',74.,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_C','192Gbit x32 LPDDR5X candidate',90.,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_D','192Gbit x32 LPDDR5X candidate',111.5,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_A','192Gbit x32 LPDDR5X candidate',66.,108.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_B','192Gbit x32 LPDDR5X candidate',82.,108.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_C','192Gbit x32 LPDDR5X candidate',98.,108.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_D','192Gbit x32 LPDDR5X candidate',114.,108.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
         ('J_USB_L','vertical USB4/TB4 target',51.9,29.5,(4.1,6.),'rear-USB-C-reserve','mechanical reserve, no qualified connector'),
         ('J_USB_R','vertical 48 V EPR target',128.1,29.5,(4.1,6.),'rear-USB-C-reserve','mechanical reserve, no fitting connector'),
     ]:
@@ -181,10 +182,44 @@ def generate(args):
         cs='Capacitor_SMD' if c=='C' else 'Resistor_SMD'
         n=f'{c}_{size}_'+('3216Metric' if size=='1206' else '1608Metric')
         put(get_std(cs,n),ref,value,x,y,'L1 schematic passive, package candidate',c+size,(3.2,1.6) if size=='1206' else (1.6,.8),90 if c=='R' else 0)
+    # Physical placement from the existing L1 PERST and EPR reverse-block sheets.
+    # Map source references to dedicated 3xx/4xx namespaces; do not duplicate L1 for other slots.
+    reset='L1 PERST schematic'
+    reverse='EPR reverse-block schematic'
+    for ref, val, x, y, nominal, spec in [
+        ('U301','TPS389001DSER',70,122,(1.5,1.5),('TI_DSE0006A',3,.5,1.2,.7,.25,.8)),
+        ('U302','SN74LVC1G97DBVR',82,122,(1.6,2.9),('TI_DBV0006A',3,.95,2.6,1.1,.6,None)),
+        ('U401','LM74700QDDFRQ1',113,61,(1.6,2.9),('TI_DDF0008A',4,.65,2.6,1.05,.45,None)),
+    ]:
+        name,n,pitch,cols,w,h,pad1=spec
+        f=fp_base(board,name,nominal,courtyard_envelope=(max(nominal[0],cols+w+.05),max(nominal[1],(n-1)*pitch+h)))
+        for k in range(n):
+            yy=(k-(n-1)/2)*pitch
+            pad(f,k+1,-cols/2,yy,pad1 if k==0 and pad1 else w,h)
+            pad(f,2*n-k,cols/2,yy,w,h)
+        put(f,ref,val,x,y,reset if ref.startswith('U3') else reverse,name,nominal)
+    # The MOSFET shown in the source sheet is a bench candidate, not a released
+    # power FET. Carry only its provisional package envelope, not tentative copper.
+    put(fp_base(board,'EPR-FET-reserve',(5.15,6.0),True),'Q401','BSC052N08NS5',
+        122,63,reverse+' MOSFET reserve','EPR-FET-reserve',(5.15,6.0))
+    for ref,val,x,y,sz in [
+        ('R321','8.66k 0.1%',65.5,120.5,'0603'),('R322','1.00k 0.1%',65.5,123,'0603'),
+        ('R323','10k 1%',71.5,128.5,'0603'),('R324','4.7k 1%',76,120.5,'0603'),
+        ('R325','4.7k 1%',76,123,'0603'),('R326','22R 1%',86.5,122,'0603'),
+        ('C321','100nF C0G',69,126,'0603'),('C322','100nF C0G',74,126,'0603'),
+        ('C323','100nF bypass',70,118.5,'0603'),('C324','100nF bypass',82,118.5,'0603'),
+        ('C401','220n 100V X7R',108,59.5,'1206'),('C402','220n 50V X7R',113,65.5,'0805'),
+        ('C403','1u 100V X7R',122,69,'1206'),
+    ]:
+        c=ref[0]
+        metric, dims={'0603':('1608',(1.6,.8)), '0805':('2012',(2.,1.25)), '1206':('3216',(3.2,1.6))}[sz]
+        lib='Resistor_SMD' if c=='R' else 'Capacitor_SMD'
+        put(get_std(lib,f'{c}_{sz}_{metric}Metric'),ref,val,x,y,
+            (reset if ref[1]=='3' else reverse)+' passive candidate',c+sz,dims)
     # Physical annotation only. No connectors or working routes are implied.
     for text,x,y,size in [('STORAGE MINI / 386H',83,133,1.4),('PLACEMENT STUDY / NO ROUTING',83,136,.9),
-                          ('386H',90,99.0,.9),('EPR INPUT',110,37,.85),
-                          ('DC-DC',125.5,94.0,.85),('BATTERY',124,56.0,.85)]:
+                          ('386H',90,70.8,.9),('EPR INPUT',110,37,.85),
+                          ('DC-DC',125.5,94.0,.85),('BATTERY',124,56.0,.85),('L1 RESET',76,129.5,.85),('EPR REVERSE BLOCK',124,75.5,.85)]:
         t=p.PCB_TEXT(board);t.SetText(text);t.SetLayer(p.F_SilkS);t.SetPosition(v(x,y))
         t.SetTextSize(v(size,size));t.SetTextThickness(mm(max(.11,size*.13)));board.Add(t)
     assert not list(board.GetTracks())

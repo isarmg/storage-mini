@@ -1,8 +1,8 @@
 {
   "board_outline_segments": 240,
-  "copper_shapes": 273,
-  "electrical_pad_numbers": 246,
-  "objects": 46,
+  "copper_shapes": 319,
+  "electrical_pad_numbers": 292,
+  "objects": 63,
   "placement_only": true,
   "placements": [
     {
@@ -95,6 +95,97 @@
       "value": "2.2nF 25V C0G 5%",
       "x_mm": 43.5,
       "y_mm": 123.1
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "C0603",
+      "ref": "C321",
+      "rotation_deg": 0,
+      "value": "100nF C0G",
+      "x_mm": 69,
+      "y_mm": 126
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "C0603",
+      "ref": "C322",
+      "rotation_deg": 0,
+      "value": "100nF C0G",
+      "x_mm": 74,
+      "y_mm": 126
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "C0603",
+      "ref": "C323",
+      "rotation_deg": 0,
+      "value": "100nF bypass",
+      "x_mm": 70,
+      "y_mm": 118.5
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "C0603",
+      "ref": "C324",
+      "rotation_deg": 0,
+      "value": "100nF bypass",
+      "x_mm": 82,
+      "y_mm": 118.5
+    },
+    {
+      "body_length_mm": 1.6,
+      "body_width_mm": 3.2,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "EPR reverse-block schematic passive candidate",
+      "package_model": "C1206",
+      "ref": "C401",
+      "rotation_deg": 0,
+      "value": "220n 100V X7R",
+      "x_mm": 108,
+      "y_mm": 59.5
+    },
+    {
+      "body_length_mm": 1.25,
+      "body_width_mm": 2.0,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "EPR reverse-block schematic passive candidate",
+      "package_model": "C0805",
+      "ref": "C402",
+      "rotation_deg": 0,
+      "value": "220n 50V X7R",
+      "x_mm": 113,
+      "y_mm": 65.5
+    },
+    {
+      "body_length_mm": 1.6,
+      "body_width_mm": 3.2,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "EPR reverse-block schematic passive candidate",
+      "package_model": "C1206",
+      "ref": "C403",
+      "rotation_deg": 0,
+      "value": "1u 100V X7R",
+      "x_mm": 122,
+      "y_mm": 69
     },
     {
       "body_length_mm": 15.0,
@@ -199,6 +290,19 @@
       "value": "vertical 48 V EPR target",
       "x_mm": 128.1,
       "y_mm": 29.5
+    },
+    {
+      "body_length_mm": 6.0,
+      "body_width_mm": 5.15,
+      "copper_shapes": 0,
+      "electrical_pad_numbers": 0,
+      "kind": "EPR reverse-block schematic MOSFET reserve",
+      "package_model": "EPR-FET-reserve",
+      "ref": "Q401",
+      "rotation_deg": 0,
+      "value": "BSC052N08NS5",
+      "x_mm": 122,
+      "y_mm": 63
     },
     {
       "body_length_mm": 1.6,
@@ -396,6 +500,84 @@
       "y_mm": 116.3
     },
     {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R321",
+      "rotation_deg": 0,
+      "value": "8.66k 0.1%",
+      "x_mm": 65.5,
+      "y_mm": 120.5
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R322",
+      "rotation_deg": 0,
+      "value": "1.00k 0.1%",
+      "x_mm": 65.5,
+      "y_mm": 123
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R323",
+      "rotation_deg": 0,
+      "value": "10k 1%",
+      "x_mm": 71.5,
+      "y_mm": 128.5
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R324",
+      "rotation_deg": 0,
+      "value": "4.7k 1%",
+      "x_mm": 76,
+      "y_mm": 120.5
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R325",
+      "rotation_deg": 0,
+      "value": "4.7k 1%",
+      "x_mm": 76,
+      "y_mm": 123
+    },
+    {
+      "body_length_mm": 0.8,
+      "body_width_mm": 1.6,
+      "copper_shapes": 2,
+      "electrical_pad_numbers": 2,
+      "kind": "L1 PERST schematic passive candidate",
+      "package_model": "R0603",
+      "ref": "R326",
+      "rotation_deg": 0,
+      "value": "22R 1%",
+      "x_mm": 86.5,
+      "y_mm": 122
+    },
+    {
       "body_length_mm": 2.0,
       "body_width_mm": 2.0,
       "copper_shapes": 14,
@@ -474,6 +656,32 @@
       "y_mm": 52.7
     },
     {
+      "body_length_mm": 1.5,
+      "body_width_mm": 1.5,
+      "copper_shapes": 6,
+      "electrical_pad_numbers": 6,
+      "kind": "L1 PERST schematic",
+      "package_model": "TI_DSE0006A",
+      "ref": "U301",
+      "rotation_deg": 0,
+      "value": "TPS389001DSER",
+      "x_mm": 70,
+      "y_mm": 122
+    },
+    {
+      "body_length_mm": 2.9,
+      "body_width_mm": 1.6,
+      "copper_shapes": 6,
+      "electrical_pad_numbers": 6,
+      "kind": "L1 PERST schematic",
+      "package_model": "TI_DBV0006A",
+      "ref": "U302",
+      "rotation_deg": 0,
+      "value": "SN74LVC1G97DBVR",
+      "x_mm": 82,
+      "y_mm": 122
+    },
+    {
       "body_length_mm": 4.0,
       "body_width_mm": 4.0,
       "copper_shapes": 33,
@@ -485,6 +693,19 @@
       "value": "TPS26750ARSMR",
       "x_mm": 131.0,
       "y_mm": 42.0
+    },
+    {
+      "body_length_mm": 2.9,
+      "body_width_mm": 1.6,
+      "copper_shapes": 8,
+      "electrical_pad_numbers": 8,
+      "kind": "EPR reverse-block schematic",
+      "package_model": "TI_DDF0008A",
+      "ref": "U401",
+      "rotation_deg": 0,
+      "value": "LM74700QDDFRQ1",
+      "x_mm": 113,
+      "y_mm": 61
     },
     {
       "body_length_mm": 3.0,
@@ -561,8 +782,8 @@
       "ref": "U_MEM_A",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 43.5,
-      "y_mm": 93.5
+      "x_mm": 66.0,
+      "y_mm": 108.0
     },
     {
       "body_length_mm": 15,
@@ -574,8 +795,8 @@
       "ref": "U_MEM_B",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 74.0,
-      "y_mm": 64.0
+      "x_mm": 82.0,
+      "y_mm": 108.0
     },
     {
       "body_length_mm": 15,
@@ -587,8 +808,8 @@
       "ref": "U_MEM_C",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 90.0,
-      "y_mm": 64.0
+      "x_mm": 98.0,
+      "y_mm": 108.0
     },
     {
       "body_length_mm": 15,
@@ -600,10 +821,10 @@
       "ref": "U_MEM_D",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 111.5,
-      "y_mm": 64.0
+      "x_mm": 114.0,
+      "y_mm": 108.0
     }
   ],
   "routed_tracks": 0,
-  "with_electrical_pads": 33
+  "with_electrical_pads": 49
 }
