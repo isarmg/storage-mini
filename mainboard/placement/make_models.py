@@ -37,3 +37,12 @@ for name,w,h,z in [('memory-reserve',12.4,15.,1.6),
     save(name,[(box(w,h,z),provisional)])
 
 save('EPR-FET-reserve',[(box(5.15,6.0,1.1),provisional)])
+
+for name,w,h,z,color in [
+ ('MEC1723_WFBGA_SZ',9,9,.9,black), ('TI_RSL0048G',6,6,1.,black),
+ ('SOIC-wide',5.3,5.3,2.,black), ('SOIC-narrow',3.9,4.9,1.75,black),
+ ('PowerPAK-SO8',6.15,5.15,1.1,black), ('R2512',6.3,3.2,.8,silver),
+ ('Choke-reserve',13.45,12.8,5.,provisional), ('RDN-reserve',3.5,4.5,2.1,provisional),
+ ('BAT-harness-reserve',10,5,3.,provisional), ('VRM-reserve',12,10,1.5,provisional),
+]:
+    save(name,[(box(w,h,z),color)])

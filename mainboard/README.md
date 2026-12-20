@@ -10,7 +10,7 @@
 - [CPU / 内存附近的供电、返回与低速交接布线](host_power/vrm_handoff/README.md)：只拉到电源区旁，不放芯片焊盘；CPU 与内存为禁布占位。
 - [LFP 电流测量滤波验证板](host_power/lfp_sense_coupon/README.md) · [六盘接入校核](../host-assembly/E1S-IO-QUALIFICATION.md) · [底座和主机热仿真](../cooling-dock/DOCK-HOST-COUPLED-SIM.md)
 
-- [最新无布线摆件与焊盘版](placement/README.md)：33 个位置有电气焊盘，386H 用原厂尺寸外包络；尚非整机装配或投产板。
+- [最新无布线摆件与焊盘版](placement/README.md)：80 个位置有电气焊盘，386H 用原厂尺寸外包络；尚非整机装配或投产板。
 
 整板原理图和 PCB 布线未完成。继续完成整机时，以分区原理图和实测校核为准，不使用上述验证板作为量产文件。整机机械设计见 [主机装配](../host-assembly/README.md)。
 

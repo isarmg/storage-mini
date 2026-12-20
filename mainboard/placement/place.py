@@ -4,6 +4,7 @@ import argparse
 import json
 import tempfile
 import pcbnew as p
+from power_control import place_power_control
 
 HERE=Path(__file__).resolve().parent
 BASE_NAME='PD6-386H-host-mechanical.kicad_pcb'
@@ -216,10 +217,11 @@ def generate(args):
         lib='Resistor_SMD' if c=='R' else 'Capacitor_SMD'
         put(get_std(lib,f'{c}_{sz}_{metric}Metric'),ref,val,x,y,
             (reset if ref[1]=='3' else reverse)+' passive candidate',c+sz,dims)
+    place_power_control(board,put,fp_base,pad,qfn,rgy,get_std,p)
     # Physical annotation only. No connectors or working routes are implied.
     for text,x,y,size in [('STORAGE MINI / 386H',83,133,1.4),('PLACEMENT STUDY / NO ROUTING',83,136,.9),
                           ('386H',90,70.8,.9),('EPR INPUT',110,37,.85),
-                          ('DC-DC',125.5,94.0,.85),('BATTERY',124,56.0,.85),('L1 RESET',76,129.5,.85),('EPR REVERSE BLOCK',124,75.5,.85)]:
+                          ('SYS BUCK',121,93.5,.85),('SSD BUCK',91,42.3,.85),('PCIe CLOCK',71,64.5,.85),('EC',54,83.1,.85),('BATTERY',124,56.0,.85),('L1 RESET',76,129.5,.85),('EPR REVERSE BLOCK',108,69.7,.85)]:
         t=p.PCB_TEXT(board);t.SetText(text);t.SetLayer(p.F_SilkS);t.SetPosition(v(x,y))
         t.SetTextSize(v(size,size));t.SetTextThickness(mm(max(.11,size*.13)));board.Add(t)
     assert not list(board.GetTracks())

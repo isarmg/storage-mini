@@ -4,6 +4,6 @@
   "schematic_parity_checked": false,
   "unconnected_report": 0,
   "violations": {
-    "warning:lib_footprint_issues": 63
+    "warning:lib_footprint_issues": 101
   }
 }
