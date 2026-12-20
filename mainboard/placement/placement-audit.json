@@ -548,8 +548,8 @@
       "ref": "U_CPU",
       "rotation_deg": 0,
       "value": "Intel Core Ultra 9 386H",
-      "x_mm": 77.0,
-      "y_mm": 93.5
+      "x_mm": 90.0,
+      "y_mm": 85.0
     },
     {
       "body_length_mm": 15,
@@ -574,8 +574,8 @@
       "ref": "U_MEM_B",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 61.0,
-      "y_mm": 69.0
+      "x_mm": 74.0,
+      "y_mm": 64.0
     },
     {
       "body_length_mm": 15,
@@ -587,8 +587,8 @@
       "ref": "U_MEM_C",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 77.0,
-      "y_mm": 69.0
+      "x_mm": 90.0,
+      "y_mm": 64.0
     },
     {
       "body_length_mm": 15,
@@ -600,8 +600,8 @@
       "ref": "U_MEM_D",
       "rotation_deg": 0,
       "value": "192Gbit x32 LPDDR5X candidate",
-      "x_mm": 93.0,
-      "y_mm": 69.0
+      "x_mm": 111.5,
+      "y_mm": 64.0
     }
   ],
   "routed_tracks": 0,

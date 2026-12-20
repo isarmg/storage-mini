@@ -132,11 +132,11 @@ def generate(args):
         out.append(row);occupancy.append(row)
         return f
     for ref,value,x,y,body,mdl,why in [
-        ('U_CPU','Intel Core Ultra 9 386H',77.,93.5,(50,25),'386H-Intel-mechanical-envelope','mechanical OEM envelope, no ball map'),
+        ('U_CPU','Intel Core Ultra 9 386H',90.,85.,(50,25),'386H-Intel-mechanical-envelope','mechanical OEM envelope, no ball map'),
         ('U_MEM_A','192Gbit x32 LPDDR5X candidate',43.5,93.5,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_B','192Gbit x32 LPDDR5X candidate',61.,69.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_C','192Gbit x32 LPDDR5X candidate',77.,69.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
-        ('U_MEM_D','192Gbit x32 LPDDR5X candidate',93.,69.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_B','192Gbit x32 LPDDR5X candidate',74.,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_C','192Gbit x32 LPDDR5X candidate',90.,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
+        ('U_MEM_D','192Gbit x32 LPDDR5X candidate',111.5,64.,(12.4,15),'memory-reserve','mechanical reserve, no locked package'),
         ('J_USB_L','vertical USB4/TB4 target',51.9,29.5,(4.1,6.),'rear-USB-C-reserve','mechanical reserve, no qualified connector'),
         ('J_USB_R','vertical 48 V EPR target',128.1,29.5,(4.1,6.),'rear-USB-C-reserve','mechanical reserve, no fitting connector'),
     ]:
@@ -183,7 +183,7 @@ def generate(args):
         put(get_std(cs,n),ref,value,x,y,'L1 schematic passive, package candidate',c+size,(3.2,1.6) if size=='1206' else (1.6,.8),90 if c=='R' else 0)
     # Physical annotation only. No connectors or working routes are implied.
     for text,x,y,size in [('STORAGE MINI / 386H',83,133,1.4),('PLACEMENT STUDY / NO ROUTING',83,136,.9),
-                          ('386H',77,106.9,.9),('EPR INPUT',113,56.6,.85),
+                          ('386H',90,99.0,.9),('EPR INPUT',110,37,.85),
                           ('DC-DC',125.5,94.0,.85),('BATTERY',124,56.0,.85)]:
         t=p.PCB_TEXT(board);t.SetText(text);t.SetLayer(p.F_SilkS);t.SetPosition(v(x,y))
         t.SetTextSize(v(size,size));t.SetTextThickness(mm(max(.11,size*.13)));board.Add(t)

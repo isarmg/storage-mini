@@ -3224,7 +3224,7 @@
 	(footprint "StorageMini_Placement:memory-reserve"
 		(layer "F.Cu")
 		(uuid "6df11531-3ad9-4e23-8e43-00ef967283a0")
-		(at 77 69)
+		(at 90 64)
 		(property "Reference" "U_MEM_C"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -4881,7 +4881,7 @@
 	(footprint "StorageMini_Placement:memory-reserve"
 		(layer "F.Cu")
 		(uuid "9eb5436a-2910-46e2-ac55-a4a38ef91193")
-		(at 61 69)
+		(at 74 64)
 		(property "Reference" "U_MEM_B"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -5051,7 +5051,7 @@
 	(footprint "StorageMini_Placement:memory-reserve"
 		(layer "F.Cu")
 		(uuid "a7da5860-e84c-415e-9a6e-4292457313bc")
-		(at 93 69)
+		(at 111.5 64)
 		(property "Reference" "U_MEM_D"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7016,7 +7016,7 @@
 	(footprint "StorageMini_Placement:386H-Intel-mechanical-envelope"
 		(layer "F.Cu")
 		(uuid "e27cda71-d1cd-44f9-9f9c-331f04cee6b2")
-		(at 77 93.5)
+		(at 90 85)
 		(property "Reference" "U_CPU"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -9937,7 +9937,7 @@
 		(uuid "a8a8fb0f-9d80-430c-8056-38b409543756")
 	)
 	(gr_text "EPR INPUT"
-		(at 113 56.6 0)
+		(at 110 37 0)
 		(layer "F.SilkS")
 		(uuid "eee2d8e2-f5c1-4f70-b0a4-b8b935f0c286")
 		(effects
@@ -9969,10 +9969,10 @@
 			)
 		)
 	)
-	(gr_text "386H"
-		(at 77 106.9 0)
+	(gr_text "PLACEMENT STUDY / NO ROUTING"
+		(at 83 136 0)
 		(layer "F.SilkS")
-		(uuid "e1b07045-3500-4bb5-acff-2895bef19d5e")
+		(uuid "4bc0be42-eade-456e-9cba-2302b56a560e")
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -9980,10 +9980,10 @@
 			)
 		)
 	)
-	(gr_text "PLACEMENT STUDY / NO ROUTING"
-		(at 83 136 0)
+	(gr_text "386H"
+		(at 90 99 0)
 		(layer "F.SilkS")
-		(uuid "4bc0be42-eade-456e-9cba-2302b56a560e")
+		(uuid "e1b07045-3500-4bb5-acff-2895bef19d5e")
 		(effects
 			(font
 				(size 0.9 0.9)
