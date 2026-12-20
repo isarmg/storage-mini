@@ -36,3 +36,5 @@ python update_battery_holder_assembly.py --baseline-dir /path/to/4f7921b-hosts -
 - [宽短托趾退场复核](WIDE-SHORT-TOE-RETREAT.md) · [宽短托趾工装试验 STEP](cad/fit-studies/storage-mini-wide-short-toe-tool.stp)
 - [低位托趾平面折收与两级退场](PLANAR-FOLD-FIXTURE.md) · [单角试验 STEP](cad/fit-studies/storage-mini-planar-fold-station.stp)
 - [BK35 补强选型与胶层敏感性](UPPER-SIGNAL-STIFFENER-GATE.md) · [复算结果](reports/upper-signal-stiffener-gate.json)
+
+- [上排三盘平转 90°、三只高座直焊研究](UPPER-90-DIRECT-FIT.md)：上排无小板、无 FPC；完整生产装配未替换。
