@@ -4,10 +4,11 @@ import json
 from pathlib import Path
 import pcbnew as p
 from ti_lands import save as save_ti_lands, save_q5a
+from rpa0010a import save as save_rpa0010a
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
-vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor)
+vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor)
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
@@ -140,7 +141,7 @@ for j,(x,y) in enumerate([(-29,-33),(29,-33)],10):
     add('U'+str(j),'Renesas 9DBL0853ANDGI - refclk',x,y,6,6,.9,lib=P+'QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm',group='PCIE')
 add('U12','EC / sequencing reservation',0,36,7,7,1,group='CONTROL')
 add('U13','SPI NOR WSON candidate',23,34,6,5,.8,lib='Package_SON/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm',group='CONTROL')
-add('U14','TI TPS56637, standby 5V candidate',-43,-9,3,3,.8,group='STBY')
+add('U14','TI TPS56637, standby 5V candidate',-43,-9,3,3,1.0,lib="SM128_TI/TI_RPA0010A",group='STBY')
 add('U15','LPDDR5X supply reservation',8,33,3,3,.9,group='MEM_PWR')
 add('L6','Coilcraft XAL4020 standby',-43,-17,4,4,2.1,'coil','Inductor_SMD/L_Coilcraft_XAL4020-XXX',group='STBY')
 add('L7','Coilcraft XAL4020 memory supply',9,39,4,4,2.1,'coil','Inductor_SMD/L_Coilcraft_XAL4020-XXX',group='MEM_PWR')

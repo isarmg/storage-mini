@@ -897,12 +897,12 @@
       "y": -9,
       "w": 3,
       "d": 3,
-      "h": 0.8,
+      "h": 1.0,
       "side": "F",
       "rot": 0,
       "group": "STBY",
-      "pattern": "envelope_only",
-      "pads": 0
+      "pattern": "SM128_TI/TI_RPA0010A",
+      "pads": 15
     },
     {
       "ref": "U15",

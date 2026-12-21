@@ -110,3 +110,54 @@ from math import hypot
 assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=2.0
 assert hypot(lands['U19']['x']-lands['U6']['x'],lands['U19']['y']-lands['U6']['y'])<13
 print('Input selector pads, inward drain orientation, USB4 cluster and PCIe reservation verified.')
+
+# U14: TI RPA0010A pages 29–30; the VIN spine and fingers are one copper polygon.
+f=refs['U14']
+a={z.GetNumber():z for z in f.Pads() if z.IsOnLayer(pcbnew.F_Cu)}
+assert set(a)==set('1 2 3 4 5 6 7 8 9 10'.split())
+assert a['8'].GetShape()==pcbnew.PAD_SHAPE_CUSTOM
+assert all(z.GetNetCode()==0 and z.GetLocalSolderMaskMargin()==pcbnew.FromMM(.07) for z in a.values())
+def dims(pad):
+    dx,dy=pad.GetPosition()-f.GetPosition()
+    return tuple(round(pcbnew.ToMM(v),4) for v in (dx,dy,*pad.GetSize()))
+assert dims(a['1'])==(-1.4,-.75,.6,.25)
+assert dims(a['6'])==(.375,.85,.25,1.7)
+assert dims(a['9'])==(-.205,-.65,.4,2.1)
+assert dims(a['10'])==(-.93,-1.4,.25,.6)
+def polygon(pad, layer=pcbnew.F_Cu):
+    poly=pad.GetEffectivePolygon(layer)
+    assert poly.OutlineCount()==1
+    return poly
+def inside(poly,x,y):
+    return poly.Contains(f.GetPosition()+pcbnew.VECTOR2I(pcbnew.FromMM(x),pcbnew.FromMM(y)))
+comb=polygon(a['8'])
+assert 1.25<comb.Area()/1e12<1.26
+assert all(inside(comb,x,y) for x,y in [(1,-1.6),(1,.35),(1.42,-.75),(1.42,-.25),(1.42,.25)])
+assert not any(inside(comb,1.42,y) for y in [-1.4,-.5,0])
+assert all(polygon(z).Area()>0 for z in a.values())
+for g,h in itertools.combinations(a.values(),2):
+    x=pcbnew.SHAPE_POLY_SET(polygon(g))
+    x.BooleanIntersection(polygon(h))
+    assert x.Area()==0,(g.GetNumber(),h.GetNumber())
+paste=[z for z in f.Pads() if z.IsOnLayer(pcbnew.F_Paste) and not z.IsOnLayer(pcbnew.F_Cu)]
+assert len(paste)==5 and all(not z.GetNumber() and not z.IsOnLayer(pcbnew.F_Mask) for z in paste)
+assert {k for k,z in a.items() if not z.IsOnLayer(pcbnew.F_Paste)}=={'6','8','9'}
+window_rectangles=[dims(z) for z in paste if z.GetShape()==pcbnew.PAD_SHAPE_ROUNDRECT]
+assert set(window_rectangles)=={
+    (.375,.375,.25,.75),(.375,1.325,.25,.75),
+    (-.205,-1.225,.4,.95),(-.205,-.075,.4,.95)}
+paste_8=next(z for z in paste if z.GetShape()==pcbnew.PAD_SHAPE_CUSTOM)
+delta=pcbnew.SHAPE_POLY_SET(polygon(paste_8,pcbnew.F_Paste))
+delta.BooleanXor(comb)
+assert delta.Area()==0
+for n in ('6','9'):
+    landing=polygon(a[n])
+    windows=[z for z in paste if dims(z)[0]==dims(a[n])[0]]
+    assert len(windows)==2
+    assert .87 < sum(polygon(z,pcbnew.F_Paste).Area() for z in windows)/landing.Area() < .91
+    for z in windows:
+        outside=pcbnew.SHAPE_POLY_SET(polygon(z,pcbnew.F_Paste))
+        outside.BooleanSubtract(landing)
+        # KiCad rounds polygon curves to its internal sampling precision.
+        assert outside.Area()/1e12<.00001
+print('U14: 10 isolated copper lands, continuous three-finger VIN and TI stencil windows verified.')
