@@ -20,3 +20,5 @@ M.2盘板3.3V降压,TI TPS546B24A,20A级候选每层一颗；热态不能按20A�
 12V主母线降压,TI LM5149,80V控制器候选；外部FET与电感按峰值选型,https://www.ti.com/product/LM5149
 EPR配置EEPROM U19,Microchip AT24C256C-SSHL-T,32 KiB SOIC-8；I2C地址0x50；配置镜像待定,https://www.microchip.com/en-us/product/at24c256c
 主12V降压控制 U9,TI LM5149RGYR,按RGY0024F录入焊盘；闭环参数及热设计待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=66
+主板双源选路控制 U20/U25,TI LM74800QDRRRQ1 ×2,各自驱动共漏背靠背MOSFET；使能互锁和浪涌钳位待验证,https://www.ti.com/lit/ds/symlink/lm7480-q1.pdf#page=44
+主板双源选路管 QPS1/QPS2/QBS1/QBS2,TI CSD19531Q5A ×4,100V 共漏双管两组；热阻和线性SOA需验证；不是降压开关管,https://www.ti.com/lit/ds/symlink/csd19531q5a.pdf#page=10

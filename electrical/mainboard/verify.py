@@ -73,3 +73,40 @@ for ref,(count,check) in vendor_copper.items():
     assert paste and all(pad.IsOnLayer(pcbnew.F_Paste) and not pad.GetNumber() for pad in paste)
 assert sorted(pad.GetNumber() for pad in refs['U19'].Pads())==list(map(str,range(1,9)))
 print('TI vendor copper, pin orientation, paste separation and EEPROM pad count verified.')
+
+# Next placement pass: exact source selector pads and common-drain orientation.
+lands={q['ref']:q for q in p}
+for r in ('U20','U25'):
+    f=refs[r]
+    pads={k.GetNumber():k for k in f.Pads() if k.IsOnLayer(pcbnew.F_Cu)}
+    assert set(pads)==set(map(str,range(1,14))),r
+    for n,spec in {'1':(-1.39,-1.25,.62,.25),'6':(-1.39,1.25,.62,.25),
+                   '7':(1.39,1.25,.62,.25),'12':(1.39,-1.25,.62,.25),
+                   '13':(0,0,1.3,2.5)}.items():
+        k=pads[n]; dx,dy=k.GetPosition()-f.GetPosition()
+        assert tuple(round(pcbnew.ToMM(v),4) for v in (dx,dy,*k.GetSize()))==spec,(r,n)
+for bank in ('P','B'):
+    pair=[]
+    for i in (1,2):
+        f=refs[f'Q{bank}S{i}']
+        pads={k.GetNumber():k for k in f.Pads() if k.IsOnLayer(pcbnew.F_Cu)}
+        assert set(pads)=={'1','2','3','4','5'}
+        assert pads['5'].GetShape()==pcbnew.PAD_SHAPE_CUSTOM
+        assert abs(pcbnew.ToMM(pads['5'].GetBoundingBox().GetWidth())-4.95)<.001
+        gate=pads['4'].GetPosition()-f.GetPosition()
+        assert abs(abs(pcbnew.ToMM(gate.x))-2.7525)<.00001
+        assert abs(abs(pcbnew.ToMM(gate.y))-1.9175)<.00001
+        pair.append(pcbnew.ToMM(gate.x))
+    assert pair[0]<0<pair[1] # source/gate sides face outwards, drain tongues face each other.
+# No additions in the reserved PCB fanout zone (x −24…24, y −45…−27).
+for z in p:
+    if z['side']=='F':
+        dx=min(24,z['x']+z['w']/2)-max(-24,z['x']-z['w']/2)
+        dy=min(-27,z['y']+z['d']/2)-max(-45,z['y']-z['d']/2)
+        if dx>0 and dy>0:
+            assert z['ref'] in {'J1','J2'},z['ref'] # only the two existing endpoints
+# Retimer-to-port body edges and EEPROM-to-PD controller distance.
+from math import hypot
+assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=2.0
+assert hypot(lands['U19']['x']-lands['U6']['x'],lands['U19']['y']-lands['U6']['y'])<13
+print('Input selector pads, inward drain orientation, USB4 cluster and PCIe reservation verified.')

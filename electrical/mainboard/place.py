@@ -3,11 +3,11 @@
 import json
 from pathlib import Path
 import pcbnew as p
-from ti_lands import save as save_ti_lands
+from ti_lands import save as save_ti_lands, save_q5a
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
-vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor)
+vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor)
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
@@ -129,10 +129,10 @@ add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR'
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x in [('QE1',-30),('QE2',-24)]:
     add(r,'EPR input back-to-back MOSFET reservation',x,37,4.5,5.5,1,group='EPR')
-add('U8','Parade PS8835 USB4 / DP candidate',38,41.5,5,6.5,1,group='USB4_DP')
-add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,35,6.2,6.2,1,group='USB4_DP')
+add('U8','Parade PS8835 USB4 / DP candidate',38,44.1,5,6.5,1,group='USB4_DP')
+add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,36,6.2,6.2,1,group='USB4_DP')
 add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
-add('U18','Right Type-C signal ESD candidate',43.5,45.5,2.2,2.2,0.6,group='USB4_DP')
+add('U18','Right Type-C signal ESD candidate',43,48,2.2,2.2,0.6,group='USB4_DP')
 add('U9','TI LM5149RGYR',47,17,3.5,5.5,1,lib='SM128_TI/TI_RGY0024F',group='12V')
 add('L5','Coilcraft XAL1030 10mm class - 12V rail',48,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='12V')
 for j,x in enumerate((42,49),1): add('QB'+str(j),'12V converter MOSFET 5x6 class',x,9,4.8,5.5,1,group='12V')
@@ -171,24 +171,42 @@ for xs,y,code,side,group in [
 for y in (-12,-7,-2,3):
     add(f'C{c}','12V MLCC land / value TBD',49,y,3.2,1.6,1.5,'cap',cap('1206_3216Metric'),group='12V');c+=1
 # 32 KiB configuration store (TPS26750A I2Cc, unique target 0x50).
-add('U19','Microchip AT24C256C-SSHL-T - EPR configuration',-16,29,6.2,5,1.75,
+add('U19','Microchip AT24C256C-SSHL-T - EPR configuration',-29,29,6.2,5,1.75,
     lib='Package_SO/SOIC-8_3.9x4.9mm_P1.27mm',group='EPR')
+# Separate protected-input selectors. The TPS26750A EPR isolation pair
+# remains a distinct stage; the PACK pair is downstream of pack protection.
+for bank, y in [('P',51),('B',43)]:
+    group='SOURCE_'+bank
+    add('U20' if bank=='P' else 'U25',
+        'TI LM74800QDRRRQ1 - '+('PD input' if bank=='P' else 'battery input'),
+        9,y,3,3,.8,lib='SM128_TI/TI_DRR0012E',group=group)
+    for i,x in enumerate((-6.4,1.6),1):
+        add('Q'+bank+'S'+str(i),'TI CSD19531Q5A - common-drain pair',x,y,6.31,5,1.1,
+            lib='SM128_TI/TI_CSD19531Q5A',rot=180 if i==1 else 0,group=group)
+    add('C'+bank+'S1','CAP-VS effective capacitance >=100nF; part pending',
+        12.5,y,1.6,.8,.65,'cap',cap('0603_1608Metric'),group=group)
+    add('C'+bank+'S2','VS bypass; voltage and capacitance pending',
+        12.5,y-2,1.6,.8,.65,'cap',cap('0603_1608Metric'),group=group)
+    for i,(x,dy,role) in enumerate([(16,-2,'EN/UVLO top'),(16,0,'EN/UVLO bottom'),
+                                   (19,-2,'OV top'),(19,0,'OV bottom')],1):
+        add('R'+bank+'S'+str(i),role+'; value pending',x,y+dy,1.6,.8,.55,'res',
+            res('0603_1608Metric'),group=group)
 for ref,val,x,y,group in [
-    ('C201','U19 VCC 100nF',-21,29,'EPR'),
+    ('C201','U19 VCC 100nF',-33.6,29,'EPR'),
     ('C202','U6 LDO_3V3 bypass; value pending',-39,31,'EPR'),
     ('C203','U6 LDO_1V5 bypass; value pending',-35,32,'EPR'),
     ('C204','U9 VCC bypass; value pending',44,16,'12V'),
     ('C205','U9 bootstrap capacitor; value pending',44,13,'12V'),
     ('C206','U9 compensation capacitor; value pending',42,19,'12V'),
-    ('C207','U9 feedback quiet filter; value pending',40,18,'12V'),
-    ('C208','USB4 retimer local bypass reservation',34.5,44.5,'USB4_DP'),
-    ('C209','USB4 retimer local bypass reservation',34.5,46.5,'USB4_DP'),
-    ('C210','CCG8S local bypass reservation',26.5,35,'USB4_DP'),
+    ('C207','U9 feedback quiet filter; value pending',43.2,17.9,'12V'),
+    ('C208','USB4 retimer local bypass reservation',34.5,43,'USB4_DP'),
+    ('C209','USB4 retimer local bypass reservation',34.5,45,'USB4_DP'),
+    ('C210','CCG8S local bypass reservation',26.5,36,'USB4_DP'),
 ]:
     add(ref,val,x,y,1,.5,.5,'cap',cap('0402_1005Metric'),group=group)
 for ref,val,x,y,group in [
-    ('R201','I2Cc SDA pull-up; value pending',-20,33,'EPR'),
-    ('R202','I2Cc SCL pull-up; value pending',-17,33,'EPR'),
+    ('R201','I2Cc SDA pull-up; value pending',-25,27,'EPR'),
+    ('R202','I2Cc SCL pull-up; value pending',-25,31,'EPR'),
     ('R203','U9 FB upper divider; value pending',41,15,'12V'),
     ('R204','U9 FB lower divider; value pending',39,15,'12V'),
     ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
@@ -201,7 +219,7 @@ for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',6,51),('12V BUCK',45,31),('CHARGE',-46,5),('CPU VRM',34,-28)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',45,31),('CHARGE',-46,5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
