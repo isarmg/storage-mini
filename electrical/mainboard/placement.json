@@ -585,7 +585,7 @@
     {
       "ref": "U5",
       "value": "TI BQ25756RRVR",
-      "x": -43.7,
+      "x": -44.4,
       "y": 15.3,
       "w": 5,
       "d": 6,
@@ -641,7 +641,7 @@
     {
       "ref": "QC3",
       "value": "Charger MOSFET 5x6 class",
-      "x": -36.2,
+      "x": -37.25,
       "y": 10.4,
       "w": 5.4,
       "d": 6.4,
@@ -655,7 +655,7 @@
     {
       "ref": "QC4",
       "value": "Charger MOSFET 5x6 class",
-      "x": -36.2,
+      "x": -37.25,
       "y": 17.45,
       "w": 5.4,
       "d": 6.4,
@@ -669,7 +669,7 @@
     {
       "ref": "C211",
       "value": "U5 BTST1 to SW1, 100nF candidate",
-      "x": -40.05,
+      "x": -40.95,
       "y": 12.1,
       "w": 0.5,
       "d": 1,
@@ -683,7 +683,7 @@
     {
       "ref": "C212",
       "value": "U5 REGN to PGND, 4.7uF",
-      "x": -40.05,
+      "x": -40.95,
       "y": 14.35,
       "w": 0.8,
       "d": 1.6,
@@ -697,7 +697,7 @@
     {
       "ref": "C213",
       "value": "U5 DRV_SUP to PGND, 4.7uF",
-      "x": -40.05,
+      "x": -40.95,
       "y": 16.9,
       "w": 0.8,
       "d": 1.6,
@@ -711,7 +711,7 @@
     {
       "ref": "C214",
       "value": "U5 BTST2 to SW2, 100nF candidate",
-      "x": -40.05,
+      "x": -40.95,
       "y": 19.05,
       "w": 0.5,
       "d": 1,
@@ -725,7 +725,7 @@
     {
       "ref": "C215",
       "value": "0.47uF X7R differential ACN/ACP",
-      "x": -43.1,
+      "x": -43.8,
       "y": 11.05,
       "w": 1.6,
       "d": 0.8,
@@ -739,8 +739,8 @@
     {
       "ref": "C216",
       "value": "0.47uF X7R differential SRN/SRP",
-      "x": -47.45,
-      "y": 19.45,
+      "x": -47.55,
+      "y": 19.9,
       "w": 0.8,
       "d": 1.6,
       "h": 0.85,
@@ -1006,7 +1006,7 @@
       "ref": "U14",
       "value": "TI TPS56637, standby 5V candidate",
       "x": -43,
-      "y": -9,
+      "y": -4.4,
       "w": 3,
       "d": 3,
       "h": 1.0,
@@ -1033,8 +1033,8 @@
     {
       "ref": "L6",
       "value": "Coilcraft XAL4020 standby",
-      "x": -43,
-      "y": -17,
+      "x": -50,
+      "y": -4.5,
       "w": 4,
       "d": 4,
       "h": 2.1,
@@ -1057,6 +1057,20 @@
       "group": "MEM_PWR",
       "pattern": "Inductor_SMD/L_Coilcraft_XAL4020-XXX",
       "pads": 2
+    },
+    {
+      "ref": "U26",
+      "value": "FerriSSD SM681Gx-Ax PCIe Gen3 x2 boot SSD - package reserve",
+      "x": -41,
+      "y": -18.4,
+      "w": 16,
+      "d": 20,
+      "h": 2.0,
+      "side": "F",
+      "rot": 0,
+      "group": "BOOT_NVME",
+      "pattern": "envelope_only",
+      "pads": 0
     },
     {
       "ref": "Y1",
@@ -2433,8 +2447,8 @@
     {
       "ref": "C91",
       "value": "12V MLCC land / value TBD",
-      "x": 34,
-      "y": 32,
+      "x": 36.6,
+      "y": 32.85,
       "w": 3.2,
       "d": 1.6,
       "h": 1.5,
@@ -2447,8 +2461,8 @@
     {
       "ref": "C92",
       "value": "12V MLCC land / value TBD",
-      "x": 39,
-      "y": 32,
+      "x": 41.4,
+      "y": 32.85,
       "w": 3.2,
       "d": 1.6,
       "h": 1.5,

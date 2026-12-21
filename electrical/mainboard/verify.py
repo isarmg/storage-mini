@@ -245,3 +245,18 @@ assert all(lands[r]['x']==7 for r in ('U20','U25'))
 assert len([x for x in p if x['side']=='B'])==58
 assert all(lands[r]['pads']==0 for r in ('U1','U21','U22','U23','U24'))
 print('Zone review: moved copper opens cleanly; mechanical boundaries and rear reserve unchanged.')
+
+# Independent assembly keepout for the face-up, soldered system drive.
+boot=lands['U26']
+assert (boot['side'],boot['w'],boot['d'],boot['h'],boot['pads'])==('F',16,20,2.0,0)
+assert min(max(abs(boot['x']-x['x'])-(boot['w']+x['w'])/2,
+               abs(boot['y']-x['y'])-(boot['d']+x['d'])/2)
+           for x in p if x['ref'] in ('U1','U21'))>=4
+for x in p:
+    if x['side']!='F' or x['ref']=='U26':
+        continue
+    assert max(abs(boot['x']-x['x'])-(boot['w']+x['w'])/2,
+               abs(boot['y']-x['y'])-(boot['d']+x['d'])/2)>=.99999,x['ref']
+assert lands['U13']['side']=='F' and lands['U13']['pads']>0
+assert min(lands[r]['x']-lands[r]['w']/2 for r in ('U21','U22','U23','U24')) - max(lands[r]['x']+lands[r]['w']/2 for r in ('QC3','QC4'))>=1.3
+print('Boot SSD: real envelope on F, >=1 mm assembly separation, U13 unaffected. No ball map assigned.')

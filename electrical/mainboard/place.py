@@ -95,12 +95,12 @@ def body_model(w,d,h,kind):
 # CPU/LPDDR5X envelopes fixed; this is not a net-assigned placement.
 POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
-    'U5':(-43.7,15.3), 'L4':(-41.8,26.4),
+    'U5':(-44.4,15.3), 'L4':(-41.8,26.4),
     'QC1':(-51.2,10.4), 'QC2':(-51.2,17.45),
-    'QC3':(-36.2,10.4), 'QC4':(-36.2,17.45),
-    'C211':(-40.05,12.1), 'C212':(-40.05,14.35),
-    'C213':(-40.05,16.9), 'C214':(-40.05,19.05),
-    'C215':(-43.1,11.05), 'C216':(-47.45,19.45),
+    'QC3':(-37.25,10.4), 'QC4':(-37.25,17.45),
+    'C211':(-40.95,12.1), 'C212':(-40.95,14.35),
+    'C213':(-40.95,16.9), 'C214':(-40.95,19.05),
+    'C215':(-43.8,11.05), 'C216':(-47.55,19.9),
     'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
     'C35':(-51.5,2.15), 'C36':(-47,2.15),
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
@@ -110,11 +110,13 @@ POSITION_REVIEW={
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(46,23), 'QB2':(52.5,23), 'L5':(36,25.8),
     'C205':(50.5,19.2), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
-    'C91':(34,32), 'C92':(39,32), 'R205':(42.3,20.5), 'R206':(42.3,22),
+    'C91':(36.6,32.85), 'C92':(41.4,32.85), 'R205':(42.3,20.5), 'R206':(42.3,22),
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
     'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
     'CBS1':(10.5,43),'CBS2':(12,41),
+    # Move standby out of the independent boot SSD assembly/escape area.
+    'U14':(-43,-4.4),'L6':(-50,-4.5),
 }
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     x,y=POSITION_REVIEW.get(ref,(x,y))
@@ -192,6 +194,11 @@ add('U14','TI TPS56637, standby 5V candidate',-43,-9,3,3,1.0,lib="SM128_TI/TI_RP
 add('U15','LPDDR5X supply reservation',8,33,3,3,.9,group='MEM_PWR')
 add('L6','Coilcraft XAL4020 standby',-43,-17,4,4,2.1,'coil','Inductor_SMD/L_Coilcraft_XAL4020-XXX',group='STBY')
 add('L7','Coilcraft XAL4020 memory supply',9,39,4,4,2.1,'coil','Inductor_SMD/L_Coilcraft_XAL4020-XXX',group='MEM_PWR')
+# Discrete soldered NVMe system disk, not BIOS flash and not a removable M.2.
+# Ax product brief confirms 16 x 20 outline; 2.0 mm is our Z reserve, not a
+# manufacturer's thickness. Ball map and actual PCIe root are not frozen.
+add('U26','FerriSSD SM681Gx-Ax PCIe Gen3 x2 boot SSD - package reserve',
+    -41,-18.4,16,20,2.0,group='BOOT_NVME')
 add('Y1','Reference oscillator 3225 candidate',15,32,3.2,2.5,.8,'metal','Crystal/Crystal_SMD_3225-4Pin_3.2x2.5mm',group='CONTROL')
 for ref,val,x,y,w,d,h,group in [
  ('J1','Bay A PCIe BTB + flex envelope',-28,-46,27,6,2.2,'PCIE'),('J2','Bay B PCIe BTB + flex envelope',28,-46,27,6,2.2,'PCIE'),
@@ -267,7 +274,7 @@ for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',47.5,32.5),('CHARGE',-47,-2),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,34.3),('BOOT NVME',-39.2,-31.9),('CHARGE',-47,-.8),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
