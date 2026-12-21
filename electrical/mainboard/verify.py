@@ -161,3 +161,44 @@ for n in ('6','9'):
         # KiCad rounds polygon curves to its internal sampling precision.
         assert outside.Area()/1e12<.00001
 print('U14: 10 isolated copper lands, continuous three-finger VIN and TI stencil windows verified.')
+
+# U5: the actual KiCad lands reproduce the RRV0036A land-pattern view.
+f=refs['U5']
+u5={z.GetNumber():z for z in f.Pads() if z.IsOnLayer(pcbnew.F_Cu)}
+assert set(u5)=={str(i) for i in range(1,38)}
+for i in range(10):
+    assert dims(u5[str(1+i)])==(-2.4,round(-2.25+i*.5,4),.6,.25)
+    assert dims(u5[str(19+i)])==(2.4,round(2.25-i*.5,4),.6,.25)
+for i in range(8):
+    assert dims(u5[str(11+i)])==(round(-1.75+i*.5,4),2.9,.25,.6)
+    assert dims(u5[str(29+i)])==(round(1.75-i*.5,4),-2.9,.25,.6)
+assert dims(u5['37'])==(0,0,3.6,4.6)
+assert not u5['37'].IsOnLayer(pcbnew.F_Paste)
+assert all(z.GetNetCode()==0 for z in u5.values())
+paste=[z for z in f.Pads() if not z.IsOnLayer(pcbnew.F_Cu)]
+assert len(paste)==12
+assert {dims(z) for z in paste}=={
+    (x,y,1.03,.96) for x in (-1.23,0,1.23) for y in (-1.74,-.58,.58,1.74)}
+ep=polygon(u5['37'])
+for z in paste:
+    assert z.IsOnLayer(pcbnew.F_Paste) and not z.IsOnLayer(pcbnew.F_Mask) and not z.GetNumber()
+    outer=pcbnew.SHAPE_POLY_SET(polygon(z,pcbnew.F_Paste))
+    outer.BooleanSubtract(ep)
+    assert outer.Area()==0
+assert .70 < sum(polygon(z,pcbnew.F_Paste).Area() for z in paste)/ep.Area() < .73
+for ref, pin in [('C211','26'),('C212','24'),('C213','23'),('C214','20')]:
+    assert len(list(refs[ref].Pads()))==2
+    assert pcbnew.ToMM((refs[ref].GetPosition()-u5[pin].GetPosition()).EuclideanNorm())<3.0
+for change in ('U5','C211','C212','C213','C214','QC3','QC4'):
+    for pad in refs[change].Pads():
+        if not pad.IsOnLayer(pcbnew.F_Cu):
+            continue
+        for other,z in refs.items():
+            if other==change or z.GetLayer()!=pcbnew.F_Cu:
+                continue
+            for q in z.Pads():
+                if q.IsOnLayer(pcbnew.F_Cu) and pad.GetBoundingBox().Intersects(q.GetBoundingBox()):
+                    copper=pcbnew.SHAPE_POLY_SET(polygon(pad))
+                    copper.BooleanIntersection(polygon(q))
+                    assert copper.Area()==0,(change,pad.GetNumber(),other,q.GetNumber())
+print('U5: 37 copper lands, 12 paste apertures and 4 local capacitor positions verified.')

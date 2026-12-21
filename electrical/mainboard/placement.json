@@ -585,7 +585,7 @@
     {
       "ref": "U5",
       "value": "TI BQ25756RRVR",
-      "x": -42,
+      "x": -42.5,
       "y": 16,
       "w": 5,
       "d": 6,
@@ -593,8 +593,8 @@
       "side": "F",
       "rot": 0,
       "group": "CHARGE",
-      "pattern": "Package_DFN_QFN/QFN-36-1EP_5x6mm_P0.5mm_EP3.6x4.1mm",
-      "pads": 46
+      "pattern": "SM128_TI/TI_RRV0036A",
+      "pads": 49
     },
     {
       "ref": "L4",
@@ -641,7 +641,7 @@
     {
       "ref": "QC3",
       "value": "Charger MOSFET 5x6 class",
-      "x": -37,
+      "x": -35.95,
       "y": 10.8,
       "w": 4.8,
       "d": 5.5,
@@ -655,7 +655,7 @@
     {
       "ref": "QC4",
       "value": "Charger MOSFET 5x6 class",
-      "x": -37,
+      "x": -35.95,
       "y": 16.6,
       "w": 4.8,
       "d": 5.5,
@@ -665,6 +665,62 @@
       "group": "CHARGE",
       "pattern": "envelope_only",
       "pads": 0
+    },
+    {
+      "ref": "C211",
+      "value": "U5 BTST1 to SW1, 100nF candidate",
+      "x": -39.05,
+      "y": 12.35,
+      "w": 0.5,
+      "d": 1,
+      "h": 0.5,
+      "side": "F",
+      "rot": 90,
+      "group": "CHARGE",
+      "pattern": "Capacitor_SMD/C_0402_1005Metric",
+      "pads": 2
+    },
+    {
+      "ref": "C212",
+      "value": "U5 REGN to PGND, 4.7uF",
+      "x": -39.05,
+      "y": 14.55,
+      "w": 0.8,
+      "d": 1.6,
+      "h": 0.65,
+      "side": "F",
+      "rot": 90,
+      "group": "CHARGE",
+      "pattern": "Capacitor_SMD/C_0603_1608Metric",
+      "pads": 2
+    },
+    {
+      "ref": "C213",
+      "value": "U5 DRV_SUP to PGND, 4.7uF",
+      "x": -39.05,
+      "y": 17.15,
+      "w": 0.8,
+      "d": 1.6,
+      "h": 0.65,
+      "side": "F",
+      "rot": 90,
+      "group": "CHARGE",
+      "pattern": "Capacitor_SMD/C_0603_1608Metric",
+      "pads": 2
+    },
+    {
+      "ref": "C214",
+      "value": "U5 BTST2 to SW2, 100nF candidate",
+      "x": -39.05,
+      "y": 19.25,
+      "w": 0.5,
+      "d": 1,
+      "h": 0.5,
+      "side": "F",
+      "rot": 90,
+      "group": "CHARGE",
+      "pattern": "Capacitor_SMD/C_0402_1005Metric",
+      "pads": 2
     },
     {
       "ref": "U6",

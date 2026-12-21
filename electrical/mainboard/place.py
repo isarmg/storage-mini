@@ -5,10 +5,11 @@ from pathlib import Path
 import pcbnew as p
 from ti_lands import save as save_ti_lands, save_q5a
 from rpa0010a import save as save_rpa0010a
+from rrv0036a import save as save_rrv0036a
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
-vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor)
+vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor); save_rrv0036a(vendor)
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
@@ -106,7 +107,8 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     if side=='B':f.Flip(f.GetPosition(),True)
     f.SetOrientationDegrees(rot)
     if h:
-        m=p.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/models/'+body_model(w,d,h,kind);f.Add3DModel(m)
+        model_w,model_d=(d,w) if rot % 180 == 90 else (w,d)
+        m=p.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/models/'+body_model(model_w,model_d,h,kind);f.Add3DModel(m)
     f.Value().SetVisible(False); f.Reference().SetVisible(False)
     items.append(dict(ref=ref,value=val,x=x,y=y,w=w,d=d,h=h,side=side,rot=rot,group=group,pattern=lib or 'envelope_only',pads=len(list(f.Pads()))))
 def label(msg,x,y,side='F',size=1.1):
@@ -122,10 +124,20 @@ for j,y in enumerate((-21,-12,-3),1):
     add('QP'+str(j),'CPU VRM power stage reservation',28,y,5,5,1.1,group='CPU_VRM')
     add('LP'+str(j),'Coilcraft XAL5030 candidate',36,y,5.3,5.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL5030-XXX',group='CPU_VRM')
 add('U4','CPU multiphase PWM controller reservation',34,5,6,6,1,group='CPU_VRM')
-add('U5','TI BQ25756RRVR',-42,16,5,6,1,lib=P+'QFN-36-1EP_5x6mm_P0.5mm_EP3.6x4.1mm',group='CHARGE')
+add('U5','TI BQ25756RRVR',-42.5,16,5,6,1,lib='SM128_TI/TI_RRV0036A',group='CHARGE')
 add('L4','Coilcraft XAL1030 10mm class - charge',-43,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='CHARGE')
-for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-37,10.8),(-37,16.6)],1):
+for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
     add('QC'+str(j),'Charger MOSFET 5x6 class',x,y,4.8,5.5,1,group='CHARGE')
+# U5 pin-side passive cluster. Local values follow TI's charger reference;
+# exact voltage rating / effective capacitance and actual nets remain to be released.
+for ref, value, y, size in [
+    ('C211','U5 BTST1 to SW1, 100nF candidate',12.35,'0402'),
+    ('C212','U5 REGN to PGND, 4.7uF',14.55,'0603'),
+    ('C213','U5 DRV_SUP to PGND, 4.7uF',17.15,'0603'),
+    ('C214','U5 BTST2 to SW2, 100nF candidate',19.25,'0402'),
+]:
+    w,d,h,code=(.8,1.6,.65,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
+    add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=90,group='CHARGE')
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x in [('QE1',-30),('QE2',-24)]:
