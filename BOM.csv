@@ -14,3 +14,4 @@ JPD,EPR短母座,未选,未选,目标小于等于6.2mm; 48V/5A待定,
 JUSB,高速短母座,未选,未选,目标小于等于6.2mm; USB4合规待定,
 J01-J12,M.2母座,未选,未选,6.3mm轴向占位; 查键位/接点/插合,
 JBTB1-JBTB2,左右排线两端BTB,未选,未选,上侧FPC端接; 叠高和插合待验; 高电流另走线束,
+UCP1-UCP3,薄型48V中间母线电荷泵,Murata,MYC0409-NA,同一方案的前级候选; 固定4:1不稳压; 三颗并联和散热待验证,https://www.murata.com/products/productdata/8815194046494/MYC0409.pdf

@@ -21,3 +21,11 @@ USB-C 母座 → CC/PD（[TI TPS26750A EVM](https://www.ti.com/tool/TPS26750AEVM
 母座 → 就近 ESD（高速对各线候选 [TPD1E0B04](https://www.ti.com/product/TPD1E0B04)，CC/USB2 另选相应器件）→ 方向检测及复用（若平台 PHY 不能直接处理）→ 受控阻抗高速 FPC 或微同轴 → 主板原生 USB4/雷电；低速与边带（USB 2.0、CC／SBU、外设 VBUS 检测和控制）需完整。视频仅作为 DP Alt Mode/USB4 隧道候选，取决于 386H 平台和固件。接口屏蔽体就近接机壳，保持低阻回流路径；高速线尽量无支路，连接器、排线、主副板合并进行 S 参数与合规测试，不能套用 10 Gb/s 红驱动器型号当 40 Gb/s 方案。
 
 [I-PEX CABLINE-VS II](https://www.i-pex.com/product/cabline-vs-II) 微同轴可作为上侧的高速线束候选；实际针数、终端方向、接合高度、固定和折弯半径须结合 3 mm 上层空间做全长验证。40 Gb/s 参考料 [Amphenol 12402082E512A](https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/c12402082.pdf#page=1) 的轴向深度约 7.45 mm，**超过 6.2 mm 目标**，不能填为这次短母座。另一直角款 [12402072E512A](https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/c12402072.pdf#page=1) 的总包络亦非“短壳”尺寸，只作为旋转或改变小板安装方式的备选，不承诺兼容。[GCT USB4081](https://gct.co/connector/usb4081) 厂商给出 7.05 mm 和 48 V/5 A，正面叠加 0.8 mm 小板后为 7.85 mm，超出当前 7.45 mm。沿插入方向布小板时仅母座本体名义多出 0.40 mm，需要重新验配；只列为电源口备选。电源母座与数据母座可以选不同产品，但必须各有对应的 EPR 或高速指标与工程图。
+
+### 104 mm 薄型前级候选：MYC0409-NA
+
+[村田 MYC0409-NA](https://www.murata.com/products/productdata/8815194046494/MYC0409.pdf#page=1) 本体约 11.5×9.5 mm、高 2.1 mm max，固定 4:1，20–60 V 输入，48 V 标称输入对应约 12 V（**不是稳压 12 V**），每模块最高 6 A/72 W 级。厂商给出 [并联与电流分担方法](https://www.murata.com/en-us/products/power/nonisolated-dc-dc-converter/overview/basic/share)。这是同一 104 mm 电路的器件候选，不改 main 机械版本，也不把额定值当实测。
+
+与 35×37 mm 的传统参考板相比，适合尝试左右侧板之一的 60×24×3.1 mm 包络。首轮三模块做热降额试验：本体 2.1 mm＋0.8 mm PCB＝2.9 mm，仅余约 0.2 mm，不足以默认容纳焊接公差、背面器件或热接触堆叠。按三件 12 mm 方向长度、两段 2 mm 间隔做保守本体包络约 40×10 mm；输入电容在 48 V 偏压下的有效容量、电容/放电器件、汇流铜厚、DC 导线和安装不得忽略。禁止据此宣称完整电源落位。
+
+当前 12 盘、单盘 7 W 和 10 W 算例的中间母线电流分别约 11.78 A 和 15.04 A。两模块额定共 12 A 对 7 W 算例都几乎没有余量；三模块名义 18 A 对 10 W 算例单模块约 5.01 A，仍需在实际无风壳体、温度与制造偏差下做均流、纹波、温升、过流和降额验证。后级按实测输出窗口设计 UV/OV 门限；未经确认的低档 PD 合同不能开启系统。此候选需通过 PD 满载降档和断电时的保护回退。
