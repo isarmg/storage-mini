@@ -1,0 +1,261 @@
+{
+  "datasheet_basis": "Intel 872188 rev. 002, Tables 42, 43, 51, 52, 55",
+  "dram_reservations_not_under_package_envelope": [
+    "C82",
+    "C86"
+  ],
+  "memory_package_envelope_contains_these_capacitor_bodies": {
+    "U21": [
+      "C81"
+    ],
+    "U22": [
+      "C83",
+      "C84"
+    ],
+    "U23": [
+      "C85"
+    ],
+    "U24": [
+      "C87",
+      "C88"
+    ]
+  },
+  "orientation_sweep_rail_proximity": {
+    "VCCGT": [
+      {
+        "max_center_distance_mm": 4.306,
+        "within_2mm": 73,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.683,
+        "within_2mm": 99,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 4.306,
+        "within_2mm": 73,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.683,
+        "within_2mm": 99,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VCCPRIM_IO": [
+      {
+        "max_center_distance_mm": 2.558,
+        "within_2mm": 24,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 5.869,
+        "within_2mm": 2,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 2.558,
+        "within_2mm": 24,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 5.869,
+        "within_2mm": 2,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VCCPRIM_VNNAON": [
+      {
+        "max_center_distance_mm": 3.857,
+        "within_2mm": 64,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 5.104,
+        "within_2mm": 10,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 3.857,
+        "within_2mm": 64,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 5.104,
+        "within_2mm": 10,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VCCSA": [
+      {
+        "max_center_distance_mm": 3.592,
+        "within_2mm": 47,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.532,
+        "within_2mm": 63,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 3.592,
+        "within_2mm": 47,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.532,
+        "within_2mm": 63,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VCC_CORE": [
+      {
+        "max_center_distance_mm": 4.058,
+        "within_2mm": 72,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.704,
+        "within_2mm": 99,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 4.058,
+        "within_2mm": 72,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.704,
+        "within_2mm": 99,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VCC_LP_ECORE": [
+      {
+        "max_center_distance_mm": 2.314,
+        "within_2mm": 16,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.446,
+        "within_2mm": 16,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 2.314,
+        "within_2mm": 16,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.446,
+        "within_2mm": 16,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VDD2": [
+      {
+        "max_center_distance_mm": 4.299,
+        "within_2mm": 0,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.672,
+        "within_2mm": 5,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 4.299,
+        "within_2mm": 0,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.672,
+        "within_2mm": 5,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ],
+    "VDDQ": [
+      {
+        "max_center_distance_mm": 4.144,
+        "within_2mm": 0,
+        "x_sign": 1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.415,
+        "within_2mm": 9,
+        "x_sign": 1,
+        "y_sign": -1
+      },
+      {
+        "max_center_distance_mm": 4.144,
+        "within_2mm": 0,
+        "x_sign": -1,
+        "y_sign": 1
+      },
+      {
+        "max_center_distance_mm": 2.415,
+        "within_2mm": 9,
+        "x_sign": -1,
+        "y_sign": -1
+      }
+    ]
+  },
+  "power_and_ground_non_sense_ball_counts": {
+    "VCCGT": 125,
+    "VCCPRIM_1P8": 14,
+    "VCCPRIM_1P8_FLTRA": 4,
+    "VCCPRIM_1P8_FLTRB": 14,
+    "VCCPRIM_3P3": 2,
+    "VCCPRIM_IO": 26,
+    "VCCPRIM_IO_FLTR": 2,
+    "VCCPRIM_IO_FLTR_CAP": 2,
+    "VCCPRIM_VNNAON": 92,
+    "VCCPRIM_VNNAON_FLTR": 4,
+    "VCCRTC": 2,
+    "VCCSA": 75,
+    "VCCST": 4,
+    "VCC_CORE": 125,
+    "VCC_LP_ECORE": 20,
+    "VDD2": 11,
+    "VDDQ": 14,
+    "VSS": 1069
+  },
+  "rear_cpu_reserved_0402_count": 42,
+  "rear_dram_reserved_0402_count": 8,
+  "rear_testpoint_count": 8,
+  "scope": "Mechanical proximity review. No copper, electrical assignment, or orientation chosen.",
+  "sense_balls_excluded": 12,
+  "source": "https://cdrdv2-public.intel.com/872188/872188-002.pdf",
+  "threshold_note": "2 mm probe is a comparative reporting threshold; not a design threshold.",
+  "workbook_sha256": "7daf8479628d3a2142a572b6c1c4c6b0c12781d69cf5ff0d016f2a4f1714adea"
+}
