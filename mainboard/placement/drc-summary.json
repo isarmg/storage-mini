@@ -1,9 +1,0 @@
-{
-  "errors": 0,
-  "kicad_version": "10.0.8",
-  "schematic_parity_checked": false,
-  "unconnected_report": 0,
-  "violations": {
-    "warning:lib_footprint_issues": 101
-  }
-}

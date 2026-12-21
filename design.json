@@ -1,0 +1,74 @@
+{
+  "id": "SM104-M2-14",
+  "status": "engineering_baseline_not_for_fabrication",
+  "outer_mm": [
+    104,
+    104,
+    32
+  ],
+  "shell_wall_mm": 2,
+  "battery": false,
+  "ssd_count": 14,
+  "ssd_type": "M.2 2280 NVMe",
+  "ssd_envelope_mm": [
+    80,
+    22,
+    4
+  ],
+  "ssd_pitch_mm": 6.4,
+  "side_fin_thickness_mm": 2,
+  "tail_crossbar": false,
+  "top_spreader": false,
+  "bottom_spreader": false,
+  "mainboard_mm": [
+    88,
+    26,
+    1.6
+  ],
+  "mainboard_shift_to_rear_mm": 0.8,
+  "cpu": "Intel Core Ultra 9 386H",
+  "cpu_package_mm": [
+    50,
+    25
+  ],
+  "cpu_sustained_design_watts": 30,
+  "usb_ports": {
+    "count": 2,
+    "side": "disk-tail",
+    "orientation": "vertical",
+    "center_pitch_mm": 64,
+    "center_z_mm": 16,
+    "opening_target_wh_mm": [
+      4.2,
+      9.5
+    ],
+    "target_body_depth_mm": 6.2,
+    "daughterboard_mm": 0.8,
+    "power_fpc": false,
+    "data_path": "shielded controlled-impedance interconnect through upper corridor"
+  },
+  "pcie_endpoints": {
+    "direct": 12,
+    "mechanical_reserve": 2,
+    "switch": 0
+  },
+  "pd_input_ceiling_candidate": [
+    48,
+    5
+  ],
+  "side_board_study_mm": {
+    "each_yz": [
+      60,
+      24
+    ],
+    "max_x_total_stack": 3.1,
+    "status": "clearance_study_not_fixed",
+    "host_interface": "flex_with_BTB_terminations",
+    "roles": [
+      "power_protection_and_monitoring",
+      "low_voltage_distribution_and_control"
+    ],
+    "route": "upper_corridor",
+    "power": "separate_harness_via_upper_corridor"
+  }
+}

@@ -1,23 +1,23 @@
 # Storage Mini
 
-127 × 127 × 50.8 mm 的六盘 E1.S 存储主机，配 200 × 200 × 100 mm 独立制冷供电底座。
+**main 唯一设计：104 × 104 × 32 mm，14 块竖装 M.2 2280，盘尾双 USB‑C。** 壁厚 2 mm；无电池；不放 PCIe 交换芯片。按 386H 暂定 12 盘直连、2 盘位机械预留；14 盘同时直连仍是平台选型门槛。CPU 暂按 Intel Core Ultra 9 386H；主板机械外形 88 × 26 × 1.6 mm。机内连线走盘组上方，左右侧板采用 FPC 两端 BTB、高电流另走独立线束。旧版及原工程留在 [归档分支](https://github.com/isarmg/storage-mini/tree/archive/e1s-main-before-104)，不在 main 并列维护。
 
-| 部分 | 目录 | 直接打开 |
-| --- | --- | --- |
-| 主机装配 | [host-assembly](host-assembly/) | [正放 STEP](host-assembly/cad/assemblies/storage-mini-upright.stp) · [硬盘朝下 STEP](host-assembly/cad/assemblies/storage-mini-ssd-down.stp) · [电池支架 STEP](host-assembly/cad/parts/storage-mini-battery-holder.stp) |
-| G4 外壳 | [mac-mini-studio-house](mac-mini-studio-house/) | [壳体 STEP](mac-mini-studio-house/cad/storage-mini-housing-body.stp) · [SSD 盖板 STEP](mac-mini-studio-house/cad/storage-mini-ssd-cover.stp) |
-| 386H 主板 | [mainboard](mainboard/) | [机械排布 KiCad PCB](mainboard/PD6-386H-host-mechanical.kicad_pcb) · [六盘 E1.S 接口原理图](mainboard/PD6-386H-Storage-Media.kicad_sch) |
-| 制冷供电底座 | [cooling-dock](cooling-dock/) | [底座结构与风道](cooling-dock/README.md) |
+| 内容 | 文件 |
+|---|---|
+| 整机三视及上侧高速排线 | [机械图](mechanical/drawings/layout.png) · [机械重建与关键间隙](mechanical/README.md) |
+| 主板正反面 | [双面正视图](mechanical/drawings/mainboard.png) · [主板设计与端口表](mainboard/DESIGN.md) |
+| 双 USB-C 副板 | [两块副板正视图](mechanical/drawings/usb-c.png) · [PD、电源及高速电路](io/DESIGN.md) |
+| 元器件选择与缺口 | [BOM 工程候选](BOM.csv) · [验证矩阵](verification/README.md) |
+| 主要约束 | [唯一配置](design.json) |
 
-[总体设计：架构、接口与功率预算](SYSTEM-DESIGN.md)
+电路处于方案与选型阶段。已有外形、名义间隙复算、子系统电路结构及端口配置；尚无这套 104 mm 版的可生产 KiCad 网表、布线、PCB、Gerber 或实测报告。48 V / 5 A 是受电上限候选，不是连续整机额定；不应以图上器件外框作为验配或以料表作为采购清单。
 
-主机采用 Core Ultra 9 386H、96 GB 板载目标、两层六盘 E1.S、两块 2 mm 均热板和装 8 节磷酸铁锂 18650 的 19 mm 电池舱。USB-C PD EPR 额定 48 V / 5 A。底座为底部进风、单侧排风，200 W 制冷是设计目标。
+```sh
+python -m unittest discover -s verification -v
+python verification/power_budget.py
+cd mechanical/source
+python draw104_front_c_board_back08.py
+python draw104_board_system_views.py
+```
 
-## 主机目录
-- [整机装配与安装验配](host-assembly/cad/assemblies/)
-- [可单独打开的零件](host-assembly/cad/parts/)
-- [现行电池支架与验配](host-assembly/BATTERY-CONTOUR-CRADLE.md) · [单独的装壳验配 STEP](host-assembly/cad/assemblies/storage-mini-battery-holder-fit.stp)
-- [生成源码](host-assembly/source/) · [校核报告与文件摘要](host-assembly/reports/)
-- [当前壳体零件](mac-mini-studio-house/cad/) · [外轮廓参考](mac-mini-studio-house/reference/)
-
-当前 STEP 是机械校核版，不是生产版。下排母座直焊，上排三口共用转接小板与软排线；实际连接仍待定型。[接口与布线限制](host-assembly/E1S-CONNECTION.md)。
+图像再生另外需要 Python Pillow 和 Noto Sans CJK 字体；尺寸和功耗单测只需 Python 3.10+ 标准库。
