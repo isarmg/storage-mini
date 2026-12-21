@@ -189,7 +189,20 @@ assert .70 < sum(polygon(z,pcbnew.F_Paste).Area() for z in paste)/ep.Area() < .7
 for ref, pin in [('C211','26'),('C212','24'),('C213','23'),('C214','20')]:
     assert len(list(refs[ref].Pads()))==2
     assert pcbnew.ToMM((refs[ref].GetPosition()-u5[pin].GetPosition()).EuclideanNorm())<3.0
-for change in ('U5','C211','C212','C213','C214','QC3','QC4'):
+# Manufacturer WSLP2512 lands differ between 2 mΩ and 5 mΩ (Vishay 30122).
+for ref, vals in [('R215',(2.945,2.21)),('R216',(2.645,2.11))]:
+    x,width=vals
+    f=refs[ref]
+    lands={z.GetNumber():z for z in f.Pads()}
+    assert set(lands)=={'1','2'}
+    assert dims(lands['1'])==(-x,0,width,3.05)
+    assert dims(lands['2'])==(x,0,width,3.05)
+    assert all(z.GetNetCode()==0 for z in lands.values())
+for ref, pins in [('C215',('29','30')),('C216',('13','14'))]:
+    assert len(list(refs[ref].Pads()))==2
+    limits={'C215':3,'C216':5}
+    assert all(pcbnew.ToMM((refs[ref].GetPosition()-u5[n].GetPosition()).EuclideanNorm())<limits[ref] for n in pins)
+for change in ('U5','C211','C212','C213','C214','QC3','QC4','C215','C216','R215','R216'):
     for pad in refs[change].Pads():
         if not pad.IsOnLayer(pcbnew.F_Cu):
             continue

@@ -1,0 +1,7 @@
+(footprint "WSLP2512_R002" (version 20241229) (generator pcbnew) (layer "F.Cu") (attr smd)
+(property "Reference" "REF**" (at 0 -2.1) (layer "F.SilkS") (effects (font (size .7 .7) (thickness .12))))
+(property "Value" "WSLP2512_R002" (at 0 2.1) (layer "F.Fab") (effects (font (size .7 .7) (thickness .12))))
+(fp_rect (start -3.175 -1.59) (end 3.175 1.59) (stroke (width .1) (type solid)) (fill none) (layer "F.Fab"))
+(pad "1" smd rect (at -2.9450 0) (size 2.21 3.05) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 2.9450 0) (size 2.21 3.05) (layers "F.Cu" "F.Mask" "F.Paste"))
+)

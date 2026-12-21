@@ -93,9 +93,9 @@ def body_model(w,d,h,kind):
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     if lib:
         L,N=lib.split('/')
-        f=p.FootprintLoad(str(vendor if L=='SM128_TI' else path/(L+'.pretty')),N)
+        f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay'} else path/(L+'.pretty')),N)
         if not f: raise ValueError(lib)
-        if L=='SM128_TI': f.SetFPID(p.LIB_ID(L,N))
+        if L in {'SM128_TI','SM128_Vishay'}: f.SetFPID(p.LIB_ID(L,N))
         f.Models().clear()
     else:
         f=p.FOOTPRINT(B)
@@ -138,6 +138,12 @@ for ref, value, y, size in [
 ]:
     w,d,h,code=(.8,1.6,.65,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
     add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=90,group='CHARGE')
+# BQ25756 SRN/SRP and ACN/ACP differential capacitors; preserve Kelvin pickup.
+add('C215','0.47uF X7R differential ACN/ACP',-41.9,11.6,1.6,.8,.85,'cap',cap('0603_1608Metric'),group='CHARGE')
+add('C216','0.47uF X7R differential SRN/SRP',-46.5,19,1.6,.8,.85,'cap',cap('0603_1608Metric'),group='CHARGE')
+# Vishay datasheet 30122 specifies different pad lengths and gaps for these two values.
+add('R215','Vishay WSLP2512 2mOhm 1% RAC_SNS',-49,6.7,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R002',group='CHARGE')
+add('R216','Vishay WSLP2512 5mOhm 1% RBAT_SNS',-52.4,23.2,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R005',group='CHARGE')
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x in [('QE1',-30),('QE2',-24)]:
