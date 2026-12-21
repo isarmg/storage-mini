@@ -2,7 +2,7 @@
 
 用户选择「板载系统盘」：把内含闪存和控制器的 PCIe/NVMe BGA 固态盘焊在主板正面，不替换原有 U13 BIOS SPI NOR，也不另加 M.2 母座。
 
-本轮按 [Silicon Motion FerriSSD SM681Gx-Ax 原厂资料](https://www.siliconmotion.com/download/DWo0/a/PCIe_Gen3_NVMe_FerriSSD_PB_EN.pdf#page=2)的 16 × 20 mm BGA 外形摆件。该系列采用 PCIe Gen3 ×2、NVMe 1.3；容量和正式订购代码暂未冻结。PCB 左上独立区域，中心 X=−41、Y=−18.4 mm（沿用本工程坐标），2.0 mm 是预留高度，不是厂家厚度。整个形体四周至少留 1 mm 名义装配间隔，给信号逃线和防干涉保留空间；两个待机件 U14/L6 从该区移开，原 U13 保持不动。没有在主板绘制未经厂家核验的球位。
+本轮按 [Silicon Motion FerriSSD SM681Gx-Ax 原厂资料](https://www.siliconmotion.com/download/DWo0/a/PCIe_Gen3_NVMe_FerriSSD_PB_EN.pdf#page=2)的 16 × 20 mm BGA 外形摆件。该系列采用 PCIe Gen3 ×2、NVMe 1.3；容量和正式订购代码暂未冻结。PCB 左上独立区域，中心 X=−41、Y=−21.8 mm（沿用本工程坐标），2.0 mm 是预留高度，不是厂家厚度。整个形体四周至少留 1 mm 名义装配间隔，给信号逃线和防干涉保留空间；两个待机件 U14/L6 从该区移开，原 U13 保持不动。没有在主板绘制未经厂家核验的球位。
 
 ## CPU 直连和规模限制
 

@@ -118,8 +118,22 @@ POSITION_REVIEW={
     # Move standby out of the independent boot SSD assembly/escape area.
     'U14':(-43,-4.4),'L6':(-50,-4.5),
 }
+ZONE_OFFSETS={
+    'CHARGE':(-1.6,-.75), 'STBY':(0,-.5),
+    'BOOT_NVME':(0,-3.4), '12V':(0,-5),
+}
+ZONE_OVERRIDES={
+    'J5':(0,-5.3),'R216':(-.4,-.75),'R215':(-1.04,-.75),
+    'C202':(0,.4),'C203':(0,1),'L5':(2.3,-5),
+    'L4':(-1.34,-.75),'R205':(1.6,-6.8),'R206':(1.6,-7.4),
+}
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     x,y=POSITION_REVIEW.get(ref,(x,y))
+    if side=='F':
+        # Move blocks rather than redraw individual clusters. Exceptions
+        # retain the edge margin and open the 12 V/CPU corridor.
+        dx,dy=ZONE_OVERRIDES.get(ref,ZONE_OFFSETS.get(group,(0,0)))
+        x,y=round(x+dx,5),round(y+dy,5)
     if ref in {'QC1','QC2','QC3','QC4'}: w,d=5.4,6.4  # keepout, not a nominated part
     if ref=='C216': w,d,rot=.8,1.6,90
     if lib:
@@ -274,7 +288,7 @@ for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,34.3),('BOOT NVME',-39.2,-31.9),('CHARGE',-47,-.8),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,28.6),('BOOT NVME',-40,-33.5),('CHARGE',-47.6,-1.5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)

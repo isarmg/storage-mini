@@ -260,3 +260,54 @@ for x in p:
 assert lands['U13']['side']=='F' and lands['U13']['pads']>0
 assert min(lands[r]['x']-lands[r]['w']/2 for r in ('U21','U22','U23','U24')) - max(lands[r]['x']+lands[r]['w']/2 for r in ('QC3','QC4'))>=1.3
 print('Boot SSD: real envelope on F, >=1 mm assembly separation, U13 unaffected. No ball map assigned.')
+
+# Whole-zone physical separation on the file as stored, versus checking only
+# its placement JSON. Both shield design and electrical DRC remain separate.
+from math import hypot
+zone_moves={q['ref'] for q in p if q['side']=='F' and q['group'] in
+            {'CHARGE','BOOT_NVME','STBY','12V'}}|{'J5','C202','C203'}
+edge=[]
+records=[]
+for q in p:
+    if q['side']!='F':
+        continue
+    for pad in refs[q['ref']].Pads():
+        if not pad.IsOnLayer(pcbnew.F_Cu):
+            continue
+        geom=pad.GetEffectivePolygon(pcbnew.F_Cu)
+        records.append((q['ref'],pad.GetNumber(),pad.GetBoundingBox(),geom))
+        if q['ref'] not in zone_moves:
+            continue
+        distance=float('inf')
+        for k in range(geom.OutlineCount()):
+            path=geom.COutline(k)
+            for j in range(path.PointCount()):
+                v=path.CPoint(j)
+                x,y=pcbnew.ToMM(v.x)-75,pcbnew.ToMM(v.y)-75
+                distance=min(distance,min(((b[0]-a[0])*(y-a[1])-
+                      (b[1]-a[1])*(x-a[0]))/hypot(b[0]-a[0],b[1]-a[1])
+                      for a,b in zip(o,o[1:]+o[:1])))
+        edge.append((distance,q['ref'],pad.GetNumber()))
+assert min(edge)[0]>=.5,min(edge)
+for (a,n,r,g),(b,m,s,h) in itertools.combinations(records,2):
+    if a==b or not ({a,b}&zone_moves) or not r.Intersects(s):
+        continue
+    over=pcbnew.SHAPE_POLY_SET(g);over.BooleanIntersection(h)
+    assert over.Area()==0,(a,n,b,m)
+def zone(group):
+    return [q for q in p if q['side']=='F' and q['group']==group and q['ref'] not in ('J3','J4')]
+def yz(a,b):  # axis-aligned vertical corridor between non-overlapping height bands
+    return min(q['y']-q['d']/2 for q in b)-max(q['y']+q['d']/2 for q in a)
+def physical_gap(a,b):
+    return min(hypot(max(0,abs(x['x']-y['x'])-(x['w']+y['w'])/2),
+                     max(0,abs(x['y']-y['y'])-(x['d']+y['d'])/2))
+               for x in a for y in b)
+gaps={'boot_standby_y':yz(zone('BOOT_NVME'),zone('STBY')),
+      'standby_charge_y':yz(zone('STBY'),zone('CHARGE')),
+      'buck_dram':physical_gap(zone('12V'),zone('MEM')),
+      'buck_cpu_vrm':physical_gap(zone('12V'),zone('CPU_VRM')),
+      'buck_usb4_dp':physical_gap(zone('12V'),zone('USB4_DP'))}
+assert gaps['boot_standby_y']>=4.7 and gaps['standby_charge_y']>=3.5
+assert gaps['buck_dram']>=3.8 and gaps['buck_cpu_vrm']>=2.3 and gaps['buck_usb4_dp']>=4.3
+print('Zone-to-zone body gaps (mm):',{k:round(v,3) for k,v in gaps.items()},
+      'minimum moved F.Cu edge distance:',(round(min(edge)[0],4),*min(edge)[1:]))
