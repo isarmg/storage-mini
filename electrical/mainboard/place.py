@@ -15,7 +15,7 @@ B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
 items=[]
 def v(x,y): return p.VECTOR2I(p.FromMM(x),p.FromMM(y))
-def xy(x,y): return v(x+75,y+75)
+def xy(x,y): return p.VECTOR2I(round((x+75)*1_000_000),round((y+75)*1_000_000))
 def seg(owner,a,b,layer,width=.12):
     s=p.PCB_SHAPE(B) if owner==B else p.PCB_SHAPE(owner)
     s.SetShape(p.SHAPE_T_SEGMENT); s.SetLayer(layer); s.SetWidth(p.FromMM(width))
@@ -90,7 +90,36 @@ def body_model(w,d,h,kind):
         if kind in ('ic','dram'):
             cube(-w*.39,d*.35,h+.005,min(.4,w*.1),min(.4,d*.1),.01,(.62,.62,.60))
     q.write_text('\n'.join(text)+'\n');return n
+# SM128-L50 placement review: adjustments are local to each functional zone.
+# Keep the board edge, hole coordinates, PORT_MOUTH_Y, PCIe corridor and
+# CPU/LPDDR5X envelopes fixed; this is not a net-assigned placement.
+POSITION_REVIEW={
+    # U5 between aligned half bridges, then inductor; two distinct shunt ends.
+    'U5':(-43.7,15.3), 'L4':(-41.8,26.4),
+    'QC1':(-51.2,10.4), 'QC2':(-51.2,17.45),
+    'QC3':(-36.2,10.4), 'QC4':(-36.2,17.45),
+    'C211':(-40.05,12.1), 'C212':(-40.05,14.35),
+    'C213':(-40.05,16.9), 'C214':(-40.05,19.05),
+    'C215':(-43.1,11.05), 'C216':(-47.45,19.45),
+    'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
+    'C35':(-51.5,2.15), 'C36':(-47,2.15),
+    'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
+    # Place VBUS switch/ESD near the I/O end, keep retimer-to-port position.
+    'U17':(46.4,47.9), 'U18':(43.1,49.1),
+    'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(27.1,35.6),
+    # 12 V: place the switch pair on the gate-drive bank of fixed U9.
+    'QB1':(46,23), 'QB2':(52.5,23), 'L5':(36,25.8),
+    'C205':(50.5,19.2), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
+    'C91':(34,32), 'C92':(39,32), 'R205':(42.3,20.5), 'R206':(42.3,22),
+    # Keep the common drains facing; reclaim gate-drive distance without
+    # moving either of the 100 V selector pairs or the I/O connector.
+    'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
+    'CBS1':(10.5,43),'CBS2':(12,41),
+}
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
+    x,y=POSITION_REVIEW.get(ref,(x,y))
+    if ref in {'QC1','QC2','QC3','QC4'}: w,d=5.4,6.4  # keepout, not a nominated part
+    if ref=='C216': w,d,rot=.8,1.6,90
     if lib:
         L,N=lib.split('/')
         f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay'} else path/(L+'.pretty')),N)
@@ -238,7 +267,7 @@ for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',45,31),('CHARGE',-46,5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',47.5,32.5),('CHARGE',-47,-2),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
