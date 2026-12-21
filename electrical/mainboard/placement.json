@@ -2796,7 +2796,7 @@
     },
     {
       "ref": "C205",
-      "value": "U9 bootstrap capacitor; value pending",
+      "value": "100nF 50V X7R - TDK CGA2B3X7R1H104K050BB",
       "x": 50.5,
       "y": 14.2,
       "w": 1,

@@ -265,7 +265,7 @@ for ref,val,x,y,group in [
     ('C202','U6 LDO_3V3 bypass; value pending',-39,31,'EPR'),
     ('C203','U6 LDO_1V5 bypass; value pending',-35,32,'EPR'),
     ('C204','U9 VCC bypass; value pending',44,16,'12V'),
-    ('C205','U9 bootstrap capacitor; value pending',44,13,'12V'),
+    ('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,'12V'),
     ('C206','U9 compensation capacitor; value pending',42,19,'12V'),
     ('C207','U9 feedback quiet filter; value pending',43.2,17.9,'12V'),
     ('C208','USB4 retimer local bypass reservation',34.5,43,'USB4_DP'),

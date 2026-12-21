@@ -22376,7 +22376,7 @@
 				)
 			)
 		)
-		(property "Value" "U9 bootstrap capacitor; value pending"
+		(property "Value" "100nF 50V X7R - TDK CGA2B3X7R1H104K050BB"
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(hide yes)
