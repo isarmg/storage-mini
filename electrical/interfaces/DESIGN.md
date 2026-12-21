@@ -6,9 +6,10 @@
 
 ## USB-C 与 DP
 
-- 左口为 EPR 受电口：TPS26750 + TPD4S480 + 外部背靠背 MOSFET；CC1/CC2 由受电控制器管理，48 V 电源从副板另走经验证的电源触点/排线，**不**穿 J4 的高速 FPC 或右口。左口不接显示/高速数据。
-- 右口为主机数据/显示口：386H TCSS → J4 → 短受控阻抗柔板/微同轴 → 右接口板，以 Type-C 转接器附近的 retimer 和有方向控制的保护/切换电路接入 USB-C。评估 Parade PS8835 + Infineon CYPD8125-48LDXIT；两芯片明确支持目标类别，但需要取得 Intel 平台兼容清单、EC/BIOS 固件协议和参考布线。若原厂要求 retimer 在主板侧，必须复核柔板损耗与距离再移位。不能拿只支持 USB3 的 TUSB1146 代替 USB4 retimer。
-- 同一端口支持两种协商用途：接原生 USB-C 显示器走 **DP Alt Mode**（四路 DP，或两路 DP 加 USB3），接 USB4 扩展坞可走 **USB4 内的 DP 隧道**；不加第二根 DP 排线。J4 需传 TCSS 2 TX/2 RX 差分对、USB2 D+/D−、平台要求的 AUX/低速控制、I²C、复位和中断，以及连续回流地。CC1/CC2 留在接口板；SBU 的 AUX/低速方向切换使用 PS8835 内部开关，连接器端加保护。右口首选评估 [JAE DX07BD24JJ4](https://products.jae.com/gl/en/connectors/content-library/featured-content/usb4-dx07/)，用副板的安装方向实现竖向口，不以型号的“垂直安装”字样代替壳体校核。USB-C 无独立 HPD 针，由 PD 控制器转发协商事件。右口的 5 V 供电单独限流、反灌隔离、掉电放电，配置 DFP；暂不接受右口充电。端口模式、供电能力与最高速率是测试目标，不是认证结果。
+- **一块主板**：J3、J4 是直接安装在主板边缘的侧插竖口 USB-C 母座，不再代表 BTB，不另设 I/O 副板。两个母座中心距 76 mm。硬盘 J1/J2 高速柔板和电池 J7 厚铜柔板仍独立。
+- 左侧 J3 为 EPR 电源输入，USB4210 是 48 V/5 A 直焊旗形母座候选。TPS26750A、TPD4S480 与背靠背功率 MOSFET 在左侧本板。48 V 不进右口；无外接 USB-C 功率排线。左口不接显示/高速数据。
+- 右侧 J4 为数据/显示口：386H TCSS → 主板走线 → 右侧 PS8835 retimer → 主板走线 → J4；CYPD8125 负责端口协商。以原生 DP Alt Mode 和 USB4 的 DP 隧道为两种协商用途，CC 留在本板，SBU 切换用 PS8835 内部开关。端口供电为受保护 5 V。目标保留 USB4 40 Gb/s；已查到 [GCT USB4200](https://gct.co/connector/usb4200) 可做 24 针旗形包络参照，但额定只有 USB 3.2 Gen 2，**不能**作为 USB4 40 Gb/s 的定料。现有的 USB4 横口参考亦不能旋转 footprint 冒充竖口。要独立取得器件和通道证据。
+- 不把 9.89 mm 旗形金属壳当成能放进 8 mm 主板区。主板顶面候选 Z=24.3 mm 时两口包络顶 Z=34.19 / 34.13 mm，越过均热板 30–33 mm 高度；现有前缘需局部留空，不在密封均热板上开槽。按保守整包络而不是厂商 STEP 检查，M.2 左侧末排投影重叠 0.10 mm，右侧无重叠；E1.S 对应边两侧分别重叠 1.10/1.40 mm。需要更短的旗形母座或重新调整导热组件后，再做整机检验。当前母座端面 Y=63.4 mm 仅用于对齐，不下发机壳开孔。
 - [Intel 数据手册表 69–71](https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=171) · [Parade PS8835](https://www.paradetech.com/products/ps8835-full-feature-usb4-retimer-supports-displayport-2-1-and-thunderbolt-4-alternate-modes/) · [Infineon CCG8S](https://www.infineon.com/part/CYPD8125-48LDXIT) · [TI EPR 电源参考](https://www.ti.com/tool/PMP41115)。
 
 ## 电源树

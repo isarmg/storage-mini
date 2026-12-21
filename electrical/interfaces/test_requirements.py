@@ -48,5 +48,13 @@ class Policy(unittest.TestCase):
   doc=json.loads((here/'functional-nets.json').read_text())['01-USB-C-DP']
   right=doc[:6]
   assert all(not any('EPR' in net or net=='VBUS_RAW' for net in ins+outs) for _,_,ins,outs in right)
-  assert any(title=='Right USB-C' and 'PORT_SBU' in ins and 'PORT_HS4' in ins for _,title,ins,_ in right)
+  assert any(title=='J4 direct flag USB-C data' and 'PORT_SBU' in ins and 'PORT_HS4' in ins for _,title,ins,_ in right)
+ def test_single_shared_pcb(self):
+  port=json.loads((here/'../../design.json').read_text())['usb_c']
+  self.assertFalse(port['io_daughterboard'])
+  self.assertEqual(port['pitch_mm'],76)
+  names=' '.join(str(x) for x in json.loads((here/'functional-nets.json').read_text())['01-USB-C-DP'])
+  self.assertNotIn('FLEX_',names)
+  self.assertIn('J3 direct flag',names)
+  self.assertIn('J4 direct flag',names)
 if __name__=='__main__':unittest.main()

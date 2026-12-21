@@ -16,7 +16,7 @@
     ],
     [
       "B2",
-      "J4 / impedance flex",
+      "Common PCB high-speed section",
       [
         "TCSS_HS4",
         "USB2_D",
@@ -25,19 +25,19 @@
         "USBC_5V"
       ],
       [
-        "FLEX_HS4",
-        "FLEX_USB2",
-        "FLEX_AUX",
-        "FLEX_CTRL",
+        "HOST_HS4",
+        "BOARD_USB2",
+        "BOARD_AUX",
+        "PORT_CTRL",
         "PORT5V"
       ]
     ],
     [
       "B3",
-      "PS8835 retimer",
+      "PS8835 retimer on main PCB",
       [
-        "FLEX_HS4",
-        "FLEX_AUX",
+        "HOST_HS4",
+        "BOARD_AUX",
         "RT_CTRL",
         "IO_3V3",
         "IO_0V9"
@@ -49,9 +49,9 @@
     ],
     [
       "B4",
-      "CCG8S PD / EC",
+      "CCG8S PD on main PCB",
       [
-        "FLEX_CTRL",
+        "PORT_CTRL",
         "PORT_CC"
       ],
       [
@@ -75,10 +75,10 @@
     ],
     [
       "B6",
-      "Right USB-C",
+      "J4 direct flag USB-C data",
       [
         "PORT_HS4",
-        "FLEX_USB2",
+        "BOARD_USB2",
         "PORT_SBU",
         "VBUS_5V_OUT"
       ],
@@ -88,7 +88,7 @@
     ],
     [
       "B7",
-      "Left USB-C / EPR",
+      "J3 direct flag USB-C / EPR",
       [
         "PD_SINK_ONLY"
       ],
@@ -99,7 +99,7 @@
     ],
     [
       "B8",
-      "TPS26750 + TPD4S480",
+      "TPS26750A + TPD4S480",
       [
         "EPR_CC",
         "VBUS_RAW"

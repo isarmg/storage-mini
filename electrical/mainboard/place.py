@@ -51,13 +51,26 @@ def body_model(w,d,h,kind):
     def cube(x,y,z,w,d,h,c):
         color=' '.join(map(str,c)); fmt=lambda *a:' '.join(f'{i/2.54:.6f}' for i in a)
         text.append(f'Transform {{ translation {fmt(x,y,z)} children [ Shape {{ appearance Appearance {{ material Material {{ diffuseColor {color} shininess 0.35 }} }} geometry Box {{ size {fmt(w,d,h)} }} }} ] }}')
-    c=colors[kind]
+    c=colors.get(kind, colors["metal"])
     if kind=='cpu':
         cube(0,0,.26,w,d,.52,c)
         for x,y,ww,dd in [(0,0,38,17)]:
             cube(x,y,(h+.52)/2,ww,dd,h-.52,(.35,.39,.43))
         for x in range(-21,22,3):
             for y in (-10,10): cube(x,y,.57,.8,.42,.1,(.70,.56,.35))
+    elif kind=='flag':
+        # L-envelope placeholder: flange at board side, vertical shell mouth toward +Y on PCB.
+        cube(0,0,.52,w,d,1.04,(.43,.46,.50))
+        yc=-(d-8.5)/2
+        for x in (-1.48,1.48):
+            cube(x,yc,5.30,.26,8.5,8.95,(.72,.74,.77))
+        for z in (1.15,h-.17):
+            cube(0,yc,z,3.22,8.5,.34,(.72,.74,.77))
+        cube(0,yc+3.9,5.30,3.0,.55,8.1,(.08,.09,.11))
+        cube(0,yc-.3,5.30,.48,6.3,6.65,(.17,.18,.20))
+        for j in range(12):
+            for x in (-.25,.25):
+                cube(x,yc-.5,2.45+j*.50,.05,4.2,.13,(.72,.56,.29))
     elif kind=='btb':
         cube(0,0,h*.22,w,d,h*.44,c)
         for y in [-d*.36,d*.36]:cube(0,y,h*.65,w,d*.25,h*.7,c)
@@ -91,7 +104,6 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     if h:
         m=p.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/models/'+body_model(w,d,h,kind);f.Add3DModel(m)
     f.Value().SetVisible(False); f.Reference().SetVisible(False)
-    B.Add(f)
     items.append(dict(ref=ref,value=val,x=x,y=y,w=w,d=d,h=h,side=side,rot=rot,group=group,pattern=lib or 'envelope_only',pads=len(list(f.Pads()))))
 def label(msg,x,y,side='F',size=1.1):
     z=p.PCB_TEXT(B); z.SetText(msg);z.SetTextSize(v(size,size));z.SetTextThickness(p.FromMM(.16))
@@ -110,9 +122,14 @@ add('U5','TI BQ25756RRVR',-42,16,5,6,1,lib=P+'QFN-36-1EP_5x6mm_P0.5mm_EP3.6x4.1m
 add('L4','Coilcraft XAL1030 10mm class - charge',-43,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='CHARGE')
 for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-37,10.8),(-37,16.6)],1):
     add('QC'+str(j),'Charger MOSFET 5x6 class',x,y,4.8,5.5,1,group='CHARGE')
-add('U6','TI TPS26750 EPR controller candidate',-38,34,7,7,1,group='EPR')
-add('U7','TI TPD4S480 EPR protection candidate',-48,38,4,4,.8,group='EPR')
-add('U8','USB4 / DP path and protection reservation',39,34,7,7,1,group='USB4_DP')
+add('U6','TI TPS26750A EPR controller candidate',-39,36,4,4,1,group='EPR')
+add('U7','TI TPD4S480 EPR protection candidate',-42,43,3,3,.8,group='EPR')
+for r,x in [('QE1',-30),('QE2',-24)]:
+    add(r,'EPR input back-to-back MOSFET reservation',x,37,4.5,5.5,1,group='EPR')
+add('U8','Parade PS8835 USB4 / DP candidate',38,41.5,5,6.5,1,group='USB4_DP')
+add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,35,6.2,6.2,1,group='USB4_DP')
+add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
+add('U18','Right Type-C signal ESD candidate',43.5,45.5,2.2,2.2,0.6,group='USB4_DP')
 add('U9','TI LM5149 80 V 12 V buck controller candidate',47,17,3.5,5.5,1,group='12V')
 add('L5','Coilcraft XAL1030 10mm class - 12V rail',48,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='12V')
 for j,x in enumerate((42,49),1): add('QB'+str(j),'12V converter MOSFET 5x6 class',x,9,4.8,5.5,1,group='12V')
@@ -127,10 +144,14 @@ add('L7','Coilcraft XAL4020 memory supply',9,39,4,4,2.1,'coil','Inductor_SMD/L_C
 add('Y1','Reference oscillator 3225 candidate',15,32,3.2,2.5,.8,'metal','Crystal/Crystal_SMD_3225-4Pin_3.2x2.5mm',group='CONTROL')
 for ref,val,x,y,w,d,h,group in [
  ('J1','Bay A PCIe BTB + flex envelope',-28,-46,27,6,2.2,'PCIE'),('J2','Bay B PCIe BTB + flex envelope',28,-46,27,6,2.2,'PCIE'),
- ('J3','Vertical USB-C PD daughterboard host BTB',-38,46,13,5,1.9,'EPR'),('J4','Vertical USB-C USB4/DP daughterboard host BTB',38,46,13,5,1.9,'USB4_DP'),
  ('J5','SSD A dedicated 12V harness',-48,-32,8,5,2.5,'12V_OUT'),('J6','SSD B dedicated 12V harness',48,-32,8,5,2.5,'12V_OUT'),
  ('J7','Protected battery - current-rated BTB and heavy-copper FPC',-17,46,14,6,2.5,'BATT')]:
-    add(ref,val,x,y,w,d,h,'btb' if ref in ['J1','J2','J3','J4','J7'] else 'power',group=group)
+    add(ref,val,x,y,w,d,h,'btb' if ref in ['J1','J2','J7'] else 'power',group=group)
+# Direct side-entry flag receptacles: footprint anchor is on this PCB; body may overhang.
+# No pads until mating/terminal drawings have been verified. Port Y=63.40 is a fit datum, not a panel cut approval.
+PORT_MOUTH_Y=63.4
+add('J3','USB-C PD input - GCT USB4210 mechanical envelope',-38,PORT_MOUTH_Y-7,6,14,9.89,'flag',group='EPR')
+add('J4','USB-C USB4/DP target - flag mechanical envelope only',38,PORT_MOUTH_Y-7.15,6,14.3,9.83,'flag',group='USB4_DP')
 # Physical decoupling reservations, actual standard land patterns, no assigned nets.
 c=1
 for xs,y,code,side,group in [
@@ -146,16 +167,16 @@ for xs,y,code,side,group in [
     for x in xs:add(f'C{c}','MLCC land / value TBD',x,y,w,d,h,'cap',cap(code),side=side,group=group);c+=1
 for y in (-12,-7,-2,3):
     add(f'C{c}','12V MLCC land / value TBD',49,y,3.2,1.6,1.5,'cap',cap('1206_3216Metric'),group='12V');c+=1
-for j,(x,y) in enumerate([(-44,39),(-40,39),(-36,39),(-32,39),(34,40),(38,40),(42,40),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
+for j,(x,y) in enumerate([(-45,37),(-40,40),(-36,41),(-32,41),(32,41),(35,37),(43,39),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
     add(f'R{j}','Resistor land / value TBD',x,y,1,.5,.42,'res',res('0402_1005Metric'))
 for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('EPR',-38,50),('USB4 / DP',38,50),('BAT BTB',-17,51),('SM128-L50',6,51),('12V BUCK',45,31),('CHARGE',-46,5),('CPU VRM',34,-28)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',6,51),('12V BUCK',45,31),('CHARGE',-46,5),('CPU VRM',34,-28)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
-(here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,components=items),indent=2)+'\n')
+(here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 assert len(list(B.GetTracks()))==0
 print(len(items),'footprints',sum(i['pads'] for i in items),'pads',len(list(B.GetTracks())),'tracks')

@@ -7,13 +7,13 @@ def uid(s):return str(uuid5(NAMESPACE_URL,'SM128-L50/interfaces/'+s))
 src={
  '01-USB-C-DP':[
   ('B1','386H TCSS', ['SYS_AON','EC_MODE'],['TCSS_HS4','USB2_D','AUX_LS','EC_IRQ']),
-  ('B2','J4 / impedance flex',['TCSS_HS4','USB2_D','AUX_LS','EC_MODE','USBC_5V'],['FLEX_HS4','FLEX_USB2','FLEX_AUX','FLEX_CTRL','PORT5V']),
-  ('B3','PS8835 retimer',['FLEX_HS4','FLEX_AUX','RT_CTRL','IO_3V3','IO_0V9'],['PORT_HS4','PORT_SBU']),
-  ('B4','CCG8S PD / EC',['FLEX_CTRL','PORT_CC'],['RT_CTRL','VBUS_SW_EN','EC_IRQ']),
+  ('B2','Common PCB high-speed section',['TCSS_HS4','USB2_D','AUX_LS','EC_MODE','USBC_5V'],['HOST_HS4','BOARD_USB2','BOARD_AUX','PORT_CTRL','PORT5V']),
+  ('B3','PS8835 retimer on main PCB',['HOST_HS4','BOARD_AUX','RT_CTRL','IO_3V3','IO_0V9'],['PORT_HS4','PORT_SBU']),
+  ('B4','CCG8S PD on main PCB',['PORT_CTRL','PORT_CC'],['RT_CTRL','VBUS_SW_EN','EC_IRQ']),
   ('B5','5V source and local rails',['PORT5V','VBUS_SW_EN'],['VBUS_5V_OUT','IO_3V3','IO_0V9']),
-  ('B6','Right USB-C',['PORT_HS4','FLEX_USB2','PORT_SBU','VBUS_5V_OUT'],['PORT_CC']),
-  ('B7','Left USB-C / EPR',['PD_SINK_ONLY'],['EPR_CC','VBUS_RAW']),
-  ('B8','TPS26750 + TPD4S480',['EPR_CC','VBUS_RAW'],['PD_VALID','EPR_VIN_PROTECTED']),
+  ('B6','J4 direct flag USB-C data',['PORT_HS4','BOARD_USB2','PORT_SBU','VBUS_5V_OUT'],['PORT_CC']),
+  ('B7','J3 direct flag USB-C / EPR',['PD_SINK_ONLY'],['EPR_CC','VBUS_RAW']),
+  ('B8','TPS26750A + TPD4S480',['EPR_CC','VBUS_RAW'],['PD_VALID','EPR_VIN_PROTECTED']),
  ],
  '02-Power':[
   ('B1','EPR 48V front end',['EPR_VIN_PROTECTED','PD_VALID'],['EXT_A','CHG_IN']),
