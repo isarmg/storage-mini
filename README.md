@@ -15,3 +15,7 @@
 PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 竖放，中心距 76 mm。此提交为可复算布局与电路分区设计，非已布线 PCB 或量产放行；尚无当前平台已验证的 Gerber/STEP 装配或实测数据。
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（Pillow + Noto Sans CJK 字体）。
+
+## 96 GB 主板
+
+[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。386H 与 4×24 GB LPDDR5X 居中排布；仍处于摆件阶段。

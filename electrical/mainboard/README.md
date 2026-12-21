@@ -1,0 +1,17 @@
+# SM128-L50 96 GB 共用主板摆件
+
+- [KiCad 10 主板文件](SM128-mainboard.kicad_pcb) · [正面渲染](renders/front.png) · [背面渲染](renders/back.png) · [三维斜视](renders/iso.png)
+- 同时下载 `models/`，与板文件保持相对位置，即可在 KiCad 3D 查看器中查看外形。几何和关键位置可在 `placement.json` 中读出。
+- 此文件是摆件板：包含真实板框、通用焊盘、几何占位及正反面，未布线，未授予制板用途。CPU、内存、部分电源与 BTB 尚无确认针脚图和生产封装。3D 模型是按已有外形信息或标注的预留包络制作，不是器件厂商 STEP 或实物照片。
+
+## 摆放
+
+- 板框最大包络 112×108 mm，1.6 mm PCB 放入整机既定 8 mm 主板区。元件外形名义最高 3.1 mm（正面）、0.5 mm（背面），自背面器件底到正面最高器件顶的模型包络为 5.2 mm；这不含冷板接触台、绝缘支撑、BTB 实际叠高、走线弯折及制造公差。四个定位孔为参考位置，未锁定壳体结构。
+- U1 置中，50×25 mm [Intel 386H 外形](https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html)；CPU 供电在上边，四颗同向内存在下边。正面左侧为 EPR 与充电，右侧为 USB4/DP 与 12 V 降压。背面为 CPU、内存去耦及测试点，靠电池一侧保留既定麦拉隔离。
+- 内存目标为 **96 GB LPDDR5X**，U21–U24 各 24 GB、x32、192 Gibit ODP，合计八个 x16 子通道。[Intel 数据手册表 60](https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157)列出这一档；[Micron MT62F6G32D8DV-020D:B](https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog)为密度/总线候选。按每颗 12.4×15×1.5 mm 预留机械空间；Z 为摆件暂定上限，量产封装图、球位、训练及稳定速率继续确认。
+- J1/J2 为两硬盘层顶部走线的高速 BTB 位；独立 12 V 线束 J5/J6 不经普通信号排线。J3/J4 是两只竖向 USB-C 副板在主板上的转接位，图中显示的是主板端，不是竖向外接母座。J3/J4 横向差 76 mm，壳体开孔 Z 未固定。J7 在电池供电区，保护板属于电池包侧。不新增 PCIe switch。
+- CPU/供电/接口绝大多数盘位是几何预留。普通 0402/1206、标准电感、晶振及测试焊盘已在 KiCad 中实体化。BQ25756、时钟和 SPI 的通用封装需与各制造商的精确焊盘图复核。
+
+## 当前验收范围
+
+看的是摆件模型，不是电气 DRC 或可生产性。校验板框在参考外壳内、元件外形在板内、同面实体无重叠、四颗内存、76 mm 接口节距和 8 mm 名义包络。下一步需得到 CPU/内存正式球位、硬盘与 USB BTB 厂商图纸；同步核实冷板接触、安装叠高、查原理图后再布线。

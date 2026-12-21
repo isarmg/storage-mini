@@ -9,7 +9,7 @@
     "lower_vapor_chamber": 3, "lower_drive_bay": 6, "upper_vapor_chamber": 3, "upper_drive_bay": 6
   },
   "usb_c": {"count": 2, "orientation": "vertical", "pitch_mm": 76, "x_mm": [-38, 38], "z_not_fixed": true},
-  "shared_mainboard": {"cpu_candidate": "Intel Core Ultra 9 386H", "pcie_switch": false, "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends", "storage_power": "independent protected 12V feeds"},
+  "shared_mainboard": {"cpu_candidate": "Intel Core Ultra 9 386H", "memory": {"type": "LPDDR5X", "target_gb": 96, "package_count": 4, "package_gb": 24, "package_bus_width": 32, "validated": false}, "pcie_switch": false, "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends", "storage_power": "independent protected 12V feeds"},
   "alternative_drive_boards": {
     "m2": {"type": "M.2 2280", "layers": 2, "slots_each": 5, "horizontal_each": 4, "rotated_90deg_each": 1, "carrier_pcb_mm": 0.8, "drive_voltage": 3.3, "module_selection_validated": false},
     "e1s": {"type": "E1.S 5.9 mm", "layers": 2, "slots_each_planar": 3, "native_drive_voltage": 12, "planar_only": true, "full_stack_validated": false}
