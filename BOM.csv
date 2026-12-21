@@ -10,3 +10,10 @@ SSD限流,TI TPS259474LRPWR,3.3V盘位保护候选；12V用法需另验E1S,https
 M2下沉母座,Amphenol 10181068-002RLF,Gen5 M-key反向下沉1.88mm；优先验孔与实际双面插合,https://www.amphenol-cs.com/product/10181068002rlf.html
 E1S夹板式端座,Amphenol ME1005613401311,1C Gen5；需1.93mm端板；外高/插合还是未定,https://www.amphenol-cs.com/product/me1005613401311.html
 LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 摆位；球位及训练待核,https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog
+数据USB-C控制,Infineon CYPD8125-48LDXIT,右侧单口USB4及DP协商候选；平台固件待核,https://www.infineon.com/part/CYPD8125-48LDXIT
+数据USB-C重定时,Parade PS8835,右接口板USB4与AUX方向切换候选；平台匹配待核,https://www.paradetech.com/products/ps8835-full-feature-usb4-retimer-supports-displayport-2-1-and-thunderbolt-4-alternate-modes/
+数据USB-C母座,JAE DX07BD24JJ4,评估副板竖装和原厂高速布局,https://products.jae.com/gl/en/connectors/content-library/featured-content/usb4-dx07/
+电池BTB,JAE WP12,50V候选；额定按指定电源触点和加强脚配置；温升和排线待测,https://www.jae.com/zh_cn/releases/detail/id=113582
+M.2盘板3.3V降压,TI TPS546B24A,20A级候选每层一颗；热态不能按20A铭牌代替测试,https://www.ti.com/product/TPS546B24A
+主输入反流隔离,TI LM7480,两个支路各一套且另做硬件互锁,https://www.ti.com/product/LM7480
+12V主母线降压,TI LM5149,80V控制器候选；外部FET与电感按峰值选型,https://www.ti.com/product/LM5149

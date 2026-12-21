@@ -19,3 +19,5 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 ## 96 GB 主板
 
 [KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。386H 与 4×24 GB LPDDR5X 居中排布；仍处于摆件阶段。
+
+[系统接口、DP/USB-C 与供电功能原理图](electrical/interfaces/DESIGN.md) · [接口放行检查](electrical/interfaces/acceptance.csv)

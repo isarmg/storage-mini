@@ -1,0 +1,13 @@
+subsystem,method,pass_gate,evidence_status
+TypeC_EPR,5V and 9V advertisement,Always-on negotiation only and 12V disabled,logic_checked
+TypeC_EPR,15V/20V/28V/36V/48V contracts,12V only if allocated power sufficient; no over-contract consumption,bench_pending
+Data_TypeC,USB-C monitor in both orientations,DP4 and DP2 plus USB3 modes tested with native Alt Mode,bench_pending
+Data_TypeC,USB4 dock in both orientations,DP tunnel plus USB verified; no right-port 48V or reverse feed,bench_pending
+Power_selection,20V PD versus 26V battery,PD priority and no battery crossfeed,logic_checked
+Power_selection,Unplug PD under load,Hard mutual exclusion and characterize hold-up or deterministic safe shutdown,bench_pending
+Battery_path,100W worst pack voltage,Connector and flex thermals drop and sustained source current accepted; pack protected,bench_pending
+M2,Ten simultaneous NVMe endpoints,Independent root ports plus link width readback and concurrent I/O without AER,bench_pending
+M2,Per-slot short and inrush,Own branch limits and unaffected slots remain powered,bench_pending
+E1S,Drive and carrier in 6mm,Hot spots dual-sided TIM and complete physical assembly all fit,mechanical_gate
+CPU_DRAM,96GB full memory training,All eight subchannels enumerated and memory test passes at agreed speed,ballmap_gate
+Thermal,SSD bilateral pad compression and heat test,No PCB shorts or mechanical stress; temperature below selected parts limits,bench_pending
