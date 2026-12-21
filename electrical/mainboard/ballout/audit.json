@@ -1,0 +1,26 @@
+{
+  "annotation_only_differences": [
+    "B7",
+    "E5"
+  ],
+  "center_span_mm": [
+    48.88,
+    23.88
+  ],
+  "cover_conflict": "The introduction says 37.5 × 30.2 mm BGA2114. Actual sheets cross-check BGA2540 on both count and measured dimensions/pitch.",
+  "distinct_centers": 2540,
+  "minimum_pitch_mm": 0.62,
+  "official_pdf": "https://cdrdv2-public.intel.com/872188/872188-002.pdf",
+  "package_crosscheck": "50 × 25 mm, FCBGA2540, H-series; verify assembly-view handedness and PCB land dimensions separately",
+  "pdf_sha256": "eba0afaa427100244877b0242ec33f284d45fbb4a526d9d21d3b89aaa09d6166",
+  "physical_pcie_lane_groups": {
+    "A": 4,
+    "B": 4,
+    "C": 4,
+    "D": 8
+  },
+  "pin_name_exact_matches": 2538,
+  "root_port_limit_open": "H484 Figure 21 maps RP1 through RP12 by controller; Table 76 says max 9 devices. Do not assume the 10-target simultaneous topology is qualified.",
+  "verified_identifiers": 2540,
+  "workbook_sha256": "7daf8479628d3a2142a572b6c1c4c6b0c12781d69cf5ff0d016f2a4f1714adea"
+}

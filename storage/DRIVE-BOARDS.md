@@ -12,4 +12,4 @@
 
 ## CPU 直连逻辑
 
-主板优先 386H，Intel [公开分组](https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html)允许 2×Gen5 x4、2×Gen5 x2、8×Gen4 x1 候选逻辑端口。盘位必须分别接独立根端口，不能用一条 PCIe x4 被动分五。主平台共用十个根端口；以压缩线束为优先时，每层可先规划 1×x4＋4×x1，合计 10 盘、16 条 lane，不用交换芯片；E1.S 版可复用每层其中三路，且可能降宽，须用实际盘确认向下协商。高速 FPC/微同轴、BTB、时钟方案和启动固件同样需在实际布线和弯折后做端到端验证。根端口映射不等于已取得 CPU 球图或已完成 KiCad 布线。
+主板优先 386H，Intel [公开分组](https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html)列出各控制器拆分组合，包含两组 Gen4 各 4×x1 及两组可配 Gen5 x4 的控制器。盘位必须分别接独立根端口，不能用一条 PCIe x4 被动分五。主平台预留十个根端口；以压缩线束为优先时，每层可先规划 1×x4＋4×x1，合计 10 盘、16 条 lane，不用交换芯片；E1.S 版可复用每层其中三路，且可能降宽，须用实际盘确认向下协商。高速 FPC/微同轴、BTB、时钟方案和启动固件同样需在实际布线和弯折后做端到端验证。[CPU 原厂球位已核](../electrical/mainboard/ballout/README.md)，但 Intel 表 76 写 H484 最大 9 个设备。先验十盘同时枚举，再锁电气拓扑；机械仍保持每层 5 位。
