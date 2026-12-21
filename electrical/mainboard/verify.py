@@ -11,7 +11,8 @@ refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
 assert len(list(board.GetTracks()))==0
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
-assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -2
+assert len(o) >= 32
+assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -5.99
 for u in p:
     f=refs[u['ref']]
     assert pcbnew.ToMM(f.GetPosition().x)==round(u['x']+75,6)
