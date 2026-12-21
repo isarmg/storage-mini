@@ -18,3 +18,5 @@ LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 摆位；球位及训练�
 M.2盘板3.3V降压,TI TPS546B24A,20A级候选每层一颗；热态不能按20A铭牌代替测试,https://www.ti.com/product/TPS546B24A
 主输入反流隔离,TI LM7480,两个支路各一套且另做硬件互锁,https://www.ti.com/product/LM7480
 12V主母线降压,TI LM5149,80V控制器候选；外部FET与电感按峰值选型,https://www.ti.com/product/LM5149
+EPR配置EEPROM U19,Microchip AT24C256C-SSHL-T,32 KiB SOIC-8；I2C地址0x50；配置镜像待定,https://www.microchip.com/en-us/product/at24c256c
+主12V降压控制 U9,TI LM5149RGYR,按RGY0024F录入焊盘；闭环参数及热设计待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=66

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SM128_TI")(type "KiCad")(uri "${KIPRJMOD}/SM128_TI.pretty")(options "")(descr "SM128 TI copper land patterns")))

@@ -43,3 +43,33 @@ for part in (i for i in p if i['ref'] in {'J3','J4'}):
             dy=overlap(part['y']-part['d']/2,part['y']+part['d']/2,Y-h/2,Y+h/2)
             if dx and dy:hits.append((i,round(dx,2),round(dy,2)))
         print(part['ref'],family,'conservative overlap (slot,x mm,y mm):',hits)
+
+# Compare populated copper coordinates to independent readings of the vendor drawings.
+# Tuples: pad, x, y, width, height, in mm from the component origin.
+vendor_copper = {
+    'U6': (33, [('1', -1.925, -1.4, .55, .2), ('9', -1.4, 1.925, .2, .55),
+               ('25', 1.4, -1.925, .2, .55), ('33', 0, 0, 2.8, 2.8)]),
+    'U7': (21, [('1', -1.4, -.8, .6, .2), ('6', -.8, 1.4, .2, .6),
+               ('16', .8, -1.4, .2, .6), ('21', 0, 0, 1.7, 1.7)]),
+    'U9': (25, [('1', -.75, -2.65, .25, .6), ('2', -1.65, -2.25, .6, .25),
+               ('12', -.75, 2.65, .25, .6), ('24', .75, -2.65, .25, .6),
+               ('25', 0, 0, 2.1, 4.1)]),
+}
+for ref,(count,check) in vendor_copper.items():
+    f=refs[ref]
+    copper=[pad for pad in f.Pads() if pad.IsOnLayer(pcbnew.F_Cu)]
+    by_no={pad.GetNumber():pad for pad in copper}
+    assert len(copper)==count and set(by_no)==set(map(str,range(1,count+1))),ref
+    shapes={}
+    for n,pad in by_no.items():
+        assert pad.GetNetCode()==0
+        dx,dy=pad.GetPosition()-f.GetPosition()
+        shapes[n]=tuple(round(pcbnew.ToMM(v),4) for v in (dx,dy,*pad.GetSize()))
+    for n,*dims in check:
+        assert shapes[n]==tuple(dims),(ref,n,shapes[n],dims)
+    for a,b in itertools.combinations(shapes.values(),2):
+        assert min((a[2]+b[2])/2-abs(a[0]-b[0]),(a[3]+b[3])/2-abs(a[1]-b[1]))<0,ref
+    paste=[pad for pad in f.Pads() if not pad.IsOnLayer(pcbnew.F_Cu)]
+    assert paste and all(pad.IsOnLayer(pcbnew.F_Paste) and not pad.GetNumber() for pad in paste)
+assert sorted(pad.GetNumber() for pad in refs['U19'].Pads())==list(map(str,range(1,9)))
+print('TI vendor copper, pin orientation, paste separation and EEPROM pad count verified.')

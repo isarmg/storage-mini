@@ -1,7 +1,7 @@
 # SM128-L50 96 GB 共用主板摆件
 
 - [KiCad 10 主板文件](SM128-mainboard.kicad_pcb) · [正面渲染](renders/front.png) · [背面渲染](renders/back.png) · [三维斜视](renders/iso.png) · [接口侧正视](renders/io-face.png)
-- 同时下载 `models/`，与板文件保持相对位置，即可在 KiCad 3D 查看器中查看外形。几何和关键位置可在 `placement.json` 中读出。
+- 同时下载 `models/`，与板文件保持相对位置；编辑本项目自带的 TI 封装也请保留 `fp-lib-table` 与 `SM128_TI.pretty/`，即可在 KiCad 3D 查看器中查看外形。几何和关键位置可在 `placement.json` 中读出。
 - 此文件是摆件板：包含真实板框、通用焊盘、几何占位及正反面，未布线，未授予制板用途。CPU、内存、部分电源与 BTB 尚无确认针脚图和生产封装。3D 模型是按已有外形信息或标注的预留包络制作，不是器件厂商 STEP 或实物照片。
 
 ## 摆放
@@ -15,3 +15,10 @@
 ## 当前验收范围
 
 看的是摆件模型，不是电气 DRC 或可生产性。校验板框在参考外壳内、元件外形在板内、同面实体无重叠、四颗内存、76 mm 接口节距和 8 mm 名义包络。下一步需得到 CPU/内存正式球位、硬盘与 USB BTB 厂商图纸；同步核实冷板接触、安装叠高、查原理图后再布线。
+
+## 第一批正式铜焊盘与周边摆位
+
+- U6 TPS26750ASRSMR / RSM0032B、U7 TPD4S480RUKR / RUK0020B、U9 LM5149RGYR / RGY0024F：按各自的 TI 铜焊盘图生成封装，明确周边编号与散热焊盘。几何依据：[TPS26750A p.56](https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=56)、[TPD4S480 p.26](https://www.ti.com/lit/ds/symlink/tpd4s480.pdf#page=26)、[LM5149 p.66](https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=66)。LM5149 顶边和底边焊盘位于 X±0.75 mm，不能按侧边 0.5 mm 节距套用。钢网分窗是初稿；阻焊与散热过孔按制造规则及叠层完善。
+- U19 [AT24C256C-SSHL-T](https://www.microchip.com/en-us/product/at24c256c) 是新增的 EPR 配置 EEPROM，32 KiB，标准 SOIC-8，I2Cc 目标地址 0x50；镜像、地址脚及电源接线待转入正式原理图。
+- C201–C210、R201–R206 为新增的 16 个实际 0402 摆位：EEPROM、电源与 USB4 去耦，以及 LM5149 自举、反馈、补偿与电流采样滤波。它们还没分配网络，环路取值未定，右侧三个去耦位待按 PS8835、CCG8S 供电分区确认。
+- 验证入口：`/usr/bin/python3 electrical/mainboard/verify.py`。除原有机械检查外，读取真实 KiCad 板核对三款 TI 封装的关键坐标、编号、面内铜不重叠、铜与锡膏分离及 EEPROM 8 个焊盘。保留 CPU 到硬盘 BTB 的走线区。此批未改 USB-C 开孔、外壳、盘组选项或电池区。

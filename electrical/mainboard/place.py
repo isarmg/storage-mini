@@ -3,9 +3,11 @@
 import json
 from pathlib import Path
 import pcbnew as p
+from ti_lands import save as save_ti_lands
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
+vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor)
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
@@ -89,8 +91,9 @@ def body_model(w,d,h,kind):
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     if lib:
         L,N=lib.split('/')
-        f=p.FootprintLoad(str(path/(L+'.pretty')),N)
+        f=p.FootprintLoad(str(vendor if L=='SM128_TI' else path/(L+'.pretty')),N)
         if not f: raise ValueError(lib)
+        if L=='SM128_TI': f.SetFPID(p.LIB_ID(L,N))
         f.Models().clear()
     else:
         f=p.FOOTPRINT(B)
@@ -122,15 +125,15 @@ add('U5','TI BQ25756RRVR',-42,16,5,6,1,lib=P+'QFN-36-1EP_5x6mm_P0.5mm_EP3.6x4.1m
 add('L4','Coilcraft XAL1030 10mm class - charge',-43,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='CHARGE')
 for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-37,10.8),(-37,16.6)],1):
     add('QC'+str(j),'Charger MOSFET 5x6 class',x,y,4.8,5.5,1,group='CHARGE')
-add('U6','TI TPS26750A EPR controller candidate',-39,36,4,4,1,group='EPR')
-add('U7','TI TPD4S480 EPR protection candidate',-42,43,3,3,.8,group='EPR')
+add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
+add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x in [('QE1',-30),('QE2',-24)]:
     add(r,'EPR input back-to-back MOSFET reservation',x,37,4.5,5.5,1,group='EPR')
 add('U8','Parade PS8835 USB4 / DP candidate',38,41.5,5,6.5,1,group='USB4_DP')
 add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,35,6.2,6.2,1,group='USB4_DP')
 add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
 add('U18','Right Type-C signal ESD candidate',43.5,45.5,2.2,2.2,0.6,group='USB4_DP')
-add('U9','TI LM5149 80 V 12 V buck controller candidate',47,17,3.5,5.5,1,group='12V')
+add('U9','TI LM5149RGYR',47,17,3.5,5.5,1,lib='SM128_TI/TI_RGY0024F',group='12V')
 add('L5','Coilcraft XAL1030 10mm class - 12V rail',48,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='12V')
 for j,x in enumerate((42,49),1): add('QB'+str(j),'12V converter MOSFET 5x6 class',x,9,4.8,5.5,1,group='12V')
 for j,(x,y) in enumerate([(-29,-33),(29,-33)],10):
@@ -167,6 +170,31 @@ for xs,y,code,side,group in [
     for x in xs:add(f'C{c}','MLCC land / value TBD',x,y,w,d,h,'cap',cap(code),side=side,group=group);c+=1
 for y in (-12,-7,-2,3):
     add(f'C{c}','12V MLCC land / value TBD',49,y,3.2,1.6,1.5,'cap',cap('1206_3216Metric'),group='12V');c+=1
+# 32 KiB configuration store (TPS26750A I2Cc, unique target 0x50).
+add('U19','Microchip AT24C256C-SSHL-T - EPR configuration',-16,29,6.2,5,1.75,
+    lib='Package_SO/SOIC-8_3.9x4.9mm_P1.27mm',group='EPR')
+for ref,val,x,y,group in [
+    ('C201','U19 VCC 100nF',-21,29,'EPR'),
+    ('C202','U6 LDO_3V3 bypass; value pending',-39,31,'EPR'),
+    ('C203','U6 LDO_1V5 bypass; value pending',-35,32,'EPR'),
+    ('C204','U9 VCC bypass; value pending',44,16,'12V'),
+    ('C205','U9 bootstrap capacitor; value pending',44,13,'12V'),
+    ('C206','U9 compensation capacitor; value pending',42,19,'12V'),
+    ('C207','U9 feedback quiet filter; value pending',40,18,'12V'),
+    ('C208','USB4 retimer local bypass reservation',34.5,44.5,'USB4_DP'),
+    ('C209','USB4 retimer local bypass reservation',34.5,46.5,'USB4_DP'),
+    ('C210','CCG8S local bypass reservation',26.5,35,'USB4_DP'),
+]:
+    add(ref,val,x,y,1,.5,.5,'cap',cap('0402_1005Metric'),group=group)
+for ref,val,x,y,group in [
+    ('R201','I2Cc SDA pull-up; value pending',-20,33,'EPR'),
+    ('R202','I2Cc SCL pull-up; value pending',-17,33,'EPR'),
+    ('R203','U9 FB upper divider; value pending',41,15,'12V'),
+    ('R204','U9 FB lower divider; value pending',39,15,'12V'),
+    ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
+    ('R206','U9 compensation resistor; value pending',41,22,'12V'),
+]:
+    add(ref,val,x,y,1,.5,.42,'res',res('0402_1005Metric'),group=group)
 for j,(x,y) in enumerate([(-45,37),(-40,40),(-36,41),(-32,41),(32,41),(35,37),(43,39),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
     add(f'R{j}','Resistor land / value TBD',x,y,1,.5,.42,'res',res('0402_1005Metric'))
 for j,x in enumerate(range(-14,15,4),1):
