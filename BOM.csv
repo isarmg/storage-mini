@@ -1,17 +1,11 @@
-designator,function,manufacturer,part,status,source
-U1,CPU,Intel,Core Ultra 9 386H,机械基线; 球位和平台参考未获得,https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html
-U2,单颗内存参考,Micron,MT62F2G64D8EK-023 FAAT:C,16GB x64候选; 未过平台训练,https://in.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f2g64d8ek-023-faat-c
-U4-U5,时钟缓冲候选,Renesas,9DBL0853,电气与终端待核,https://www.renesas.com/en/products/9dbl0853
-UPD1,PD EPR控制,TI,TPS26750A,有EVM; 尚未复刻验证,https://www.ti.com/tool/TPS26750AEVM
-UESD-P,PD CC/SBU保护,TI,TPD4S480,与EPR受电架构联验,https://www.ti.com/product/TPD4S480
-UIN,高压通路候选,TI,TPS48111-Q1,外部FET和SOA/保护待设计,https://www.ti.com/product/TPS48111-Q1
-U12,48到12V控制器,TI,LM5146,参考示例不是已验配模块,https://www.ti.com/product/LM5146
-U33,12到3.3V电源,TI,TPS546D24A,高负载热降额或分组,https://www.ti.com/product/TPS546D24A
-Ue1-Ue14,每盘独立保护,TI,TPS259474LRPWR,仅3.3V侧; ILIM/斜率待实际盘,https://www.ti.com/product/TPS25947
-UESD-D,USB4高速对保护,TI,TPD1E0B04,端到端验证待做,https://www.ti.com/product/TPD1E0B04
-WH-D,高速线束候选,I-PEX,CABLINE-VS II,选针数/长度及3mm夹层验配,https://www.i-pex.com/product/cabline-vs-II
-JPD,EPR短母座,未选,未选,目标小于等于6.2mm; 48V/5A待定,
-JUSB,高速短母座,未选,未选,目标小于等于6.2mm; USB4合规待定,
-J01-J12,M.2母座,未选,未选,6.3mm轴向占位; 查键位/接点/插合,
-JBTB1-JBTB2,左右排线两端BTB,未选,未选,上侧FPC端接; 叠高和插合待验; 高电流另走线束,
-UCP1-UCP3,薄型48V中间母线电荷泵,Murata,MYC0409-NA,同一方案的前级候选; 固定4:1不稳压; 三颗并联和散热待验证,https://www.murata.com/products/productdata/8815194046494/MYC0409.pdf
+function,part,disposition,source
+CPU,Intel Core Ultra 9 386H,共同主板候选；无交换芯片,https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html
+M2母座,Amphenol MDT420M01001,4.2mm候选；6mm整层未验配,https://www.amphenol-cs.com/product/mdt420m01001.html
+E1S母座,TE 2327679-1,1C参考；6.15mm与6mm层高冲突，端部PCB至少1.5mm，需避让,https://www.te.com/en/product-2327679-1.html
+PD前端,TI TPS26750A + TPD4S480,候选；EPR路径及USB母座待验证,https://www.ti.com/tool/TPS26750AEVM
+SSD限流,TI TPS259474LRPWR,3.3V盘位保护候选；12V用法需另验E1S,https://www.ti.com/lit/ds/symlink/tps25947.pdf
+电池充电,TI BQ25756,LiFePO4充电候选；尚未完成安全测试,https://www.ti.com/product/BQ25756
+电池保护,TI BQ76942,电池监测与硬件保护候选,https://www.ti.com/product/BQ76942
+高速连接,受控阻抗FPC或微同轴 + BTB,端接、针脚、电气与插合待核,
+M2下沉母座,Amphenol 10181068-002RLF,Gen5 M-key反向下沉1.88mm；优先验孔与实际双面插合,https://www.amphenol-cs.com/product/10181068002rlf.html
+E1S夹板式端座,Amphenol ME1005613401311,1C Gen5；需1.93mm端板；外高/插合还是未定,https://www.amphenol-cs.com/product/me1005613401311.html
