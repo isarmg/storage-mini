@@ -1,6 +1,7 @@
-"""Check the placement CAD's mechanical envelopes and that it remains unrouted."""
+"""Verify mechanical envelopes and the only four local routed connections."""
 import itertools, json, pcbnew
 from pathlib import Path
+from buck12_control import verify as verify_buck12_control
 d=Path(__file__).resolve().parent
 meta=json.loads((d/'placement.json').read_text())
 shell=json.loads((d/'../../mechanical/geometry.json').read_text())
@@ -9,7 +10,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==0
+assert len(list(board.GetTracks()))==12
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
 assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -5.99
@@ -28,7 +29,7 @@ for a,b in itertools.combinations(p,2):
     assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
-print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 0 tracks; placement checks pass')
+print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 12 local track segments; placement checks pass')
 
 # Track conservative port volume vs. each unchanged SSD tray footprint.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
@@ -62,7 +63,7 @@ for ref,(count,check) in vendor_copper.items():
     assert len(copper)==count and set(by_no)==set(map(str,range(1,count+1))),ref
     shapes={}
     for n,pad in by_no.items():
-        assert pad.GetNetCode()==0
+        assert ref=='U9' or pad.GetNetCode()==0
         dx,dy=pad.GetPosition()-f.GetPosition()
         shapes[n]=tuple(round(pcbnew.ToMM(v),4) for v in (dx,dy,*pad.GetSize()))
     for n,*dims in check:
@@ -218,7 +219,7 @@ print('U5: 37 copper lands, 12 paste apertures and 4 local capacitor positions v
 
 # 12 V and interface placement review uses the real KiCad PCB copper.
 lands={z["ref"]:z for z in p}
-changed={'U5','L4','QC1','QC2','QC3','QC4','C211','C212','C213','C214','C215','C216','R215','R216','C35','C36','C37','C38','C202','U17','U18','C208','C209','C210','QB1','QB2','L5','C205','C89','C90','C91','C92','R205','R206','U20','U25','CPS1','CPS2','CBS1','CBS2'}
+changed={'U5','L4','QC1','QC2','QC3','QC4','C211','C212','C213','C214','C215','C216','R215','R216','C35','C36','C37','C38','C202','U17','U18','C208','C209','C210','QB1','QB2','L5','C204','C205','C207','C89','C90','C91','C92','R205','R206','U20','U25','CPS1','CPS2','CBS1','CBS2'}
 for ref in changed:
     for pad in refs[ref].Pads():
         if not pad.IsOnLayer(pcbnew.F_Cu):
@@ -243,6 +244,10 @@ p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcb
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
 assert len([x for x in p if x['side']=='B'])==58
+assert 'R204' not in refs
+assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
+assert '49.9k' in refs['R203'].GetValue()
+print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 assert all(lands[r]['pads']==0 for r in ('U1','U21','U22','U23','U24'))
 print('Zone review: moved copper opens cleanly; mechanical boundaries and rear reserve unchanged.')
 

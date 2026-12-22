@@ -1,11 +1,12 @@
 #!/usr/bin/python3
-"""Generate SM128-L50 placement-only KiCad board; PCB coordinates use a (75, 75) datum."""
+"""Generate SM128-L50 KiCad placement with a bounded 12 V control subcircuit; PCB coordinates use a (75, 75) datum."""
 import json
 from pathlib import Path
 import pcbnew as p
 from ti_lands import save as save_ti_lands, save_q5a
 from rpa0010a import save as save_rpa0010a
 from rrv0036a import save as save_rrv0036a
+from buck12_control import apply as apply_buck12_control
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
@@ -109,8 +110,8 @@ POSITION_REVIEW={
     'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(27.1,35.6),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(46,23), 'QB2':(52.5,23), 'L5':(36,25.8),
-    'C205':(50.5,19.2), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
-    'C91':(36.6,32.85), 'C92':(41.4,32.85), 'R205':(42.3,20.5), 'R206':(42.3,22),
+    'C204':(43.5,18), 'C205':(50,19), 'C207':(41.6,17.3), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
+    'C91':(38,33.25), 'C92':(42.85,33.25), 'R205':(40.7,15.5), 'R206':(42.25,17.8),
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
     'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
@@ -264,20 +265,22 @@ for ref,val,x,y,group in [
     ('C201','U19 VCC 100nF',-33.6,29,'EPR'),
     ('C202','U6 LDO_3V3 bypass; value pending',-39,31,'EPR'),
     ('C203','U6 LDO_1V5 bypass; value pending',-35,32,'EPR'),
-    ('C204','U9 VCC bypass; value pending',44,16,'12V'),
-    ('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,'12V'),
-    ('C206','U9 compensation capacitor; value pending',42,19,'12V'),
-    ('C207','U9 feedback quiet filter; value pending',43.2,17.9,'12V'),
+    ('C206','U9 compensation capacitor; value pending',41.65,19,'12V'),
+    ('C207','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB, VDDA bypass',43.2,17.9,'12V'),
     ('C208','USB4 retimer local bypass reservation',34.5,43,'USB4_DP'),
     ('C209','USB4 retimer local bypass reservation',34.5,45,'USB4_DP'),
     ('C210','CCG8S local bypass reservation',26.5,36,'USB4_DP'),
 ]:
     add(ref,val,x,y,1,.5,.5,'cap',cap('0402_1005Metric'),group=group)
+# C204/C205 use the same local pin-face fanout as the verified board nets.
+add('C204','4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass',44,16,.8,1.6,.95,
+    'cap',cap('0603_1608Metric'),rot=90,group='12V')
+add('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,.5,1,.55,
+    'cap',cap('0402_1005Metric'),rot=90,group='12V')
 for ref,val,x,y,group in [
     ('R201','I2Cc SDA pull-up; value pending',-25,27,'EPR'),
     ('R202','I2Cc SCL pull-up; value pending',-25,31,'EPR'),
-    ('R203','U9 FB upper divider; value pending',41,15,'12V'),
-    ('R204','U9 FB lower divider; value pending',39,15,'12V'),
+    ('R203','49.9k 1% 0402 - FB to VDDA, fixed 12V',41,15,'12V'),
     ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
     ('R206','U9 compensation resistor; value pending',41,22,'12V'),
 ]:
@@ -288,10 +291,11 @@ for j,x in enumerate(range(-14,15,4),1):
     add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,28.6),('BOOT NVME',-40,-33.5),('CHARGE',-47.6,-1.5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,29.9),('BOOT NVME',-40,-33.5),('CHARGE',-47.6,-1.5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
+apply_buck12_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
-assert len(list(B.GetTracks()))==0
+assert len(list(B.GetTracks()))==12
 print(len(items),'footprints',sum(i['pads'] for i in items),'pads',len(list(B.GetTracks())),'tracks')
