@@ -111,7 +111,7 @@ POSITION_REVIEW={
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(47,23), 'QB2':(52.5,23), 'L5':(36.4,25.8),
     'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
-    'C91':(38,33.25), 'C92':(42.85,33.25), 'R205':(40.7,15.5), 'R206':(38.2,21.5),
+    'C91':(38,33.25), 'C92':(42.85,33.25), 'R206':(38.2,21.5),
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
     'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
@@ -126,7 +126,7 @@ ZONE_OFFSETS={
 ZONE_OVERRIDES={
     'J5':(0,-5.3),'R216':(-.4,-.75),'R215':(-1.04,-.75),
     'C202':(0,0),'C203':(0,1),'L5':(2.3,-5),
-    'L4':(-1.34,-.75),'R205':(1.6,-6.8),'R206':(1.6,-7.4),
+    'L4':(-1.34,-.75),'R206':(1.6,-7.4),
 }
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     x,y=POSITION_REVIEW.get(ref,(x,y))
@@ -280,12 +280,22 @@ add('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,.5,1,.55,
 # Controller VIN decoupling on back, close to pin 12 with dedicated vias.
 add('C217','100nF 100V X7R - Murata GCJ188R72A104KA01D, controller VIN bypass',
     45.6,15.9,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='12V')
+# Parallel higher-capacitance VIN decoupling; DC bias must be qualified.
+add('C219','1uF 100V X7T - Murata GRM188D72A105KE01D, VIN bypass candidate',
+    45.6,17.6,1.6,.8,1.10,'cap',cap('0603_1608Metric'),side='B',group='12V')
+# TI EVM differential Kelvin input filter; outer resistor pads remain
+# unassigned until shunt and power copper are qualified.
+add('R205','49.9 ohm 1% 0402 - U9 ISNS+ series filter',52,11.9,1,.5,.42,
+    'res',res('0402_1005Metric'),side='B',group='12V')
+add('R218','49.9 ohm 1% 0402 - U9 VOUT series filter',52,10.1,1,.5,.42,
+    'res',res('0402_1005Metric'),side='B',group='12V')
+add('C218','33pF 50V C0G - Murata GCM1555C1H330JA16D, differential sense filter',
+    50.55,11,.5,1,.55,'cap',cap('0402_1005Metric'),side='B',rot=90,group='12V')
 for ref,val,x,y,group in [
     ('R217','54.9k 1% 0402 - U9 RT, 396kHz nominal target',43.9,14.85,'12V'),
     ('R201','I2Cc SDA pull-up; value pending',-24,27,'EPR'),
     ('R202','I2Cc SCL pull-up; value pending',-24,31,'EPR'),
     ('R203','49.9k 1% 0402 - FB to VDDA, fixed 12V',41,15,'12V'),
-    ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
     ('R206','U9 compensation resistor; value pending',41,22,'12V'),
 ]:
     add(ref,val,x,y,1,.5,.42,'res',res('0402_1005Metric'),rot=180 if ref=='R203' else 0,group=group)
@@ -299,7 +309,7 @@ for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),(
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 apply_buck12_control(B)
-assert len(list(B.GetTracks()))==47
+assert len(list(B.GetTracks()))==63
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

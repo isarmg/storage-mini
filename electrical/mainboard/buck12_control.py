@@ -9,14 +9,18 @@ SCHEME = {
     'BUCK12_VCC': (('U9','9'), ('C204','2')),
     'BUCK12_VDDA': (('U9','8'), ('C207','1'), ('R203','2')),
     'BUCK12_RT': (('U9','4'), ('R217','2')),
-    'BUCK12_VIN': (('U9','12'), ('C217','2')),
+    'BUCK12_VIN': (('U9','12'), ('C217','2'), ('C219','2')),
+    'BUCK12_ISNS_FILTERED': (('U9','20'), ('C218','1'), ('R205','1')),
+    'BUCK12_VOUT_FILTERED': (('U9','21'), ('C218','2'), ('R218','1')),
     'BUCK12_FB': (('U9','6'), ('R203','1')),
-    'GND': (('U9','7'), ('U9','10'), ('U9','25'), ('C204','1'), ('C207','2'), ('R217','1'), ('C217','1')),
+    'GND': (('U9','7'), ('U9','10'), ('U9','25'), ('C204','1'), ('C207','2'), ('R217','1'), ('C217','1'), ('C219','1')),
 }
 BIAS_VIAS = ((116.05,86.35),(118.0,87.53))
 RT_GND_VIA = (117.4,84.6)
 VIN_VIA = (121.25,90.4)
 VIN_GND_VIA = (119.55,89.15)
+ISNS_VIA = (124.55,86.45)
+VOUT_VIA = (124.55,85.55)
 THERMAL_VIAS = tuple((x,y) for x in (121.55,122.45) for y in (85.85,87.,88.15))
 PLANE = ((115.5,84.15),(124.8,84.15),(124.8,89.6),(115.5,89.6))
 
@@ -43,9 +47,17 @@ def paths(port):
     # The two MLCC loops stay on F.Cu. The low-current VDDA strap to
     # R203 crosses the other routes on In2.Cu, shielded by In1.Cu GND.
     return (
+        ('VIN_C219','BUCK12_VIN',p.B_Cu,.22,[pad('C217',2),pad('C219',2)]),
+        ('VIN_C219_return','GND',p.B_Cu,.22,[pad('C217',1),pad('C219',1)]),
         ('VIN_top','BUCK12_VIN',p.F_Cu,.20,[pad('U9',12),VIN_VIA]),
         ('VIN_back','BUCK12_VIN',p.B_Cu,.20,[VIN_VIA,(121.25,90.775),pad('C217',2)]),
         ('VIN_return','GND',p.B_Cu,.20,[pad('C217',1),(119.55,90.625),VIN_GND_VIA]),
+        ('ISNS_top','BUCK12_ISNS_FILTERED',p.F_Cu,.20,[pad('U9',20),(124.35,86.25),ISNS_VIA]),
+        ('VOUT_top','BUCK12_VOUT_FILTERED',p.F_Cu,.20,[pad('U9',21),(124.35,85.75),VOUT_VIA]),
+        ('ISNS_back','BUCK12_ISNS_FILTERED',p.B_Cu,.20,[ISNS_VIA,(125.52,86.45),pad('C218',1)]),
+        ('VOUT_back','BUCK12_VOUT_FILTERED',p.B_Cu,.20,[VOUT_VIA,(125.52,85.55),pad('C218',2)]),
+        ('ISNS_R','BUCK12_ISNS_FILTERED',p.B_Cu,.20,[pad('C218',1),(125.97,86.90),pad('R205',1)]),
+        ('VOUT_R','BUCK12_VOUT_FILTERED',p.B_Cu,.20,[pad('C218',2),(125.97,85.10),pad('R218',1)]),
         ('BOOT','BUCK12_BOOT',p.F_Cu,.22,boot(15,2)),
         ('SW','BUCK12_SW',p.F_Cu,.22,boot(14,1)),
         ('RT','BUCK12_RT',p.F_Cu,.20,[pad('U9',4),(119.7,85.75),(119.7,84.85),pad('R217',2)]),
@@ -77,7 +89,7 @@ def apply(board):
             t=p.PCB_TRACK(board)
             t.SetLayer(layer); t.SetNet(nets[net]); t.SetWidth(p.FromMM(width))
             t.SetStart(mm(a)); t.SetEnd(mm(b)); board.Add(t)
-    for net,positions in [('BUCK12_VDDA',BIAS_VIAS),('BUCK12_VIN',(VIN_VIA,)),('GND',THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,))]:
+    for net,positions in [('BUCK12_VDDA',BIAS_VIAS),('BUCK12_VIN',(VIN_VIA,)),('BUCK12_ISNS_FILTERED',(ISNS_VIA,)),('BUCK12_VOUT_FILTERED',(VOUT_VIA,)),('GND',THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,))]:
         for xy in positions:
             v=p.PCB_VIA(board)
             v.SetPosition(mm(xy)); v.SetViaType(p.VIATYPE_THROUGH)
@@ -113,7 +125,7 @@ def verify(board):
     assert got==wanted,(got-wanted,wanted-got)
     vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA)]
     assert Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)==Counter(
-        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
+        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA),('BUCK12_ISNS_FILTERED',ISNS_VIA),('BUCK12_VOUT_FILTERED',VOUT_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
     assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) and
         v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
     ep=port[('U9','25')].GetBoundingBox()
@@ -123,7 +135,7 @@ def verify(board):
     filled=zone.GetFilledPolysList(p.In1_Cu)
     assert filled.OutlineCount()==1
     assert all(filled.Contains(mm(v)) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,))
-    assert all(not filled.Contains(mm(v)) for v in BIAS_VIAS)
+    assert all(not filled.Contains(mm(v)) for v in BIAS_VIAS+(ISNS_VIA,VOUT_VIA))
     area=zone.GetFilledArea()/p.FromMM(1)**2
     assert 45<area<51,area
     return {**{k:round(sum(math.dist(a,b) for a,b in zip(pts,pts[1:])),4)
