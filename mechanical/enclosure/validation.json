@@ -1,0 +1,123 @@
+{
+  "bottom_top_wall_mm": [
+    2,
+    2,
+    2
+  ],
+  "bounds_mm": [
+    -64.0,
+    64.0,
+    -64.0,
+    64.0,
+    0.0,
+    50.0
+  ],
+  "cavity_mm": [
+    124,
+    124,
+    46
+  ],
+  "design_mm": [
+    128,
+    128,
+    50
+  ],
+  "freecad_native_reopen_valid": true,
+  "inner_fit": {
+    "control_count": 15,
+    "degree": 7,
+    "endpoint_curvature_jet_max_error": [
+      1.5536183450848284e-14,
+      5.91919618846456e-19,
+      1.5496604541243165e-14
+    ],
+    "same_parameter_max_error_mm": 3.469476971258369e-07,
+    "sampled_min_curvature_per_mm": -0.0,
+    "sampled_min_curvature_rate_per_mm2": -0.0,
+    "samples": 4097,
+    "spans": 8
+  },
+  "intersection_mm3": 0.0,
+  "outer_edges": [
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 1,
+      "kind": "Line"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 1,
+      "kind": "Line"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 1,
+      "kind": "Line"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 7,
+      "kind": "BSplineCurve"
+    },
+    {
+      "degree": 1,
+      "kind": "Line"
+    }
+  ],
+  "outer_fit": {
+    "control_count": 15,
+    "degree": 7,
+    "endpoint_curvature_jet_max_error": [
+      5.662137425588298e-15,
+      8.054742430118391e-19,
+      7.267561045042964e-15
+    ],
+    "same_parameter_max_error_mm": 5.232287555868509e-07,
+    "sampled_min_curvature_per_mm": -0.0,
+    "sampled_min_curvature_rate_per_mm2": -0.0,
+    "samples": 4097,
+    "spans": 8
+  },
+  "profile_reference_max_distance_mm": {
+    "inner": 4.3643606187258005e-05,
+    "outer": 8.642506479598573e-08
+  },
+  "step_solids": {
+    "enclosure": 2,
+    "lower_housing": 1,
+    "top_lid": 1
+  },
+  "volumes_mm3": {
+    "body": 74075.42984548394,
+    "cover": 31615.36902150491
+  },
+  "wall_native_edge_samples": 396,
+  "wall_sample_min_max_mm": [
+    1.9999995917213198,
+    2.0000003667093704
+  ]
+}

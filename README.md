@@ -7,7 +7,7 @@
 | M.2 | 2280，每层 4 横＋1 个在平面内旋转 90°，共 10 块；每层 12 V→3.3 V | 母座插合、TIM、6 mm 高度、实板高速验证 |
 | E1.S | 5.9 mm 薄型，平面每层可排 3 块，共 6 个候选位置；各槽原生 12 V | **尚未验证能装进 6 mm 层高**，硬盘板需要端部连接器布局、料号与公差复核 |
 
-- [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)
+- [128 mm 外壳 CAD](mechanical/enclosure/README.md) · [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)
 - [硬盘板与 CPU 直连](storage/DRIVE-BOARDS.md)
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
@@ -18,7 +18,7 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ## 独立轮廓与制冷底座
 
-- [Mac mini / Mac Studio 轮廓工程](mac-mini-studio-house/README.md)：G4、七次 Bézier、原始外形数据、生成源码与[直接下载的 CAD 文件](mac-mini-studio-house/release-files/v2.0.0-beta.2/CONTENTS.md)。
+- [Mac Enclosure Profiles](mac-enclosure-profiles/README.md) 是 Mac mini / Studio 的基准轮廓：原始输入、G4/七次 Bézier 源码和[发布版 CAD](mac-enclosure-profiles/releases/v2.0.0-beta.2/CONTENTS.md)。
 - [Mac Studio 尺寸制冷底座](cooling-dock/README.md)：200 × 200 × 100 mm，包含 QX19 与 Aspen H28 试装 STEP、风道和计算记录。底座是独立项目，现行 128 mm 主机与冷板尚未联合验证。
 
 ## 96 GB 主板
