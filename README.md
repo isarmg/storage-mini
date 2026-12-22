@@ -16,6 +16,11 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（Pillow + Noto Sans CJK 字体）。
 
+## 独立轮廓与制冷底座
+
+- [Mac mini / Mac Studio 轮廓工程](mac-mini-studio-house/README.md)：G4、七次 Bézier、原始外形数据、生成源码与[直接下载的 CAD 文件](mac-mini-studio-house/release-files/v2.0.0-beta.2/CONTENTS.md)。
+- [Mac Studio 尺寸制冷底座](cooling-dock/README.md)：200 × 200 × 100 mm，包含 QX19 与 Aspen H28 试装 STEP、风道和计算记录。底座是独立项目，现行 128 mm 主机与冷板尚未联合验证。
+
 ## 96 GB 主板
 
 [KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。386H 与 4×24 GB LPDDR5X 居中排布；仍处于摆件阶段。
