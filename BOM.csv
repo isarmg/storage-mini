@@ -46,3 +46,7 @@ U5 TS R225,Vishay TNPW0402 5.23k 0.1% 25ppm/K,REGN到TS；局部铜线已连接�
 U5 TS R226,Vishay TNPW0402 30.1k 0.1% 25ppm/K,TS到局部PGND；局部铜线已连接,https://www.vishay.com/docs/31006/tnpw.pdf
 电池温度源候选,Semitec 103AT-2,10k NTC；安装与电池BTB线路未接；不能取代每节BMS保护,https://www.semitec.co.jp/products/thermistor_at/
 U5 QC1-QC4功率管候选,Infineon BSC096N10LS5ATMA1,100V逻辑电平；封装及热/开关资格未核；仍为包络,https://www.infineon.com/part/BSC096N10LS5
+U5 VAC C222,Murata GRM188D72A105KE01D,1uF 100V X7T 0603；已实布；直流偏置有效容量及完整输入隔离待确认,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+U5 ACUV/ACOV R227,Vishay TNPW0603 100k 0.1% 25ppm/K,VAC到ACUV；已实布；订货后缀待核,https://www.vishay.com/docs/28758/tnpw_e3.pdf
+U5 ACUV/ACOV R228,Vishay TNPW0402 8.87k 0.1% 25ppm/K,ACUV到ACOV；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
+U5 ACUV/ACOV R229,Vishay TNPW0402 2.49k 0.1% 25ppm/K,ACOV到局部PGND；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf

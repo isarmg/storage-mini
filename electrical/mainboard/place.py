@@ -191,7 +191,7 @@ add('C216','Murata GRM188R71H474KA12D - 0.47uF 50V X7R SRN/SRP',-46.5,19,1.6,.8,
 add('R215','Vishay WSLP2512 2mOhm 1% RAC_SNS',-49,6.7,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R002',group='CHARGE')
 add('R216','Vishay WSLP2512 5mOhm 1% RBAT_SNS',-52.4,23.2,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R005',group='CHARGE')
 # Backside quiet controller resistors, separate from the switch loop.
-add('R220','49.9k 1% - U5 FSW_SYNC 500kHz nominal',-46.6,10.4,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('R220','49.9k 1% - U5 FSW_SYNC 500kHz nominal',-49.2,12.0,1,.5,.42,'res',res('0402_1005Metric'),side='B',rot=180,group='CHARGE_CONTROL')
 add('R221','36.0k 1% - U5 ICHG provisional hardware ceiling',-48.4,15.95,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 add('R222','11.0k 1% - U5 ILIM_HIZ provisional adapter branch ceiling',-48.4,17.15,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 add('C220','Murata GCJ188R72A104KA01D - 100nF 100V X7R ACP common mode',-46.8,8.4,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
@@ -203,6 +203,12 @@ add('R224','Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense',-52.1,19.9,1.6
 
 add('R225','Vishay TNPW0402 5.23k 0.1% - TS pull-up from REGN',-48.4,13.5,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 add('R226','Vishay TNPW0402 30.1k 0.1% - TS pull-down to PGND',-48.4,14.70,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+# Controller bias at VAC pins and three-resistor adapter protection window.
+add('C222','Murata GRM188D72A105KE01D - 1uF 100V X7T VAC bypass',-46.95,9.0,.8,1.6,1.1,'cap',cap('0603_1608Metric'),rot=90,group='CHARGE_CONTROL')
+add('R227','Vishay TNPW0603 100k 0.1% 25ppm/K - VAC window top',-51.5,8.0,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+add('R228','Vishay TNPW0402 8.87k 0.1% 25ppm/K - ACUV to ACOV',-51.5,9.3,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('R229','Vishay TNPW0402 2.49k 0.1% 25ppm/K - ACOV return',-49.6,10.6,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+
 
 
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')

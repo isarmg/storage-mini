@@ -6,6 +6,9 @@ import math
 import pcbnew as p
 # Components flipped to back: confirm pad directions in generated board.
 SCHEME={
+ 'CHG_VAC':(('U5','32'),('U5','33'),('C222','1'),('R227','2')),
+ 'CHG_ACUV':(('U5','34'),('R227','1'),('R228','1')),
+ 'CHG_ACOV':(('U5','35'),('R228','2'),('R229','2')),
  'CHG_FSW':(('U5','36'),('R220','1')),
  'CHG_ICHG':(('U5','9'),('R221','1')),
  'CHG_ILIM':(('U5','10'),('R222','1')),
@@ -18,11 +21,11 @@ SCHEME={
  'CHG_TS':(('U5','8'),('R225','2'),('R226','1')),
  'CHG_FB':(('U5','12'),('R223','2'),('R224','2')),
  'CHG_FBG':(('U5','11'),('R223','1')),
- 'CHG_PGND':(('U5','17'),('U5','22'),('U5','37'),('R220','2'),('R221','2'),('R222','2'),('C220','1'),('C221','2'),('C212','2'),('C213','1'),('R226','2')),
+ 'CHG_PGND':(('U5','17'),('U5','22'),('U5','37'),('R220','2'),('R221','2'),('R222','2'),('C220','1'),('C221','2'),('C212','2'),('C213','1'),('R226','2'),('C222','2'),('R229','1')),
 }
 FBG_VIA=(25.4,93.1)
 FB_VIA=(26.65,93.65)
-FSW_VIA=(27.25,85.40)
+FSW_VIA=(26.7,85.15)
 ICHG_VIA=(25.35,91.30)
 ILIM_VIA=(25.70,92.15)
 GROUND_VIAS=((29.0,88.0),(28.5,90.65),(28.5,91.45),(29.75,88.0),(29.75,89.1),(29.75,90.2))
@@ -34,9 +37,14 @@ KELVIN={
  'CHG_SRP':((25.945,98.15),(29.275,95.2)),
 }
 CM_GROUND_VIAS=((26.65,83.4),(32.35,95.2))
-BIAS_GROUND_VIAS=((32.75,86.95),(32.75,92.25))
+BIAS_GROUND_VIAS=((32.75,86.95),(32.75,92.25),(25.05,87.55))
 TS_VIA=(25.7,89.9)
 REGN_VIAS=((32.45,88.825),(25.7,88.5))
+INPUT_VIAS={
+ 'CHG_VAC':((28.1,84.4),(25.35,83.3)),
+ 'CHG_ACUV':((28.2,85.8),(25.35,82.1)),
+ 'CHG_ACOV':((27.35,85.65),(25.35,84.45)),
+}
 PLANE=((25.0,82.5),(32.9,82.5),(32.9,96.0),(25.0,96.0))
 def pads(board):
  return {(f.GetReference(),z.GetNumber()):z for f in board.GetFootprints() for z in f.Pads() if z.GetNumber() and (z.IsOnLayer(p.F_Cu) or z.IsOnLayer(p.B_Cu))}
@@ -46,9 +54,9 @@ def paths(port):
  def pad(r,n):return um(port[(r,str(n))].GetPosition())
  # Backside pad 1/2 direction verified before routing (may be mirrored).
  return (
- ('FSW top','CHG_FSW',p.F_Cu,.20,[pad('U5',36),FSW_VIA]),
+ ('FSW top','CHG_FSW',p.F_Cu,.20,[pad('U5',36),(27.25,86.5),(26.55,85.8),(26.55,85.3),FSW_VIA]),
  ('FSW back','CHG_FSW',p.B_Cu,.20,[FSW_VIA,pad('R220',1)]),
- ('FSW return','CHG_PGND',p.B_Cu,.20,[pad('R220',2),(29.0,85.4),GROUND_VIAS[0]]),
+ ('FSW return','CHG_PGND',p.B_Cu,.20,[pad('R220',2),(25.05,87.55)]),
  ('ICHG top','CHG_ICHG',p.F_Cu,.20,[pad('U5',9),ICHG_VIA]),
  ('ICHG back','CHG_ICHG',p.B_Cu,.20,[ICHG_VIA,pad('R221',1)]),
  ('ICHG return','CHG_PGND',p.B_Cu,.20,[pad('R221',2),(28.2,90.95),GROUND_VIAS[1]]),
@@ -87,6 +95,23 @@ def paths(port):
  ('TS ground','CHG_PGND',p.B_Cu,.20,[pad('R226',2),(28.2,89.7),(28.5,90.0),GROUND_VIAS[1]]),
  ('TS REGN back','CHG_REGN',p.B_Cu,.20,[REGN_VIAS[1],pad('R225',1)]),
  ('TS REGN feed','CHG_REGN',p.In2_Cu,.20,[REGN_VIAS[0],(31.75,88.125),(31.75,86.75),(31.4,86.4),(25.7,86.4),REGN_VIAS[1]]),
+ # VAC data-sheet bias pins joined; no connection to either Kelvin input.
+ ('VAC pin bus','CHG_VAC',p.F_Cu,.20,[pad('U5',32),pad('U5',33)]),
+ ('VAC bypass','CHG_VAC',p.F_Cu,.20,[pad('U5',33),(28.75,86.4),(29.0,86.15),(29.0,85.35),(28.95,85.3),(28.95,84.775),pad('C222',1)]),
+ ('VAC tap','CHG_VAC',p.F_Cu,.20,[pad('C222',1),(28.05,84.45),INPUT_VIAS['CHG_VAC'][0]]),
+ ('VAC return','CHG_PGND',p.F_Cu,.20,[pad('C222',2),(26.825,83.225),CM_GROUND_VIAS[0]]),
+ ('ACUV escape','CHG_ACUV',p.F_Cu,.20,[pad('U5',34),(28.25,85.85),INPUT_VIAS['CHG_ACUV'][0]]),
+ ('ACOV escape','CHG_ACOV',p.F_Cu,.20,[pad('U5',35),(27.75,86.3),(27.35,85.9),INPUT_VIAS['CHG_ACOV'][0]]),
+ # Short local DC-sense routing on inner copper, away from the switch bank.
+ ('VAC inner','CHG_VAC',p.In2_Cu,.20,[INPUT_VIAS['CHG_VAC'][0],(27.8,84.1),(25.95,84.1),(25.35,83.5),INPUT_VIAS['CHG_VAC'][1]]),
+ ('ACUV inner','CHG_ACUV',p.In2_Cu,.20,[INPUT_VIAS['CHG_ACUV'][0],(29.0,85.0),(29.0,82.8),(28.3,82.1),INPUT_VIAS['CHG_ACUV'][1]]),
+ ('ACOV inner','CHG_ACOV',p.In2_Cu,.20,[INPUT_VIAS['CHG_ACOV'][0],(27.22,85.78),(26.0,85.78),(25.35,85.13),INPUT_VIAS['CHG_ACOV'][1]]),
+ ('VAC divider feed','CHG_VAC',p.B_Cu,.20,[INPUT_VIAS['CHG_VAC'][1],(25.05,83.0),pad('R227',2)]),
+ ('ACUV divider feed','CHG_ACUV',p.B_Cu,.20,[INPUT_VIAS['CHG_ACUV'][1],(23.575,82.1),pad('R227',1)]),
+ ('ACUV divider','CHG_ACUV',p.B_Cu,.20,[pad('R227',1),(22.675,83.985),pad('R228',1)]),
+ ('ACOV divider feed','CHG_ACOV',p.B_Cu,.20,[INPUT_VIAS['CHG_ACOV'][1],(24.16,84.45),pad('R228',2)]),
+ ('ACOV divider','CHG_ACOV',p.B_Cu,.20,[INPUT_VIAS['CHG_ACOV'][1],(25.91,85.01),pad('R229',2)]),
+ ('window return','CHG_PGND',p.B_Cu,.20,[pad('R229',1),(24.89,87.39),BIAS_GROUND_VIAS[2]]),
  ('PGND17','CHG_PGND',p.F_Cu,.22,[pad('U5',17),(30.25,91.65)]),
  ('PGND22','CHG_PGND',p.F_Cu,.22,[pad('U5',22),(30.55,90.3)]),
  )
@@ -101,7 +126,7 @@ def apply(board):
   for a,b in zip(pts,pts[1:]):
    if a==b:continue
    t=p.PCB_TRACK(board);t.SetLayer(layer);t.SetNet(nets[net]);t.SetWidth(p.FromMM(width));t.SetStart(mm(a));t.SetEnd(mm(b));board.Add(t)
- for net,positions in [('CHG_TS',(TS_VIA,)),('CHG_REGN',REGN_VIAS),('CHG_FB',(FB_VIA,)),('CHG_FBG',(FBG_VIA,)),('CHG_FSW',(FSW_VIA,)),('CHG_ICHG',(ICHG_VIA,)),('CHG_ILIM',(ILIM_VIA,)),('CHG_PGND',GROUND_VIAS+CM_GROUND_VIAS+BIAS_GROUND_VIAS)]+list(KELVIN.items()):
+ for net,positions in [('CHG_TS',(TS_VIA,)),('CHG_REGN',REGN_VIAS),('CHG_FB',(FB_VIA,)),('CHG_FBG',(FBG_VIA,)),('CHG_FSW',(FSW_VIA,)),('CHG_ICHG',(ICHG_VIA,)),('CHG_ILIM',(ILIM_VIA,)),('CHG_PGND',GROUND_VIAS+CM_GROUND_VIAS+BIAS_GROUND_VIAS)]+list(KELVIN.items())+list(INPUT_VIAS.items()):
   for xy in positions:
    v=p.PCB_VIA(board);v.SetPosition(mm(xy));v.SetViaType(p.VIATYPE_THROUGH);v.SetWidth(p.FromMM(.6));v.SetDrill(p.FromMM(.3));v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(nets[net]);board.Add(v)
  z=p.ZONE(board);z.SetLayer(p.In1_Cu);z.SetNet(nets['CHG_PGND']);z.SetLocalClearance(p.FromMM(.5));z.SetMinThickness(p.FromMM(.2));z.SetPadConnection(p.ZONE_CONNECTION_FULL)
@@ -119,7 +144,7 @@ def verify(board):
  got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),um(t.GetStart()),um(t.GetEnd())) for t in traces)
  assert got==wanted,(got-wanted,wanted-got)
  vias=[v for v in board.GetTracks() if isinstance(v,p.PCB_VIA) and v.GetNetname() in SCHEME]
- assert Counter((v.GetNetname(),um(v.GetPosition())) for v in vias)==Counter([('CHG_TS',TS_VIA),*(('CHG_REGN',xy) for xy in REGN_VIAS),('CHG_FB',FB_VIA),('CHG_FBG',FBG_VIA),('CHG_FSW',FSW_VIA),('CHG_ICHG',ICHG_VIA),('CHG_ILIM',ILIM_VIA)]+[('CHG_PGND',xy) for xy in GROUND_VIAS+CM_GROUND_VIAS+BIAS_GROUND_VIAS]+[(net,xy) for net,vv in KELVIN.items() for xy in vv])
+ assert Counter((v.GetNetname(),um(v.GetPosition())) for v in vias)==Counter([('CHG_TS',TS_VIA),*(('CHG_REGN',xy) for xy in REGN_VIAS),('CHG_FB',FB_VIA),('CHG_FBG',FBG_VIA),('CHG_FSW',FSW_VIA),('CHG_ICHG',ICHG_VIA),('CHG_ILIM',ILIM_VIA)]+[('CHG_PGND',xy) for xy in GROUND_VIAS+CM_GROUND_VIAS+BIAS_GROUND_VIAS]+[(net,xy) for net,vv in (KELVIN|INPUT_VIAS).items() for xy in vv])
  assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) for v in vias)
  z,=[z for z in board.Zones() if z.GetNetname()=='CHG_PGND']
  assert z.GetLayer()==p.In1_Cu and z.IsFilled()
