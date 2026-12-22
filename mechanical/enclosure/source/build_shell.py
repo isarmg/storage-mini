@@ -80,11 +80,11 @@ def main():
         f.setExpression('LengthFwd',length)
         if z:f.setExpression('Placement.Base.z',z)
         return f
-    blank=extrusion('BodyBlank','Closed bottom and wall blank',outside,'Envelope.Height - Envelope.Lid')
-    void=extrusion('CavityCut','Inner cavity tool',inside,'Envelope.Height - Envelope.Bottom','Envelope.Bottom')
+    blank=extrusion('BodyBlank','Closed bottom and wall blank',outside,'Envelope.Height')
+    void=extrusion('CavityCut','Inner cavity tool',inside,'Envelope.Height - Envelope.Bottom + 1 mm','Envelope.Bottom')
     body=doc.addObject('Part::Cut','LowerHousing')
     body.Label='Lower housing';body.Base=blank;body.Tool=void;body.Refine=True
-    lid=extrusion('TopLid','Flat detachable top lid',outside,'Envelope.Lid','Envelope.Height - Envelope.Lid')
+    lid=extrusion('TopLid','Inset aluminum top plate - G4 inner profile',inside,'Envelope.Lid','Envelope.Height - Envelope.Lid')
     doc.recompute()
     bd,tp=body.Shape,lid.Shape
     for obj in (outside,inside,blank,void): obj.Visibility=False
@@ -102,6 +102,9 @@ def main():
     assert not bd.isInside(V(0,0,2.1),1e-7,False) and bd.isInside(V(0,0,1.9),1e-7,False)
     assert not bd.isInside(V(61.999,0,25),1e-7,False) and bd.isInside(V(62.001,0,25),1e-7,False)
     assert tp.isInside(V(0,0,49),1e-7,False)
+    assert not tp.isInside(V(62.001,0,49),1e-7,False)
+    assert bd.isInside(V(62.001,0,49),1e-7,False)
+    assert max(abs(v-u) for v,u in zip(bb(tp),[-62,62,-62,62,48,50]))<.0001
     doc.recompute()
     fc=out/'SM128-L50-enclosure.FCStd';doc.saveAs(str(fc))
     for name,objs,solids,shape in [
@@ -139,7 +142,8 @@ def main():
         sections[key]=edges
     (out/'.profiles.json').write_text(json.dumps(sections))
     votes=[{'kind':e.Curve.__class__.__name__,'degree':getattr(e.Curve,'Degree',1)} for e in outer.Edges]
-    data={'design_mm':[w,d,h],'bottom_top_wall_mm':[2,2,2],'cavity_mm':[124,124,46],
+    data={'design_mm':[w,d,h],'inset_top_plate_mm':[124,124,2],'top_plate_bounds_mm':bb(tp),
+          'lid_nominal_inner_edge_offset_mm':wall,'lid_nominal_radial_clearance_mm':0,'bottom_top_wall_mm':[2,2,2],'cavity_mm':[124,124,46],
           'step_solids':{'lower_housing':1,'top_lid':1,'enclosure':2},'bounds_mm':bb(compound),
           'volumes_mm3':dict(body=bd.Volume,cover=tp.Volume),'intersection_mm3':overlap,
           'profile_reference_max_distance_mm':qaref,'wall_native_edge_samples':len(distances),

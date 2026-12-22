@@ -37,7 +37,14 @@
     "samples": 4097,
     "spans": 8
   },
+  "inset_top_plate_mm": [
+    124,
+    124,
+    2
+  ],
   "intersection_mm3": 0.0,
+  "lid_nominal_inner_edge_offset_mm": 2,
+  "lid_nominal_radial_clearance_mm": 0,
   "outer_edges": [
     {
       "degree": 7,
@@ -111,9 +118,17 @@
     "lower_housing": 1,
     "top_lid": 1
   },
+  "top_plate_bounds_mm": [
+    -62.0,
+    62.0,
+    -62.0,
+    62.0,
+    48.0,
+    50.0
+  ],
   "volumes_mm3": {
-    "body": 74075.42984548394,
-    "cover": 31615.36902150491
+    "body": 75921.51946880309,
+    "cover": 29769.27837346435
   },
   "wall_native_edge_samples": 396,
   "wall_sample_min_max_mm": [
