@@ -93,21 +93,21 @@ def body_model(w,d,h,kind):
     q.write_text('\n'.join(text)+'\n');return n
 # SM128-L50 placement review: adjustments are local to each functional zone.
 # Keep the board edge, hole coordinates, PORT_MOUTH_Y, PCIe corridor and
-# CPU/LPDDR5X envelopes fixed; this is not a net-assigned placement.
+# CPU/LPDDR5X envelopes fixed; only the local U9 subcircuit is net-assigned.
 POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
-    'U5':(-44.4,15.3), 'L4':(-41.8,26.4),
+    'U5':(-44.4,15.3), 'L4':(-40.95,26.7),
     'QC1':(-51.2,10.4), 'QC2':(-51.2,17.45),
     'QC3':(-37.25,10.4), 'QC4':(-37.25,17.45),
-    'C211':(-40.95,12.1), 'C212':(-40.95,14.35),
-    'C213':(-40.95,16.9), 'C214':(-40.95,19.05),
-    'C215':(-43.8,11.05), 'C216':(-47.55,19.9),
+    'C211':(-40.95,11.25), 'C212':(-40.95,13.80),
+    'C213':(-40.95,16.90), 'C214':(-40.95,19.45),
+    'C215':(-43.8,11.05), 'C216':(-47.85,19.9),
     'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
-    'C35':(-51.5,2.15), 'C36':(-47,2.15),
+    'C35':(-51.5,2.15), 'C36':(-46.7,2.15),
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
     # Place VBUS switch/ESD near the I/O end, keep retimer-to-port position.
     'U17':(46.4,47.9), 'U18':(43.1,49.1),
-    'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(27.1,35.6),
+    'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(26.2,37.8),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(47,23), 'QB2':(52.5,23), 'L5':(36.4,25.8),
     'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
@@ -115,7 +115,7 @@ POSITION_REVIEW={
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
     'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
-    'CBS1':(10.5,43),'CBS2':(12,41),
+    'CBS1':(10.5,43),'CBS2':(13,38.5),
     # Move standby out of the independent boot SSD assembly/escape area.
     'U14':(-43,-4.4),'L6':(-50,-4.5),
 }
@@ -125,7 +125,7 @@ ZONE_OFFSETS={
 }
 ZONE_OVERRIDES={
     'J5':(0,-5.3),'R216':(-.4,-.75),'R215':(-1.04,-.75),
-    'C202':(0,.4),'C203':(0,1),'L5':(2.3,-5),
+    'C202':(0,0),'C203':(0,1),'L5':(2.3,-5),
     'L4':(-1.34,-.75),'R205':(1.6,-6.8),'R206':(1.6,-7.4),
 }
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
@@ -262,7 +262,7 @@ for bank, y in [('P',51),('B',43)]:
         add('R'+bank+'S'+str(i),role+'; value pending',x,y+dy,1.6,.8,.55,'res',
             res('0603_1608Metric'),group=group)
 for ref,val,x,y,group in [
-    ('C201','U19 VCC 100nF',-33.6,29,'EPR'),
+    ('C201','U19 VCC 100nF',-34.0,29,'EPR'),
     ('C202','U6 LDO_3V3 bypass; value pending',-39,31,'EPR'),
     ('C203','U6 LDO_1V5 bypass; value pending',-35,32,'EPR'),
     ('C206','U9 compensation capacitor; value pending',41.65,19,'12V'),
@@ -277,10 +277,13 @@ add('C204','4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass',44,16,.8,1.6,
     'cap',cap('0603_1608Metric'),rot=90,group='12V')
 add('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,.5,1,.55,
     'cap',cap('0402_1005Metric'),rot=90,group='12V')
+# Controller VIN decoupling on back, close to pin 12 with dedicated vias.
+add('C217','100nF 100V X7R - Murata GCJ188R72A104KA01D, controller VIN bypass',
+    45.6,15.9,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='12V')
 for ref,val,x,y,group in [
     ('R217','54.9k 1% 0402 - U9 RT, 396kHz nominal target',43.9,14.85,'12V'),
-    ('R201','I2Cc SDA pull-up; value pending',-25,27,'EPR'),
-    ('R202','I2Cc SCL pull-up; value pending',-25,31,'EPR'),
+    ('R201','I2Cc SDA pull-up; value pending',-24,27,'EPR'),
+    ('R202','I2Cc SCL pull-up; value pending',-24,31,'EPR'),
     ('R203','49.9k 1% 0402 - FB to VDDA, fixed 12V',41,15,'12V'),
     ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
     ('R206','U9 compensation resistor; value pending',41,22,'12V'),
@@ -296,7 +299,7 @@ for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),(
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 apply_buck12_control(B)
-assert len(list(B.GetTracks()))==40
+assert len(list(B.GetTracks()))==47
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

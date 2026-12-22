@@ -26,3 +26,4 @@ U9 VCC旁路 C204,Murata GRM188Z71A475ME15D,4.7uF/10V/0603；按EVM C25摆放并
 U9固定12V R203,49.9k 1% 0402,FB至VDDA；局部已布线,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=20
 U9 RT R217,54.9k 1% 0402,名义396.3kHz；接AGND已布线；闭环待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=18
 L5 12V电感候选,Bourns SRP1038AA-4R7M,原厂焊盘已放；4.7uH 8.8A典型40C温升；未接功率网,https://www.bourns.com/docs/product-datasheets/srp1038aa.pdf
+U9 VIN旁路 C217,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；背面局部接网；有效容量及EMI待验证,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16

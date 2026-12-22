@@ -26,3 +26,12 @@ R217 54.9 kΩ ±1% 0402 接 U9 第 4 脚 RT 至局部 AGND，F.Cu 1.840 mm 输�
 以原厂焊盘替换 L5 不适用的 XAL1030 预留为 Bourns SRP1038AA-4R7M 候选，详见 [功率级复核](BUCK12-POWER.md)。PCB 回读 208 个摆位、668 焊盘对象、31 铜线段、9 过孔，In1 地铜 48.7228 mm²；全板仍为 21 错误/38 警告、已接网未连接项 0。仅 QB1 的原占位库缺失警告随其 1 mm 位移改变坐标，未新增违规类型或实例；不代表整板布线完成。CPU 仍是 Intel 386H 迁移基线，未冒充 HX470。
 
 VOUT、ISNS、COMP、VIN 旁路、MOSFET、栅极功率线、SW 功率铜面、输入/输出滤波、限流、环路补偿和完整控制线仍待原厂选型与布线/仿真。尚无电气上电/负载测试。
+
+## 12/22 15:44：VIN 100 V 局部旁路与全板摆位清除既有错误
+
+[TI 引脚表](https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=4)定义 12 为 VIN，10 为 PGND。依据 §9.4.1.3，应缩小控制器 VIN–旁路–PGND 回路。采用 [TI 参考 EVM BOM C1/C7](https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16) 的 Murata GCJ188R72A104KA01D 候选，100 nF、100 V、X7R、0603；[Murata 原厂目录](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en)列出该系列厚 0.9 mm，模型按 0.95 mm 预留。C217 移至 U9 邻近背面，避开前面 SW/HO/LO 与 L5 的密集空间：
+- U9.12→VIN 专用通孔 (121.25,90.40) F.Cu 0.750 mm，B.Cu 0.552 mm→C217.2。
+- C217.1 B.Cu 1.864 mm→GND 专用通孔 (119.55,89.15)，接原 In1 局部地（实际面积48.7228 mm²，连通至 U9 裸焊盘及 PGND）。
+- 新通孔均为 0.30 mm 钻孔/0.60 mm 外径，新增的局部 VIN 网仅连接 U9 和旁路；母线功率输入、主滤波阵列及 MOSFET 仍未连接。通孔与地层回流的实际寄生参数和 EMI 尚未验证，不能以几何短线代替瞬态测试。
+
+另重新排列 U19 两颗上拉、C201、C202、C210、CBS2、C36、C216、L4 及 U5 四颗局部电容，使原有 21 项铜距、庭院和阻焊桥错误均消失；U5 四颗到目标引脚中心距离仍小于 3 mm。保持边框、76 mm 接口、CPU/内存与原有走线坐标不变。对这块真实板执行同版本规则 `kicad-cli pcb drc --all-track-errors --format json`，逐项按类型、描述、对象及坐标（忽略对象顺序）对照上一版：59→33 项，21→0 错误、38→33 警告，移除26项且无新增。重新打开并执行 `verify.py`：209 个摆位、670 焊盘对象、36 铜线段、11 过孔；已命名网络无未连接项。剩余警告包括未定型器件库/丝印，并非通过整板电气或制造审查；CPU 仍是 386H 基线，HX470 尚未具备球位与并发端口约束。当前 [正面](renders/front.png)、[背面](renders/back.png)、[顶层铜](renders/top-copper.png)、[底层铜](renders/bottom-copper.png)均由实际 KiCad PCB 导出。
