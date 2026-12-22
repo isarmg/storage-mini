@@ -11,7 +11,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==129
+assert len(list(board.GetTracks()))==146
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
@@ -32,7 +32,7 @@ for a,b in itertools.combinations(p,2):
     assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
-print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 97 local trace segments and 32 vias; placement checks pass')
+print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 112 local trace segments and 34 vias; placement checks pass')
 
 # Track conservative port volume vs. each unchanged SSD tray footprint.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
@@ -246,19 +246,19 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==68
+assert len([x for x in p if x['side']=='B'])==70
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==47 and charge['vias']==19
+assert charge['traces']==62 and charge['vias']==21
 assert charge['ACP local']==charge['ACN local'] and charge['SRN local']==charge['SRP local']
 assert charge['ICHG top']==charge['ILIM top']
-assert all(lands[r]['side']=='B' for r in ('R220','R221','R222','C220','C221'))
+assert all(lands[r]['side']=='B' for r in ('R220','R221','R222','C220','C221','R223','R224'))
 assert all('GCJ188R72A104KA01D' in refs[r].GetValue() for r in ('C220','C221'))
 assert all('GRM188R71H474KA12D' in refs[r].GetValue() for r in ('C215','C216'))
-print('BQ25756 local control, Kelvin and common-mode paths (mm):',charge)
+print('BQ25756 local control, Kelvin, voltage feedback and common-mode paths (mm):',charge)
 assert all(lands[r]['pads']==0 for r in ('U1','U21','U22','U23','U24'))
 assert (lands['C217']['side'],lands['C217']['w'],lands['C217']['d'],lands['C217']['h'])==('B',1.6,.8,.95)
 assert 'GCJ188R72A104KA01D' in refs['C217'].GetValue()

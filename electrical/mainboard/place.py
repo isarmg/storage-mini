@@ -197,6 +197,10 @@ add('R222','11.0k 1% - U5 ILIM_HIZ provisional adapter branch ceiling',-48.4,17.
 add('C220','Murata GCJ188R72A104KA01D - 100nF 100V X7R ACP common mode',-46.8,8.4,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
 add('C221','Murata GCJ188R72A104KA01D - 100nF 100V X7R SRP common mode',-44.2,20.2,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
 
+# Tight-tolerance pack CV divider, behind the quiet feedback pins.
+add('R223','Vishay TNPW0603 14.7k 0.1% 25ppm/K - FB return',-49.05,19.45,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+add('R224','Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense',-52.1,19.9,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+
 
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')

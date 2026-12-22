@@ -849,6 +849,34 @@
       "pads": 2
     },
     {
+      "ref": "R223",
+      "value": "Vishay TNPW0603 14.7k 0.1% 25ppm/K - FB return",
+      "x": -49.05,
+      "y": 19.45,
+      "w": 1.6,
+      "d": 0.8,
+      "h": 0.42,
+      "side": "B",
+      "rot": 0,
+      "group": "CHARGE_CONTROL",
+      "pattern": "Resistor_SMD/R_0603_1608Metric",
+      "pads": 2
+    },
+    {
+      "ref": "R224",
+      "value": "Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense",
+      "x": -52.1,
+      "y": 19.9,
+      "w": 1.6,
+      "d": 0.8,
+      "h": 0.42,
+      "side": "B",
+      "rot": 0,
+      "group": "CHARGE_CONTROL",
+      "pattern": "Resistor_SMD/R_0603_1608Metric",
+      "pads": 2
+    },
+    {
       "ref": "U6",
       "value": "TI TPS26750ASRSMR",
       "x": -39,

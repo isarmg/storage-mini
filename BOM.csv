@@ -38,3 +38,5 @@ U5 输入采样 R215,Vishay WSLP25122L000FEA,2mΩ±1%；中心Kelvin已布线；
 U5 电池采样 R216,Vishay WSLP25125L000FEA,5mΩ±1%；中心Kelvin已布线；主电流路径待接,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
 U5 差分滤波 C215/C216,Murata GRM188R71H474KA12D,0.47uF 50V X7R 0603候选；已接采样两端,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
 U5 正输入共模 C220/C221,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；已布线；偏压有效电容和EMI待验证,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
+U5 FBG R223,Vishay TNPW0603 14.7k 0.1% 25ppm/K,真实FB返回分压；精确订货后缀待核,https://www.vishay.com/docs/31006/tnpw.pdf
+U5 FB R224,Vishay TNPW0603 249k 0.1% 25ppm/K,真实电池端分压；名义27.496V默认；需每节保护,https://www.ti.com/lit/an/sluaat5/sluaat5.pdf

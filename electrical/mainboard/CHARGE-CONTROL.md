@@ -28,3 +28,12 @@ TI Rev A §6.3.4.1.1/6.3.5.1.1.1 给出 50 A·kΩ 标称换算系数。按数据
 - [TI BQ25756 Rev A](https://www.ti.com/lit/ds/symlink/bq25756.pdf) pp.3–5、8–13、20–24、29、72：引脚、限流规格及Kelvin布局。
 - [Murata GRM188R71H474KA12 原厂组件列表](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en-us#page=30)；后缀D卷带候选，订货状态及实物降额须复核。
 - [Lithium Werks APR18650M1B](https://lithiumwerks.com/products/lithium-ion-18650-cells/)、[电感先行资格](CHARGE-INDUCTOR.md)。
+
+## 12/22 21:50：8S LFP 恒压反馈实布（未放行上电）
+
+依据 [TI BQ25756 Rev A §4、5.5、6.3.4.3](https://www.ti.com/lit/ds/symlink/bq25756.pdf) 及 [TI SLUAAT5 §3](https://www.ti.com/lit/an/sluaat5/sluaat5.pdf)，本版补齐 R223（FB 到 FBG，14.7 kΩ）及 R224（电池正端 Kelvin 点到 FB，249 kΩ），两颗均为 [Vishay TNPW0603](https://www.vishay.com/docs/31006/tnpw.pdf) 0.1%、±25 ppm/K 候选；完整订货后缀须按在售料号核准。FBG 是开关式分压器返回端，不是 PGND：充电工作时内部导通，输入不在窗口内时高阻。PCB 上 R224.1 独立支线来自 R216.1 的同一电池端 Kelvin 通孔，不接错到转换器侧；R224.2/R223.2/U5.12 同网，R223.1/U5.11 同网。新增两颗背面 0603、15 段 0.20 mm 铜线和2个 0.30/0.60 mm 通孔；不移动旧元件，旧铜线及过孔不变。
+ 
+* 按实际串联电路 Vpack=VFB×(1+Rtop/(Rbot+RFBG))；TI 典型 RFBG=33Ω、最大55Ω（1mA测试条件）。默认 VFB=1.536V 时名义27.496V，即平均3.437V/节；较3.6V电芯厂家充电额定值有保守余量。若将 VFB 写到最大1.566V，名义28.033V。把每颗电阻初始±0.1%、100K温差×25ppm/K算术叠加为±0.35%，并以 VFB ±0.7%、RFBG=0~55Ω作情景筛查，默认27.086~27.931V，最高代码27.615~28.476V；内部 RFBG 在实际约0.104mA条件未有保证且需计入电压采样误差、温漂和寄生，不能把这个估算当作安全认证。R224压降约26V、耗散约2.7mW，低于系列75V/0.125W额定（仍需核实订货型号、工作温度和降额）。
+* 默认软件目标不自动提升 VFB；LFP 推荐预充阈值 VBAT_LOWV=1、再充 VRECHG=0 可作为原厂参考（默认27.496V时约15.12V/25.57V）。实际 8S 不能用15.12V总压作为安全充电判据：必须每节检查，任何低于电芯允许恢复条件者都应禁止充电。Rev A pin functions 没有单独的 MODE 物理引脚；旧应用笔记示意图中的 MODE 不应直接回填封装。
+* 温度网络尚未接：TI 103AT-2 10k NTC、REGN→TS 5.24k、TS→PGND 30.31k 为0–60℃参考。开路/短路、接触温差、全部电芯热点、单节过压、过流、短路与独立 BMS 截止均须验收。CE及默认关断输入硬件仍未实现，不能上电。100W放电独立于充电器。
+* 真实 PCB 验证：219摆位、690焊盘、112段铜线、34过孔；KiCad 10.0.8 DRC 0错误、33条既有警告逐条相同、0已定义网络未连接项。原217位置中仅U5新增两引脚网名、所有原129段/孔完全保留；原U9地铜47.3065mm²不变，U5局部地铜因新增反焊盘92.0877→89.1000mm²。高压间隙、完整电源原理图/网表、独立保护、PCB层叠、EMC及实机校验尚未完成；当前 DRC 设置不是量产安全标准。
