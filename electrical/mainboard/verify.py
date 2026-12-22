@@ -1,4 +1,4 @@
-"""Verify mechanical envelopes and the only four local routed connections."""
+"""Verify mechanical envelopes and the LM5149 local bias and ground copper."""
 import itertools, json, pcbnew
 from pathlib import Path
 from buck12_control import verify as verify_buck12_control
@@ -10,7 +10,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==12
+assert len(list(board.GetTracks()))==34
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
 assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -5.99
@@ -29,7 +29,7 @@ for a,b in itertools.combinations(p,2):
     assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
-print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 12 local track segments; placement checks pass')
+print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 26 local trace segments and 8 vias; placement checks pass')
 
 # Track conservative port volume vs. each unchanged SSD tray footprint.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
@@ -219,7 +219,7 @@ print('U5: 37 copper lands, 12 paste apertures and 4 local capacitor positions v
 
 # 12 V and interface placement review uses the real KiCad PCB copper.
 lands={z["ref"]:z for z in p}
-changed={'U5','L4','QC1','QC2','QC3','QC4','C211','C212','C213','C214','C215','C216','R215','R216','C35','C36','C37','C38','C202','U17','U18','C208','C209','C210','QB1','QB2','L5','C204','C205','C207','C89','C90','C91','C92','R205','R206','U20','U25','CPS1','CPS2','CBS1','CBS2'}
+changed={'U5','L4','QC1','QC2','QC3','QC4','C211','C212','C213','C214','C215','C216','R215','R216','C35','C36','C37','C38','C202','U17','U18','C208','C209','C210','QB1','QB2','L5','C204','C205','C206','C207','R203','C89','C90','C91','C92','R205','R206','U20','U25','CPS1','CPS2','CBS1','CBS2'}
 for ref in changed:
     for pad in refs[ref].Pads():
         if not pad.IsOnLayer(pcbnew.F_Cu):

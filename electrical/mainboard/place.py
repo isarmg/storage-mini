@@ -110,8 +110,8 @@ POSITION_REVIEW={
     'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(27.1,35.6),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(46,23), 'QB2':(52.5,23), 'L5':(36,25.8),
-    'C204':(43.5,18), 'C205':(50,19), 'C207':(41.6,17.3), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
-    'C91':(38,33.25), 'C92':(42.85,33.25), 'R205':(40.7,15.5), 'R206':(42.25,17.8),
+    'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
+    'C91':(38,33.25), 'C92':(42.85,33.25), 'R205':(40.7,15.5), 'R206':(38.2,21.5),
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
     'U20':(7,51),'U25':(7,43),'CPS1':(10.5,51),'CPS2':(10.5,49),
@@ -271,7 +271,7 @@ for ref,val,x,y,group in [
     ('C209','USB4 retimer local bypass reservation',34.5,45,'USB4_DP'),
     ('C210','CCG8S local bypass reservation',26.5,36,'USB4_DP'),
 ]:
-    add(ref,val,x,y,1,.5,.5,'cap',cap('0402_1005Metric'),group=group)
+    add(ref,val,x,y,.5 if ref=='C207' else 1,1 if ref=='C207' else .5,.5,'cap',cap('0402_1005Metric'),rot=90 if ref=='C207' else 0,group=group)
 # C204/C205 use the same local pin-face fanout as the verified board nets.
 add('C204','4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass',44,16,.8,1.6,.95,
     'cap',cap('0603_1608Metric'),rot=90,group='12V')
@@ -284,7 +284,7 @@ for ref,val,x,y,group in [
     ('R205','U9 current sense filter; value pending',40,20.5,'12V'),
     ('R206','U9 compensation resistor; value pending',41,22,'12V'),
 ]:
-    add(ref,val,x,y,1,.5,.42,'res',res('0402_1005Metric'),group=group)
+    add(ref,val,x,y,1,.5,.42,'res',res('0402_1005Metric'),rot=180 if ref=='R203' else 0,group=group)
 for j,(x,y) in enumerate([(-45,37),(-40,40),(-36,41),(-32,41),(32,41),(35,37),(43,39),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
     add(f'R{j}','Resistor land / value TBD',x,y,1,.5,.42,'res',res('0402_1005Metric'))
 for j,x in enumerate(range(-14,15,4),1):
@@ -295,7 +295,8 @@ for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),(
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 apply_buck12_control(B)
+assert len(list(B.GetTracks()))==34
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
-assert len(list(B.GetTracks()))==12
+
 print(len(items),'footprints',sum(i['pads'] for i in items),'pads',len(list(B.GetTracks())),'tracks')

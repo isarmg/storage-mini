@@ -1,23 +1,19 @@
-"""LM5149 local bias and boot routing. Does not install the power train."""
+"""SM128 LM5149 bias, fixed FB and localized ground. Not the power train."""
+from collections import Counter
 import math
 import pcbnew as p
 
-SCHEME={
-    'BUCK12_BOOT': (('U9','15'),('C205','2')),
-    'BUCK12_SW': (('U9','14'),('C205','1')),
-    'BUCK12_VCC': (('U9','9'),('C204','2')),
-    'BUCK12_VDDA': (('U9','8'),('C207','1'),('R203','2')),
-    'BUCK12_FB': (('U9','6'),('R203','1')),
-    'GND': (('U9','7'),('U9','10'),('U9','25'),('C204','1'),('C207','2')),
+SCHEME = {
+    'BUCK12_BOOT': (('U9','15'), ('C205','2')),
+    'BUCK12_SW': (('U9','14'), ('C205','1')),
+    'BUCK12_VCC': (('U9','9'), ('C204','2')),
+    'BUCK12_VDDA': (('U9','8'), ('C207','1'), ('R203','2')),
+    'BUCK12_FB': (('U9','6'), ('R203','1')),
+    'GND': (('U9','7'), ('U9','10'), ('U9','25'), ('C204','1'), ('C207','2')),
 }
-# Both ends of each 2-terminal capacitor are reached on front copper only.
-# Do not fan out SW to the final switching power island before it is designed.
-ROUTES=(
-    ('BUCK12_BOOT',('U9','15'),('C205','2'),.22),
-    ('BUCK12_SW',('U9','14'),('C205','1'),.22),
-    ('BUCK12_VCC',('U9','9'),('C204','2'),.22),
-    ('GND',('U9','10'),('C204','1'),.22),
-)
+BIAS_VIAS = ((116.05,86.35),(118.0,87.53))
+THERMAL_VIAS = tuple((x,y) for x in (121.55,122.45) for y in (85.85,87.,88.15))
+PLANE = ((115.5,84.15),(124.8,84.15),(124.8,89.6),(115.5,89.6))
 
 def pads(board):
     return {(f.GetReference(),z.GetNumber()):z for f in board.GetFootprints() for z in f.Pads()
@@ -25,6 +21,36 @@ def pads(board):
 
 def u_mm(q):
     return (p.ToMM(q.x),p.ToMM(q.y))
+
+def mm(q):
+    return p.VECTOR2I(p.FromMM(q[0]),p.FromMM(q[1]))
+
+def paths(port):
+    def pad(r,n):
+        return u_mm(port[(r,str(n))].GetPosition())
+    def boot(n,target):
+        a,b=pad('U9',n),pad('C205',target)
+        x,y=a
+        q=(x+.44,y)
+        r=(q[0]+abs(b[1]-y),b[1])
+        return [a,q,r,b]
+    v1,v2=BIAS_VIAS
+    # The two MLCC loops stay on F.Cu. The low-current VDDA strap to
+    # R203 crosses the other routes on In2.Cu, shielded by In1.Cu GND.
+    return (
+        ('BOOT','BUCK12_BOOT',p.F_Cu,.22,boot(15,2)),
+        ('SW','BUCK12_SW',p.F_Cu,.22,boot(14,1)),
+        ('VCC','BUCK12_VCC',p.F_Cu,.22,[pad('U9',9),(117.85,88.25),(116.825,87.225),pad('C204',2)]),
+        ('PGND_return','GND',p.F_Cu,.22,[pad('U9',10),(116.825,88.75),pad('C204',1)]),
+        ('VDDA','BUCK12_VDDA',p.F_Cu,.22,[pad('U9',8),(118.92,87.75),pad('C207',1)]),
+        ('AGND_return','GND',p.F_Cu,.22,[pad('U9',7),(119.4,87.25),(118.72,86.57),pad('C207',2)]),
+        ('FB','BUCK12_FB',p.F_Cu,.22,[pad('U9',6),(119.9,86.75),(118.95,85.8),pad('R203',1)]),
+        ('AGND_DAP','GND',p.F_Cu,.22,[pad('U9',7),(121.2,87.25)]),
+        ('PGND_DAP','GND',p.F_Cu,.22,[pad('U9',10),(121.2,88.75)]),
+        ('bias_R203','BUCK12_VDDA',p.F_Cu,.20,[pad('R203',2),(116.05,86.24),v1]),
+        ('bias_C207','BUCK12_VDDA',p.F_Cu,.20,[pad('C207',1),v2]),
+        ('bias_inner','BUCK12_VDDA',p.In2_Cu,.20,[v1,(117.12,86.35),v2]),
+    )
 
 def apply(board):
     port=pads(board)
@@ -34,41 +60,61 @@ def apply(board):
         n=p.NETINFO_ITEM(board,name)
         board.Add(n)
         nets[name]=n
-        for key in seq:port[key].SetNet(n)
-    def via_free_route(name,start,end,width):
-        a,b=port[start].GetPosition(),port[end].GetPosition()
-        x,y=u_mm(a); xx,yy=u_mm(b)
-        direction=1 if xx>x else -1
-        # Leave the pin straight; use an outside 45° transition; reach the MLCC's pad horizontally.
-        p1=(x+direction*.44,y)
-        p2=(p1[0]+direction*abs(yy-y),yy)
-        assert (xx-p2[0])*direction>=.12,(name,a,b)
-        nodes=[(x,y),p1,p2,(xx,yy)]
-        for (x1,y1),(x2,y2) in zip(nodes,nodes[1:]):
-            t=p.PCB_TRACK(board);t.SetLayer(p.F_Cu);t.SetNet(nets[name]);t.SetWidth(p.FromMM(width))
-            t.SetStart(p.VECTOR2I(p.FromMM(x1),p.FromMM(y1)))
-            t.SetEnd(p.VECTOR2I(p.FromMM(x2),p.FromMM(y2)))
-            board.Add(t)
-    for spec in ROUTES:via_free_route(*spec)
+        for key in seq:
+            port[key].SetNet(n)
+    for _,net,layer,width,pts in paths(port):
+        for a,b in zip(pts,pts[1:]):
+            t=p.PCB_TRACK(board)
+            t.SetLayer(layer); t.SetNet(nets[net]); t.SetWidth(p.FromMM(width))
+            t.SetStart(mm(a)); t.SetEnd(mm(b)); board.Add(t)
+    for net,positions in [('BUCK12_VDDA',BIAS_VIAS),('GND',THERMAL_VIAS)]:
+        for xy in positions:
+            v=p.PCB_VIA(board)
+            v.SetPosition(mm(xy)); v.SetViaType(p.VIATYPE_THROUGH)
+            v.SetWidth(p.FromMM(.6)); v.SetDrill(p.FromMM(.3))
+            v.SetLayerPair(p.F_Cu,p.B_Cu); v.SetNet(nets[net]); board.Add(v)
+    # Via-in-pad thermal locations require filled/capped qualified fabrication.
+    # This is a local reference region, not a released full-board ground stack.
+    zone=p.ZONE(board)
+    zone.SetLayer(p.In1_Cu); zone.SetNet(nets['GND'])
+    zone.SetLocalClearance(p.FromMM(.25)); zone.SetMinThickness(p.FromMM(.2))
+    zone.SetPadConnection(p.ZONE_CONNECTION_FULL)
+    outline=zone.Outline(); outline.NewOutline()
+    for x,y in PLANE:
+        outline.Append(p.FromMM(x),p.FromMM(y))
+    board.Add(zone)
+    board.BuildConnectivity()
+    p.ZONE_FILLER(board).Fill(board.Zones())
 
 def verify(board):
     port=pads(board)
     expected={key:name for name,seq in SCHEME.items() for key in seq}
     actual={key:z.GetNetname() for key,z in port.items() if z.GetNetCode()}
     assert actual==expected,(actual,expected)
-    tracks=list(board.GetTracks())
-    assert len(tracks)==3*len(ROUTES) and all(not isinstance(t,p.PCB_VIA) and
-        t.GetLayer()==p.F_Cu and abs(p.ToMM(t.GetWidth())-.22)<1e-8 for t in tracks)
-    done={}
-    for n,start,end,width in ROUTES:
-        q=[t for t in tracks if t.GetNetname()==n]
-        current=u_mm(port[start].GetPosition()); finish=u_mm(port[end].GetPosition())
-        total=0.; counts=0
-        while current!=finish:
-            found=[t for t in q if u_mm(t.GetStart())==current]
-            assert len(found)==1,(n,current)
-            t=found[0];q.remove(t)
-            there=u_mm(t.GetEnd());total+=math.dist(current,there);current=there;counts+=1
-        assert counts==3 and not q and total<2.5,(n,total)
-        done[n]=round(total,4)
-    return done
+    def q(xy):
+        pt=mm(xy)
+        return (pt.x,pt.y)
+    def edge(net,layer,width,a,b):
+        return (net,layer,p.FromMM(width),*sorted((q(a),q(b))))
+    wanted=Counter(edge(net,layer,width,a,b) for _,net,layer,width,pts in paths(port)
+        for a,b in zip(pts,pts[1:]))
+    traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA)]
+    got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) for t in traces)
+    assert got==wanted,(got-wanted,wanted-got)
+    vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA)]
+    assert Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)==Counter(
+        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('GND',v) for v in THERMAL_VIAS])
+    assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) and
+        v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
+    ep=port[('U9','25')].GetBoundingBox()
+    assert all(ep.Contains(mm(v)) for v in THERMAL_VIAS+((121.2,87.25),(121.2,88.75)))
+    zone,=list(board.Zones())
+    assert zone.GetLayer()==p.In1_Cu and zone.GetNetname()=='GND' and zone.IsFilled()
+    filled=zone.GetFilledPolysList(p.In1_Cu)
+    assert filled.OutlineCount()==1
+    assert all(filled.Contains(mm(v)) for v in THERMAL_VIAS)
+    assert all(not filled.Contains(mm(v)) for v in BIAS_VIAS)
+    area=zone.GetFilledArea()/p.FromMM(1)**2
+    assert 45<area<51,area
+    return {**{k:round(sum(math.dist(a,b) for a,b in zip(pts,pts[1:])),4)
+        for k,_,_,_,pts in paths(port)},'traces':len(traces),'vias':len(vias),'In1_ground_mm2':round(area,4)}
