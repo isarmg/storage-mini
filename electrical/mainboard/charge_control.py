@@ -1,11 +1,15 @@
-"""BQ25756 local current/voltage sensing, bias bypass and TS divider networks.
-Unreleased: sensing uses shunt centers; no shunt power paths, enable rail, external driver supply, battery NTC or full system ground assigned.
+"""BQ25756 local sensing, bias bypass, TS divider and bootstrap capacitor networks.
+Unreleased: sensing uses shunt centers; no shunt power paths, gate connections, enable rail, external driver supply, battery NTC or full system ground assigned.
 """
 from collections import Counter
 import math
 import pcbnew as p
 # Components flipped to back: confirm pad directions in generated board.
 SCHEME={
+ 'CHG_BTST1':(('U5','26'),('C211','1')),
+ 'CHG_SW1':(('U5','28'),('C211','2')),
+ 'CHG_BTST2':(('U5','20'),('C214','2')),
+ 'CHG_SW2':(('U5','18'),('C214','1')),
  'CHG_VAC':(('U5','32'),('U5','33'),('C222','1'),('R227','2')),
  'CHG_ACUV':(('U5','34'),('R227','1'),('R228','1')),
  'CHG_ACOV':(('U5','35'),('R228','2'),('R229','2')),
@@ -37,15 +41,15 @@ KELVIN={
  'CHG_SRP':((25.945,98.15),(29.275,95.2)),
 }
 CM_GROUND_VIAS=((26.65,83.4),(32.35,95.2))
-BIAS_GROUND_VIAS=((32.75,86.95),(32.75,92.25),(25.05,87.55))
+BIAS_GROUND_VIAS=((34.275,88.3),(34.275,91.35),(25.05,87.55))
 TS_VIA=(25.7,89.9)
-REGN_VIAS=((32.45,88.825),(25.7,88.5))
+REGN_VIAS=((32.725,89.05),(25.7,88.5))
 INPUT_VIAS={
  'CHG_VAC':((28.1,84.4),(25.35,83.3)),
  'CHG_ACUV':((28.2,85.8),(25.35,82.1)),
  'CHG_ACOV':((27.35,85.65),(25.35,84.45)),
 }
-PLANE=((25.0,82.5),(32.9,82.5),(32.9,96.0),(25.0,96.0))
+PLANE=((25.0,82.5),(34.8,82.5),(34.8,96.0),(25.0,96.0))
 def pads(board):
  return {(f.GetReference(),z.GetNumber()):z for f in board.GetFootprints() for z in f.Pads() if z.GetNumber() and (z.IsOnLayer(p.F_Cu) or z.IsOnLayer(p.B_Cu))}
 def um(q):return (p.ToMM(q.x),p.ToMM(q.y))
@@ -85,16 +89,20 @@ def paths(port):
  ('FB lower','CHG_FB',p.B_Cu,.20,[FB_VIA,pad('R223',2)]),
  ('FB upper','CHG_FB',p.B_Cu,.20,[pad('R224',2),(24.25,95.425),(25.8,95.425),pad('R223',2)]),
  ('FB battery','CHG_SRN',p.B_Cu,.20,[KELVIN['CHG_SRN'][0],(20.655,96.2),(21.955,94.9),pad('R224',1)]),
- ('REGN local','CHG_REGN',p.F_Cu,.22,[pad('U5',24),(31.975,89.3),pad('C212',1)]),
+ ('REGN local','CHG_REGN',p.F_Cu,.22,[pad('U5',24),(32.475,89.3),pad('C212',1)]),
  ('REGN return','CHG_PGND',p.F_Cu,.25,[pad('C212',2),BIAS_GROUND_VIAS[0]]),
- ('DRV_SUP local','CHG_DRV_SUP',p.F_Cu,.22,[pad('U5',23),(31.875,89.8),pad('C213',2)]),
+ ('DRV_SUP local','CHG_DRV_SUP',p.F_Cu,.22,[pad('U5',23),(32.075,89.8),(32.725,90.45),pad('C213',2)]),
  ('DRV_SUP return','CHG_PGND',p.F_Cu,.25,[pad('C213',1),BIAS_GROUND_VIAS[1]]),
  ('TS escape','CHG_TS',p.F_Cu,.20,[pad('U5',8),(26.0,90.8),(26.0,90.2),TS_VIA]),
  ('TS back','CHG_TS',p.B_Cu,.20,[TS_VIA,pad('R226',1)]),
  ('TS divider','CHG_TS',p.B_Cu,.20,[pad('R225',2),(27.11,88.8),pad('R226',1)]),
  ('TS ground','CHG_PGND',p.B_Cu,.20,[pad('R226',2),(28.2,89.7),(28.5,90.0),GROUND_VIAS[1]]),
  ('TS REGN back','CHG_REGN',p.B_Cu,.20,[REGN_VIAS[1],pad('R225',1)]),
- ('TS REGN feed','CHG_REGN',p.In2_Cu,.20,[REGN_VIAS[0],(31.75,88.125),(31.75,86.75),(31.4,86.4),(25.7,86.4),REGN_VIAS[1]]),
+ ('TS REGN feed','CHG_REGN',p.In2_Cu,.20,[REGN_VIAS[0],(31.75,88.075),(31.75,86.75),(31.4,86.4),(25.7,86.4),REGN_VIAS[1]]),
+ ('BTST1 local','CHG_BTST1',p.F_Cu,.20,[pad('U5',26),(32.0,88.3),(32.35,87.95),pad('C211',1)]),
+ ('SW1 local','CHG_SW1',p.F_Cu,.20,[pad('U5',28),(31.95,87.3),(32.35,86.9),pad('C211',2)]),
+ ('BTST2 local','CHG_BTST2',p.F_Cu,.20,[pad('U5',20),(31.95,91.3),(32.45,91.8),pad('C214',2)]),
+ ('SW2 local','CHG_SW2',p.F_Cu,.20,[pad('U5',18),(30.75,93.0),(31.1,93.35),(32.23,93.35),pad('C214',1)]),
  # VAC data-sheet bias pins joined; no connection to either Kelvin input.
  ('VAC pin bus','CHG_VAC',p.F_Cu,.20,[pad('U5',32),pad('U5',33)]),
  ('VAC bypass','CHG_VAC',p.F_Cu,.20,[pad('U5',33),(28.75,86.4),(29.0,86.15),(29.0,85.35),(28.95,85.3),(28.95,84.775),pad('C222',1)]),

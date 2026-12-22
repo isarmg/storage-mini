@@ -50,3 +50,4 @@ U5 VAC C222,Murata GRM188D72A105KE01D,1uF 100V X7T 0603；已实布；直流偏�
 U5 ACUV/ACOV R227,Vishay TNPW0603 100k 0.1% 25ppm/K,VAC到ACUV；已实布；订货后缀待核,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 ACUV/ACOV R228,Vishay TNPW0402 8.87k 0.1% 25ppm/K,ACUV到ACOV；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 ACUV/ACOV R229,Vishay TNPW0402 2.49k 0.1% 25ppm/K,ACOV到局部PGND；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
+U5 高侧自举 C211/C214,Murata GRM155R71E104KE14D,100nF 25V X7R 0402；两组同面BTST至SW局部已布线；有效容量及动态验证待完成,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM155R71E104KE14%22%5D

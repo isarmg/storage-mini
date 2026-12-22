@@ -11,7 +11,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==220
+assert len(list(board.GetTracks()))==234
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
@@ -252,7 +252,17 @@ assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==124 and charge['vias']==33
+assert charge['traces']==138 and charge['vias']==33
+# Table 4-1: SW2 = 18, HIDRV2 = 19, BTST2 = 20.
+for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
+    assert 'GRM155R71E104KE14D' in refs[ref].GetValue()
+    assert lands[ref]['h']==.55 and lands[ref]['side']=='F'
+    actual={z.GetNetname() for z in refs[ref].Pads()}
+    assert actual=={u5[n].GetNetname() for n in pins}
+assert all(not u5[n].GetNetCode() for n in ('19','21','25','27'))
+assert all(charge[k]<2.5 for k in ('BTST1 local','BTST2 local','SW1 local','SW2 local'))
+assert all(t.GetLayer()==pcbnew.F_Cu for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2','CHG_SW1','CHG_SW2'))
+assert all(not isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2','CHG_SW1','CHG_SW2'))
 assert charge['ACP local']==charge['ACN local'] and charge['SRN local']==charge['SRP local']
 assert charge['ICHG top']==1.25 and charge['ILIM top']==1.045
 assert all(lands[r]['side']=='B' for r in ('R220','R221','R222','C220','C221','R223','R224','R225','R226'))
@@ -373,4 +383,4 @@ assert 'SRP1038AA-100M' in l4.GetValue()
 assert (lands['L4']['w'],lands['L4']['d'],lands['L4']['h'])==(11.3,10.3,4.0)
 assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l4.GetPosition()),*z.GetSize())) for z in l4.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
 assert all(not z.GetNetCode() for z in l4.Pads())
-print('BQ25756 10 uH candidate: Bourns lands verified; no switching power nets assigned.')
+print('BQ25756 10 uH candidate: Bourns lands verified; inductor power pads intentionally unassigned.')

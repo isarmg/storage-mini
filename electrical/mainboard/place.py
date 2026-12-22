@@ -99,9 +99,9 @@ POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
     'U5':(-44.4,15.3), 'L4':(-40.95,26.7),
     'QC1':(-51.2,10.4), 'QC2':(-51.2,17.45),
-    'QC3':(-37.25,10.4), 'QC4':(-37.25,17.45),
-    'C211':(-40.95,11.25), 'C212':(-40.95,13.80),
-    'C213':(-40.95,16.90), 'C214':(-40.95,19.45),
+    'QC3':(-35.8,10.4), 'QC4':(-35.8,17.45),
+    'C211':(-41.05,13.10), 'C212':(-39.9,14.8),
+    'C213':(-39.9,16.35), 'C214':(-40.95,18.40),
     'C215':(-42.9,10.25), 'C216':(-44.9,19.85),
     'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
     'C35':(-51.5,2.15), 'C36':(-46.7,2.15),
@@ -177,13 +177,14 @@ for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
 # U5 pin-side passive cluster. Local values follow TI's charger reference;
 # exact voltage rating / effective capacitance and actual nets remain to be released.
 for ref, value, y, size in [
-    ('C211','U5 BTST1 to SW1, 100nF candidate',12.35,'0402'),
+    ('C211','Murata GRM155R71E104KE14D - 100nF 25V X7R BTST1-SW1',12.35,'0402'),
     ('C212','Murata GRM188Z71C475ME21 - 4.7uF 16V X7R REGN',14.55,'0603'),
     ('C213','Murata GRM188Z71C475ME21 - 4.7uF 16V X7R DRV_SUP',17.15,'0603'),
-    ('C214','U5 BTST2 to SW2, 100nF candidate',19.25,'0402'),
+    ('C214','Murata GRM155R71E104KE14D - 100nF 25V X7R BTST2-SW2',19.25,'0402'),
 ]:
-    w,d,h,code=(.8,1.6,1.0,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
-    add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=90,group='CHARGE')
+    w,d,h,code=(1.6,.8,1.0,'0603_1608Metric') if size=='0603' else (.5,1,.55,'0402_1005Metric')
+    rot={'C211':90,'C212':0,'C213':180,'C214':90}[ref]
+    add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=rot,group='CHARGE')
 # BQ25756 SRN/SRP and ACN/ACP differential capacitors; preserve Kelvin pickup.
 add('C215','Murata GRM188R71H474KA12D - 0.47uF 50V X7R ACN/ACP',-41.9,11.6,1.6,.8,.95,'cap',cap('0603_1608Metric'),group='CHARGE')
 add('C216','Murata GRM188R71H474KA12D - 0.47uF 50V X7R SRN/SRP',-46.5,19,1.6,.8,.95,'cap',cap('0603_1608Metric'),group='CHARGE')
