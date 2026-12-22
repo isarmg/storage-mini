@@ -178,11 +178,11 @@ for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
 # exact voltage rating / effective capacitance and actual nets remain to be released.
 for ref, value, y, size in [
     ('C211','U5 BTST1 to SW1, 100nF candidate',12.35,'0402'),
-    ('C212','U5 REGN to PGND, 4.7uF',14.55,'0603'),
-    ('C213','U5 DRV_SUP to PGND, 4.7uF',17.15,'0603'),
+    ('C212','Murata GRM188Z71C475ME21 - 4.7uF 16V X7R REGN',14.55,'0603'),
+    ('C213','Murata GRM188Z71C475ME21 - 4.7uF 16V X7R DRV_SUP',17.15,'0603'),
     ('C214','U5 BTST2 to SW2, 100nF candidate',19.25,'0402'),
 ]:
-    w,d,h,code=(.8,1.6,.65,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
+    w,d,h,code=(.8,1.6,1.0,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
     add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=90,group='CHARGE')
 # BQ25756 SRN/SRP and ACN/ACP differential capacitors; preserve Kelvin pickup.
 add('C215','Murata GRM188R71H474KA12D - 0.47uF 50V X7R ACN/ACP',-41.9,11.6,1.6,.8,.95,'cap',cap('0603_1608Metric'),group='CHARGE')
@@ -200,6 +200,9 @@ add('C221','Murata GCJ188R72A104KA01D - 100nF 100V X7R SRP common mode',-44.2,20
 # Tight-tolerance pack CV divider, behind the quiet feedback pins.
 add('R223','Vishay TNPW0603 14.7k 0.1% 25ppm/K - FB return',-49.05,19.45,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
 add('R224','Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense',-52.1,19.9,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+
+add('R225','Vishay TNPW0402 5.23k 0.1% - TS pull-up from REGN',-48.4,13.5,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('R226','Vishay TNPW0402 30.1k 0.1% - TS pull-down to PGND',-48.4,14.70,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 
 
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
