@@ -1,4 +1,4 @@
-"""Verify mechanical envelopes and the LM5149 local bias and ground copper."""
+"""Verify mechanical envelopes and the local LM5149/BQ25756 copper and land geometry."""
 import itertools, json, pcbnew
 from pathlib import Path
 from buck12_control import verify as verify_buck12_control, SCHEME as BUCK_SCHEME
@@ -11,7 +11,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==234
+assert len(list(board.GetTracks()))==363
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
@@ -32,7 +32,7 @@ for a,b in itertools.combinations(p,2):
     assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
-print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 174 local trace segments and 46 vias; placement checks pass')
+print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, local copper objects {len(list(board.GetTracks()))}; placement checks pass')
 
 # Track conservative port volume vs. each unchanged SSD tray footprint.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
@@ -236,12 +236,13 @@ for ref in changed:
                 a1=pcbnew.SHAPE_POLY_SET(polygon(pad))
                 a1.BooleanIntersection(polygon(q))
                 assert a1.Area()==0,(ref,pad.GetNumber(),other,q.GetNumber())
-for r1,r2 in [('QC1','QC2'),('QC3','QC4')]:
+for r1,r2 in [('QC1','QC2'),('QC4','QC3')]:
     a,b=lands[r1],lands[r2]
     assert a['x']==b['x']
     assert abs(a['y']-b['y'])-(a['d']+b['d'])/2>.6
-assert lands['L4']['y']-lands['L4']['d']/2>max(lands['QC2']['y']+lands['QC2']['d']/2,lands['QC4']['y']+lands['QC4']['d']/2)
-assert all(lands[r]['pads']==0 for r in ('QC1','QC2','QC3','QC4','QB1','QB2'))
+assert lands['L4']['y']-lands['L4']['d']/2>max(lands['QC2']['y']+lands['QC2']['d']/2,lands['QC3']['y']+lands['QC3']['d']/2)
+assert all(lands[r]['pads']==0 for r in ('QB1','QB2'))
+assert all(lands[r]['pads']==13 for r in ('QC1','QC2','QC3','QC4'))
 assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
@@ -252,7 +253,7 @@ assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==138 and charge['vias']==33
+assert charge['traces']==230 and charge['vias']==70
 # Table 4-1: SW2 = 18, HIDRV2 = 19, BTST2 = 20.
 for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
     assert 'GRM155R71E104KE14D' in refs[ref].GetValue()
@@ -261,8 +262,8 @@ for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
     assert actual=={u5[n].GetNetname() for n in pins}
 assert all(not u5[n].GetNetCode() for n in ('19','21','25','27'))
 assert all(charge[k]<2.5 for k in ('BTST1 local','BTST2 local','SW1 local','SW2 local'))
-assert all(t.GetLayer()==pcbnew.F_Cu for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2','CHG_SW1','CHG_SW2'))
-assert all(not isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2','CHG_SW1','CHG_SW2'))
+assert all(t.GetLayer()==pcbnew.F_Cu for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2'))
+assert all(not isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2'))
 assert charge['ACP local']==charge['ACN local'] and charge['SRN local']==charge['SRP local']
 assert charge['ICHG top']==1.25 and charge['ILIM top']==1.045
 assert all(lands[r]['side']=='B' for r in ('R220','R221','R222','C220','C221','R223','R224','R225','R226'))
@@ -382,5 +383,52 @@ l4=refs['L4']
 assert 'SRP1038AA-100M' in l4.GetValue()
 assert (lands['L4']['w'],lands['L4']['d'],lands['L4']['h'])==(11.3,10.3,4.0)
 assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l4.GetPosition()),*z.GetSize())) for z in l4.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
-assert all(not z.GetNetCode() for z in l4.Pads())
-print('BQ25756 10 uH candidate: Bourns lands verified; inductor power pads intentionally unassigned.')
+assert {z.GetNumber():z.GetNetname() for z in l4.Pads()}=={'1':'CHG_SW1','2':'CHG_SW2'}
+print('BQ25756 10 uH candidate: Bourns lands and both real switch-node copper connections verified.')
+
+# Vishay 72599 minimum land copper: union of the independent rectangular
+# center and four drain tabs. Verify top-view geometry after rotation, not just a count.
+from math import sin, cos, tau
+import charge_power as qp
+def world(f,a,b):
+    if f.GetOrientationDegrees()%360==90: x,y=b,-a
+    elif f.GetOrientationDegrees()%360==270: x,y=-b,a
+    else: raise AssertionError(f.GetReference())
+    return f.GetPosition()+pcbnew.VECTOR2I(pcbnew.FromMM(x),pcbnew.FromMM(y))
+def rect(f,x1,y1,x2,y2):
+    poly=pcbnew.SHAPE_POLY_SET();poly.NewOutline()
+    for x,y in ((x1,y1),(x2,y1),(x2,y2),(x1,y2)):
+        t=world(f,x,y);poly.Append(t.x,t.y)
+    return poly
+for ref in ('QC1','QC2','QC3','QC4'):
+    f=refs[ref];pp={z.GetNumber():z for z in f.Pads() if z.IsOnLayer(pcbnew.F_Cu)}
+    assert set(pp)==set('12345') and pp['5'].GetShape()==pcbnew.PAD_SHAPE_CUSTOM
+    assert all(z.GetLocalSolderMaskMargin()==pcbnew.FromMM(.025) for z in pp.values())
+    assert f.GetOrientationDegrees()%360==(90 if ref in ('QC1','QC2') else 270)
+    for n,y in enumerate((-1.905,-.635,.635,1.905),1):
+        a=pp[str(n)]
+        assert a.GetPosition()==world(f,-2.667,y) and tuple(round(pcbnew.ToMM(i),4) for i in a.GetSize())==(1.27,.6096)
+        expected=rect(f,-3.302,y-.3048,-2.032,y+.3048)
+        delta=pcbnew.SHAPE_POLY_SET(polygon(a));delta.BooleanXor(expected);assert delta.Area()==0
+    expected=rect(f,-1.2192,-1.9558,2.5908,1.9558)
+    for y in (-1.905,-.635,.635,1.905):expected.BooleanAdd(rect(f,2.286,y-.3048,3.302,y+.3048))
+    delta=pcbnew.SHAPE_POLY_SET(polygon(pp['5']));delta.BooleanXor(expected);assert delta.Area()==0,(ref,delta.Area())
+    assert abs(polygon(pp['5']).Area()/1e12-16.79222448)<.00001
+    paste=[z for z in f.Pads() if z.IsOnLayer(pcbnew.F_Paste) and not z.IsOnLayer(pcbnew.F_Cu)]
+    assert len(paste)==8 and all(not z.GetNumber() and not z.IsOnLayer(pcbnew.F_Mask) for z in paste)
+    assert .70<sum(polygon(z,pcbnew.F_Paste).Area() for z in paste)/expected.Area()<.72
+    for z in paste:
+        outside=pcbnew.SHAPE_POLY_SET(polygon(z,pcbnew.F_Paste));outside.BooleanSubtract(expected);assert outside.Area()==0
+    assert 'SiR606DP-T1-GE3' in f.GetValue() and not pp['4'].GetNetCode()
+# Via footprints with intended filled/capped via-in-pad must fully fit inside
+# the original power land. Test full round copper, not only center.
+via_by_pos={(round(pcbnew.ToMM(v.GetPosition().x),4),round(pcbnew.ToMM(v.GetPosition().y),4)):v for v in board.GetTracks() if isinstance(v,pcbnew.PCB_VIA)}
+for ref,pin,points in [('QC2','5',qp.SW1_BANK),('QC4','5',qp.SW2_BANK),('L4','1',qp.SW1_L),('L4','2',qp.SW2_L),('QC3','5',qp.SRP_BANK),('R216','2',qp.SRP_R)]:
+    pad=next(z for z in refs[ref].Pads() if z.GetNumber()==pin and z.IsOnLayer(pcbnew.F_Cu));land=polygon(pad)
+    for x,y in points:
+        v=via_by_pos[(x,y)];assert v.GetNetname()==pad.GetNetname()
+        shape=pcbnew.SHAPE_POLY_SET();shape.NewOutline()
+        for i in range(64):shape.Append(pcbnew.FromMM(x+.3*cos(i*tau/64)),pcbnew.FromMM(y+.3*sin(i*tau/64)))
+        shape.BooleanSubtract(land);assert shape.Area()==0,(ref,pin,x,y,shape.Area())
+assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for r,n in keys if r=='U5'}
+print('SiR606DP: published copper geometry, independent 8-aperture stencil, four gate isolation, topology and 29 fully contained power-land vias verified.')

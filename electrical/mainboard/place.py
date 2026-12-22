@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Generate SM128-L50 KiCad placement with a bounded 12 V control subcircuit; PCB coordinates use a (75, 75) datum."""
+"""Generate SM128-L50 KiCad placement and the routed 12 V and charging subcircuits; PCB coordinates use a (75, 75) datum."""
 import json
 from pathlib import Path
 import pcbnew as p
@@ -8,10 +8,12 @@ from rpa0010a import save as save_rpa0010a
 from rrv0036a import save as save_rrv0036a
 from buck12_control import apply as apply_buck12_control
 from charge_control import apply as apply_charge_control
+from vishay_so8 import NAME as VISHAY_FET, save as save_vishay_so8
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
 vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor); save_rrv0036a(vendor)
+save_vishay_so8(here/'SM128_Vishay.pretty')
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
 B.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
@@ -84,6 +86,14 @@ def body_model(w,d,h,kind):
         for i in range(max(6,int(w))):
             x=(w*.82)*(i/(max(6,int(w))-1)-.5)
             for y in [-d*.21,d*.21]:cube(x,y,h*.54,.16,d*.11,h*.27,(.76,.62,.37))
+    elif kind=='mosfet':
+        # PowerPAK SO-8 nominal dimensions; molded body plus plated terminals.
+        cube(0,0,.57,5.89,4.9,.94,(.12,.12,.14))
+        cube(.55,0,.06,3.78,3.76,.12,(.64,.66,.69))
+        for y in (-1.905,-.635,.635,1.905):
+            cube(-2.76,y,.10,.63,.41,.20,(.66,.68,.70))
+            cube(2.76,y,.10,.63,.41,.20,(.66,.68,.70))
+        cube(-2.35,-1.95,1.045,.30,.30,.01,(.65,.65,.62))
     elif kind in ('cap','res'):
         cube(0,0,h/2,w*.74,d,h,c)
         for x in [-w*.43,w*.43]:cube(x,0,h/2,w*.15,d,h,(.68,.70,.72))
@@ -98,10 +108,10 @@ def body_model(w,d,h,kind):
 POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
     'U5':(-44.4,15.3), 'L4':(-40.95,26.7),
-    'QC1':(-51.2,10.4), 'QC2':(-51.2,17.45),
-    'QC3':(-35.8,10.4), 'QC4':(-35.8,17.45),
-    'C211':(-41.05,13.10), 'C212':(-39.9,14.8),
-    'C213':(-39.9,16.35), 'C214':(-40.95,18.40),
+    'QC1':(-51.2,10.3), 'QC2':(-51.2,17.6),
+    'QC3':(-35.6,17.6), 'QC4':(-35.6,10.3),
+    'C211':(-41.05,13.10), 'C212':(-40.10,14.8),
+    'C213':(-40.10,16.35), 'C214':(-40.95,18.40),
     'C215':(-42.9,10.25), 'C216':(-44.9,19.85),
     'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
     'C35':(-51.5,2.15), 'C36':(-46.7,2.15),
@@ -136,7 +146,6 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         # retain the edge margin and open the 12 V/CPU corridor.
         dx,dy=ZONE_OVERRIDES.get(ref,ZONE_OFFSETS.get(group,(0,0)))
         x,y=round(x+dx,5),round(y+dy,5)
-    if ref in {'QC1','QC2','QC3','QC4'}: w,d=5.4,6.4  # keepout, not a nominated part
     if lib:
         L,N=lib.split('/')
         f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'} else path/(L+'.pretty')),N)
@@ -173,7 +182,7 @@ add('U4','CPU multiphase PWM controller reservation',34,5,6,6,1,group='CPU_VRM')
 add('U5','TI BQ25756RRVR',-42.5,16,5,6,1,lib='SM128_TI/TI_RRV0036A',group='CHARGE')
 add('L4','Bourns SRP1038AA-100M - 10uH charge qualification pending',-43,25,11.3,10.3,4.0,'coil','SM128_Bourns/SRP1038AA',group='CHARGE')
 for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
-    add('QC'+str(j),'Charger MOSFET 5x6 class',x,y,4.8,5.5,1,group='CHARGE')
+    add('QC'+str(j),'Vishay SiR606DP-T1-GE3 - 100V switch candidate, 6V min gate qualification',x,y,5.26,6.25,1.12,'mosfet','SM128_Vishay/'+VISHAY_FET,rot=90 if j<=2 else 270,group='CHARGE')
 # U5 pin-side passive cluster. Local values follow TI's charger reference;
 # exact voltage rating / effective capacitance and actual nets remain to be released.
 for ref, value, y, size in [

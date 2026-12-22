@@ -10,6 +10,8 @@
 
 8mm 板层名义叠高 4mm 正面最大元件＋1.6mm PCB＋1.1mm 背面元件=6.7mm，余1.3mm，非实际装配公差。L4 相对原位置向 +Y 移动 1.05mm，避开 R216 铜面。实际 L4 PCB 中心 (32.71,102.00)mm（板中心75,75）。两端未赋网；该阶段 U5 采样和限流尚未连接；后续局部接网见 CHARGE-CONTROL。FET、软启动、热保护、母线及电压反馈仍未闭合。禁止生产。
 
+本次最新状态：L4 两端已分别接入 CHG_SW1/CHG_SW2，功率铜线及四颗 MOSFET 原厂焊盘回读见 [CHARGE-POWER](CHARGE-POWER.md)。本段旧阶段未赋网描述仅供溯源；仍无完整栅驱或真实闭合功率电路。
+
 ## 原厂出处
 - [BQ25756 Rev A, §7.2.1.2.4, FSW_SYNC and recommended component values](https://www.ti.com/lit/ds/symlink/bq25756.pdf)
 - [BQ25756 EVM, p.6/15/23](https://www.ti.com/lit/ug/sluuct7d/sluuct7d.pdf)
