@@ -340,3 +340,11 @@ assert (lands['L5']['w'],lands['L5']['d'],lands['L5']['h'])==(11.3,10.3,4.0)
 assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l5.GetPosition()),*z.GetSize())) for z in l5.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
 assert all(not z.GetNetCode() for z in l5.Pads())
 print('Bourns 4.7 uH candidate: exact two-pad geometry, 4 mm maximum height, unqualified power stage.')
+
+# BQ25756 L4: manufacturer land pattern, not a generic XAL1030 envelope.
+l4=refs['L4']
+assert 'SRP1038AA-100M' in l4.GetValue()
+assert (lands['L4']['w'],lands['L4']['d'],lands['L4']['h'])==(11.3,10.3,4.0)
+assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l4.GetPosition()),*z.GetSize())) for z in l4.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
+assert all(not z.GetNetCode() for z in l4.Pads())
+print('BQ25756 10 uH candidate: Bourns lands verified; no switching power nets assigned.')

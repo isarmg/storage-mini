@@ -30,3 +30,4 @@ U9 VIN旁路 C217,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；背面局部�
 U9 ISNS+及VOUT滤波 R205/R218,49.9 ohm 1% 0402,TI参考序列；内端已接差分网络外端待电流采样分流器,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=15
 U9差分滤波 C218,Murata GCM1555C1H330JA16D,33pF 50V C0G 0402；背面连接,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
 U9 VIN并联旁路 C219,Murata GRM188D72A105KE01D,1uF 100V X7T 0603；有效容量随偏压待核,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+L4 电池充电电感候选,Bourns SRP1038AA-100M,原厂焊盘实装；10uH 4mm最大高；充电限流/温升/开关波形待验证,https://www.bourns.com/docs/product-datasheets/srp1038aa.pdf

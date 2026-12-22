@@ -126,7 +126,7 @@ ZONE_OFFSETS={
 ZONE_OVERRIDES={
     'J5':(0,-5.3),'R216':(-.4,-.75),'R215':(-1.04,-.75),
     'C202':(0,0),'C203':(0,1),'L5':(2.3,-5),
-    'L4':(-1.34,-.75),'R206':(1.6,-7.4),
+    'L4':(-1.34,.30),'R206':(1.6,-7.4),
 }
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     x,y=POSITION_REVIEW.get(ref,(x,y))
@@ -171,7 +171,7 @@ for j,y in enumerate((-21,-12,-3),1):
     add('LP'+str(j),'Coilcraft XAL5030 candidate',36,y,5.3,5.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL5030-XXX',group='CPU_VRM')
 add('U4','CPU multiphase PWM controller reservation',34,5,6,6,1,group='CPU_VRM')
 add('U5','TI BQ25756RRVR',-42.5,16,5,6,1,lib='SM128_TI/TI_RRV0036A',group='CHARGE')
-add('L4','Coilcraft XAL1030 10mm class - charge',-43,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='CHARGE')
+add('L4','Bourns SRP1038AA-100M - 10uH charge qualification pending',-43,25,11.3,10.3,4.0,'coil','SM128_Bourns/SRP1038AA',group='CHARGE')
 for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
     add('QC'+str(j),'Charger MOSFET 5x6 class',x,y,4.8,5.5,1,group='CHARGE')
 # U5 pin-side passive cluster. Local values follow TI's charger reference;
