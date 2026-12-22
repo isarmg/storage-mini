@@ -19,4 +19,10 @@ C204、C207、C206、R203、R206 四周重新排布，避免不同网络交叉�
 - 执行 `python3 electrical/mainboard/verify.py` 和 `kicad-cli pcb drc --all-track-errors --format json -o drc.json electrical/mainboard/SM128-mainboard.kicad_pcb`。本次局部无新增 DRC；全板 59 条已有违规（21 错误、38 警告），按类型、描述和坐标与上版完全一致。已定义网络的未连接项由 6 降至 0，仅指已命名网络；大量未命名焊盘与外形占位仍未接网，**不可以投板**。
 - [现行正面渲染](renders/front.png) · [实际 F.Cu 铜层绘图](renders/top-copper.png)。3D 视图不直接展示阻焊下的铜。
 
+## 后续：RT 频率设定与 L5 修正
+
+R217 54.9 kΩ ±1% 0402 接 U9 第 4 脚 RT 至局部 AGND，F.Cu 1.840 mm 输入段和 1.094 mm 回流段，1 颗 0.30 mm 钻孔 / 0.60 mm 外径接 In1.Cu。按 [TI §8.3.5 式 (4)](https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=18) 名义频率为 396.3 kHz，约 ±1% 电阻容差对应 392.4–400.2 kHz（控制器自身频差、调制未计）。这是以 TI 12 V / 400 kHz 官方参考设计为出发点的初值，不是闭环仿真或整板功率认证。
+
+以原厂焊盘替换 L5 不适用的 XAL1030 预留为 Bourns SRP1038AA-4R7M 候选，详见 [功率级复核](BUCK12-POWER.md)。PCB 回读 208 个摆位、668 焊盘对象、31 铜线段、9 过孔，In1 地铜 48.7228 mm²；全板仍为 21 错误/38 警告、已接网未连接项 0。仅 QB1 的原占位库缺失警告随其 1 mm 位移改变坐标，未新增违规类型或实例；不代表整板布线完成。CPU 仍是 Intel 386H 迁移基线，未冒充 HX470。
+
 VOUT、ISNS、COMP、VIN 旁路、MOSFET、栅极功率线、SW 功率铜面、输入/输出滤波、限流、环路补偿和完整控制线仍待原厂选型与布线/仿真。尚无电气上电/负载测试。

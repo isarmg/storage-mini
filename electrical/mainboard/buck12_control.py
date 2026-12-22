@@ -8,10 +8,12 @@ SCHEME = {
     'BUCK12_SW': (('U9','14'), ('C205','1')),
     'BUCK12_VCC': (('U9','9'), ('C204','2')),
     'BUCK12_VDDA': (('U9','8'), ('C207','1'), ('R203','2')),
+    'BUCK12_RT': (('U9','4'), ('R217','2')),
     'BUCK12_FB': (('U9','6'), ('R203','1')),
-    'GND': (('U9','7'), ('U9','10'), ('U9','25'), ('C204','1'), ('C207','2')),
+    'GND': (('U9','7'), ('U9','10'), ('U9','25'), ('C204','1'), ('C207','2'), ('R217','1')),
 }
 BIAS_VIAS = ((116.05,86.35),(118.0,87.53))
+RT_GND_VIA = (117.4,84.6)
 THERMAL_VIAS = tuple((x,y) for x in (121.55,122.45) for y in (85.85,87.,88.15))
 PLANE = ((115.5,84.15),(124.8,84.15),(124.8,89.6),(115.5,89.6))
 
@@ -40,6 +42,8 @@ def paths(port):
     return (
         ('BOOT','BUCK12_BOOT',p.F_Cu,.22,boot(15,2)),
         ('SW','BUCK12_SW',p.F_Cu,.22,boot(14,1)),
+        ('RT','BUCK12_RT',p.F_Cu,.20,[pad('U9',4),(119.7,85.75),(119.7,84.85),pad('R217',2)]),
+        ('RT_return','GND',p.F_Cu,.20,[pad('R217',1),(117.65,84.85),RT_GND_VIA]),
         ('VCC','BUCK12_VCC',p.F_Cu,.22,[pad('U9',9),(117.85,88.25),(116.825,87.225),pad('C204',2)]),
         ('PGND_return','GND',p.F_Cu,.22,[pad('U9',10),(116.825,88.75),pad('C204',1)]),
         ('VDDA','BUCK12_VDDA',p.F_Cu,.22,[pad('U9',8),(118.92,87.75),pad('C207',1)]),
@@ -67,7 +71,7 @@ def apply(board):
             t=p.PCB_TRACK(board)
             t.SetLayer(layer); t.SetNet(nets[net]); t.SetWidth(p.FromMM(width))
             t.SetStart(mm(a)); t.SetEnd(mm(b)); board.Add(t)
-    for net,positions in [('BUCK12_VDDA',BIAS_VIAS),('GND',THERMAL_VIAS)]:
+    for net,positions in [('BUCK12_VDDA',BIAS_VIAS),('GND',THERMAL_VIAS+(RT_GND_VIA,))]:
         for xy in positions:
             v=p.PCB_VIA(board)
             v.SetPosition(mm(xy)); v.SetViaType(p.VIATYPE_THROUGH)
@@ -103,7 +107,7 @@ def verify(board):
     assert got==wanted,(got-wanted,wanted-got)
     vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA)]
     assert Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)==Counter(
-        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('GND',v) for v in THERMAL_VIAS])
+        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,)])
     assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) and
         v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
     ep=port[('U9','25')].GetBoundingBox()
@@ -112,7 +116,7 @@ def verify(board):
     assert zone.GetLayer()==p.In1_Cu and zone.GetNetname()=='GND' and zone.IsFilled()
     filled=zone.GetFilledPolysList(p.In1_Cu)
     assert filled.OutlineCount()==1
-    assert all(filled.Contains(mm(v)) for v in THERMAL_VIAS)
+    assert all(filled.Contains(mm(v)) for v in THERMAL_VIAS+(RT_GND_VIA,))
     assert all(not filled.Contains(mm(v)) for v in BIAS_VIAS)
     area=zone.GetFilledArea()/p.FromMM(1)**2
     assert 45<area<51,area

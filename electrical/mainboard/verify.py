@@ -10,7 +10,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==34
+assert len(list(board.GetTracks()))==40
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
 assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -5.99
@@ -29,7 +29,7 @@ for a,b in itertools.combinations(p,2):
     assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
-print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 26 local trace segments and 8 vias; placement checks pass')
+print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, 31 local trace segments and 9 vias; placement checks pass')
 
 # Track conservative port volume vs. each unchanged SSD tray footprint.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
@@ -316,3 +316,12 @@ assert gaps['boot_standby_y']>=4.7 and gaps['standby_charge_y']>=3.5
 assert gaps['buck_dram']>=3.8 and gaps['buck_cpu_vrm']>=2.3 and gaps['buck_usb4_dp']>=4.3
 print('Zone-to-zone body gaps (mm):',{k:round(v,3) for k,v in gaps.items()},
       'minimum moved F.Cu edge distance:',(round(min(edge)[0],4),*min(edge)[1:]))
+
+# Bourns SRP1038AA recommended land pattern (p.1): 12.5 mm overall,
+# 5.4 mm inner gap, 3.5 mm height, two equal pads. No final switch net yet.
+l5=refs['L5']
+assert 'SRP1038AA-4R7M' in l5.GetValue()
+assert (lands['L5']['w'],lands['L5']['d'],lands['L5']['h'])==(11.3,10.3,4.0)
+assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l5.GetPosition()),*z.GetSize())) for z in l5.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
+assert all(not z.GetNetCode() for z in l5.Pads())
+print('Bourns 4.7 uH candidate: exact two-pad geometry, 4 mm maximum height, unqualified power stage.')

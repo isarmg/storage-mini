@@ -109,7 +109,7 @@ POSITION_REVIEW={
     'U17':(46.4,47.9), 'U18':(43.1,49.1),
     'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(27.1,35.6),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
-    'QB1':(46,23), 'QB2':(52.5,23), 'L5':(36,25.8),
+    'QB1':(47,23), 'QB2':(52.5,23), 'L5':(36.4,25.8),
     'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
     'C91':(38,33.25), 'C92':(42.85,33.25), 'R205':(40.7,15.5), 'R206':(38.2,21.5),
     # Keep the common drains facing; reclaim gate-drive distance without
@@ -139,9 +139,9 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     if ref=='C216': w,d,rot=.8,1.6,90
     if lib:
         L,N=lib.split('/')
-        f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay'} else path/(L+'.pretty')),N)
+        f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'} else path/(L+'.pretty')),N)
         if not f: raise ValueError(lib)
-        if L in {'SM128_TI','SM128_Vishay'}: f.SetFPID(p.LIB_ID(L,N))
+        if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'}: f.SetFPID(p.LIB_ID(L,N))
         f.Models().clear()
     else:
         f=p.FOOTPRINT(B)
@@ -199,7 +199,7 @@ add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,36,6.2,6.2,1,grou
 add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
 add('U18','Right Type-C signal ESD candidate',43,48,2.2,2.2,0.6,group='USB4_DP')
 add('U9','TI LM5149RGYR',47,17,3.5,5.5,1,lib='SM128_TI/TI_RGY0024F',group='12V')
-add('L5','Coilcraft XAL1030 10mm class - 12V rail',48,25,10.5,10.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL1030-XXX',group='12V')
+add('L5','Bourns SRP1038AA-4R7M - 4.7uH thermal qualification pending',48,25,11.3,10.3,4.0,'coil','SM128_Bourns/SRP1038AA',group='12V')
 for j,x in enumerate((42,49),1): add('QB'+str(j),'12V converter MOSFET 5x6 class',x,9,4.8,5.5,1,group='12V')
 for j,(x,y) in enumerate([(-29,-33),(29,-33)],10):
     add('U'+str(j),'Renesas 9DBL0853ANDGI - refclk',x,y,6,6,.9,lib=P+'QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm',group='PCIE')
@@ -278,6 +278,7 @@ add('C204','4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass',44,16,.8,1.6,
 add('C205','100nF 50V X7R - TDK CGA2B3X7R1H104K050BB',44,13,.5,1,.55,
     'cap',cap('0402_1005Metric'),rot=90,group='12V')
 for ref,val,x,y,group in [
+    ('R217','54.9k 1% 0402 - U9 RT, 396kHz nominal target',43.9,14.85,'12V'),
     ('R201','I2Cc SDA pull-up; value pending',-25,27,'EPR'),
     ('R202','I2Cc SCL pull-up; value pending',-25,31,'EPR'),
     ('R203','49.9k 1% 0402 - FB to VDDA, fixed 12V',41,15,'12V'),
@@ -295,7 +296,7 @@ for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),(
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 apply_buck12_control(B)
-assert len(list(B.GetTracks()))==34
+assert len(list(B.GetTracks()))==40
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

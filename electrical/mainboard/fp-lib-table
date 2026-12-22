@@ -1,3 +1,4 @@
 (fp_lib_table (version 7) (lib (name "SM128_TI")(type "KiCad")(uri "${KIPRJMOD}/SM128_TI.pretty")(options "")(descr "SM128 TI copper land patterns"))
   (lib (name "SM128_Vishay")(type "KiCad")(uri "${KIPRJMOD}/SM128_Vishay.pretty")(options "")(descr "Vishay WSLP2512 copper lands"))
+  (lib (name "SM128_Bourns")(type "KiCad")(uri "${KIPRJMOD}/SM128_Bourns.pretty")(options "")(descr "Bourns manufacturer land patterns"))
 )
