@@ -1,17 +1,83 @@
 {
   "platform": "SM128-L50",
-  "status": "engineering_baseline_not_for_fabrication",
-  "outer_mm": [128, 128, 50],
+  "status": "hx470_selected_migration_pending_not_for_fabrication",
+  "outer_mm": [
+    128,
+    128,
+    50
+  ],
   "shell_wall_mm": 2,
-  "battery": {"format_candidate": "18650 LiFePO4", "cell_count": 8, "cell_pack_height_mm": 19, "mainboard_connection": "separate power-rated BTB pair with heavy-copper FPC", "topology_candidate": "8S", "qualified": false},
-  "stack_bottom_to_top_mm": {
-    "battery_pack": 19, "separator_including_mylar": 1, "mainboard_including_pcb": 8,
-    "lower_vapor_chamber": 3, "lower_drive_bay": 6, "upper_vapor_chamber": 3, "upper_drive_bay": 6
+  "battery": {
+    "format_candidate": "18650 LiFePO4",
+    "cell_count": 8,
+    "cell_pack_height_mm": 19,
+    "mainboard_connection": "separate power-rated BTB pair with heavy-copper FPC",
+    "topology_candidate": "8S",
+    "qualified": false
   },
-  "usb_c": {"count": 2, "orientation": "vertical", "pitch_mm": 76, "x_mm": [-38, 38], "z_not_fixed": true, "mount": "both side-entry flag receptacles directly on common mainboard", "io_daughterboard": false, "right_usb4_dp_connector_validated": false},
-  "shared_mainboard": {"cpu_candidate": "Intel Core Ultra 9 386H", "memory": {"type": "LPDDR5X", "target_gb": 96, "package_count": 4, "package_gb": 24, "package_bus_width": 32, "validated": false}, "pcie_switch": false, "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends", "storage_power": "independent protected 12V feeds"},
+  "stack_bottom_to_top_mm": {
+    "battery_pack": 19,
+    "separator_including_mylar": 1,
+    "mainboard_including_pcb": 8,
+    "lower_vapor_chamber": 3,
+    "lower_drive_bay": 6,
+    "upper_vapor_chamber": 3,
+    "upper_drive_bay": 6
+  },
+  "usb_c": {
+    "count": 2,
+    "orientation": "vertical",
+    "pitch_mm": 76,
+    "x_mm": [
+      -38,
+      38
+    ],
+    "z_not_fixed": true,
+    "mount": "both side-entry flag receptacles directly on common mainboard",
+    "io_daughterboard": false,
+    "right_usb4_dp_connector_validated": false
+  },
+  "shared_mainboard": {
+    "cpu_candidate": "AMD Ryzen AI 9 HX 470",
+    "memory": {
+      "type": "LPDDR5X",
+      "target_gb": 96,
+      "package_count": 4,
+      "package_gb": 24,
+      "package_bus_width": 32,
+      "validated": false,
+      "package_organization_status": "candidate from prior Intel board; requalify for HX470"
+    },
+    "pcie_switch": false,
+    "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends",
+    "storage_power": "independent protected 12V feeds",
+    "cpu_package": "FP8",
+    "cpu_ballout_verified": false,
+    "pcb_baseline_cpu": "Intel Core Ultra 9 386H",
+    "pcb_baseline_commit": "4aacbb77c3205fe273490513cfade49651e9f44b",
+    "pcie_gen": 4,
+    "pcie_native_lanes": 16,
+    "required_external_root_ports": 11,
+    "root_ports_validated": false
+  },
   "alternative_drive_boards": {
-    "m2": {"type": "M.2 2280", "layers": 2, "slots_each": 5, "horizontal_each": 4, "rotated_90deg_each": 1, "carrier_pcb_mm": 0.8, "drive_voltage": 3.3, "module_selection_validated": false},
-    "e1s": {"type": "E1.S 5.9 mm", "layers": 2, "slots_each_planar": 3, "native_drive_voltage": 12, "planar_only": true, "full_stack_validated": false}
+    "m2": {
+      "type": "M.2 2280",
+      "layers": 2,
+      "slots_each": 5,
+      "horizontal_each": 4,
+      "rotated_90deg_each": 1,
+      "carrier_pcb_mm": 0.8,
+      "drive_voltage": 3.3,
+      "module_selection_validated": false
+    },
+    "e1s": {
+      "type": "E1.S 5.9 mm",
+      "layers": 2,
+      "slots_each_planar": 3,
+      "native_drive_voltage": 12,
+      "planar_only": true,
+      "full_stack_validated": false
+    }
   }
 }

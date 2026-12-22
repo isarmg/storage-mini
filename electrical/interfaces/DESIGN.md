@@ -1,5 +1,7 @@
 # SM128-L50 · 96 GB 系统接口与实现约定
 
+**迁移状态：现行目标已改选 HX470，见 [HX470 平台资料](../mainboard/HX470.md)。本目录现存功能图、逻辑网表与 CPU 专属条款仍是 386H 参考；不得将其引脚、Gen5 配置或时序套用至 AMD。通用 PD、电池与盘板电源架构保持。**
+
 与当前 128×128×50 mm、112×112 mm 摆件板配套。只有一套主板架构；M.2 和 E1.S 是可换盘板。此目录含 KiCad 功能连接原理图、逻辑网络表、选型与验证矩阵；不可直接导入封装引脚或投板。
 
 [DP/USB-C](01-USB-C-DP.kicad_sch) · [电源](02-Power.kicad_sch) · [NVMe 与盘板](03-NVMe.kicad_sch) · [CPU、内存与启动](04-CPU-Memory.kicad_sch) · [逻辑网络表](NVMe-logical-net-assignments.csv) · [验收矩阵](acceptance.csv)。功能图中的排线信号名不等于实际座子针脚。

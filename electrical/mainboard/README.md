@@ -1,4 +1,6 @@
-# SM128-L50 96 GB 共用主板摆件
+# SM128-L50 96 GB 共用主板
+
+**现行设计目标已选 AMD Ryzen AI 9 HX 470**，见 [HX470 平台选型与迁移](HX470.md)。下方原有 KiCad 文件、图及验证均为 386H 摆件迁移基线；其 CPU、VRM、内存、USB4 与 PCIe 原厂球位不能套给 HX470。通用电源局部实作保留，后续逐项迁移验证。
 
 - [KiCad 10 主板文件](SM128-mainboard.kicad_pcb) · [正面渲染](renders/front.png) · [背面渲染](renders/back.png) · [三维斜视](renders/iso.png) · [接口侧正视](renders/io-face.png)
 - 同时下载 `models/`，与板文件保持相对位置；编辑本项目自带的 TI 封装也请保留 `fp-lib-table` 与 `SM128_TI.pretty/`，即可在 KiCad 3D 查看器中查看外形。几何和关键位置可在 `placement.json` 中读出。

@@ -1,5 +1,5 @@
 function,part,disposition,source
-CPU,Intel Core Ultra 9 386H,共同主板候选；无交换芯片,https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html
+CPU,AMD Ryzen AI 9 HX 470（100-000001936）,用户选定FP8；球位和11端口并发待核；现存PCB为386H迁移基线,https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-hx-470.html
 M2母座,Amphenol MDT420M01001,4.2mm候选；6mm整层未验配,https://www.amphenol-cs.com/product/mdt420m01001.html
 E1S母座,TE 2327679-1,1C参考；6.15mm与6mm层高冲突，端部PCB至少1.5mm，需避让,https://www.te.com/en/product-2327679-1.html
 PD前端,TI TPS26750A + TPD4S480,候选；EPR路径及USB母座待验证,https://www.ti.com/tool/TPS26750AEVM
@@ -9,7 +9,7 @@ SSD限流,TI TPS259474LRPWR,3.3V盘位保护候选；12V用法需另验E1S,https
 高速连接,受控阻抗FPC或微同轴 + BTB,端接、针脚、电气与插合待核,
 M2下沉母座,Amphenol 10181068-002RLF,Gen5 M-key反向下沉1.88mm；优先验孔与实际双面插合,https://www.amphenol-cs.com/product/10181068002rlf.html
 E1S夹板式端座,Amphenol ME1005613401311,1C Gen5；需1.93mm端板；外高/插合还是未定,https://www.amphenol-cs.com/product/me1005613401311.html
-LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 摆位；球位及训练待核,https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog
+LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 候选；须重新验证HX470颗粒组织与训练,https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog
 数据USB-C控制,Infineon CYPD8125-48LDXIT,右侧单口USB4及DP协商候选；平台固件待核,https://www.infineon.com/part/CYPD8125-48LDXIT
 数据USB-C重定时,Parade PS8835,主板右侧USB4与AUX方向切换候选；平台匹配待核,https://www.paradetech.com/products/ps8835-full-feature-usb4-retimer-supports-displayport-2-1-and-thunderbolt-4-alternate-modes/
 数据USB-C母座,24针侧插旗形目标,USB4 40Gbps尚未定料；USB4200仅作USB3.2 Gen2结构先例,https://gct.co/connector/usb4200

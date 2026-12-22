@@ -23,6 +23,6 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ## 96 GB 主板
 
-[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。386H 与 4×24 GB LPDDR5X 居中排布；仍处于摆件阶段。
+[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、10 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的目标不变。[选型和资料核验](electrical/mainboard/HX470.md)。现有 KiCad 摆件仍是 386H 迁移基线，不是 HX470 成图；机械规格与已验证通用电源部分保留。
 
 [系统接口、DP/USB-C 与供电功能原理图](electrical/interfaces/DESIGN.md) · [接口放行检查](electrical/interfaces/acceptance.csv)
