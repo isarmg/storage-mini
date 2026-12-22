@@ -7,6 +7,7 @@ from ti_lands import save as save_ti_lands, save_q5a
 from rpa0010a import save as save_rpa0010a
 from rrv0036a import save as save_rrv0036a
 from buck12_control import apply as apply_buck12_control
+from charge_control import apply as apply_charge_control
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
 path=Path('/usr/share/kicad/footprints')
@@ -93,7 +94,7 @@ def body_model(w,d,h,kind):
     q.write_text('\n'.join(text)+'\n');return n
 # SM128-L50 placement review: adjustments are local to each functional zone.
 # Keep the board edge, hole coordinates, PORT_MOUTH_Y, PCIe corridor and
-# CPU/LPDDR5X envelopes fixed; only the local U9 subcircuit is net-assigned.
+# CPU/LPDDR5X envelopes fixed; U9 and U5 local subcircuits are net-assigned.
 POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
     'U5':(-44.4,15.3), 'L4':(-40.95,26.7),
@@ -101,7 +102,7 @@ POSITION_REVIEW={
     'QC3':(-37.25,10.4), 'QC4':(-37.25,17.45),
     'C211':(-40.95,11.25), 'C212':(-40.95,13.80),
     'C213':(-40.95,16.90), 'C214':(-40.95,19.45),
-    'C215':(-43.8,11.05), 'C216':(-47.85,19.9),
+    'C215':(-42.9,10.25), 'C216':(-44.9,19.85),
     'R215':(-50.3,5.05), 'R216':(-51.3,23.9),
     'C35':(-51.5,2.15), 'C36':(-46.7,2.15),
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
@@ -136,7 +137,6 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         dx,dy=ZONE_OVERRIDES.get(ref,ZONE_OFFSETS.get(group,(0,0)))
         x,y=round(x+dx,5),round(y+dy,5)
     if ref in {'QC1','QC2','QC3','QC4'}: w,d=5.4,6.4  # keepout, not a nominated part
-    if ref=='C216': w,d,rot=.8,1.6,90
     if lib:
         L,N=lib.split('/')
         f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'} else path/(L+'.pretty')),N)
@@ -185,11 +185,19 @@ for ref, value, y, size in [
     w,d,h,code=(.8,1.6,.65,'0603_1608Metric') if size=='0603' else (.5,1,.5,'0402_1005Metric')
     add(ref,value,-39.05,y,w,d,h,'cap',cap(code),rot=90,group='CHARGE')
 # BQ25756 SRN/SRP and ACN/ACP differential capacitors; preserve Kelvin pickup.
-add('C215','0.47uF X7R differential ACN/ACP',-41.9,11.6,1.6,.8,.85,'cap',cap('0603_1608Metric'),group='CHARGE')
-add('C216','0.47uF X7R differential SRN/SRP',-46.5,19,1.6,.8,.85,'cap',cap('0603_1608Metric'),group='CHARGE')
+add('C215','Murata GRM188R71H474KA12D - 0.47uF 50V X7R ACN/ACP',-41.9,11.6,1.6,.8,.95,'cap',cap('0603_1608Metric'),group='CHARGE')
+add('C216','Murata GRM188R71H474KA12D - 0.47uF 50V X7R SRN/SRP',-46.5,19,1.6,.8,.95,'cap',cap('0603_1608Metric'),group='CHARGE')
 # Vishay datasheet 30122 specifies different pad lengths and gaps for these two values.
 add('R215','Vishay WSLP2512 2mOhm 1% RAC_SNS',-49,6.7,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R002',group='CHARGE')
 add('R216','Vishay WSLP2512 5mOhm 1% RBAT_SNS',-52.4,23.2,6.35,3.18,.89,'res','SM128_Vishay/WSLP2512_R005',group='CHARGE')
+# Backside quiet controller resistors, separate from the switch loop.
+add('R220','49.9k 1% - U5 FSW_SYNC 500kHz nominal',-46.6,10.4,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('R221','36.0k 1% - U5 ICHG provisional hardware ceiling',-48.4,15.95,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('R222','11.0k 1% - U5 ILIM_HIZ provisional adapter branch ceiling',-48.4,17.15,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
+add('C220','Murata GCJ188R72A104KA01D - 100nF 100V X7R ACP common mode',-46.8,8.4,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+add('C221','Murata GCJ188R72A104KA01D - 100nF 100V X7R SRP common mode',-44.2,20.2,1.6,.8,.95,'cap',cap('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
+
+
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x in [('QE1',-30),('QE2',-24)]:
@@ -309,7 +317,7 @@ for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),(
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
 apply_buck12_control(B)
-assert len(list(B.GetTracks()))==63
+apply_charge_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

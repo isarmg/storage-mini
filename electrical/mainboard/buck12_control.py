@@ -111,7 +111,7 @@ def apply(board):
 def verify(board):
     port=pads(board)
     expected={key:name for name,seq in SCHEME.items() for key in seq}
-    actual={key:z.GetNetname() for key,z in port.items() if z.GetNetCode()}
+    actual={key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME}
     assert actual==expected,(actual,expected)
     def q(xy):
         pt=mm(xy)
@@ -120,17 +120,17 @@ def verify(board):
         return (net,layer,p.FromMM(width),*sorted((q(a),q(b))))
     wanted=Counter(edge(net,layer,width,a,b) for _,net,layer,width,pts in paths(port)
         for a,b in zip(pts,pts[1:]))
-    traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA)]
+    traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
     got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) for t in traces)
     assert got==wanted,(got-wanted,wanted-got)
-    vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA)]
+    vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
     assert Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)==Counter(
         [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA),('BUCK12_ISNS_FILTERED',ISNS_VIA),('BUCK12_VOUT_FILTERED',VOUT_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
     assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) and
         v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
     ep=port[('U9','25')].GetBoundingBox()
     assert all(ep.Contains(mm(v)) for v in THERMAL_VIAS+((121.2,87.25),(121.2,88.75)))
-    zone,=list(board.Zones())
+    zone,=[z for z in board.Zones() if z.GetNetname()=='GND']
     assert zone.GetLayer()==p.In1_Cu and zone.GetNetname()=='GND' and zone.IsFilled()
     filled=zone.GetFilledPolysList(p.In1_Cu)
     assert filled.OutlineCount()==1
