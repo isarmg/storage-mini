@@ -1,5 +1,7 @@
 # U5 充电四开关：真实原厂焊盘与局部功率铜
 
+> 历史阶段记录。当前四栅极与参考回流已实布，最新状态以 [CHARGE-GATE.md](CHARGE-GATE.md) 为准。
+
 本次将 QC1–QC4 的四个约5×6 mm 包络替换为 **Vishay SiR606DP-T1-GE3** 100 V N沟道 PowerPAK SO-8 Single 的真实铜焊盘及对应名义3D体。原厂 [产品](https://www.vishay.com/en/product/65147/)、[数据手册 65147](https://www.vishay.com/docs/65147/sir606dp.pdf)、[最小焊盘图 72599](https://www.vishay.com/docs/72599/landpatternpowerpakso-8single.pdf)、[封装 71655](https://www.vishay.com/docs/71655/powerpak.pdf)、[AN821 71622](https://www.vishay.com/docs/71622/71622.pdf) 实际原PDF已核；原始资料SHA依次为 f5fda2eb4501494e7218c8042d29c2da8587495ad6991d2e2966562d55ffa782、047d5c7b1624b45ac97db8a3f8b39ad40a8430e24e3e38252b01ceb6dd4c92a0、b7d1b36696e8f284e100f02d0cd2ea4cf62886a6e71246adce3e35b9ceafbfbd、ea614c98c51ebd84c13de5e77a93f264caebec8002285b289c70c0beccbbdc00。图纸英寸尺寸为基准：1–3源极、4栅极各1.27×0.6096 mm，节距1.27 mm；5–8漏极连同中心大铜为一体，3.81×3.9116 mm中心铜面加四个1.016×0.6096 mm指状边缘，名义铜间隔0.8128 mm，总外 span 6.604 mm。此单管铜面实际面积16.79222448mm²；KiCad编号5指并联漏极物理一体焊盘。四个1.65×1.65 mm及四个0.55×0.48 mm漏极独立锡膏开窗共11.946mm²（约71.14%），这是独立提案，非厂商指定钢网；阻焊扩0.025、S/G锡膏缩0.025也均需DFM。最大本体5.26×6.25×1.12 mm；模型是按原厂外形绘制的带端子包络，不是Vishay原始STEP。
 
 ## 真实电连接范围

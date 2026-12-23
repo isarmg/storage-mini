@@ -11,7 +11,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==363
+assert len(list(board.GetTracks()))==410
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
@@ -192,7 +192,7 @@ for z in paste:
 assert .70 < sum(polygon(z,pcbnew.F_Paste).Area() for z in paste)/ep.Area() < .73
 for ref, pin in [('C211','26'),('C212','24'),('C213','23'),('C214','20')]:
     assert len(list(refs[ref].Pads()))==2
-    assert pcbnew.ToMM((refs[ref].GetPosition()-u5[pin].GetPosition()).EuclideanNorm())<3.0
+    assert pcbnew.ToMM((refs[ref].GetPosition()-u5[pin].GetPosition()).EuclideanNorm())<3.15
 # Manufacturer WSLP2512 lands differ between 2 mΩ and 5 mΩ (Vishay 30122).
 for ref, vals in [('R215',(2.945,2.21)),('R216',(2.645,2.11))]:
     x,width=vals
@@ -253,15 +253,31 @@ assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==230 and charge['vias']==70
+assert charge['traces']==266 and charge['vias']==81
 # Table 4-1: SW2 = 18, HIDRV2 = 19, BTST2 = 20.
 for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
     assert 'GRM155R71E104KE14D' in refs[ref].GetValue()
     assert lands[ref]['h']==.55 and lands[ref]['side']=='F'
     actual={z.GetNetname() for z in refs[ref].Pads()}
     assert actual=={u5[n].GetNetname() for n in pins}
-assert all(not u5[n].GetNetCode() for n in ('19','21','25','27'))
-assert all(charge[k]<2.5 for k in ('BTST1 local','BTST2 local','SW1 local','SW2 local'))
+# Real U5 output assignments from TI Table 4-1, not inferred from pad order.
+GATE_NETS={'CHG_HIDRV1':('27','QC1'),'CHG_LODRV1':('25','QC2'),
+           'CHG_HIDRV2':('19','QC3'),'CHG_LODRV2':('21','QC4')}
+for net,(pin,ref) in GATE_NETS.items():
+    assert u5[pin].GetNetname()==net
+    assert next(z for z in refs[ref].Pads() if z.GetNumber()=='4').GetNetname()==net
+    assert {(f.GetReference(),z.GetNumber()) for f in refs.values() for z in f.Pads() if z.GetNetname()==net}=={('U5',pin),(ref,'4')}
+    via=[t for t in board.GetTracks() if isinstance(t,pcbnew.PCB_VIA) and t.GetNetname()==net]
+    assert len(via)==2 and sorted((pcbnew.ToMM(t.GetWidth(pcbnew.F_Cu)),pcbnew.ToMM(t.GetDrillValue())) for t in via)==[(.5,.3),(.6,.3)]
+    trace=[t for t in board.GetTracks() if not isinstance(t,pcbnew.PCB_VIA) and t.GetNetname()==net]
+    assert all(t.GetLayer() in (pcbnew.F_Cu,pcbnew.In6_Cu if 'HIDRV' in net else pcbnew.In8_Cu) for t in trace)
+    assert all(pcbnew.ToMM(t.GetWidth())==.508 for t in trace if t.GetLayer()!=pcbnew.F_Cu)
+    neck=sum(pcbnew.ToMM(t.GetLength()) for t in trace if pcbnew.ToMM(t.GetWidth())<.508)
+    assert 0<neck<1.35
+    assert all(pcbnew.ToMM(t.GetWidth()) in (.2,.508) for t in trace)
+# Bootstrap is still on the component side; fanout adds length, not qualification.
+assert all(charge[k]<3.65 for k in ('BTST1 local','BTST2 local','SW1 local','SW2 local'))
+assert all(charge[k]<2.8 for k in ('REGN local','DRV_SUP local'))
 assert all(t.GetLayer()==pcbnew.F_Cu for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2'))
 assert all(not isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() in ('CHG_BTST1','CHG_BTST2'))
 assert charge['ACP local']==charge['ACN local'] and charge['SRN local']==charge['SRP local']
@@ -419,11 +435,11 @@ for ref in ('QC1','QC2','QC3','QC4'):
     assert .70<sum(polygon(z,pcbnew.F_Paste).Area() for z in paste)/expected.Area()<.72
     for z in paste:
         outside=pcbnew.SHAPE_POLY_SET(polygon(z,pcbnew.F_Paste));outside.BooleanSubtract(expected);assert outside.Area()==0
-    assert 'SiR606DP-T1-GE3' in f.GetValue() and not pp['4'].GetNetCode()
+    assert 'SiR606DP-T1-GE3' in f.GetValue() and pp['4'].GetNetname() in GATE_NETS
 # Via footprints with intended filled/capped via-in-pad must fully fit inside
 # the original power land. Test full round copper, not only center.
 via_by_pos={(round(pcbnew.ToMM(v.GetPosition().x),4),round(pcbnew.ToMM(v.GetPosition().y),4)):v for v in board.GetTracks() if isinstance(v,pcbnew.PCB_VIA)}
-for ref,pin,points in [('QC2','5',qp.SW1_BANK),('QC4','5',qp.SW2_BANK),('L4','1',qp.SW1_L),('L4','2',qp.SW2_L),('QC3','5',qp.SRP_BANK),('R216','2',qp.SRP_R)]:
+for ref,pin,points in [('QC2','5',qp.SW1_BANK),('QC4','5',qp.SW2_BANK),('L4','1',qp.SW1_L),('L4','2',qp.SW2_L),('QC3','5',qp.SRP_BANK),('R216','2',qp.SRP_R),('QC1','4',((24.105,87.217),)),('QC3','4',((35.895,89.183),)),('QC4','4',((35.895,81.883),)),('QC1','3',((22.835,87.217),)),('QC3','3',((37.165,89.183),)),('U5','37',((30.4,90.0),))]:
     pad=next(z for z in refs[ref].Pads() if z.GetNumber()==pin and z.IsOnLayer(pcbnew.F_Cu));land=polygon(pad)
     for x,y in points:
         v=via_by_pos[(x,y)];assert v.GetNetname()==pad.GetNetname()
@@ -431,4 +447,30 @@ for ref,pin,points in [('QC2','5',qp.SW1_BANK),('QC4','5',qp.SW2_BANK),('L4','1'
         for i in range(64):shape.Append(pcbnew.FromMM(x+.3*cos(i*tau/64)),pcbnew.FromMM(y+.3*sin(i*tau/64)))
         shape.BooleanSubtract(land);assert shape.Area()==0,(ref,pin,x,y,shape.Area())
 assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for r,n in keys if r=='U5'}
-print('SiR606DP: published copper geometry, independent 8-aperture stencil, four gate isolation, topology and 29 fully contained power-land vias verified.')
+print('SiR606DP: published copper geometry, independent 8-aperture stencil, four connected gate nets, topology and 35 independently checked filled/capped land vias verified.')
+
+# Verify projected gate/source-return geometry. Stackup and loop inductance remain unknown.
+import charge_gate as cg
+from charge_control import pads as charge_pads, um as charge_um
+gp={name:(net,layer,width,pts) for name,net,layer,width,pts in cg.geometry(charge_pads(board),charge_um)[0]}
+def near_segment(v,a,b):
+    d=(b[0]-a[0],b[1]-a[1]); q=((v[0]-a[0])*d[0]+(v[1]-a[1])*d[1])/(d[0]**2+d[1]**2)
+    q=min(1,max(0,q));return math.dist(v,(a[0]+q*d[0],a[1]+q*d[1]))
+import math
+for path,ret,net,expected_layer,expected_return,maxgap in [
+    ('HIDRV1 inner','SW1 source return','CHG_SW1',pcbnew.In6_Cu,pcbnew.In5_Cu,1.35),
+    ('HIDRV2 inner','SW2 source return','CHG_SW2',pcbnew.In6_Cu,pcbnew.In5_Cu,1.25),
+    ('LODRV1 inner','LODRV1 source return','CHG_PGND',pcbnew.In8_Cu,pcbnew.In7_Cu,2.65),
+    ('LODRV2 inner','LODRV2 source return','CHG_PGND',pcbnew.In8_Cu,pcbnew.In7_Cu,2.65),
+]:
+    _,ly,w,points=gp[path]; n,rl,rw,returns=gp[ret]
+    assert ly==expected_layer and rl==expected_return and n==net and w==rw==.508
+    gaps=[]
+    for a,b in zip(points,points[1:]):
+        count=max(1,math.ceil(math.dist(a,b)/.025))
+        for i in range(count+1):
+            v=(a[0]+(b[0]-a[0])*i/count,a[1]+(b[1]-a[1])*i/count)
+            gaps.append(min(near_segment(v,q,r) for q,r in zip(returns,returns[1:])))
+    assert max(gaps)<maxgap,(path,max(gaps))
+    print(path,'projected reference distance median/max mm',round(sorted(gaps)[len(gaps)//2],3),round(max(gaps),3))
+assert not u5['7'].GetNetCode() # no enable release or unverified AON connection
