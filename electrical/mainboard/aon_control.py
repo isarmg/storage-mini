@@ -99,16 +99,20 @@ def apply(board):
  board.Add(z);board.BuildConnectivity();p.ZONE_FILLER(board).Fill(board.Zones())
 def verify(board):
  port=pads(board); expected={key:net for net,keys in SCHEME.items() for key in keys}
- assert {key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME}==expected
+ from interlock_latch import SCHEME as LATCH_SCHEME,routes as latch_routes
+ additional={key:net for net,keys in LATCH_SCHEME.items() if net in SCHEME for key in keys}
+ assert not set(expected)&set(additional)
+ assert {key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME}==expected|additional
  def edge(net,layer,w,a,b):return net,layer,round(w*1_000_000),*sorted((a,b))
  wanted=Counter(edge(net,layer,w,a,b) for net,layer,w,pts in paths(port) for a,b in zip(pts,pts[1:]) if a!=b)
  got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),xy(t.GetStart()),xy(t.GetEnd())) for t in board.GetTracks() if not isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME)
- assert got==wanted
+ extra=Counter(edge(net,layer,w,tuple(a),tuple(b)) for net,layer,w,pts in latch_routes()['routes'] if net in SCHEME for a,b in zip(pts,pts[1:]) if a!=b)
+ assert got==wanted+extra
  via=Counter((v.GetNetname(),xy(v.GetPosition())) for v in board.GetTracks() if isinstance(v,p.PCB_VIA) and v.GetNetname() in SCHEME)
- assert via==Counter(via_specs())
+ assert via==Counter(via_specs())+Counter((net,tuple(pos)) for net,pos in latch_routes()["vias"] if net in SCHEME)
  assert all(v.GetWidth(p.F_Cu)==550000 and v.GetDrillValue()==300000 for v in board.GetTracks() if isinstance(v,p.PCB_VIA) and v.GetNetname() in SCHEME)
  z,=[q for q in board.Zones() if q.GetNetname()=='AON_GND']
  assert z.GetLayer()==p.In1_Cu and z.IsFilled()
  assert all(z.GetFilledPolysList(p.In1_Cu).Contains(mm(pt)) for net,pt in VIAS if net=='AON_GND')
  assert not port['D1','2'].GetNetCode() and not port['D2','2'].GetNetCode() and not port['U38','9'].GetNetCode()
- print('AON physical netlist / copper readback',sum(got.values()),sum(via.values()),'ground mm2',z.GetFilledArea()/1e12)
+ print('AON converter original physical netlist / copper readback',sum(wanted.values()),len(via_specs()),'ground mm2',z.GetFilledArea()/1e12)

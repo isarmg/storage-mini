@@ -1,0 +1,37 @@
+{
+  "aon_filled_mm2_after": 203.5889955341145,
+  "aon_filled_mm2_before": 214.0410004995105,
+  "base": "6d824c455651feb8e1434bbc972d72077ab58a20",
+  "changed_refs": [
+    "C400",
+    "C402",
+    "R312",
+    "R313",
+    "U41",
+    "U43"
+  ],
+  "edge_objects_exact": 129,
+  "new_refs": [
+    "C453",
+    "R454",
+    "U55"
+  ],
+  "new_tracks": 93,
+  "new_via_nearest": [
+    "U55",
+    "6",
+    [
+      60.6,
+      100.0
+    ]
+  ],
+  "new_via_to_face_pad_bbox_min_gap_mm": 0.075,
+  "new_vias": 14,
+  "old_all_tracks_exact": 514,
+  "prior_zone_geometry_exact": [
+    "CHG_PGND",
+    "GND"
+  ],
+  "total_footprints": 433,
+  "total_pads": 5211
+}

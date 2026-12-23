@@ -3,6 +3,8 @@ def save(folder):
     for name,n,pitch,span,length,width,outline in [
         ('DCU0008A',8,.5,3.1,.85,.30,(4.4,2.8)),   # SN74LVC1G74 p.23
         ('DDA0008B',8,1.27,5.4,1.55,.60,(7.5,5.5)), # LM5164 pp.29-30
+        ('DRV0006A',6,.65,1.95,.45,.30,(2.7,2.35)), # TPS3808 DRV0006A drawing 4222173/D
+        ('DCK0006A',6,.65,2.2,.90,.40,(3.4,2.5)), # SN74LVC2G17 DCK0006A drawing 4214835/D
         ('DRC0010R',10,.5,2.8,.60,.25,(3.9,3.55)), # TPS3430-Q1 pp.37-38
     ]:
         key = 'TI_'+name
@@ -17,6 +19,10 @@ def save(folder):
             y = (i-(n//2-1)/2)*pitch
             for j,x in [(1+i,-span/2),(n-i,span/2)]:
                 pad(j,x,y,length,width,'"F.Cu" "F.Paste" "F.Mask"')
+        if name=='DRV0006A':
+            pad(7,0,0,1,1.6,'"F.Cu" "F.Mask"')
+            for y in (-.45,.45):
+                pad('',0,y,1,.7,'"F.Paste"')
         if name=='DDA0008B':
             pad(9,0,0,2.95,4.9,'"F.Cu"')
             pad('',0,0,2.71,3.4,'"F.Mask" "F.Paste"')

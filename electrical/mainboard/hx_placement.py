@@ -140,9 +140,10 @@ def peripherals(add):
     chip('F1','Charge branch fuse / TBD',-19.5,25.5,5,2.6,1.75,'CHG_ISO')
     # Backside supervision, over the cool logic area and away from the bridged switching nodes.
     sot='Package_TO_SOT_SMD/SOT-23-6'
-    parts=[('U41','TPS3808G33 supervisor',-24,29,3.2,3,1.25,sot),
+    parts=[('U41','TPS3808G33DRVR supervisor / 3.07V',-24,29,2.2,2.2,.8,'SM128_TI/TI_DRV0006A'),
            ('U42','TPS3430 window watchdog',-18.5,29,3,3,1,'SM128_TI/TI_DRC0010R'),
-           ('U43','SN74LVC1G74 arm latch / VSSOP trial',-13,29,3.4,2.4,.9,'SM128_TI/TI_DCU0008A'),
+           ('U43','SN74LVC1G74DCUR arm latch / VSSOP',-13,29,3.4,2.4,.9,'SM128_TI/TI_DCU0008A'),
+           ('U55','SN74LVC2G17DCKR dual Schmitt conditioner',-15.5,23.8,2.4,2.15,1.1,'SM128_TI/TI_DCK0006A'),
            ('U44','SN74LVC1G11 permit gate A',-24,35,3.2,3,1.25,sot),
            ('U45','SN74LVC1G11 permit gate B',-19.25,35.2,3.2,3,1.25,sot),
            ('U46','SN74LVC1G11 final gate',-10.5,35,3.2,3,1.25,sot),
@@ -153,14 +154,18 @@ def peripherals(add):
         chip(ref,val,x,y,w,d,h,'INTERLOCK',lib,'B')
     for i,(x,y) in enumerate([(-24,31.35),(-18.5,31.75),(-13,31.35),(-24,37.5),(-18.5,37.5),
                               (-13,37.5),(-31,27),(-16,39),(-10,41.6),(-37,-8.6),(-33,-8.6)]):
-        passive(f'C{400+i}','Local AON / monitoring bypass TBD',x,y,'INTERLOCK',
+        passive(f'C{400+i}',('Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass' if i in (0,2) else 'Local AON / monitoring bypass TBD'),x,y,'INTERLOCK',
                 '0603' if i>6 else '0402','B')
     for i,role in enumerate(('CE AON pull-up 10k trial','CE gate default low','ARM default low','AON reset pull',
                              'WDO fault pull','PD valid default low','BMS permit default low','temperature default low',
                              'isolation default off','DRV default off','DRV upper divider','DRV lower divider',
                              'eFuse ILIM','eFuse UVLO','eFuse OVP','DRV discharge pull')):
         x,y = [(-46.2,22.8),(-43.6,22.8)][i] if i<2 else (-30.5+3*((i-2)%7),40.7+2*((i-2)//7))
-        passive(f'R{310+i}',role+' / unqualified',x,y,'INTERLOCK','0402','B')
+        if i==2: x,y=-18.2,23.8
+        if i==3: x,y=-27.5,30.5
+        passive(f'R{310+i}',role+(' / 10k 1%' if i in (2,3) else ' / unqualified'),x,y,'INTERLOCK','0402','B')
+    passive('C453','Murata GRM155R71C104KA88D / 100nF X7R 16V Schmitt bypass',-12.8,23.8,'INTERLOCK','0402','B')
+    passive('R454','10k 1% / armed output fail-low',-9.1,28.3,'INTERLOCK','0402','B')
     # Input and converter-side bulk ceramic reserves. No capacity/voltage claim.
     for i,(x,y) in enumerate([(-43,1.6),(-38.25,1.6),(-32.5,24.5),(-27.6,24.2),
                               (48.5,24.65),(53.1,24.65),(48.5,27),(53.1,27)]):

@@ -90,9 +90,9 @@ C77,B,7.8,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Met
 C78,B,10.6,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C79,B,13.4,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C80,B,16.2,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
-C400,B,-24,31.35,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C400,B,-24,31.35,0,1,0.5,0.55,INTERLOCK,Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass,Capacitor_SMD/C_0402_1005Metric,2,land present
 C401,B,-18.5,31.75,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
-C402,B,-13,31.35,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C402,B,-13,31.35,0,1,0.5,0.55,INTERLOCK,Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass,Capacitor_SMD/C_0402_1005Metric,2,land present
 C403,B,-24,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C404,B,-18.5,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C405,B,-13,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
@@ -101,12 +101,13 @@ C407,B,-16,39,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacit
 C408,B,-10,41.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C409,B,-38.1,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C410,B,-34.7,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C453,B,-12.8,23.8,0,1,0.5,0.55,INTERLOCK,Murata GRM155R71C104KA88D / 100nF X7R 16V Schmitt bypass,Capacitor_SMD/C_0402_1005Metric,2,land present
 Q42,B,-40.5,22.65,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
 Q43,B,-38.05,-5.3,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
 R310,B,-46.2,22.8,0,1,0.5,0.5,INTERLOCK,CE AON pull-up 10k trial / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R311,B,-43.6,22.8,0,1,0.5,0.5,INTERLOCK,CE gate default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
-R312,B,-30.5,40.7,0,1,0.5,0.5,INTERLOCK,ARM default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
-R313,B,-27.5,40.7,0,1,0.5,0.5,INTERLOCK,AON reset pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R312,B,-18.2,23.8,0,1,0.5,0.5,INTERLOCK,ARM default low / 10k 1%,Resistor_SMD/R_0402_1005Metric,2,land present
+R313,B,-27.5,30.5,0,1,0.5,0.5,INTERLOCK,AON reset pull / 10k 1%,Resistor_SMD/R_0402_1005Metric,2,land present
 R314,B,-24.5,40.7,0,1,0.5,0.5,INTERLOCK,WDO fault pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R315,B,-21.5,40.7,0,1,0.5,0.5,INTERLOCK,PD valid default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R316,B,-18.5,40.7,0,1,0.5,0.5,INTERLOCK,BMS permit default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -119,15 +120,17 @@ R322,B,-21.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse ILIM / unqualified,Resistor_SMD/R_
 R323,B,-18.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse UVLO / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R324,B,-15.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse OVP / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R325,B,-12.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV discharge pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
-U41,B,-24,29,0,3.2,3,1.25,INTERLOCK,TPS3808G33 supervisor,Package_TO_SOT_SMD/SOT-23-6,6,land present
+R454,B,-9.1,28.3,0,1,0.5,0.5,INTERLOCK,10k 1% / armed output fail-low,Resistor_SMD/R_0402_1005Metric,2,land present
+U41,B,-24,29,0,2.2,2.2,0.8,INTERLOCK,TPS3808G33DRVR supervisor / 3.07V,SM128_TI/TI_DRV0006A,9,land present
 U42,B,-18.5,29,0,3,3,1,INTERLOCK,TPS3430 window watchdog,SM128_TI/TI_DRC0010R,21,land present
-U43,B,-13,29,0,3.4,2.4,0.9,INTERLOCK,SN74LVC1G74 arm latch / VSSOP trial,SM128_TI/TI_DCU0008A,8,land present
+U43,B,-13,29,0,3.4,2.4,0.9,INTERLOCK,SN74LVC1G74DCUR arm latch / VSSOP,SM128_TI/TI_DCU0008A,8,land present
 U44,B,-24,35,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 permit gate A,Package_TO_SOT_SMD/SOT-23-6,6,land present
 U45,B,-19.25,35.2,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 permit gate B,Package_TO_SOT_SMD/SOT-23-6,6,land present
 U46,B,-10.5,35,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 final gate,Package_TO_SOT_SMD/SOT-23-6,6,land present
 U47,B,-31,24.4,0,3.1,3.1,1.1,INTERLOCK,DRV window comparator / TPS3700DDCR / P2 trial,Package_TO_SOT_SMD/TSOT-23-6,6,land present
 U53,B,-22,47,0,3.1,3.1,1.1,INTERLOCK,pack NTC window comparator / TPS3700DDCR / P2 trial,Package_TO_SOT_SMD/TSOT-23-6,6,land present
 U54,B,2,46,0,3.4,2.4,0.9,INTERLOCK,"dual NAND interlock, arbitration incomplete / SN74LVC2G00DCUR / P2 trial",SM128_TI/TI_DCU0008A,8,land present
+U55,B,-15.5,23.8,0,2.4,2.15,1.1,INTERLOCK,SN74LVC2G17DCKR dual Schmitt conditioner,SM128_TI/TI_DCK0006A,6,land present
 C81,B,-30,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C82,B,-24,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C83,B,-13.3,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
