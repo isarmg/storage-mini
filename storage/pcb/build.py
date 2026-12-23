@@ -104,7 +104,11 @@ def block(ref, kind, x, y, value):
 
 def service(m):
     y = -54.0 if m else -55.5
-    block('J10','BTB',-23,y,'PCIe / sideband flex')
+    if m:
+        f=part('J10',L.DATA80,'DF40TC(2.0)-80DS candidate | DNP position IDs',(-44,-52.55))
+        f.SetAttributes(f.GetAttributes() | p.FP_DNP)
+    else:
+        block('J10','BTB',-23,y,'PCIe / sideband flex')
     block('J11','12V',-3,y,'Dedicated protected input')
     block('U2','CLK',26,y,'Local clock fanout')
     block('R1','ID',32,y,'Passive board ID')
@@ -114,14 +118,14 @@ def service(m):
         for i,x in enumerate([-25,-16,-7,2,11],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A1    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        label('REV A2    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
             block(f'U{10+i}','SW',x,y,f'S{i} 12V protection')
         label('SM128    /    E1.S   3X',-21,-51.8,.82)
         label('A1    NO FAB',7,-51.8,.82)
-    label('DATA    /    J10',-23,-57.9 if m else -59.7,.8,layer=p.B_SilkS if m else p.F_SilkS)
+    label('J10 DATA',-44 if m else -23,-52.55 if m else -59.7,.8,layer=p.B_SilkS if m else p.F_SilkS)
     label('12V IN',-3,-57.9 if m else -59.3,.8,layer=p.B_SilkS if m else p.F_SilkS)
 
 
@@ -154,8 +158,15 @@ def m2():
     # Left USB-C relief is above the bottom rib. Keep the window and tab clear.
     left = [(-33,58.8),(-33,49),(-43,49),(-43,60),(-49,58),(-55,54.5),
             (-58.5,49),(-60.5,42),(-60.5,-42),(-58.5,-49),(-55,-54.5),
-            (-49,-58),(-42,-58.8)]
-    path(right+left+[right[0]])
+            (-51,-56.833333)]
+    # A2 front-left FPC exit, original A1 rail span x=-35..35 unchanged.
+    # Interior corners R0.5; existing five sockets/copper unchanged.
+    path(right+left)
+    line(left[-1],(-51,-55.7))
+    line((-51,-55.7),(-50.5,-55.2),mid=(-50.5-.5*sqrt(.5),-55.7+.5*sqrt(.5)))
+    line((-50.5,-55.2),(-37,-55.2))
+    line((-37,-55.2),(-36.5,-55.7),mid=(-37+.5*sqrt(.5),-55.7+.5*sqrt(.5)))
+    path([(-36.5,-55.7),(-36.5,-58.8),right[0]])
     for i,g in enumerate(G['m2'],1):
         x,y = g['center']
         rot = 90 if g['size'][0]>g['size'][1] else 0
@@ -285,12 +296,14 @@ def generate(only=None):
     global b,nets
     if only is None:
         L.generate()
+    if only == 'M2':
+        L.data80()
     if only != 'M2':
         L.save('Sense_05',(0,0,.5,.5),[L.smd(1,0,0,.5,.5,paste=False)])
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A1'
+        rev = 'A2' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)

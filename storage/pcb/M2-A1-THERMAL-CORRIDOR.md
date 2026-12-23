@@ -1,12 +1,14 @@
 # M.2 A1 · 实际盘板前后热桥走廊预留
 
+> 历史A1报告：现行A2见[左前角出口](../../mechanical/fpc/README.md)，本页图片固定至A1提交。
+
 接续 [A0 原热桥冲突检查](https://github.com/isarmg/storage-mini/blob/e838bf1aed9619030f721feea04ad21b0397cde1/cooling-dock/SM128-CURRENT-THERMAL.md)。整机仍128×128×50、两层各5盘、原3mm均热板及6mm每层高度，保持X侧4横盘座方向与单独纵盘不变。**此改版只预留几何空间，无新增桥体、柔板或投产资格。**
 
 ## 实际生成 PCB
 
 在 Y±58.8 mm 处重画前后两段外轮廓；左、右X侧原轮廓不变，不动靠左的母座供电测试点。原顶侧无焊盘的 J10、J11、U1、L1、U2、R1 占位整体内移1.50mm，避免压到新的板边。对应丝印移至背面且正确镜像。五开窗、座子、固定脚、尾孔、真实焊盘和已布局部铜线全部保持。
 
-![原生 KiCad 盘板渲染](M2.png)
+![原生 KiCad 盘板渲染](https://github.com/isarmg/storage-mini/blob/6d824c455651feb8e1434bbc972d72077ab58a20/storage/pcb/M2.png)
 
 | 项目 | A0 | A1 |
 |---|---:|---:|

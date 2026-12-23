@@ -97,7 +97,18 @@ def check(code):
         x,y,w,h = a['body']
         u,v,s,t = d['body']
         assert abs(x-u)>(w+s)/2 or abs(y-v)>(h+t)/2
-    assert not fp['J10'].GetPadCount() and not fp['J11'].GetPadCount()
+    assert not fp['J11'].GetPadCount()
+    if m:
+        datum=fp['J10']; assert datum.GetPadCount()==80 and datum.GetAttributes() & p.FP_DNP
+        assert pos(datum.GetPosition())==(-44,-52.55)
+        assert all(not a.GetNetname() and not a.IsOnLayer(p.F_Paste) for a in datum.Pads())
+        for row,y in [('A',1.54),('B',-1.54)]:
+            for i in range(40):
+                a=datum.FindPadByNumber(f'{row}{i+1:02}')
+                assert pos(a.GetPosition())==(round(-44-7.8+.4*i,6),round(-52.55+y,6))
+                assert tuple(p.ToMM(x) for x in (a.GetSize().x,a.GetSize().y))==(.2,.7)
+    else:
+        assert not fp['J10'].GetPadCount()
     # Reject accidental high-speed copper before a host pinout is defined.
     tracks = list(b.GetTracks())
     assert all(t.GetNetname() in {'GND'} | {f"S{i}_"+('3V3' if m else '12V')

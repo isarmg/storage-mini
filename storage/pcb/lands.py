@@ -8,6 +8,7 @@ HERE = Path(__file__).resolve().parent
 LIB = HERE / "SM128_Drive.pretty"
 M2 = "10181068-002RLF_M_Reverse"
 E1 = "ME1005613401311_1C_Straddle"
+DATA80 = "DF40TC_2p0_80DS_trial"
 GOLD = (.88, .64, .24)
 BLACK = (.075, .09, .12)
 METAL = (.61, .65, .69)
@@ -62,6 +63,20 @@ BLOCKS = {
 }
 
 
+def data80():
+    # Catalog DF40T 2.0mm receptacle, p12: 2x40, pitch 0.4,
+    # pad width 0.20, overall row extent 3.78 / inner gap 2.38.
+    # Physical pad IDs are location IDs only: no verified exact part
+    # numbering, paste, net, or release to manufacture.
+    pads = [smd(f'{row}{i+1:02}', -7.8+.4*i, y, .2, .7, paste=False)
+            for row,y in [('A',1.54),('B',-1.54)] for i in range(40)]
+    body = [box(0,0,.975,18.6,3.38,1.95)]
+    body += [box(-7.8+.4*i,y,.1,.16,.62,.2,GOLD)
+             for y in (-1.54,1.54) for i in range(40)]
+    save(DATA80,(0,0,18.6,3.38),pads,body,
+         "DF40TC(2.0)-80DS catalog geometry trial; contact position IDs only, DNP no paste")
+
+
 def generate():
     LIB.mkdir(exist_ok=True)
     (HERE/'models').mkdir(exist_ok=True)
@@ -96,4 +111,5 @@ def generate():
         if kind == 'BTB':
             parts += [box(0,0,z+.02,25,3.4,.04,METAL),box(0,0,z+.05,24,2.4,.04,BLACK)]
         save('TBD_'+kind,(0,0,w,h),[],parts,'SPACE ONLY - NO PINOUT')
+    data80()
     save('Probe_1mm',(0,0,1,1),[smd(1,0,0,1,1,paste=False)])

@@ -1,0 +1,30 @@
+{
+  "all_pad_objects_unchanged": 365,
+  "baseline_commit": "6d824c455651feb8e1434bbc972d72077ab58a20",
+  "changed_footprints": [
+    "J10"
+  ],
+  "ground_zone_new": [
+    {
+      "area_mm2": 4410.334655947986,
+      "layer": "In1.Cu",
+      "layer_id": 4,
+      "net": "GND"
+    }
+  ],
+  "ground_zone_old": [
+    {
+      "area_mm2": 4458.872087158603,
+      "layer": "In1.Cu",
+      "layer_id": 4,
+      "net": "GND"
+    }
+  ],
+  "new_drc_after_diff": 0,
+  "new_drc_violations": 10,
+  "new_unassigned_dnp_location_pads": 80,
+  "old_drc_violations": 10,
+  "pad_bearing_footprints_unchanged": 15,
+  "unchanged_copper_tracks_and_vias": 195,
+  "unconnected": 0
+}

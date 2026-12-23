@@ -1,0 +1,220 @@
+{
+  "best_straight_grid_scan": [
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 90.08503070432812,
+      "hi": 34,
+      "ideal_bulk_G_W_per_K": 2.007609255696455,
+      "length_mm": 68,
+      "lo": -34,
+      "side_minus_t_mm": 0.6623899316494715,
+      "side_plus_t_mm": 0.6623899316494715,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 336.63141889941727,
+      "hi": 38,
+      "ideal_bulk_G_W_per_K": 7.502071621187013,
+      "length_mm": 76,
+      "lo": -38,
+      "side_minus_t_mm": 2.2146803874961734,
+      "side_plus_t_mm": 2.214680387496159,
+      "two_2mm_bars_clear_nominal": true
+    }
+  ],
+  "board_drive_gap_mm": 0.3,
+  "centered": [
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 28.000000000000114,
+      "hi": 10.0,
+      "ideal_bulk_G_W_per_K": 0.6240000000000026,
+      "length_mm": 20.0,
+      "lo": -10.0,
+      "side_minus_t_mm": 0.7000000000000028,
+      "side_plus_t_mm": 0.7000000000000028,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 56.00000000000023,
+      "hi": 20.0,
+      "ideal_bulk_G_W_per_K": 1.248000000000005,
+      "length_mm": 40.0,
+      "lo": -20.0,
+      "side_minus_t_mm": 0.7000000000000028,
+      "side_plus_t_mm": 0.7000000000000028,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 83.63564584948989,
+      "hi": 30.0,
+      "ideal_bulk_G_W_per_K": 1.8638801075029177,
+      "length_mm": 60.0,
+      "lo": -30.0,
+      "side_minus_t_mm": 0.6969637154124158,
+      "side_plus_t_mm": 0.6969637154124158,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 89.67281241514016,
+      "hi": 35.0,
+      "ideal_bulk_G_W_per_K": 1.998422676680266,
+      "length_mm": 70.0,
+      "lo": -35.0,
+      "side_minus_t_mm": 0.6405200886795726,
+      "side_plus_t_mm": 0.6405200886795726,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 57.076271955208995,
+      "hi": 40.0,
+      "ideal_bulk_G_W_per_K": 1.2719854892875149,
+      "length_mm": 80.0,
+      "lo": -40.0,
+      "side_minus_t_mm": 0.3567266997200562,
+      "side_plus_t_mm": 0.3567266997200562,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 0.0,
+      "hi": 45.0,
+      "ideal_bulk_G_W_per_K": 0.0,
+      "length_mm": 90.0,
+      "lo": -45.0,
+      "side_minus_t_mm": 0.0,
+      "side_plus_t_mm": 0.0,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "X",
+      "combined_ideal_cross_section_mm2": 0.0,
+      "hi": 50.0,
+      "ideal_bulk_G_W_per_K": 0.0,
+      "length_mm": 100.0,
+      "lo": -50.0,
+      "side_minus_t_mm": 0.0,
+      "side_plus_t_mm": 0.0,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 95.99999999999994,
+      "hi": 10.0,
+      "ideal_bulk_G_W_per_K": 2.13942857142857,
+      "length_mm": 20.0,
+      "lo": -10.0,
+      "side_minus_t_mm": 2.4000000000000057,
+      "side_plus_t_mm": 2.3999999999999915,
+      "two_2mm_bars_clear_nominal": true
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 191.9999999999999,
+      "hi": 20.0,
+      "ideal_bulk_G_W_per_K": 4.27885714285714,
+      "length_mm": 40.0,
+      "lo": -20.0,
+      "side_minus_t_mm": 2.4000000000000057,
+      "side_plus_t_mm": 2.3999999999999915,
+      "two_2mm_bars_clear_nominal": true
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 287.6356458494894,
+      "hi": 30.0,
+      "ideal_bulk_G_W_per_K": 6.41016582178862,
+      "length_mm": 60.0,
+      "lo": -30.0,
+      "side_minus_t_mm": 2.3969637154124186,
+      "side_plus_t_mm": 2.3969637154124044,
+      "two_2mm_bars_clear_nominal": true
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 327.67281241513956,
+      "hi": 35.0,
+      "ideal_bulk_G_W_per_K": 7.302422676680252,
+      "length_mm": 70.0,
+      "lo": -35.0,
+      "side_minus_t_mm": 2.3405200886795754,
+      "side_plus_t_mm": 2.340520088679561,
+      "two_2mm_bars_clear_nominal": true
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 329.0762719552083,
+      "hi": 40.0,
+      "ideal_bulk_G_W_per_K": 7.333699775001786,
+      "length_mm": 80.0,
+      "lo": -40.0,
+      "side_minus_t_mm": 2.056726699720059,
+      "side_plus_t_mm": 2.056726699720045,
+      "two_2mm_bars_clear_nominal": true
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 114.0451429889795,
+      "hi": 45.0,
+      "ideal_bulk_G_W_per_K": 2.541577472325829,
+      "length_mm": 90.0,
+      "lo": -45.0,
+      "side_minus_t_mm": 1.2335841277165542,
+      "side_plus_t_mm": 0.03358412771655139,
+      "two_2mm_bars_clear_nominal": false
+    },
+    {
+      "axis": "Y",
+      "combined_ideal_cross_section_mm2": 0.0,
+      "hi": 50.0,
+      "ideal_bulk_G_W_per_K": 0.0,
+      "length_mm": 100.0,
+      "lo": -50.0,
+      "side_minus_t_mm": 0.0,
+      "side_plus_t_mm": 0.0,
+      "two_2mm_bars_clear_nominal": false
+    }
+  ],
+  "ideal_copper_K_W_mK": 390,
+  "nominal_drive_envelopes": 5,
+  "nominal_path_mm": 17.5,
+  "pcb_outer_vertices": 42,
+  "platform": "SM128-L50",
+  "required_bulk_area_for_6_W_K_mm2": 269.2307692307692,
+  "two_2mm_design_screen": [
+    {
+      "axis": "X",
+      "drive_envelope_only_side_space_mm": [
+        3.6405200886795726,
+        6.1405200886795726
+      ],
+      "drive_only_is_not_board_fit": true,
+      "length_mm": 70,
+      "required_nominal_extra_side_space_mm": [
+        1.3594799113204274,
+        1.3594799113204274
+      ],
+      "two_2mm_ideal_bulk_G_W_per_K": 6.24
+    },
+    {
+      "axis": "Y",
+      "drive_envelope_only_side_space_mm": [
+        11.640520088679573,
+        11.640520088679573
+      ],
+      "drive_only_is_not_board_fit": true,
+      "length_mm": 70,
+      "required_nominal_extra_side_space_mm": [
+        0,
+        0
+      ],
+      "two_2mm_ideal_bulk_G_W_per_K": 6.24
+    }
+  ],
+  "wall_gap_mm": 0.5
+}

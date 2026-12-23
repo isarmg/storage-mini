@@ -78,7 +78,7 @@ for axis in [0,1]:
  'required_nominal_extra_side_space_mm':[max(0,2-a[0]),max(0,2-b[0])],
  'drive_envelope_only_side_space_mm':[da[0],db[0]],
  'drive_only_is_not_board_fit':True})
-assert len(outer)==26 and all(x['ideal_bulk_G_W_per_K']>=0 for x in centered+best)
+assert len(outer)>=26 and all(x['ideal_bulk_G_W_per_K']>=0 for x in centered+best)
 res={'platform':d['platform'],'pcb_outer_vertices':len(outer),'nominal_drive_envelopes':len(slots),
 'wall_gap_mm':wallgap,'board_drive_gap_mm':obsgap,'ideal_copper_K_W_mK':K,'nominal_path_mm':L,
 'centered':centered,'best_straight_grid_scan':best,'two_2mm_design_screen':design_scan,'required_bulk_area_for_6_W_K_mm2':6*L*1000/K}

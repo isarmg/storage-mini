@@ -42,7 +42,7 @@ def panel(cx,code):
     def tag(x,y,s,color='white',size=16):
         u,v = px(x,y)
         text(u/S,v/S,s,size,color,True,'mm')
-    title = 'M.2  2280   ·   A1' if m else 'E1.S  1C   ·   A1'
+    title = 'M.2  2280   ·   A2' if m else 'E1.S  1C   ·   A1'
     info = '5 槽   /   板厚 0.80 mm' if m else '3 槽   /   板厚 1.93 mm'
     text(cx-334,138,title,31,ink,True)
     text(cx+334,140,info,21,sub,False,'rm')
@@ -60,6 +60,11 @@ def panel(cx,code):
                 tag(x,y,'J10   PCIe',size=14)
             if kind=='12V':
                 tag(x,y,'12V',size=13)
+        if m and ref=='J10':
+            rect(x,y,18.6,3.38,connector)
+            for a in f.Pads():
+                u,v=pos(a.GetPosition())
+                rect(u,v,.2,.7,'#fff8b1')
         if ref.startswith('TP'):
             size = .5 if len(ref)>3 else 1
             rect(x,y,size,size,'#fbd16d')
