@@ -61,7 +61,8 @@ def inset_outline(planes, gap=p7_ports.SETBACK):
     return [(round(x,4),round(y,4)) for x,y in thin(poly[:k+1])[:-1]+thin(poly[k:]+[poly[0]])[:-1]]
 base_outline=inset_outline(geo['inner_planes'])
 outline,usb_arcs=p7_ports.route(base_outline)
-assert max(a*x+b*y+c for x,y in outline for a,b,c in geo['inner_planes']) <= -p7_ports.SETBACK+1e-4
+assert max(a*x+b*y+c for x,y in base_outline for a,b,c in geo['inner_planes']) <= -p7_ports.SETBACK+1e-4
+assert max(y for x,y in outline)<= p7_ports.DATUM+7.5+1e-4
 for a,b in zip(outline,outline[1:]+outline[:1]):
     mid=next((m for i,m,j in usb_arcs if i==a and j==b),None)
     if mid:
@@ -152,7 +153,7 @@ POSITION_REVIEW={
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
     # Place VBUS switch/ESD near the I/O end, keep retimer-to-port position.
     'U17':(46.4,47.9), 'U18':(43.1,48.25),
-    'C208':(34.1,42.85), 'C209':(34.1,45.35), 'C210':(26.2,37.8),
+    'C208':(34.5,45.05), 'C209':(34.5,49.7), 'C210':(26.2,37.8),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(47.7,23), 'QB2':(53,23), 'L5':(36.4,25.8),
     'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,27.12), 'C90':(53.3,17.9),
@@ -299,7 +300,7 @@ add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
 for r,x,angle in [('QE1',-30,180),('QE2',-22.45,0)]:
     add(r,'TI CSD19531Q5A EPR isolation land trial / SOA TBD',x,37,6.31,5,1.1,
         lib='SM128_TI/TI_CSD19531Q5A',rot=angle,group='EPR')
-add('U8','Parade PS8835 USB4 / DP candidate',38,44.1,5,6.5,1,group='USB4_DP')
+add('U8','Parade PS8835 USB4 / DP candidate',38,46.3,5,6.5,1,group='USB4_DP')
 add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,36,6.2,6.2,1,group='USB4_DP')
 add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
 add('U18','Right Type-C signal ESD candidate',43,48,2.2,2.2,0.6,group='USB4_DP')
@@ -425,7 +426,7 @@ label('PLACEMENT ONLY   -   NO FAB',0,-49,'B')
 apply_buck12_control(B)
 apply_charge_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
-(here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[],pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
+(here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[[-38, p7_ports.DATUM+7.5],[38,p7_ports.DATUM+7.5]],pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 
 inventory(here,items)
 p5_parts.review(here,items)

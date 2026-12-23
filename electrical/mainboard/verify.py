@@ -68,14 +68,14 @@ for u in p:
         model,=list(f.Models())
         assert (d/model.m_Filename.replace('${KIPRJMOD}/','')).is_file(),u['ref']
     if u['ref'] in {'J3','J4'}:
-        assert u['pattern'].startswith('SM128_P7/') and abs(u['y']-u['d']/2-50.45)<1e-6
+        assert u['pattern'].startswith('SM128_P7/') and abs(u['y']-u['d']/2-52.65)<1e-6
         assert f.GetAttributes()&pcbnew.FP_DNP
-        assert abs(u['y']+u['d']/2-60.8)<1e-6
+        assert abs(u['y']+u['d']/2-63.0)<1e-6
         assert (u['w'],u['d'],u['h'])==(12.75,10.35,2.55)
         continue
     for cx in (-38,38):
         # Keep other packages behind the entire cut, including the two end reliefs.
-        assert abs(u['x']-cx)>u['w']/2+7.05 or u['y']+u['d']/2<53.25,u['ref']
+        assert abs(u['x']-cx)>u['w']/2+7.50 or u['y']+u['d']/2<55.45,u['ref']
     for x,y in itertools.product([u['x']-u['w']/2,u['x']+u['w']/2],[u['y']-u['d']/2,u['y']+u['d']/2]):
         assert all((q[0]-r[0])*(y-r[1])-(q[1]-r[1])*(x-r[0])>=0 for r,q in zip(o,o[1:]+o[:1])),u['ref']
 for a,b in itertools.combinations(p,2):

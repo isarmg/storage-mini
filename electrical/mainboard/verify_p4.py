@@ -32,7 +32,7 @@ def check_p4(refs,meta):
 
     records={a['ref']:a for a in meta['components']}
     assert [(records[r]['x'],records[r]['y'],records[r]['w'],records[r]['d'])
-            for r in ('J7','U8')]==[(-17,46,14,6),(38,44.1,5,6.5)]
+            for r in ('J7','U8')]==[(-17,46,14,6),(38,46.3,5,6.5)]
     f,cu,paste=read('J7')
     assert len(cu)==len(paste)==14
     assert all(not z.IsOnLayer(k.F_Paste) for z in cu)

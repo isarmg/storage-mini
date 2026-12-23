@@ -1,6 +1,6 @@
 # Storage Mini · SM128-L50 外壳文件包
 
-> [P7 开孔底壳](P7/SM128-P7-lower-housing.step) · [P7 合盖](P7/SM128-P7-enclosure.step) · [开孔参数与验证](../../electrical/mainboard/P7.md)。以下为原始未开孔壳体与顶板。
+> [P7 开孔底壳](P7/SM128-P7-lower-housing.step) · [P7 合盖](P7/SM128-P7-enclosure.step) · [开孔参数与验证](../../electrical/mainboard/P7.md)。P7 最新外孔 10.00×4.20 mm、R1.20，内侧局部避让；以下则是原始未开孔壳体与顶板。
 
 主机外形仍是 **128 × 128 × 50 mm**。单片铝顶板按 **外壳 G4 内轮廓**制作，外缘四周各收 2 mm，最大外形 **124 × 124 × 2 mm**。装配时顶板在 Z48–50，顶面与壳沿齐平；底壳侧壁延伸到 Z50，内高仍为 46 mm。独立零件以其底面 Z0 为基准。
 

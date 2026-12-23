@@ -1,0 +1,81 @@
+{
+  "baseline_commit": "4e234d68ed600ba02d0a918590b06824157811dc",
+  "port_centers_mm": [
+    [
+      -38,
+      25
+    ],
+    [
+      38,
+      25
+    ]
+  ],
+  "outer_slot_mm": [
+    10,
+    4.2,
+    1.2
+  ],
+  "inner_relief_mm": [
+    15.4,
+    5.5,
+    0.5,
+    62.18
+  ],
+  "mouth_y_mm": 63.0,
+  "removed_volume_mm3": [
+    108.64774166427378,
+    108.64854743790056
+  ],
+  "housing_pcb_overlap_mm3": 0.0,
+  "housing_pcb_min_gap_mm": 0.2,
+  "manufacturer_pcb_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "manufacturer_wall_min_gap_mm": [
+    0.2746,
+    0.2746
+  ],
+  "overmold_gauge_wall_gap_mm": [
+    0.3592,
+    0.3592
+  ],
+  "overmold_gauge_board_gap_mm": [
+    2.45,
+    2.45
+  ],
+  "metal_gauge_offset_xy_mm": 0.15,
+  "metal_gauge_min_gap_mm": 0.65,
+  "drc": {
+    "violations": 0,
+    "unconnected_assigned": 0,
+    "footprints": 423,
+    "pad_objects": 5184,
+    "unchanged_copper_objects": 427,
+    "changed_components": [
+      "J3",
+      "J4",
+      "U8",
+      "C208",
+      "C209"
+    ]
+  },
+  "files": {
+    "SM128-P7-enclosure.step": {
+      "sha256": "8fdd8db9257359adc490104d3171ed2d2ac8cc4aa7bbb7d4191f6d7a486f3008",
+      "bytes": 550333,
+      "solids": 2
+    },
+    "SM128-P7-lower-housing.step": {
+      "sha256": "67a6069f209cd32e413c6f730fb587ea4ad3748634e0e8d4eaf23023bf7cabd8",
+      "bytes": 463662,
+      "solids": 1
+    },
+    "SM128-P7-fit-study.step": {
+      "sha256": "a23ff0d9f2e2834126e1c3c94f252384f68a224c683f302a85d98c531f3e2462",
+      "bytes": 2026677,
+      "solids": 4
+    }
+  },
+  "qualification": "nominal CAD and assigned-net DRC only; tolerance stack, physical insertion and mechanical strength remain unqualified"
+}

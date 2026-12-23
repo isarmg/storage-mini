@@ -33,14 +33,33 @@
       38
     ],
     "z_not_fixed": false,
-    "trial_center_z_mm": [25.00, 25.00],
-    "trial_mouth_y_mm": 60.80,
-    "trial_receptacles": ["JAE DX07BD24JJ4R1100", "JAE DX07BD24JJ4R1100"],
+    "trial_center_z_mm": [
+      25.0,
+      25.0
+    ],
+    "trial_mouth_y_mm": 63.0,
+    "trial_receptacles": [
+      "JAE DX07BD24JJ4R1100",
+      "JAE DX07BD24JJ4R1100"
+    ],
     "trial_sidewall_step": "mechanical/enclosure/P7/SM128-P7-enclosure.step",
-    "through_opening_mm": {"width": 14.4, "height": 8.4, "radius": 3.2, "recess": false},
+    "through_opening_mm": {
+      "width": 10.0,
+      "height": 4.2,
+      "radius": 1.2,
+      "recess": false
+    },
     "mount": "both side-entry horizontal mid-mount receptacles on common mainboard",
     "io_daughterboard": false,
-    "right_usb4_dp_connector_validated": false
+    "right_usb4_dp_connector_validated": false,
+    "internal_relief_mm": {
+      "width": 15.4,
+      "height": 5.5,
+      "radius": 0.5,
+      "end_y": 62.18
+    },
+    "datum_y_mm": 54.4,
+    "mated_overmold_min_front_y_mm": 64.35
   },
   "shared_mainboard": {
     "cpu_candidate": "AMD Ryzen AI 9 HX 470",
@@ -58,18 +77,28 @@
     "storage_power": "independent protected 12V feeds",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
-    "cpu_land_trial": {"count": 1270, "source": "FP8 stencil geometry", "pinout": null, "dnp": true, "paste": false},
+    "cpu_land_trial": {
+      "count": 1270,
+      "source": "FP8 stencil geometry",
+      "pinout": null,
+      "dnp": true,
+      "paste": false
+    },
     "pcb_placement_revision": "HX470-P7",
-    "pcb_nominal_size_mm": [122, 122],
+    "pcb_nominal_size_mm": [
+      122,
+      122
+    ],
     "pcb_nominal_wall_clearance_mm": 1,
-    "pcb_port_tabs": false,
-    "pcb_top_z_candidate_mm": 25.10,
+    "pcb_port_tabs": true,
+    "pcb_top_z_candidate_mm": 25.1,
     "pcb_baseline_cpu": "Intel Core Ultra 9 386H",
     "pcb_baseline_commit": "4aacbb77c3205fe273490513cfade49651e9f44b",
     "pcie_gen": 4,
     "pcie_native_lanes": 16,
     "required_external_root_ports": 11,
-    "root_ports_validated": false
+    "root_ports_validated": false,
+    "pcb_local_max_y_mm": 61.9
   },
   "alternative_drive_boards": {
     "m2": {

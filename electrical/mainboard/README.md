@@ -8,10 +8,10 @@
 
 ## 布局
 
-- 122 × 122 mm 居中板框，两个向内的沉板缺口，沿壳内轮廓内收 1 mm。四孔位置不动，外壳仍为 128 × 128 × 50 mm。上侧两组盘板各有时钟、12 V 保护和管理预留，中间保留高速扇出空间。左上 U26 为独立系统盘。
+- 122 × 122 mm 居中主体板框，两个沉板缺口和局部固定脚支撑耳，主体沿壳内轮廓内收 1 mm。四孔位置不动，外壳仍为 128 × 128 × 50 mm。上侧两组盘板各有时钟、12 V 保护和管理预留，中间保留高速扇出空间。左上 U26 为独立系统盘。
 - U1 依照 [HX470 选型依据](HX470.md)和 [Framework FP8 参考机](https://github.com/FrameworkComputer/Framework-Laptop-13/blob/main/Mainboard/Mainboard_Interfaces_Schematic_AMD_Ryzen_AI_300_Series.pdf)暂用 40 × 25 mm 外形，中心 (−1.55, −11) mm。左右布置 2 相 SOC、1 相 SR 和 3 相 VDD。每相电感靠近 APU，背面留出本地旁路。U21–U24 为 4 × 24 GB LPDDR5X 目标，实装支持和球图待确认。原 [386H 球位核验](ballout/README.md)只供历史参考。
 - 左侧排列充电、驱动和 EPR 保护，右侧排列辅助电源、12 V 降压、USB4/DP，下侧布置双输入选路、EC 和电池接口。背面安排 CPU、内存和电源去耦、充电互锁逻辑与测试点。
-- [P7 高度预算](P7.md)采用 PCB 顶面 Z=25.10 mm。两只横装沉板母座中心距 76 mm，轴高 25.00 mm，端面 Y=60.80 mm。请将同名 .kicad_pro 和 .kicad_dru 与板文件一起打开。
+- [P7 高度预算](P7.md)采用 PCB 顶面 Z=25.10 mm。两只横装沉板母座中心距 76 mm，轴高 25.00 mm，端面 Y=63.00 mm；外孔 10.00 × 4.20 mm / R1.20。请将同名 .kicad_pro 和 .kicad_dru 与板文件一起打开。
 
 ## 验收与复现
 

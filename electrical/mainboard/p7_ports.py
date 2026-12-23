@@ -1,15 +1,18 @@
 """JAE SJ122944 rev.1, mounting-side view, mm. +Y towards connectors."""
-import csv
+import csv,json
+from pathlib import Path
 from p3_parts import Footprint
 
 LIB='SM128_P7'
 NAME='JAE_DX07BD24JJ4R1100_mid'
 SETBACK=1.0
-DATUM=52.20
-MOUTH=60.80
+USB=json.loads((Path(__file__).resolve().parents[2]/"design.json").read_text())["usb_c"]
+DATUM=USB["datum_y_mm"]
+MOUTH=USB["trial_mouth_y_mm"]
 TOP=25.10
 CENTER=25.00
-CY=55.625
+OPENING=tuple(USB["through_opening_mm"][k] for k in ("width","height","radius"))
+CY=round(MOUTH-5.175,5)
 PARTS={'J3':(NAME,'JAE DX07BD24JJ4R1100 / EPR 48V 5A input trial'),
        'J4':(NAME,'JAE DX07BD24JJ4R1100 / USB4 DP 40G trial 5V only')}
 
@@ -35,21 +38,25 @@ def save(root):
 def route(base):
     # Clockwise on F.Cu. Datum Y+1.05 is the cut back. Two R0.5 tool reliefs.
     out=[]; arcs=[]
+    def top_y(x):
+        return round(max(a[1]+(x-a[0])*(b[1]-a[1])/(b[0]-a[0]) for a,b in zip(base,base[1:]+base[:1]) if a[0]!=b[0] and min(a[0],b[0])<=x<=max(a[0],b[0])),4)
     for a,b in zip(base,base[1:]+base[:1]):
         if a[1]<50 or a[0]<=b[0]:
             out.append(a)
             continue
-        if not any(abs(a[0]-cx)<=7.05 for cx in (-38,38)):
+        if not any(abs(a[0]-cx)<=7.50 for cx in (-38,38)):
             out.append(a)
         for cx in (38,-38):
-            if a[0]>cx+7.05>=b[0]:
+            if a[0]>cx+7.50>=b[0]:
                 if cx<0:out.append((-29.55,60.975))
-                for dx,dy in [(7.05,7.5),(4.7,7.5),(4.7,2.05),(4.7,1.05),
-                              (-4.7,1.05),(-4.7,2.05),(-4.7,7.5),(-7.05,7.5)]:
+                out.append((cx+7.5,top_y(cx+7.5)))
+                for dx,dy in [(7.50,7.5),(4.7,7.5),(4.7,2.05),(4.7,1.05),
+                              (-4.7,1.05),(-4.7,2.05),(-4.7,7.5),(-7.50,7.5)]:
                     pt=(round(cx+dx,4),round(DATUM+dy,4))
                     if (dx,dy) in [(4.7,1.05),(-4.7,2.05)]:
                         arcs.append((out[-1],(round(cx+dx*5.2/4.7,4),round(DATUM+1.55,4)),pt))
                     out.append(pt)
+                out.append((cx-7.5,top_y(cx-7.5)))
                 if cx>0:out.append((29.55,60.975))
     assert len(arcs)==4
     return out,arcs
@@ -59,4 +66,4 @@ def review(root,items):
         out=csv.writer(s,lineterminator='\n')
         out.writerow(['位号','型号','口面中心 X','口面 Y','轴线 Z','安装面 Z','定位孔基准 Y','通孔宽','通孔高','通孔 R','状态'])
         for q in sorted((i for i in items if i['ref'] in PARTS),key=lambda a:a['ref']):
-            out.writerow([q['ref'],'DX07BD24JJ4R1100',q['x'],MOUTH,CENTER,TOP,DATUM,14.4,8.4,3.2,'横装沉板，禁装，未接网'])
+            out.writerow([q['ref'],'DX07BD24JJ4R1100',q['x'],MOUTH,CENTER,TOP,DATUM,*OPENING,'横装沉板，禁装，未接网'])

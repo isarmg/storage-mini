@@ -41,7 +41,13 @@ def vol(s):
     BRepGProp.VolumeProperties_s(s,props)
     return props.Mass()
 root=Path(__file__).resolve().parent
-ports=[(-38,25),(38,25)]
+usb=json.loads((root.parents[2]/"design.json").read_text())["usb_c"]
+ports=list(zip(usb["x_mm"],usb["trial_center_z_mm"]))
+shift=usb["trial_mouth_y_mm"]-60.8
+DATUM=usb["datum_y_mm"]
+MOUTH=usb["trial_mouth_y_mm"]
+OPENING=tuple(usb["through_opening_mm"][k] for k in ("width","height","radius"))
+POCKET=tuple(usb["internal_relief_mm"][k] for k in ("width","height","radius","end_y"))
 
 def rounded(x,z,w,h,r,y,end=66):
     # X-Z section, true arcs extruded in the mating direction
@@ -106,46 +112,56 @@ def pcb(data):
             holes.append((s*4.40,-1.625,1.5,.75))
             holes.extend((s*6.25,y,.75,l) for y,l in [(.1,1.5),(3.15,1.7),(5.85,1.7)])
         for dx,dy,w,d in holes:
-            board=BRepAlgoAPI_Cut(board,slot(x+dx,52.2+dy,w,d)).Shape()
+            board=BRepAlgoAPI_Cut(board,slot(x+dx,DATUM+dy,w,d)).Shape()
     return board
 
 def trial(x,z):
     # Simplified mounting bracket and hollow horizontal shell.
-    shell=rounded(x,z,8.94,3.14,1.29,53.4,60.8)
-    rim=BRepPrimAPI_MakeBox(gp_Pnt(x-5.1,50.45,25.10),10.2,4.3,2.1).Shape()
-    cap=BRepPrimAPI_MakeBox(gp_Pnt(x-4.8,53.1,26.44),9.6,3.2,1.21).Shape()
-    for part in [rim,cap]+[BRepPrimAPI_MakeBox(gp_Pnt(x+sign*5.55-.825,51,25.1),1.65,7.7,.5).Shape() for sign in (-1,1)]:
+    shell=rounded(x,z,8.94,3.14,1.29,53.4+shift,MOUTH)
+    rim=BRepPrimAPI_MakeBox(gp_Pnt(x-5.1,50.45+shift,25.10),10.2,4.3,2.1).Shape()
+    cap=BRepPrimAPI_MakeBox(gp_Pnt(x-4.8,53.1+shift,26.44),9.6,3.2,1.21).Shape()
+    for part in [rim,cap]+[BRepPrimAPI_MakeBox(gp_Pnt(x+sign*5.55-.825,51+shift,25.1),1.65,7.7,.5).Shape() for sign in (-1,1)]:
         shell=BRepAlgoAPI_Fuse(shell,part).Shape()
-    return BRepAlgoAPI_Cut(shell,rounded(x,z,8.64,2.84,1.14,55.8,62)).Shape()
+    return BRepAlgoAPI_Cut(shell,rounded(x,z,8.64,2.84,1.14,55.8+shift,62+shift)).Shape()
 
 if __name__=='__main__':
     data=json.loads((root.parents[2]/'electrical/mainboard/placement.json').read_text())
     assert data['revision']=='HX470-P7' and data['usb_axis_z_mm']==25==data['board_top_z_candidate_mm']-.10
-    assert data['pcb_thickness_mm']==1.6 and data['port_mouth_y_mm']==60.8
+    assert data['pcb_thickness_mm']==1.6 and data['port_mouth_y_mm']==MOUTH
     lower=read(root.parent/'SM128-L50-lower-housing.step')
     lid=read(root.parent/'SM128-L50-top-lid.step')
     tr=gp_Trsf()
     tr.SetTranslation(gp_Vec(0,0,48))
     lid=BRepBuilderAPI_Transform(lid,tr,True).Shape()
     for x,z in ports:
-        tool=rounded(x,z,14.4,8.4,3.2,59)
+        tool=rounded(x,z,*OPENING,59)
+        pocket=rounded(x,z,*POCKET[:3],59,POCKET[3])
+        tool=BRepAlgoAPI_Fuse(tool,pocket).Shape()
         cut=BRepAlgoAPI_Cut(lower,tool)
         cut.SimplifyResult()
         print(x,'removed volume',vol(lower)-vol(cut.Shape()))
-        assert 220 < vol(lower)-vol(cut.Shape()) < 235
+        assert 0 < vol(lower)-vol(cut.Shape()) < 180
         lower=cut.Shape()
     lower=write('lower-housing',lower)
     write('enclosure',lower,lid)
     board=pcb(data)
+    clash=BRepAlgoAPI_Common(lower,board)
+    assert clash.IsDone()
+    print("Housing-PCB overlap",vol(clash.Shape()),flush=True)
+    assert abs(vol(clash.Shape()))<.00001
     write('fit-study',lower,board,*[trial(x,z) for x,z in ports])
     for x,z in ports:
-        plug=rounded(x,z,13,7,2.5,60.80,70)
+        plug=rounded(x,z,13,7,2.5,usb["mated_overmold_min_front_y_mm"],70)
         print(x,'13x7 gauge distances to wall and board',distance(lower,plug),distance(board,plug))
+        for dx in (-.15,.15):
+            for dz in (-.15,.15):
+                pin=rounded(x+dx,z+dz,8.4,2.6,1.1,MOUTH,65)
+                assert distance(lower,pin)>=.64
     if len(sys.argv)>1:
         source=read(sys.argv[1])
         for x,z in ports:
             # CAD X is drawing X. CAD Y is up and +Z is insertion face.
-            tr.SetValues(1,0,0,x,0,0,1,55.8,0,1,0,z)
+            tr.SetValues(1,0,0,x,0,0,1,55.8+shift,0,1,0,z)
             body=BRepBuilderAPI_Transform(source,tr,True).Shape()
             print(x,'JAE envelope',bounds(body))
             collision=BRepAlgoAPI_Common(board,body)
