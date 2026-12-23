@@ -108,7 +108,7 @@ def peripherals(add):
             passive(f'C{362+i*2+j}',role+' / bypass TBD',x+j*5,y+3.45,'APU_AUX','0603')
     for i,(x,rail) in enumerate([(-13,'VDD2'),(-4,'VDDQ')]):
         chip(f'U{36+i}',f'LPDDR5X {rail} regulator / TBD',x,25.7,3,3,1,'MEM_PWR')
-        coil(f'L{12+i}',f'LPDDR5X {rail} / L TBD',x+4.3,25.7,'MEM_PWR')
+        coil(f'L{12+i}',f'LPDDR5X {rail} / L TBD',x+4.3,(25.1 if i==0 else 25.7),'MEM_PWR')
     for i,x in enumerate((-27,-10.3,6.3,23)):
         for n,(dx,dy) in enumerate([(-4,-5),(0,-5),(4,-5),(-4,5),(0,5),(4,5)]):
             passive(f'C{370+6*i+n}',f'U{21+i} local LPDDR bypass / TBD',x+dx,13+dy,
@@ -116,18 +116,19 @@ def peripherals(add):
     # AON and drive bias, kept on the top face. D1/D2 are the isolated logic OR candidates.
     # Independent local AON converter; external protected source inputs not connected yet.
     for i,x in enumerate((-19.4,-11.65),1):
-        add('D'+str(i),'STPS1H100A / isolated AON OR candidate',x,(29.65 if i==1 else 29.95),5.3,2.8,2.4,
+        add('D'+str(i),'STPS1H100A / isolated AON OR candidate',x,(29.50 if i==1 else 29.45),5.3,2.8,2.4,
             'metal','Diode_SMD/D_SMA',group='AON',rot=180 if i==1 else 0)
-    add('U38','LM5165YDRCR / 3.3V AON COT',-16.0,33.75,3,3,1,'ic',
+    add('U38','LM5165YDRCR / 3.3V AON COT',-16.0,33.30,3,3,1,'ic',
         'Package_SON/Texas_DRC0010J',group='AON',rot=90)
-    add('L14','Coilcraft LPS5030-154MRC / 150uH',-16,40.1,5,5,3,'coil',
-        'Inductor_SMD/L_Coilcraft_LPS5030',group='AON',rot=90)
-    passive('C450','Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input',-12.7,34.15,'AON','1206',rot=90)
-    passive('C451','Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output',-10.8,39.4,'AON','0805')
-    passive('R450','0.50 ohm 5% / AON COT ripple ESR',-9.8,37.9,'AON',rot=180)
+    add('L14','Coilcraft LPS6235-154MRC / 150uH 400V',-15.75,39.65,6.21,6.21,3.63,'coil',
+        'SM128_Coilcraft/LPS6235',group='AON',rot=90)
+    passive('C450','Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input',-12.7,33.75,'AON','1206',rot=90)
+    passive('C451','Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output',-10.3,39.6,'AON','0805')
+    passive('R450','0.50 ohm 5% / AON COT ripple ESR',-9,37.9,'AON',rot=180)
     passive('C452','33nF 10V X7R / AON soft-start',-18.9,34.0,'AON')
-    passive('R451','121k 1% / AON COT frequency',-11.8,37.7,'AON')
+    passive('R451','121k 1% / AON COT frequency',-11.1,37.7,'AON')
     passive('R452','10k 1% / AON PGOOD pull-up',-9.7,33.1,'AON')
+    passive('R453','24.9k 0.1% / AON ILIM 180mA preset',-21,32.65,'AON')
     chip('U39','LM5164 candidate / gated DRV_SUP',-36.5,-5.3,6.2,5,1.75,'DRIVER',
          'SM128_TI/TI_DDA0008B')
     coil('L15','Driver bias / L TBD',-33.1,2.25,'DRIVER')
@@ -143,15 +144,15 @@ def peripherals(add):
            ('U42','TPS3430 window watchdog',-18.5,29,3,3,1,'SM128_TI/TI_DRC0010R'),
            ('U43','SN74LVC1G74 arm latch / VSSOP trial',-13,29,3.4,2.4,.9,'SM128_TI/TI_DCU0008A'),
            ('U44','SN74LVC1G11 permit gate A',-24,35,3.2,3,1.25,sot),
-           ('U45','SN74LVC1G11 permit gate B',-18.5,35,3.2,3,1.25,sot),
-           ('U46','SN74LVC1G11 final gate',-13,35,3.2,3,1.25,sot),
+           ('U45','SN74LVC1G11 permit gate B',-19.25,35.2,3.2,3,1.25,sot),
+           ('U46','SN74LVC1G11 final gate',-10.5,35,3.2,3,1.25,sot),
            ('U47','Independent DRV window monitor TBD',-31,24.5,3,3,1,None),
            ('Q42','CSD13380F3 CE sink / package TBD',-41.4,14.5,1.3,1.1,.65,None),
            ('Q43','Driver discharge switch TBD',-36.4,-5.3,2,2,.9,None)]
     for ref,val,x,y,w,d,h,lib in parts:
         chip(ref,val,x,y,w,d,h,'INTERLOCK',lib,'B')
     for i,(x,y) in enumerate([(-24,31.35),(-18.5,31.75),(-13,31.35),(-24,37.5),(-18.5,37.5),
-                              (-13,37.5),(-31,27),(-16,39),(-11,39),(-37,-8.6),(-33,-8.6)]):
+                              (-13,37.5),(-31,27),(-16,39),(-10,41.6),(-37,-8.6),(-33,-8.6)]):
         passive(f'C{400+i}','Local AON / monitoring bypass TBD',x,y,'INTERLOCK',
                 '0603' if i>6 else '0402','B')
     for i,role in enumerate(('CE AON pull-up 10k trial','CE gate default low','ARM default low','AON reset pull',

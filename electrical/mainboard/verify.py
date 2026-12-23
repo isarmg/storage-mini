@@ -12,10 +12,10 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==429
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==430
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
-assert sum(a['side']=='F' for a in p)==213
+assert sum(a['side']=='F' for a in p)==214
 pending=set()
 assert {a['ref'] for a in p if not a['pads']}==pending
 assert pcbnew.ToMM(board.GetDesignSettings().GetBoardThickness())==meta['pcb_thickness_mm']==1.6
@@ -625,3 +625,24 @@ for ref, nets in CAPS.items():
 assert 228 < charge['In1_ground_mm2'] < 230
 assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() not in aon.SCHEME)==100
 print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')
+
+# Coilcraft document 587-2: actual F.Cu land outlines after rotation,
+# checked independently of the footprint-generator parameters.
+ind = refs['L14']
+assert 'LPS6235-154MRC' in ind.GetValue()
+assert ind.GetOrientationDegrees()%360 == 90
+left = [(-1,-3.3),(-2.1,-3.3),(-3.3,-2.125),(-3.3,2.125),
+        (-2.1,3.3),(-1,3.3),(-1,2.125),(-2.1,.9),(-2.1,-.9),(-1,-2.125)]
+for z in ind.Pads():
+    assert z.GetShape()==pcbnew.PAD_SHAPE_CUSTOM
+    expected=pcbnew.SHAPE_POLY_SET();expected.NewOutline()
+    for x,y in left:
+        a=world(ind,x if z.GetNumber()=='1' else -x,y);expected.Append(a.x,a.y)
+    diff=pcbnew.SHAPE_POLY_SET(polygon(z));diff.BooleanXor(expected)
+    assert diff.Area()==0,(z.GetNumber(),diff.Area())
+    assert abs(polygon(z).Area()/1e12-10.4425)<1e-8
+    assert z.GetNetname()=={'1':'AON_3V3','2':'AON_SW'}[z.GetNumber()]
+ilim=refs['R453']
+assert '24.9k' in ilim.GetValue()
+assert {z.GetNumber():z.GetNetname() for z in ilim.Pads()}=={'1':'AON_ILIM','2':'AON_GND'}
+print('LPS6235: independent exact two 10-vertex copper lands and R453 ILIM physical net verified.')

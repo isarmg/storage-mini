@@ -9,8 +9,8 @@ R=pathlib.Path(__file__).resolve().parent.parent
 g=json.loads((R/'mechanical/geometry.json').read_text())
 d=json.loads((R/'design.json').read_text())
 assert d['platform']=='SM128-L50' and d['outer_mm']==[128,128,50]
-b=p.LoadBoard(str(R/'storage/pcb/SM128-M2.kicad_pcb'))
-s=p.SHAPE_POLY_SET();assert b.GetBoardPolygonOutlines(s,False) and s.OutlineCount()==1
+board=p.LoadBoard(str(R/'storage/pcb/SM128-M2.kicad_pcb'))
+s=p.SHAPE_POLY_SET();assert board.GetBoardPolygonOutlines(s,False) and s.OutlineCount()==1
 o=s.Outline(0)
 outer=[(p.ToMM(o.CPoint(i).x)-75,p.ToMM(o.CPoint(i).y)-75) for i in range(o.PointCount())]
 shell=[tuple(i) for i in g['inner']]
@@ -112,4 +112,43 @@ if '--svg' in sys.argv:
  body.append('<text x="750" y="706" font-size="14">未计排线、绝缘、TIM、固定及加工公差。</text>')
  body.extend(['</g>','</svg>'])
  out=R/'cooling-dock/figures/sm128-bridge-clearance.svg'
+ out.write_text('\n'.join(body)+'\n',encoding='utf-8')
+
+if '--svg-y' in sys.argv:
+ def pts(poly):return ' '.join(f'{382+5*x:.3f},{392+5*y:.3f}' for x,y in poly)
+ a=fit(1,1,-35,35);b=fit(1,-1,-35,35)
+ plus=[(-35,a[1]-2),(35,a[1]-2),(35,a[1]),(-35,a[1])]
+ minus=[(-35,-b[1]),(35,-b[1]),(35,-b[1]+2),(-35,-b[1]+2)]
+ assert a[0]>=2 and b[0]>=2
+ body=['<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">',
+ '<rect width="1100" height="760" fill="#fff"/>','<g font-family="Noto Sans CJK SC, sans-serif" fill="#163042">',
+ '<text x="40" y="42" font-size="26" font-weight="bold">SM128-L50 · M.2 A1 盘板前后铜热桥预留</text>']
+ def poly(P,fill,stroke,sw=1,alpha=1):
+  body.append(f'<polygon points="{pts(P)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" opacity="{alpha}"/>')
+ poly([tuple(i) for i in g['outer']],'#d8e2e8','#536c7a',2)
+ poly(shell,'#fff','#486671',2)
+ poly(outer,'#c8e4d6','#38846c',2,.92)
+ for P in slots:poly(P,'#8dbce8','#376fa2',1.5,.9)
+ # Draw genuine top-level service footprint bounds directly from PCB.
+ for f in board.GetFootprints():
+  if f.GetPadCount():continue
+  q=f.GetBoundingBox(False,False)
+  x0,y0,x1,y1=[p.ToMM(v)-75 for v in (q.GetLeft(),q.GetTop(),q.GetRight(),q.GetBottom())]
+  poly([(x0,y0),(x1,y0),(x1,y1),(x0,y1)],'#dfb57b','#876138',1.0,.8)
+ poly(plus,'#d1a65b','#94702b',2,.95);poly(minus,'#d1a65b','#94702b',2,.95)
+ # Rail ends are open candidates for flex route; no actual flex is asserted.
+ for x,y in [(-35,-61.5),(35,-61.5)]:
+  body.append(f'<circle cx="{382+5*x}" cy="{392+5*y}" r="6" fill="none" stroke="#b73232" stroke-width="2"/>')
+ for u,t in [(83,'真实 A1 盘板轮廓'),(125,'5个 SSD 联合占位（名义）'),(167,'两块 2mm × 70mm 热桥（占位）'),(209,'待定接口及电源器件包络')]:
+  body.append(f'<text x="766" y="{u}" font-size="16">{t}</text>')
+ for y,c in [(69,'#c8e4d6'),(111,'#8dbce8'),(153,'#d1a65b'),(195,'#dfb57b')]:
+  body.append(f'<rect x="735" y="{y}" width="22" height="18" rx="2" fill="{c}" stroke="#49606c"/>')
+ for y,t,v in [(277,'真实 Y 向 PCB 边缘最大铜桥厚',f'{a[0]:.2f} mm / 侧'),(354,'两侧铜桥候选截面','2 mm × 70 mm / 侧'),(431,'预留后名义附加净空',f'{a[0]-2:.2f} mm / 侧'),(508,'仅铜体理想 G','6.24 W/K（非实测）')]:
+  body.append(f'<text x="750" y="{y}" font-size="17" fill="#526475">{t}</text>')
+  body.append(f'<text x="750" y="{y+34}" font-size="24" font-weight="bold">{v}</text>')
+ body.append('<text x="750" y="601" font-size="15" fill="#aa3030">红圈：热桥端部须验证排线转弯。</text>')
+ body.append('<text x="750" y="630" font-size="14">热桥未加工出模，实际柔板未选型。</text>')
+ body.append('<text x="750" y="656" font-size="14">不等于完整装配、压力或热阻验证。</text>')
+ body.extend(['</g>','</svg>'])
+ out=R/'cooling-dock/figures/sm128-bridge-clearance-a1.svg'
  out.write_text('\n'.join(body)+'\n',encoding='utf-8')

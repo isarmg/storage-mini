@@ -73,6 +73,7 @@ def label(msg,x,y,h=.9,layer=p.F_SilkS,angle=0):
     t.SetTextThickness(MM(min(.23,h*.16)))
     t.SetPosition(pt(x,y))
     t.SetTextAngle(p.EDA_ANGLE(angle,p.DEGREES_T))
+    if layer==p.B_SilkS: t.SetMirrored(True)
     b.Add(t)
 
 
@@ -102,7 +103,7 @@ def block(ref, kind, x, y, value):
 
 
 def service(m):
-    y = -55.5
+    y = -54.0 if m else -55.5
     block('J10','BTB',-23,y,'PCIe / sideband flex')
     block('J11','12V',-3,y,'Dedicated protected input')
     block('U2','CLK',26,y,'Local clock fanout')
@@ -112,16 +113,16 @@ def service(m):
         block('L1','IND',16,y,'Buck inductor')
         for i,x in enumerate([-25,-16,-7,2,11],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
-        label('SM128   /   M.2   5X',-16,59.25,1.05)
-        label('REV A0    NO FAB',20,59.2,.85)
+        label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
+        label('REV A1    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
             block(f'U{10+i}','SW',x,y,f'S{i} 12V protection')
         label('SM128    /    E1.S   3X',-21,-51.8,.82)
         label('A1    NO FAB',7,-51.8,.82)
-    label('DATA    /    J10',-23,-59.7,.8)
-    label('12V IN',-3,-59.3,.8)
+    label('DATA    /    J10',-23,-57.9 if m else -59.7,.8,layer=p.B_SilkS if m else p.F_SilkS)
+    label('12V IN',-3,-57.9 if m else -59.3,.8,layer=p.B_SilkS if m else p.F_SilkS)
 
 
 def m2_window(t):
@@ -145,14 +146,15 @@ def drive(t, start, end, width, text, angle):
 
 
 def m2():
-    # Polygon follows the inner shell with reliefs for the two vertical USB-C ports.
-    right = [(42,-60.5),(49,-58),(55,-54.5),(58.5,-49),(60.5,-42),
+    # Reserve Y±58.8 mm straight edges for the two copper bridge corridors;
+    # keep X sides and socket/window geometry unchanged. Top-facing flex escape TBD.
+    right = [(42,-58.8),(49,-58),(55,-54.5),(58.5,-49),(60.5,-42),
              (60.5,42),(58.5,49),(55,54.5),(49,58),(43,60),(43,48.5),
-             (33,48.5),(33,60.5)]
+             (33,48.5),(33,58.8)]
     # Left USB-C relief is above the bottom rib. Keep the window and tab clear.
-    left = [(-33,60.5),(-33,49),(-43,49),(-43,60),(-49,58),(-55,54.5),
+    left = [(-33,58.8),(-33,49),(-43,49),(-43,60),(-49,58),(-55,54.5),
             (-58.5,49),(-60.5,42),(-60.5,-42),(-58.5,-49),(-55,-54.5),
-            (-49,-58),(-42,-60.5)]
+            (-49,-58),(-42,-58.8)]
     path(right+left+[right[0]])
     for i,g in enumerate(G['m2'],1):
         x,y = g['center']
@@ -288,7 +290,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A1' if code=='E1S' else 'A0'
+        rev = 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)

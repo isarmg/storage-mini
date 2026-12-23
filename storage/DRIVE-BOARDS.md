@@ -1,6 +1,6 @@
 # 两种盘板，共用同一主机
 
-[KiCad 盘板与检查结果](pcb/README.md) · [五槽 M.2 A0](pcb/SM128-M2.kicad_pcb) · [三槽 E1.S A1](pcb/SM128-E1S.kicad_pcb)。已画候选母座、开槽和局部电源铜线。M.2 固定脚边距和 E1.S 装配冲突尚未解决，禁止投板。
+[KiCad 盘板与检查结果](pcb/README.md) · [五槽 M.2 A1](pcb/SM128-M2.kicad_pcb) · [三槽 E1.S A1](pcb/SM128-E1S.kicad_pcb)。已画候选母座、开槽和局部电源铜线。[M.2 A1](pcb/M2-A1-THERMAL-CORRIDOR.md)前后板边预留2mm热桥，候选FPC绕行仍未核验。M.2 固定脚边距和 E1.S 装配冲突尚未解决，禁止投板。
 
 每种盘板成对更换，不在一层混插两个协议脚位。两种都是 NVMe/PCIe，但母座、供电和边带不同。BTB 的最终针脚表必须包含足够地针、REFCLK、PERST# 与所需控制、在位与板型识别。主板保持电源默认关闭，识别正确的盘板后才选择对应电源/复位时序。最终互换性不以连接器外观判定。
 

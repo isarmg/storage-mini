@@ -1,0 +1,29 @@
+{
+  "added_refs": [
+    "R453"
+  ],
+  "baseline_commit": "e838bf1aed9619030f721feea04ad21b0397cde1",
+  "board_edges_exact": 129,
+  "changed_old_refs": [
+    "C408",
+    "C450",
+    "C451",
+    "D1",
+    "D2",
+    "L12",
+    "L14",
+    "R450",
+    "R451",
+    "U38",
+    "U45",
+    "U46"
+  ],
+  "non_aon_exact_copper_objects": 427,
+  "old_zones_exact": [
+    "CHG_PGND",
+    "GND"
+  ],
+  "total_copper_objects": 514,
+  "total_footprints": 430,
+  "total_pads": 5198
+}
