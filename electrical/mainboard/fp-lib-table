@@ -5,4 +5,6 @@
   (lib (name "SM128_P3")(type "KiCad")(uri "${KIPRJMOD}/SM128_P3.pretty")(options "")(descr "P3 unassigned package trials"))
   (lib (name "SM128_P4")(type "KiCad")(uri "${KIPRJMOD}/SM128_P4.pretty")(options "")(descr "P4 battery and redriver trial lands"))
   (lib (name "SM128_P5")(type "KiCad")(uri "${KIPRJMOD}/SM128_P5.pretty")(options "")(descr "FP8 geometry experiment. No AMD pin assignments."))
+  (lib (name "SM128_P6")(type "KiCad")(uri "${KIPRJMOD}/SM128_P6.pretty")(options "")(descr "P6 vertical side-entry USB-C trials"))
+  (lib (name "SM128_P7")(type "KiCad")(uri "${KIPRJMOD}/SM128_P7.pretty")(options "")(descr "JAE mid-mount USB-C SJ122944"))
 )

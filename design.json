@@ -1,6 +1,6 @@
 {
   "platform": "SM128-L50",
-  "status": "hx470_p5_provisional_placement_not_for_fabrication",
+  "status": "hx470_p7_provisional_placement_not_for_fabrication",
   "outer_mm": [
     128,
     128,
@@ -26,14 +26,19 @@
   },
   "usb_c": {
     "count": 2,
-    "orientation": "vertical",
+    "orientation": "horizontal",
     "pitch_mm": 76,
     "x_mm": [
       -38,
       38
     ],
-    "z_not_fixed": true,
-    "mount": "both side-entry flag receptacles directly on common mainboard",
+    "z_not_fixed": false,
+    "trial_center_z_mm": [25.00, 25.00],
+    "trial_mouth_y_mm": 60.80,
+    "trial_receptacles": ["JAE DX07BD24JJ4R1100", "JAE DX07BD24JJ4R1100"],
+    "trial_sidewall_step": "mechanical/enclosure/P7/SM128-P7-enclosure.step",
+    "through_opening_mm": {"width": 14.4, "height": 8.4, "radius": 3.2, "recess": false},
+    "mount": "both side-entry horizontal mid-mount receptacles on common mainboard",
     "io_daughterboard": false,
     "right_usb4_dp_connector_validated": false
   },
@@ -54,8 +59,11 @@
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
     "cpu_land_trial": {"count": 1270, "source": "FP8 stencil geometry", "pinout": null, "dnp": true, "paste": false},
-    "pcb_placement_revision": "HX470-P5",
-    "pcb_top_z_candidate_mm": 25.05,
+    "pcb_placement_revision": "HX470-P7",
+    "pcb_nominal_size_mm": [122, 122],
+    "pcb_nominal_wall_clearance_mm": 1,
+    "pcb_port_tabs": false,
+    "pcb_top_z_candidate_mm": 25.10,
     "pcb_baseline_cpu": "Intel Core Ultra 9 386H",
     "pcb_baseline_commit": "4aacbb77c3205fe273490513cfade49651e9f44b",
     "pcie_gen": 4,

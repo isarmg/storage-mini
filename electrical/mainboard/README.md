@@ -1,17 +1,17 @@
-# SM128-L50 共用主板 · HX470 P5
+# SM128-L50 共用主板 · HX470 P7
 
-[KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/front.png) · [背面](renders/back.png) · [正面铜层](renders/top-copper.png) · [斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
+[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/front.png) · [背面](renders/back.png) · [正面铜层](renders/top-copper.png) · [斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-**仅供双面布局评审，禁止制板或上电。** 全板 423 个位置，正面 207、背面 216。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,168 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
+**仅供双面布局评审，禁止制板或上电。** 全板 423 个位置，正面 207、背面 216。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,184 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
 [P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 
 ## 布局
 
-- 沿用 112 × 112 mm 基础板框、四孔和 128 × 128 × 50 mm 外壳。仅在两个 USB-C 座下方延伸板边，板框最大包络 112 × 116.1 mm。所有接口中心沿用 P2。上侧两组盘板各有时钟、12 V 保护和管理预留，中间保留高速扇出空间。左上 U26 为独立系统盘。
+- 122 × 122 mm 居中板框，两个向内的沉板缺口，沿壳内轮廓内收 1 mm。四孔位置不动，外壳仍为 128 × 128 × 50 mm。上侧两组盘板各有时钟、12 V 保护和管理预留，中间保留高速扇出空间。左上 U26 为独立系统盘。
 - U1 依照 [HX470 选型依据](HX470.md)和 [Framework FP8 参考机](https://github.com/FrameworkComputer/Framework-Laptop-13/blob/main/Mainboard/Mainboard_Interfaces_Schematic_AMD_Ryzen_AI_300_Series.pdf)暂用 40 × 25 mm 外形，中心 (−1.55, −11) mm。左右布置 2 相 SOC、1 相 SR 和 3 相 VDD。每相电感靠近 APU，背面留出本地旁路。U21–U24 为 4 × 24 GB LPDDR5X 目标，实装支持和球图待确认。原 [386H 球位核验](ballout/README.md)只供历史参考。
 - 左侧排列充电、驱动和 EPR 保护，右侧排列辅助电源、12 V 降压、USB4/DP，下侧布置双输入选路、EC 和电池接口。背面安排 CPU、内存和电源去耦、充电互锁逻辑与测试点。
-- [高度预算](DOUBLE-SIDED-LAYOUT.md)采用 PCB 顶面 Z=25.05 mm 候选。USB-C 中心距 76 mm，端面 Y=63.4 mm。两端口与均热板、开孔和盘板的装配仍待解决。
+- [P7 高度预算](P7.md)采用 PCB 顶面 Z=25.10 mm。两只横装沉板母座中心距 76 mm，轴高 25.00 mm，端面 Y=60.80 mm。请将同名 .kicad_pro 和 .kicad_dru 与板文件一起打开。
 
 ## 验收与复现
 
@@ -34,7 +34,7 @@
 
 - USB-C 外电和受保护电池各有独立 LM74800（U20/U25）与一组 100 V 共漏背靠背 MOSFET（QPS1/2 与 QBS1/2）。这是在 USB-C EPR 专用隔离和电池包保护板之后的 **SYS_VIN 选路**，不把两级保护合并，也不改变独立充电回路。按 [LM74800 DRR0012E 铜图](https://www.ti.com/lit/ds/symlink/lm7480-q1.pdf#page=44) 和 [CSD19531Q5A §7.2](https://www.ti.com/lit/ds/symlink/csd19531q5a.pdf#page=10) 制作封装，后者实做同网共漏的带齿铜面；PCB 封装 5 代表封装并联漏极 5–8。
 - 新增两组电荷泵/旁路、使能/欠压与过压分压位置。CAP 槽以直流偏置下的有效容量至少 100 nF 为前提。仍需为 48 V 档验证瞬态钳位后不超 LM74800 65 V 工作范围，按功率管 SOA 验浪涌、温升和带载切换；互锁、截止门槛、铜厚、保险和瞬态保护还没有生产定值。不能按 100 V 管额定值推断整个输入支路耐压。
-- EEPROM 到 PD 控制器的摆件中心距由约 24.0 mm 减到 12.2 mm；USB4 重定时器到母座的相对纵向距离缩短 2.6 mm，两者外形之间当前名义前后间隔 1.75 mm。重定时器去耦、接口 ESD、CCG8S 去耦和 12 V 反馈滤波一并挪近对应位置；这些是机械间距，不是布线长或信号完整性结果。母座仍保留前版未定边界。
+- EEPROM 到 PD 控制器的摆件中心距由约 24.0 mm 减到 12.2 mm；P7 中 U8 与 J4 外形之间的名义前后间隔为 3.10 mm。重定时器去耦、接口 ESD、CCG8S 去耦和 12 V 反馈滤波一并挪近对应位置；这些是机械间距，不是布线长或信号完整性结果。母座最新边界见 [P7](P7.md)。
 - CPU 到硬盘 BTB 的中央扇出带保持完整，增加自动禁占检查。正反、斜视、接口图仍由同一实际 KiCad 文件重新渲染。现阶段只有摆件、铜焊盘和局部验证，不做量产放行。
 
 [背面去耦实查](ballout/REAR-DECOUPLING.md)以原厂球位和当前摆件同时检查四种未锁定的装配轴向。位置与实际电源球接近程度随轴向变化；板上焊盘数量及位置暂不变。

@@ -7,13 +7,12 @@ d=Path(__file__).resolve().parent
 meta=json.loads((d/'placement.json').read_text())
 shell=json.loads((d/'../../mechanical/geometry.json').read_text())
 p=meta['components']
-# The inherited main region is convex. Keep its original checks and test the
-# two local nonconvex tongue extensions separately, including real Edge.Cuts.
+# Use the base hull for the common region. The P7 notches and contacts are checked in check_p3.
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)==len(list(board.GetFootprints()))==423
-assert meta['revision']=='HX470-P5' and meta['cpu_ballout_verified'] is False
+assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
 assert sum(a['side']=='F' for a in p)==207
 pending=set()
@@ -44,14 +43,15 @@ for i in range(4):
 z=meta['board_top_z_candidate_mm']
 back=z-meta['pcb_thickness_mm']-max(a['h'] for a in p if a['side']=='B')-22
 front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4'))
-assert round(back,4)>=.2 and round(front,4)>=.95
+assert z==25.10 and round(back,4)>=.25 and round(front,4)>=.90
+assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
 assert len(list(board.GetTracks()))==427
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
-assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) < -5.99
+assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) <= -.9999
 for u in p:
     f=refs[u['ref']]
     assert pcbnew.ToMM(f.GetPosition().x)==round(u['x']+75,6)
@@ -68,10 +68,14 @@ for u in p:
         model,=list(f.Models())
         assert (d/model.m_Filename.replace('${KIPRJMOD}/','')).is_file(),u['ref']
     if u['ref'] in {'J3','J4'}:
-        assert u['pattern'].startswith('SM128_P3/') and u['y']-u['d']/2<55.5
+        assert u['pattern'].startswith('SM128_P7/') and abs(u['y']-u['d']/2-50.45)<1e-6
         assert f.GetAttributes()&pcbnew.FP_DNP
-        assert abs(u['y']+u['d']/2-63.4)<1e-6
-        continue # USB shell deliberately overhangs the board toward the I/O wall.
+        assert abs(u['y']+u['d']/2-60.8)<1e-6
+        assert (u['w'],u['d'],u['h'])==(12.75,10.35,2.55)
+        continue
+    for cx in (-38,38):
+        # Keep other packages behind the entire cut, including the two end reliefs.
+        assert abs(u['x']-cx)>u['w']/2+7.05 or u['y']+u['d']/2<53.25,u['ref']
     for x,y in itertools.product([u['x']-u['w']/2,u['x']+u['w']/2],[u['y']-u['d']/2,u['y']+u['d']/2]):
         assert all((q[0]-r[0])*(y-r[1])-(q[1]-r[1])*(x-r[0])>=0 for r,q in zip(o,o[1:]+o[:1])),u['ref']
 for a,b in itertools.combinations(p,2):
@@ -101,7 +105,7 @@ if a1.is_file():
     layout=runpy.run_path(str(a1))
     ymax=max(y for socket in layout['SOCKETS'] for x,y in layout['body'](*socket))
     gap=min(pos[k]['y']-pos[k]['d']/2 for k in ('J3','J4'))-ymax
-    assert gap>=3.1-1e-6
+    assert gap>=4.45-1e-6
     print('E1.S A1 drive body to USB envelope Y clearance mm:',round(gap,3))
 # Verify the 42 P2 substitutions on the actual board, including pad numbers,
 # not just the placement log. No fabricated connections on trial footprints.
@@ -159,7 +163,9 @@ check_p5(refs,meta,d)
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
 for part in (i for i in p if i['ref'] in {'J3','J4'}):
     ztop=meta['board_top_z_candidate_mm'] + part['h']
-    assert 33 < ztop < 35
+    assert round(ztop,3)==27.65 and ztop<30
+    assert meta['usb_axis_z_mm']-1.57>22
+    # XY projection only. Both drive layers start above the receptacles.
     for family in ('m2','e1s'):
         hits=[]
         for i,case in enumerate(shell[family],1):
@@ -232,7 +238,7 @@ for z in p:
             assert z['ref'] in {'J1','J2'},z['ref'] # only the two existing endpoints
 # Reserved U8-to-port envelope edges and EEPROM-to-PD controller distance.
 from math import hypot
-assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=2.0
+assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=3.1+1e-6
 assert hypot(lands['U19']['x']-lands['U6']['x'],lands['U19']['y']-lands['U6']['y'])<13
 print('Input selector pads, inward drain orientation, USB4 cluster and PCIe reservation verified.')
 

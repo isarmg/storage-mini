@@ -19,10 +19,11 @@ if not path.is_dir():
 vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor); save_rrv0036a(vendor)
 from supervision_lands import save as save_supervision
 save_supervision(vendor)
-import p2_parts, p2_lands, p3_parts, p4_parts, p5_parts
+import p2_parts, p2_lands, p3_parts, p4_parts, p5_parts, p7_ports
 p3_parts.save(here)
 p4_parts.save(here)
 p5_parts.save(here)
+p7_ports.save(here)
 p2_lands.save(vendor)
 save_vishay_so8(here/'SM128_Vishay.pretty')
 models=here/'models'; models.mkdir(exist_ok=True)
@@ -37,7 +38,7 @@ def seg(owner,a,b,layer,width=.12):
     s.SetStart(v(*a)); s.SetEnd(v(*b)); owner.Add(s)
 # Erode the inherited convex G4 shell inner profile by a constant setback.
 # Chord error below 0.025 mm; this is not a four-arc or chamfered approximation.
-def inset_outline(planes, gap=6):
+def inset_outline(planes, gap=p7_ports.SETBACK):
     poly=[(-80.,-80.),(80.,-80.),(80.,80.),(-80.,80.)]
     for a,b,c in planes:
         out=[]
@@ -59,9 +60,16 @@ def inset_outline(planes, gap=6):
     k=len(poly)//2
     return [(round(x,4),round(y,4)) for x,y in thin(poly[:k+1])[:-1]+thin(poly[k:]+[poly[0]])[:-1]]
 base_outline=inset_outline(geo['inner_planes'])
-outline=p3_parts.io_outline(base_outline)
-assert max(a*x+b*y+c for x,y in outline for a,b,c in geo['inner_planes']) < -1.0
-for a,b in zip(outline,outline[1:]+outline[:1]):seg(B,(a[0]+75,a[1]+75),(b[0]+75,b[1]+75),p.Edge_Cuts,.05)
+outline,usb_arcs=p7_ports.route(base_outline)
+assert max(a*x+b*y+c for x,y in outline for a,b,c in geo['inner_planes']) <= -p7_ports.SETBACK+1e-4
+for a,b in zip(outline,outline[1:]+outline[:1]):
+    mid=next((m for i,m,j in usb_arcs if i==a and j==b),None)
+    if mid:
+        arc=p.PCB_SHAPE(B)
+        arc.SetShape(p.SHAPE_T_ARC);arc.SetLayer(p.Edge_Cuts);arc.SetWidth(p.FromMM(.05))
+        arc.SetArcGeometry(*[v(x+75,y+75) for x,y in (a,mid,b)])
+        B.Add(arc)
+    else:seg(B,(a[0]+75,a[1]+75),(b[0]+75,b[1]+75),p.Edge_Cuts,.05)
 colors=dict(cpu=(.24,.38,.20),dram=(.10,.10,.12),ic=(.13,.13,.15),coil=(.34,.34,.36),cap=(.74,.59,.40),res=(.17,.18,.19),metal=(.67,.70,.72),btb=(.12,.14,.17),power=(.7,.68,.62))
 def body_model(w,d,h,kind):
     n=f'{kind}_{w:g}_{d:g}_{h:g}.wrl'
@@ -77,6 +85,21 @@ def body_model(w,d,h,kind):
         # A two-tone volume only. No inferred exposed die or nearby passives.
         cube(0,0,(h+.52)/2,w-3,d-3,h-.52,(.40,.45,.47))
         cube(-w/2+1,d/2-1,.53,.65,.65,.02,(.93,.77,.26))
+    elif kind=='jaemid':
+        metal=(.72,.74,.78)
+        cube(0,3.025,.87,10.2,4.3,1.65,(.14,.15,.17))
+        cube(0,1.3,2.36,9.75,5.8,.38,metal)
+        for x in (-4.37,4.37):
+            cube(x,-1.4,-.10,.20,7.55,2.98,metal)
+        for z in (-1.595,1.395):
+            cube(0,-1.4,z,8.8,7.55,.15,metal)
+        cube(0,-1.45,-.10,6.69,6.55,.58,(.10,.11,.12))
+        for sign in (-1,1):
+            cube(sign*5.61,.5,.24,1.5,7.4,.45,metal)
+            for y in (3.325,.275,-2.425):
+                cube(sign*6.25,y,-.4,.25,1.15,.8,metal)
+            for i in range(12):
+                cube(-2.75+i*.5,-2.52,-.1+sign*.30,.19,3.6,.06,(.88,.67,.22))
     elif kind=='flag':
         # L-envelope placeholder: flange at board side, vertical shell mouth toward +Y on PCB.
         cube(0,0,.52,w,d,1.04,(.43,.46,.50))
@@ -128,7 +151,7 @@ POSITION_REVIEW={
     'C35':(-51.5,2.15), 'C36':(-46.7,2.15),
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
     # Place VBUS switch/ESD near the I/O end, keep retimer-to-port position.
-    'U17':(46.4,47.9), 'U18':(43.1,49.1),
+    'U17':(46.4,47.9), 'U18':(43.1,48.25),
     'C208':(34.1,42.85), 'C209':(34.1,45.35), 'C210':(26.2,37.8),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
     'QB1':(47.7,23), 'QB2':(53,23), 'L5':(36.4,25.8),
@@ -159,10 +182,15 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         dx,dy=ZONE_OVERRIDES.get(ref,ZONE_OFFSETS.get(group,(0,0)))
         x,y=round(x+dx,5),round(y+dy,5)
     val,x,y,w,d,h,kind,lib,rot=p2_parts.apply(ref,val,x,y,w,d,h,kind,lib,rot)
+    if ref=='D3':
+        x=-46.2  # clear the 24-position J3 mounting bracket
     if ref in p3_parts.PARTS:
         assert not lib
         model,val=p3_parts.PARTS[ref]
         lib=p3_parts.LIB+'/'+model
+        if ref in p7_ports.PARTS:
+            model,val=p7_ports.PARTS[ref][:2]
+            lib=p7_ports.LIB+'/'+model
     if ref in p4_parts.PARTS:
         assert not lib
         model,val=p4_parts.PARTS[ref]
@@ -298,10 +326,10 @@ for ref,val,x,y,w,d,h,group in [
  ('J7','Protected battery - current-rated BTB and heavy-copper FPC',-17,46,14,6,2.5,'BATT')]:
     add(ref,val,x,y,w,d,h,'btb' if ref in ['J1','J2','J7'] else 'power',group=group)
 # Direct side-entry flag receptacles: footprint anchor is on this PCB; body may overhang.
-# No pads until mating/terminal drawings have been verified. Port Y=63.40 is a fit datum, not a panel cut approval.
-PORT_MOUTH_Y=63.4
-add('J3','USB-C PD input - GCT USB4210 mechanical envelope',-38,PORT_MOUTH_Y-7,6,14,9.89,'flag',group='EPR')
-add('J4','USB-C USB4/DP target - flag mechanical envelope only',38,PORT_MOUTH_Y-7.15,6,14.3,9.83,'flag',group='USB4_DP')
+# The 122 mm centered G4 board has no local extensions. Nominal port centres at X +/-38 mm.
+PORT_MOUTH_Y=p7_ports.MOUTH
+add('J3',p7_ports.PARTS['J3'][1],-38,p7_ports.CY,12.75,10.35,2.55,'jaemid',group='EPR')
+add('J4',p7_ports.PARTS['J4'][1],38,p7_ports.CY,12.75,10.35,2.55,'jaemid',group='USB4_DP')
 # Physical decoupling reservations, actual standard land patterns, no assigned nets.
 c=1
 for xs,y,code,side,group in [
@@ -389,7 +417,7 @@ for j,x in enumerate(range(-14,15,4),1):
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
 peripherals(add)
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('96 GB LPDDR5X',14,25.5),('PD IN',-29,50.5),('USB4 / DP',26.5,49),('BAT BTB',-17,51),('SM128   HX470   P5',0,-52),('12V BUCK',47.4,5.2),('BOOT NVME',-38.2,-33.5),('CHARGE',-47.6,-1.5),('VDD  x3',34,-26),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('96 GB LPDDR5X',14,25.5),('PD IN',-29,50.5),('USB4 / DP',26.5,49),('BAT BTB',-17,51),('SM128   HX470   P7',0,-52),('12V BUCK',47.4,5.2),('BOOT NVME',-38.2,-33.5),('CHARGE',-47.6,-1.5),('VDD  x3',34,-26),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('FP8   /   XY TRIAL',-2,-4),('LPDDR5X',0,21.5)]: label(msg,x,y,'B')
 label('SOC x2  /  SR',-26,-26,size=.8)
@@ -397,8 +425,9 @@ label('PLACEMENT ONLY   -   NO FAB',0,-49,'B')
 apply_buck12_control(B)
 apply_charge_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
-(here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=6,usb_tabs=p3_parts.TABS,pcb_thickness_mm=1.6,board_top_z_candidate_mm=25.05,revision="HX470-P5",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
+(here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[],pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 
 inventory(here,items)
 p5_parts.review(here,items)
+p7_ports.review(here,items)
 print(len(items),'footprints',sum(i['pads'] for i in items),'pads',len(list(B.GetTracks())),'tracks')

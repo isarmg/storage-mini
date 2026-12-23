@@ -2,16 +2,16 @@
 
 **迁移状态：现行目标已改选 HX470，见 [HX470 平台资料](../mainboard/HX470.md)。本目录现存功能图、逻辑网表与 CPU 专属条款仍是 386H 参考；不得将其引脚、Gen5 配置或时序套用至 AMD。通用 PD、电池与盘板电源架构保持。**
 
-与当前 128×128×50 mm、112×112 mm 摆件板配套。只有一套主板架构；M.2 和 E1.S 是可换盘板。此目录含 KiCad 功能连接原理图、逻辑网络表、选型与验证矩阵；不可直接导入封装引脚或投板。
+与当前 128×128×50 mm、122×122 mm 摆件板配套。只有一套主板架构；M.2 和 E1.S 是可换盘板。此目录含 KiCad 功能连接原理图、逻辑网络表、选型与验证矩阵；不可直接导入封装引脚或投板。
 
 [DP/USB-C](01-USB-C-DP.kicad_sch) · [电源](02-Power.kicad_sch) · [NVMe 与盘板](03-NVMe.kicad_sch) · [CPU、内存与启动](04-CPU-Memory.kicad_sch) · [逻辑网络表](NVMe-logical-net-assignments.csv) · [验收矩阵](acceptance.csv)。功能图中的排线信号名不等于实际座子针脚。
 
 ## USB-C 与 DP
 
-- **一块主板**：J3、J4 是直接安装在主板边缘的侧插竖口 USB-C 母座，不再代表 BTB，不另设 I/O 副板。两个母座中心距 76 mm。硬盘 J1/J2 高速柔板和电池 J7 厚铜柔板仍独立。
-- 左侧 J3 为 EPR 电源输入，USB4210 是 48 V/5 A 直焊旗形母座候选。TPS26750A、TPD4S480 与背靠背功率 MOSFET 在左侧本板。48 V 不进右口；无外接 USB-C 功率排线。左口不接显示/高速数据。
-- [P4 焊盘备选](../mainboard/P4.md)使用 PI2DPX2020 线性重驱动器，禁装，尚未合入接口原理图。保留以下重定时器方案供对照。右侧 J4 为数据/显示口：386H TCSS → 主板走线 → 右侧 PS8835 retimer → 主板走线 → J4；CYPD8125 负责端口协商。以原生 DP Alt Mode 和 USB4 的 DP 隧道为两种协商用途，CC 留在本板，SBU 切换用 PS8835 内部开关。端口供电为受保护 5 V。目标保留 USB4 40 Gb/s；已查到 [GCT USB4200](https://gct.co/connector/usb4200) 可做 24 针旗形包络参照，但额定只有 USB 3.2 Gen 2，**不能**作为 USB4 40 Gb/s 的定料。现有的 USB4 横口参考亦不能旋转 footprint 冒充竖口。要独立取得器件和通道证据。
-- 不把 9.89 mm 旗形金属壳当成能放进 8 mm 主板区。主板顶面候选 Z=24.3 mm 时两口包络顶 Z=34.19 / 34.13 mm，越过均热板 30–33 mm 高度；现有前缘需局部留空，不在密封均热板上开槽。按保守整包络而不是厂商 STEP 检查，M.2 左侧末排投影重叠 0.10 mm，右侧无重叠；E1.S 对应边两侧分别重叠 1.10/1.40 mm。需要更短的旗形母座或重新调整导热组件后，再做整机检验。当前母座端面 Y=63.4 mm 仅用于对齐，不下发机壳开孔。
+- **一块主板**：J3、J4 是直接安装在主板边缘的横装沉板式 USB-C 母座，不再代表 BTB，不另设 I/O 副板。两个母座中心距 76 mm。硬盘 J1/J2 高速柔板和电池 J7 厚铜柔板仍独立。
+- 左侧 J3 为 EPR 电源输入，[P7 试排](../mainboard/P7.md)的 JAE DX07BD24JJ4R1100 是 48 V/5 A 直焊沉板母座候选。TPS26750A、TPD4S480 与背靠背功率 MOSFET 在左侧本板。48 V 不进右口；无外接 USB-C 功率排线。左口不接显示/高速数据。
+- [P4 焊盘备选](../mainboard/P4.md)使用 PI2DPX2020 线性重驱动器，禁装，尚未合入接口原理图。保留以下重定时器方案供对照。右侧 J4 为数据/显示口：386H TCSS → 主板走线 → 右侧 PS8835 retimer → 主板走线 → J4；CYPD8125 负责端口协商。以原生 DP Alt Mode 和 USB4 的 DP 隧道为两种协商用途，CC 留在本板，SBU 切换用 PS8835 内部开关。端口供电为受保护 5 V。[JAE DX07BD24JJ4R1100](https://products.jae.com/gl/en/connectors/category/io/usb-type-c-dx07-receptacle/dx07bd24jj4r1100/) 作为右口候选，整条 USB4/DP 通道仍待验证。P7 两个座均禁装且未接网。
+- 两口轴线 Z 25.00，PCB 顶面 Z 25.10，母座在 Z 23.43–27.65，均热板从 Z 30 开始。两孔为 14.4 × 8.4、R3.2 横向直通孔，外壁无沉台，口面 Y 60.80。
 - [Intel 数据手册表 69–71](https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=171) · [Parade PS8835](https://www.paradetech.com/products/ps8835-full-feature-usb4-retimer-supports-displayport-2-1-and-thunderbolt-4-alternate-modes/) · [Infineon CCG8S](https://www.infineon.com/part/CYPD8125-48LDXIT) · [TI EPR 电源参考](https://www.ti.com/tool/PMP41115)。
 
 ## 电源树

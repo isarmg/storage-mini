@@ -1,0 +1,6 @@
+(version 1)
+# JAE SJ122944: edge at datum +1.05 mm. Row B ends at +0.75 mm.
+# Check the 0.30 mm nominal spacing only for those lands. Confirm fabrication tolerance before release.
+(rule "SJ122944 B contacts to milled edge"
+    (condition "A.Type == 'Pad' && (A.Reference == 'J3' || A.Reference == 'J4') && A.Pad_Number == 'B*'")
+    (constraint edge_clearance (min 0.30mm)))

@@ -1,4 +1,4 @@
-"""Read-back checks for the P3 lands and local edge extensions."""
+"""Read-back checks for retained P3 lands and P7 mid-mount connectors."""
 import math
 from collections import Counter
 import pcbnew as k
@@ -16,10 +16,17 @@ def check_p3(board,refs,meta,shell):
                   for e in board.GetDrawings() if e.GetLayer()==k.Edge_Cuts)
     assert edges==Counter(key(a,b) for a,b in zip(contour,contour[1:]+contour[:1]))
     gap=-max(a*x+b*y+c for x,y in contour for a,b,c in shell['inner_planes'])
-    assert gap>1.0
-    assert max(y for x,y in contour)==60.1
-    assert [33,59.4] in contour and [-42.6,58.4] in contour
-    assert all(p in contour for p in meta['base_outline'] if p[1]<50 or abs(p[0])<33 or abs(p[0])>43)
+    assert gap>=.9999 and meta['base_setback_mm']==1
+    assert contour!=meta['base_outline'] and not meta['usb_tabs']
+    arcs=[e for e in board.GetDrawings() if e.GetLayer()==k.Edge_Cuts and e.GetShape()==k.SHAPE_T_ARC]
+    assert len(arcs)==4
+    assert {point(e.GetArcMid()) for e in arcs}=={(cx+dx,53.75) for cx in (-38,38) for dx in (-5.2,5.2)}
+    for cx in (-38,38):
+        for s in (-1,1):
+            for dx,y in [(4.7,53.25),(4.7,54.25),(4.7,59.7),(7.05,59.7)]:
+                assert [round(cx+s*dx,4),y] in contour
+    for axis in zip(*contour):
+        assert abs(min(axis)+61)<.0005 and abs(max(axis)-61)<.0005
     def coords(f,z):
         return tuple(mm(v) for v in z.GetPosition()-f.GetPosition())
     def copper(ref):
@@ -57,27 +64,30 @@ def check_p3(board,refs,meta,shell):
     assert tuple(map(mm,u4[53].GetSize()))==(4.7,4.7)
     for i,x,y in [(1,-2.875,-2.4),(14,-2.4,2.875),(27,2.875,2.4),(40,2.4,-2.875),(53,0,0)]:
         assert coords(refs['U4'],u4[i])==(x,y)
-    for ref in ('J3','J4'):
+    for ref,cx in [('J3',-38),('J4',38)]:
         f=refs[ref]
+        assert point(f.GetPosition())==(cx,55.625)
+        assert str(f.GetFPID().GetLibItemName())=='JAE_DX07BD24JJ4R1100_mid'
         pads=copper(ref)
-        left=ref=='J3'
-        pins=[1,4,5,6,7,8,9,12] if left else list(range(1,13))
-        assert Counter(z.GetNumber() for z in pads)==Counter([s+str(i) for s in 'AB' for i in pins]+['SH']*4)
-        holes=[z for z in f.Pads() if z.GetAttribute()==k.PAD_ATTRIB_NPTH]
-        assert sorted((point(z.GetPosition())[1],mm(z.GetDrillSize().x)) for z in holes)==(
-            [(49.95,.8),(57.1,.8)] if left else [(50.3,1.1),(57.9,1.0)])
-        slots=[z for z in pads if z.GetNumber()=='SH']
-        assert {point(z.GetPosition()) for z in slots}==(
-            {(x,y) for x in (-40.03,-35.97) for y in (50.3,56.4)} if left else
-            {(x,y) for x in (35,41) for y in (50.05,58.15)})
-        assert all(tuple(map(mm,z.GetDrillSize()))==(.6,1.2 if left else 1.65) for z in slots)
-        signals={z.GetNumber():point(z.GetPosition()) for z in pads if z.GetNumber()!='SH'}
-        assert signals['A1']==((-37.125,50.92) if left else (39.1375,51.375))
-        assert signals['B1']==((-38.86,56.12) if left else (36.8625,56.875))
-        # The whole pad and drill field fits on a rectangular strip of FR4.
-        x1,x2,y2=(-42.6,-33.4,59.1) if left else (33,43,60.1)
-        for z in pads+holes:
+        assert Counter(z.GetNumber() for z in pads)==Counter([s+str(i) for s in 'AB' for i in range(1,13)]+['SH']*8)
+        def xy(z):
             x,y=point(z.GetPosition())
-            w,h=map(mm,z.GetSize())
-            assert x1+.7<=x-w/2 and x+w/2<=x2-.7 and y+h/2<=y2-.7
-    print(f'P3: 4 x 315 memory balls, 291 SSD balls, 52+EP, 40 USB contacts. Nominal wall clearance {gap:.3f} mm.')
+            return round(x-cx,5),y
+        def drill(z):return tuple(map(mm,z.GetDrillSize()))
+        holes=[z for z in f.Pads() if z.GetAttribute()==k.PAD_ATTRIB_NPTH]
+        assert sorted((xy(z),drill(z)) for z in holes)==[
+            ((-4.25,52.2),(.85,.85)),((4.25,52.2),(1.15,.85))]
+        slots=[z for z in pads if z.GetNumber()=='SH']
+        assert {(xy(z),drill(z)) for z in slots}=={
+            ((s*x,y),(w,h)) for s in (-1,1) for x,y,w,h in [
+            (4.4,50.575,1.5,.75),(6.25,52.3,.75,1.5),(6.25,55.35,.75,1.7),(6.25,58.05,.75,1.7)]}
+        for z in slots:
+            assert tuple(map(mm,z.GetSize()))==tuple(round(dim+.6,4) for dim in drill(z))
+        signals={z.GetNumber():z for z in pads if z.GetNumber()!='SH'}
+        for i in range(12):
+            for name,x,y,h in [(f'A{i+1}',-2.625,50.95,.9),(f'B{12-i}',-2.875,52.55,.8)]:
+                z=signals[name]
+                assert xy(z)==(x+i*.5,y)
+                assert tuple(map(mm,z.GetSize()))==(.27,h)
+                assert round(53.25-(y+h/2),5)>=.30
+    print(f'P7: 122 x 122, 2 JAE mid-mount sockets, Z 25.00, 4 R0.5 arcs, wall gap {gap:.4f} mm.')

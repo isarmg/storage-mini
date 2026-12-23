@@ -17,7 +17,13 @@ class Layout(unittest.TestCase):
         self.assertEqual(D['stack_bottom_to_top_mm']['upper_vapor_chamber'],3)
     def test_connector_locations(self):
         a,b=D['usb_c']['x_mm']
-        self.assertEqual((a+b,b-a,D['usb_c']['orientation']),(0,76,'vertical'))
+        self.assertEqual((a+b,b-a,D['usb_c']['orientation']),(0,76,'horizontal'))
+        ports=D['usb_c']
+        self.assertEqual(ports['trial_center_z_mm'],[D['outer_mm'][2]/2]*2)
+        self.assertFalse(ports['through_opening_mm']['recess'])
+        self.assertAlmostEqual(D['shared_mainboard']['pcb_top_z_candidate_mm']-.1,25)
+        self.assertEqual(D['shared_mainboard']['pcb_nominal_size_mm'],[122,122])
+        self.assertFalse(D['shared_mainboard']['pcb_port_tabs'])
     def test_m2(self):
         p=G['m2'];self.assertEqual(len(p),5)
         self.assertEqual(sum(x['size'][0]>x['size'][1] for x in p),4)

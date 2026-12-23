@@ -1,5 +1,7 @@
 # 右侧旗形 USB4 母座候选
 
+> 历史选型记录。当前 [P7](P7.md) 已改为两只 JAE DX07BD24JJ4R1100 横装沉板母座。
+
 > [P3 图纸复核](P3.md)修正了板边基准。5.50 mm 指向前定位孔，孔心 Y = 57.90 mm。参考板边 Y = 61.90 mm，当前试排退至 60.10 mm。J4 已绘出焊盘和孔位，暂禁装。下文保留早期方案。
 
 - Witarea 85.W0028-24-FM1-S1：[厂商产品页](https://www.witacon.com/USB4-Connector/USB4-TYPE-C-24P-Receptacle-Flag-mountSMTCH506-Solder-peg-17mm/) · [厂商尺寸/焊盘图](https://www.witacon.com/files/20250108/EN-W0028-24-FM1-S1-USB-4_0-TYPE-C-24PIN-RECEPTACLE--FLAG-MOUNT-DUAL-ROW-SMT-WITH-BRACKET-CH5_06MM-L14_3MM.pdf)。图纸标 40G，侧插旗形，24 针，双排 SMT，有加强脚。未找到该准确型号的 USB-IF 认证编号或实测 S 参数；不以厂商页面的最高速率替代实板验证。
