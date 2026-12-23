@@ -11,7 +11,7 @@ o=meta['outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)
-assert len(list(board.GetTracks()))==410
+assert len(list(board.GetTracks()))==427
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
@@ -253,7 +253,7 @@ assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==266 and charge['vias']==81
+assert charge['traces']==277 and charge['vias']==87
 # Table 4-1: SW2 = 18, HIDRV2 = 19, BTST2 = 20.
 for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
     assert 'GRM155R71E104KE14D' in refs[ref].GetValue()
@@ -474,3 +474,25 @@ for path,ret,net,expected_layer,expected_return,maxgap in [
     assert max(gaps)<maxgap,(path,max(gaps))
     print(path,'projected reference distance median/max mm',round(sorted(gaps)[len(gaps)//2],3),round(max(gaps),3))
 assert not u5['7'].GetNetCode() # no enable release or unverified AON connection
+
+# Actual local converter-side capacitors. These are not the bulk bank.
+CAPS = {'C35':('CHG_PGND','CHG_ACN'),'C36':('CHG_ACN','CHG_PGND'),
+        'C37':('CHG_PGND','CHG_SRP'),'C38':('CHG_PGND','CHG_SRP'),
+        'C223':('CHG_PGND','CHG_ACN'),'C224':('CHG_PGND','CHG_SRP')}
+for ref, nets in CAPS.items():
+    f=refs[ref]
+    assert f.GetLayer()==pcbnew.F_Cu
+    assert 'C3216X7S2A225K160AB' in f.GetValue() if ref in ('C35','C36','C37','C38') else 'GRM188D72A105KE01D' in f.GetValue()
+    pads={z.GetNumber():z for z in f.Pads()}
+    assert tuple(pads[i].GetNetname() for i in ('1','2'))==nets
+    ground=pads[str(nets.index('CHG_PGND')+1)]
+    via=[t for t in board.GetTracks() if isinstance(t,pcbnew.PCB_VIA) and t.GetPosition()==ground.GetPosition()]
+    assert len(via)==1 and via[0].GetNetname()=='CHG_PGND'
+    assert pcbnew.ToMM(via[0].GetWidth(pcbnew.F_Cu))==.6
+    assert pcbnew.ToMM(via[0].GetDrillValue())==.3
+    assert min(pcbnew.ToMM(ground.GetSize().x),pcbnew.ToMM(ground.GetSize().y))>=.9
+    power=pads[str(2-nets.index('CHG_PGND'))]
+    assert any(not isinstance(t,pcbnew.PCB_VIA) and t.GetLayer()==pcbnew.F_Cu and t.GetNetname()==power.GetNetname() and power.GetPosition() in (t.GetStart(),t.GetEnd()) for t in board.GetTracks())
+assert 228 < charge['In1_ground_mm2'] < 230
+assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==100
+print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')

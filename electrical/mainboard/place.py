@@ -214,6 +214,8 @@ add('R224','Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense',-52.1,19.9,1.6
 add('R225','Vishay TNPW0402 5.23k 0.1% - TS pull-up from REGN',-48.4,13.5,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 add('R226','Vishay TNPW0402 30.1k 0.1% - TS pull-down to PGND',-48.4,14.70,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
 # Controller bias at VAC pins and three-resistor adapter protection window.
+add('C223','Murata GRM188D72A105KE01D - 1uF 100V X7T ACN local HF',-45.5,4.3,.9,1.7,1.1,'cap',cap('0603_1608Metric'),rot=90,group='CHARGE_CONTROL')
+add('C224','Murata GRM188D72A105KE01D - 1uF 100V X7T SRP local HF',-49.8,27.9,.9,1.7,1.1,'cap',cap('0603_1608Metric'),rot=90,group='CHARGE_CONTROL')
 add('C222','Murata GRM188D72A105KE01D - 1uF 100V X7T VAC bypass',-46.95,9.0,.8,1.6,1.1,'cap',cap('0603_1608Metric'),rot=90,group='CHARGE_CONTROL')
 add('R227','Vishay TNPW0603 100k 0.1% 25ppm/K - VAC window top',-51.5,8.0,1.6,.8,.42,'res',res('0603_1608Metric'),side='B',group='CHARGE_CONTROL')
 add('R228','Vishay TNPW0402 8.87k 0.1% 25ppm/K - ACUV to ACOV',-51.5,9.3,1,.5,.42,'res',res('0402_1005Metric'),side='B',group='CHARGE_CONTROL')
@@ -268,7 +270,11 @@ for xs,y,code,side,group in [
     ([-26,-22,-18,-14,-10,-6,-2,2,6,10,14,18,22,26],-10,'0402_1005Metric','B','CPU'),
     ([-24,-20,-16,-12,12,16,20,24],13,'0402_1005Metric','B','MEM')]:
     w,d,h=(1,.5,.5) if code.startswith('04') else (3.2,1.6,1.5)
-    for x in xs:add(f'C{c}','MLCC land / value TBD',x,y,w,d,h,'cap',cap(code),side=side,group=group);c+=1
+    for x in xs:
+        value='MLCC land / value TBD'
+        if 35<=c<=38:
+            value='TDK C3216X7S2A225K160AB - 2.2uF 100V X7S local ceramic';w,d,h=3.4,1.8,1.8
+        add(f'C{c}',value,x,y,w,d,h,'cap',cap(code),side=side,group=group);c+=1
 for y in (-12,-7,-2,3):
     add(f'C{c}','12V MLCC land / value TBD',49,y,3.2,1.6,1.5,'cap',cap('1206_3216Metric'),group='12V');c+=1
 # 32 KiB configuration store (TPS26750A I2Cc, unique target 0x50).

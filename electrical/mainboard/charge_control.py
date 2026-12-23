@@ -7,6 +7,7 @@ import math
 import pcbnew as p
 import charge_power as power
 import charge_gate as gate
+import charge_caps as caps
 # Components flipped to back: confirm pad directions in generated board.
 SCHEME={
  'CHG_BTST1':(('U5','26'),('C211','1')),
@@ -32,6 +33,7 @@ SCHEME={
 }
 for net, keys in power.SCHEME.items(): SCHEME[net] = SCHEME.get(net, ()) + keys
 SCHEME.update(gate.SCHEME)
+for net, keys in caps.SCHEME.items(): SCHEME[net] = SCHEME.get(net, ()) + keys
 FBG_VIA=(25.55,93.1)
 FB_VIA=(26.65,93.65)
 FSW_VIA=(26.7,85.15)
@@ -54,7 +56,7 @@ INPUT_VIAS={
  'CHG_ACUV':((28.2,85.8),(25.35,82.1)),
  'CHG_ACOV':((27.35,85.65),(25.35,84.45)),
 }
-PLANE=power.PLANE
+PLANE=caps.PLANE
 def pads(board):
  return {(f.GetReference(),z.GetNumber()):z for f in board.GetFootprints() for z in f.Pads() if z.GetNumber() and (z.IsOnLayer(p.F_Cu) or z.IsOnLayer(p.B_Cu))}
 def um(q):return (p.ToMM(q.x),p.ToMM(q.y))
@@ -118,13 +120,13 @@ def paths(port):
  ('window return','CHG_PGND',p.B_Cu,.20,[pad('R229',1),(24.89,87.39),TS_GROUND_VIA]),
  ('PGND17','CHG_PGND',p.F_Cu,.22,[pad('U5',17),(30.25,91.65)]),
  ('PGND22','CHG_PGND',p.F_Cu,.22,[pad('U5',22),(30.55,90.3)]),
- ) + power.paths(port, um) + tuple(gate.geometry(port,um)[0])
+ ) + power.paths(port, um) + tuple(gate.geometry(port,um)[0]) + caps.paths(port,um)
 def via_specs(port):
  groups=[('CHG_TS',(TS_VIA,)),('CHG_REGN',(REGN_TS_VIA,)),('CHG_FB',(FB_VIA,)),
          ('CHG_FBG',(FBG_VIA,)),('CHG_FSW',(FSW_VIA,)),('CHG_ICHG',(ICHG_VIA,)),
          ('CHG_ILIM',(ILIM_VIA,)),('CHG_PGND',GROUND_VIAS+CM_GROUND_VIAS+(TS_GROUND_VIA,))]
  groups+=list(KELVIN.items())+list(INPUT_VIAS.items())+list(power.VIAS.items())
- return [(net,xy,.6,.3) for net,positions in groups for xy in positions]+gate.geometry(port,um)[1]
+ return [(net,xy,.6,.3) for net,positions in groups for xy in positions]+gate.geometry(port,um)[1]+caps.via_specs(port,um)
 def apply(board):
  port=pads(board);nets={}
  for name,keys in SCHEME.items():

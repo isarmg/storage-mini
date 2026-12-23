@@ -28,7 +28,6 @@ SRP_R=((25.25,99.0),(25.95,99.0),(26.65,99.0))
 VIAS={'CHG_SW1':SW1_BANK+SW1_L, 'CHG_SW2':SW2_BANK+SW2_L, 'CHG_PGND':PGND_VIAS, 'CHG_SRP':SRP_BANK+SRP_R}
 # Keep original controller ground plane; add two connected branches at the
 # low-side source return banks. Keep switching nodes from forming large polygons.
-PLANE=((25.0,82.5),(31.5,82.5),(31.5,80.5),(40.4,80.5),(40.4,83.4),(34.8,83.4),(34.8,96.0),(25.7,96.0),(25.7,96.4),(19.5,96.4),(19.5,94.55),(25.0,94.55))
 
 def paths(port,um):
     def pad(r,n):return um(port[(r,str(n))].GetPosition())

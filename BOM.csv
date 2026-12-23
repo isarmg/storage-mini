@@ -34,8 +34,8 @@ L4 电池充电电感候选,Bourns SRP1038AA-100M,原厂焊盘已接SW1/SW2功�
 U5 FSW_SYNC R220,49.9k 1% 0402,~500kHz原厂50k参考；真实局部布线,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=22
 U5 ICHG R221,36.0k 1% 0402,1.389A名义候选；低电流外推需实测,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=24
 U5 ILIM_HIZ R222,11.0k 1% 0402,4.545A名义充电器支路候选；需总源监控,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=29
-U5 输入采样 R215,Vishay WSLP25122L000FEA,2mΩ±1%；中心Kelvin已布线；主电流路径待接,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
-U5 电池采样 R216,Vishay WSLP25125L000FEA,5mΩ±1%；中心Kelvin已布线；主电流路径待接,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
+U5 输入采样 R215,Vishay WSLP25122L000FEA,2mΩ±1%；中心Kelvin及功率主路径已实布；电流热与精度待验,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
+U5 电池采样 R216,Vishay WSLP25125L000FEA,5mΩ±1%；中心Kelvin及功率主路径已实布；电流热与精度待验,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
 U5 差分滤波 C215/C216,Murata GRM188R71H474KA12D,0.47uF 50V X7R 0603候选；已接采样两端,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
 U5 正输入共模 C220/C221,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；已布线；偏压有效电容和EMI待验证,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
 U5 FBG R223,Vishay TNPW0603 14.7k 0.1% 25ppm/K,真实FB返回分压；精确订货后缀待核,https://www.vishay.com/docs/31006/tnpw.pdf
@@ -51,3 +51,6 @@ U5 ACUV/ACOV R227,Vishay TNPW0603 100k 0.1% 25ppm/K,VAC到ACUV；已实布；订
 U5 ACUV/ACOV R228,Vishay TNPW0402 8.87k 0.1% 25ppm/K,ACUV到ACOV；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 ACUV/ACOV R229,Vishay TNPW0402 2.49k 0.1% 25ppm/K,ACOV到局部PGND；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 高侧自举 C211/C214,Murata GRM155R71E104KE14D,100nF 25V X7R 0402；两组同面BTST至SW局部已布线；有效容量及动态验证待完成,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM155R71E104KE14%22%5D
+
+U5输入/输出陶瓷C35–38,TDK C3216X7S2A225K160AB,4×2.2uF 100V X7S实际接网；偏压降容及储能不足待核,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7S2A225K160AB
+U5输入/输出局部旁路C223–224,Murata GRM188D72A105KE01D,2×1uF 100V X7T实际接网；每侧标称5.4uF局部组合不含完整储能,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
