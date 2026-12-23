@@ -1,0 +1,168 @@
+{
+  "type": "synthetic engineering screen, no real hardware",
+  "dynamic_reserve_c": 1.275,
+  "steady_floor_c": [
+    {
+      "ambient_c": 20,
+      "rh_pct": 20,
+      "command_c_at_least": 10
+    },
+    {
+      "ambient_c": 20,
+      "rh_pct": 35,
+      "command_c_at_least": 11.9601
+    },
+    {
+      "ambient_c": 20,
+      "rh_pct": 55,
+      "command_c_at_least": 18.2245
+    },
+    {
+      "ambient_c": 20,
+      "rh_pct": 75,
+      "command_c_at_least": 22.8049
+    },
+    {
+      "ambient_c": 25,
+      "rh_pct": 20,
+      "command_c_at_least": 10
+    },
+    {
+      "ambient_c": 25,
+      "rh_pct": 35,
+      "command_c_at_least": 16.4091
+    },
+    {
+      "ambient_c": 25,
+      "rh_pct": 55,
+      "command_c_at_least": 22.9026
+    },
+    {
+      "ambient_c": 25,
+      "rh_pct": 75,
+      "command_c_at_least": 27.6541
+    },
+    {
+      "ambient_c": 30,
+      "rh_pct": 20,
+      "command_c_at_least": 13.2936
+    },
+    {
+      "ambient_c": 30,
+      "rh_pct": 35,
+      "command_c_at_least": 20.8487
+    },
+    {
+      "ambient_c": 30,
+      "rh_pct": 55,
+      "command_c_at_least": 27.5749
+    },
+    {
+      "ambient_c": 30,
+      "rh_pct": 75,
+      "command_c_at_least": 32.5005
+    },
+    {
+      "ambient_c": 35,
+      "rh_pct": 20,
+      "command_c_at_least": 17.4657
+    },
+    {
+      "ambient_c": 35,
+      "rh_pct": 35,
+      "command_c_at_least": 25.2789
+    },
+    {
+      "ambient_c": 35,
+      "rh_pct": 55,
+      "command_c_at_least": 32.2414
+    },
+    {
+      "ambient_c": 35,
+      "rh_pct": 75,
+      "command_c_at_least": 37.3441
+    },
+    {
+      "ambient_c": 40,
+      "rh_pct": 20,
+      "command_c_at_least": 21.6248
+    },
+    {
+      "ambient_c": 40,
+      "rh_pct": 35,
+      "command_c_at_least": 29.6997
+    },
+    {
+      "ambient_c": 40,
+      "rh_pct": 55,
+      "command_c_at_least": 36.9022
+    },
+    {
+      "ambient_c": 40,
+      "rh_pct": 75,
+      "command_c_at_least": 42.1849
+    }
+  ],
+  "scenarios": [
+    {
+      "case": "steady_25c_25rh",
+      "true_dew_start_c": 3.593258,
+      "true_dew_end_c": 3.593258,
+      "first_run_s": 120,
+      "first_fault_s": null,
+      "first_condensation_risk_s": null,
+      "true_min_margin_c": 6.406742,
+      "qualified_environment": true
+    },
+    {
+      "case": "hot_35c_55rh",
+      "true_dew_start_c": 24.60839,
+      "true_dew_end_c": 24.60839,
+      "first_run_s": 120,
+      "first_fault_s": null,
+      "first_condensation_risk_s": null,
+      "true_min_margin_c": 6.275,
+      "qualified_environment": true
+    },
+    {
+      "case": "slow_bounded_rise",
+      "true_dew_start_c": 3.593258,
+      "true_dew_end_c": 10.457261,
+      "first_run_s": 120,
+      "first_fault_s": null,
+      "first_condensation_risk_s": null,
+      "true_min_margin_c": 6.139795,
+      "qualified_environment": true
+    },
+    {
+      "case": "sudden_humidity_step",
+      "true_dew_start_c": 3.593258,
+      "true_dew_end_c": 20.257642,
+      "first_run_s": 120,
+      "first_fault_s": 321,
+      "first_condensation_risk_s": 321,
+      "true_min_margin_c": -10.757642,
+      "qualified_environment": false
+    },
+    {
+      "case": "fast_rise_10s_lag",
+      "true_dew_start_c": 3.593258,
+      "true_dew_end_c": 19.14515,
+      "first_run_s": 120,
+      "first_fault_s": 322,
+      "first_condensation_risk_s": 342,
+      "true_min_margin_c": -8.23515,
+      "qualified_environment": false
+    },
+    {
+      "case": "slow_but_20s_lag_not_qualified",
+      "true_dew_start_c": 3.593258,
+      "true_dew_end_c": 12.237651,
+      "first_run_s": 120,
+      "first_fault_s": null,
+      "first_condensation_risk_s": null,
+      "true_min_margin_c": 5.670157,
+      "qualified_environment": false
+    }
+  ]
+}
