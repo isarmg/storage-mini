@@ -1,0 +1,6 @@
+(footprint "dram_12.4x15x1.5_NO_PADS" (version 20241229) (generator pcbnew) (layer "F.Cu")
+(descr "PROVISIONAL VOLUME ONLY - no electrical pads")
+(attr exclude_from_pos_files exclude_from_bom)
+(fp_rect (start -6.2 -7.5) (end 6.2 7.5) (stroke (width 0.05) (type solid)) (fill none) (layer "F.Fab"))
+(fp_rect (start -6.3 -7.6) (end 6.3 7.6) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+)

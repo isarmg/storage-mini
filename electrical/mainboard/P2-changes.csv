@@ -1,0 +1,54 @@
+﻿位号,处理结果,候选料号或原占位描述,KiCad 封装,编号端子数（不含 MP）,板面,X (mm),Y (mm),角度 (deg),用途或待补资料
+D3,已放置候选焊盘，未接网,Vishay SMAJ54A-E3/61,Diode_SMD/D_SMA,2,F,-45.1,48,0,EPR TVS / clamp unqualified
+F1,已放置候选焊盘，未接网,Littelfuse 0451005.MRL,Fuse/Fuse_Littelfuse-NANO2-451_453,2,F,-19.1,25.85,0,charge fuse / interrupt and rating TBD
+J1,已放置候选焊盘，未接网,Hirose DF40C-120DS-0.4V(51),Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,F,-28,-46,0,PCIe flex / pair map and channel unqualified
+J2,已放置候选焊盘，未接网,Hirose DF40C-120DS-0.4V(51),Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,F,28,-46,0,PCIe flex / pair map and channel unqualified
+J3,保留机械占位,USB-C PD input - GCT USB4210 mechanical envelope,envelope_only,0,F,-38,56.4,0,USB4210 推荐板厚 1.20 mm，与主板 1.60 mm 不同
+J4,保留机械占位,USB-C USB4/DP target - flag mechanical envelope only,envelope_only,0,F,38,56.25,0,Witarea 旗形口所需板边距现有轮廓约 2.1 mm，固定脚悬空风险
+J5,已放置候选焊盘，未接网,Molex 205338-0002,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,2,F,-48,-37.65,270,12V harness / outward cable exit
+J6,已放置候选焊盘，未接网,Molex 205338-0002,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,2,F,48,-32,90,12V harness / outward cable exit
+J7,保留机械占位,Protected battery - current-rated BTB and heavy-copper FPC,envelope_only,0,F,-17,46,0,JAE WP12 缺 SJ131128 推荐焊盘及导电加强脚核验
+Q41,已放置候选焊盘，未接网,CSD19538Q3A,SM128_TI/TI_DNH0008A,5,F,-34,45.5,0,reverse block / common drain 5
+Q42,已放置候选焊盘，未接网,PMF250XNE,Package_TO_SOT_SMD/SOT-323_SC-70,3,B,-40.5,22.65,0,logic MOSFET / drive TBD
+Q43,已放置候选焊盘，未接网,PMF250XNE,Package_TO_SOT_SMD/SOT-323_SC-70,3,B,-38.05,-5.3,0,logic MOSFET / drive TBD
+QB1,已放置候选焊盘，未接网,NVMFS6H858NLT1G,Package_SO/ONSemi_SO-8FL_488AA,5,F,48.95,19.45,270,"12V high side, Vgs pending"
+QB2,已放置候选焊盘，未接网,NVMFS6H848NLT1G,Package_SO/ONSemi_SO-8FL_488AA,5,F,48.6,26.65,270,"12V low side, Vgs pending"
+QP1,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,28.25,-21,0,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD"
+QP2,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,28.25,-12,0,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD"
+QP3,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,28.25,-3,0,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD"
+QP4,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,-31.18,-20,180,"VDDCR_SOC / 12V PWM stage, U4 compatibility TBD"
+QP5,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,-31.18,-11,180,"VDDCR_SOC / 12V PWM stage, U4 compatibility TBD"
+QP6,已放置候选焊盘，未接网,CSD95490Q5MC,SM128_TI/TI_CSD95490Q5MC,13,F,-31.18,-2,180,"VDDCR_SR / 12V PWM stage, U4 compatibility TBD"
+RS1,已放置候选焊盘，未接网,Vishay WSLP2512 5mOhm 1%,SM128_Vishay/WSLP2512_R005,2,F,48.4,32.55,0,12V 5mOhm sense trial
+U1,保留机械占位,"AMD Ryzen AI 9 HX 470 / FP8 - 40x25 reference only, no ball map",envelope_only,0,F,-2,-11,0,HX470 FP8 缺匹配球位表和装配方向图
+U4,保留机械占位,MP2825 class controller / AMD SVI pinout pending,envelope_only,0,F,36,-12,0,MP2825 控制器完整封装、SVI 及与功率级的接口未确认
+U8,保留机械占位,Parade PS8835 USB4 / DP candidate,envelope_only,0,F,38,44.1,0,PS8835 缺焊盘图和准确球位表
+U12,已放置候选焊盘，未接网,STM32G0B1CEU6,Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,49,F,0,36,0,"management / sequencing, EC interface TBD"
+U15,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,8,33,0,LPDDR auxiliary / low voltage buck
+U16,已放置候选焊盘，未接网,CYPD8125-48LDXI,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm,49,F,31,36,0,USB-C PD
+U17,已放置候选焊盘，未接网,TPS259470LRPWR,SM128_TI/TI_RPW0010A,10,F,46.4,47.9,0,5V VBUS isolation
+U18,已放置候选焊盘，未接网,TPD4E02B04DQAR,SM128_TI/TI_DQA0010A,10,F,43.1,49.1,0,"signal ESD, channel loss TBD"
+U21,保留机械占位,Micron MT62F6G32D8DV-020D:B - 24GB x32 target envelope,envelope_only,0,F,-27,13,0,缺 24 GB x32 对应堆叠版本的完整球位图
+U22,保留机械占位,Micron MT62F6G32D8DV-020D:B - 24GB x32 target envelope,envelope_only,0,F,-10.3,13,0,缺 24 GB x32 对应堆叠版本的完整球位图
+U23,保留机械占位,Micron MT62F6G32D8DV-020D:B - 24GB x32 target envelope,envelope_only,0,F,6.3,13,0,缺 24 GB x32 对应堆叠版本的完整球位图
+U24,保留机械占位,Micron MT62F6G32D8DV-020D:B - 24GB x32 target envelope,envelope_only,0,F,23,13,0,缺 24 GB x32 对应堆叠版本的完整球位图
+U26,保留机械占位,FerriSSD SM681Gx-Ax PCIe Gen3 x2 boot SSD - package reserve,envelope_only,0,F,-42.85,-21.8,0,SM681Gx-Ax 缺对应后缀球位和装配图
+U27,已放置候选焊盘，未接网,TPS259470LRPWR,SM128_TI/TI_RPW0010A,10,F,-39,-37.7,0,12V tray isolation
+U28,已放置候选焊盘，未接网,TPS259470LRPWR,SM128_TI/TI_RPW0010A,10,F,39,-32,0,12V tray isolation
+U29,已放置候选焊盘，未接网,SN74LVC1G08DCKR,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,B,-36,-39.8,0,reset qualification AND gate
+U30,已放置候选焊盘，未接网,SN74LVC1G08DCKR,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,B,36,-39.5,0,reset qualification AND gate
+U31,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,-53.25,-13.7,0,3V3 boot / low voltage buck
+U32,已放置候选焊盘，未接网,SN74LVC1G08DCKR,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,F,-53.45,-26.1,0,reset qualification AND gate
+U33,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,43,-21,0,memory IO / low voltage buck
+U34,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,43,-12,0,0V75 / low voltage buck
+U35,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,43,-3,0,"1V8 only, separate 3V3 required / low voltage buck"
+U36,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,-13,25.7,0,VDD2 / low voltage buck
+U37,已放置候选焊盘，未接网,TPS62870Z0WRXSR,SM128_TI/TI_RXS0016A,17,F,-4.15,25.7,0,VDDQ / settings and startup TBD
+U47,已放置候选焊盘，未接网,TPS3700DDCR,Package_TO_SOT_SMD/TSOT-23-6,6,B,-31,24.4,0,DRV window comparator
+U48,已放置候选焊盘，未接网,TPS22918DBVR,Package_TO_SOT_SMD/SOT-23-6,6,F,39.4,34.8,0,3V3 load switch
+U49,已放置候选焊盘，未接网,TPS62867RQYR,SM128_TI/TI_RQY0009A,9,F,43.4,35.15,0,retimer 0V9 / low voltage buck
+U50,已放置候选焊盘，未接网,TPS22918DBVR,Package_TO_SOT_SMD/SOT-23-6,6,F,24,43,0,3V3 load switch
+U51,已放置候选焊盘，未接网,TPD4E02B04DQAR,SM128_TI/TI_DQA0010A,10,F,33,47.5,0,"signal ESD, channel loss TBD"
+U52,已放置候选焊盘，未接网,TPS3808G33DBVR,Package_TO_SOT_SMD/SOT-23-6,6,F,-6.22,36.35,90,management reset
+U53,已放置候选焊盘，未接网,TPS3700DDCR,Package_TO_SOT_SMD/TSOT-23-6,6,B,-22,47,0,pack NTC window comparator
+U54,已放置候选焊盘，未接网,SN74LVC2G00DCUR,SM128_TI/TI_DCU0008A,8,B,2,46,0,"dual NAND interlock, arbitration incomplete"

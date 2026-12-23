@@ -1,5 +1,5 @@
 """Verify mechanical envelopes and the local LM5149/BQ25756 copper and land geometry."""
-import itertools, json, pcbnew
+import csv, itertools, json, pcbnew
 from pathlib import Path
 from buck12_control import verify as verify_buck12_control, SCHEME as BUCK_SCHEME
 from charge_control import verify as verify_charge_control, SCHEME as CHG_SCHEME
@@ -7,10 +7,45 @@ d=Path(__file__).resolve().parent
 meta=json.loads((d/'placement.json').read_text())
 shell=json.loads((d/'../../mechanical/geometry.json').read_text())
 p=meta['components']
-o=meta['outline']
+# The inherited main region is convex. Keep its original checks and test the
+# two local nonconvex tongue extensions separately, including real Edge.Cuts.
+o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==423
+assert meta['revision']=='HX470-P5' and meta['cpu_ballout_verified'] is False
+assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
+assert sum(a['side']=='F' for a in p)==207
+pending=set()
+assert {a['ref'] for a in p if not a['pads']}==pending
+assert pcbnew.ToMM(board.GetDesignSettings().GetBoardThickness())==meta['pcb_thickness_mm']==1.6
+with (d/'placement-review.csv').open(encoding='utf-8-sig',newline='') as stream:
+    rows=list(csv.DictReader(stream))
+assert len(rows)==len(p)
+for row,item in zip(rows,sorted(p,key=lambda a:(a['side'],a['group'],a['ref']))):
+    assert all(row[k]==str(v) for k,v in item.items()),item['ref']
+    assert row['placement']==('land present' if item['pads'] else 'envelope only')
+pos={a['ref']:a for a in p}
+assert 'HX 470' in refs['U1'].GetValue()
+assert tuple(pos['U1'][k] for k in ('x','y','w','d','pads'))==(-1.55,-11,40,25,1270)
+for i in range(1,7):
+    q,l=pos[f'QP{i}'],pos[f'LP{i}']
+    assert q['y']==l['y'] and q['side']==l['side']=='F'
+    assert q['x']>l['x']>18 if i<=3 else q['x']<l['x']<-22
+    assert q['value'].split()[0]==l['value'].split()[0]==('VDDCR_VDD' if i<=3 else 'VDDCR_SOC' if i<=5 else 'VDDCR_SR')
+    for j in range(3):
+        c=pos[f'C{300+3*(i-1)+j}']
+        assert c['side']=='B' and c['x']==q['x'] and abs(c['y']-q['y'])<=2.11
+for i in range(4):
+    u=pos[f'U{21+i}']
+    for j in range(6):
+        c=pos[f'C{370+6*i+j}']
+        assert c['side']=='B' and abs(c['x']-u['x'])<=4.01 and abs(c['y']-u['y'])<=5
+z=meta['board_top_z_candidate_mm']
+back=z-meta['pcb_thickness_mm']-max(a['h'] for a in p if a['side']=='B')-22
+front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4'))
+assert round(back,4)>=.2 and round(front,4)>=.95
+print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
 assert len(list(board.GetTracks()))==427
 assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
 assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)
@@ -23,18 +58,104 @@ for u in p:
     assert pcbnew.ToMM(f.GetPosition().y)==round(u['y']+75,6)
     assert (f.GetLayer()==pcbnew.F_Cu)==(u['side']=='F')
     assert len(list(f.Pads()))==u['pads']
+    assert f.GetValue()==u['value'] and (f.GetOrientationDegrees()-u['rot'])%360==0,u['ref']
+    assert f.Reference().IsVisible() or any(isinstance(g,pcbnew.PCB_TEXT) and g.GetText() in ('${REFERENCE}','%R')
+        and g.GetLayer() in (pcbnew.F_Fab,pcbnew.B_Fab) for g in f.GraphicalItems()),u['ref']
+    if not u['pads']:
+        flags=pcbnew.FP_EXCLUDE_FROM_BOM|pcbnew.FP_EXCLUDE_FROM_POS_FILES
+        assert u['pattern']=='envelope_only' and f.GetAttributes()&flags==flags,u['ref']
+    if u['h']:
+        model,=list(f.Models())
+        assert (d/model.m_Filename.replace('${KIPRJMOD}/','')).is_file(),u['ref']
     if u['ref'] in {'J3','J4'}:
-        assert u['pattern']=='envelope_only' and u['y']-u['d']/2<55.5
+        assert u['pattern'].startswith('SM128_P3/') and u['y']-u['d']/2<55.5
+        assert f.GetAttributes()&pcbnew.FP_DNP
+        assert abs(u['y']+u['d']/2-63.4)<1e-6
         continue # USB shell deliberately overhangs the board toward the I/O wall.
     for x,y in itertools.product([u['x']-u['w']/2,u['x']+u['w']/2],[u['y']-u['d']/2,u['y']+u['d']/2]):
         assert all((q[0]-r[0])*(y-r[1])-(q[1]-r[1])*(x-r[0])>=0 for r,q in zip(o,o[1:]+o[:1])),u['ref']
 for a,b in itertools.combinations(p,2):
-    assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=1e-7,(a['ref'],b['ref'])
+    assert a['side']!=b['side'] or min((a['w']+b['w'])/2-abs(a['x']-b['x']),(a['d']+b['d'])/2-abs(a['y']-b['y']))<=-.2+1e-7,(a['ref'],b['ref'])
 assert pcbnew.ToMM(refs['J4'].GetPosition().x-refs['J3'].GetPosition().x)==76
 assert sum(max(a['h'] for a in p if a['side']==s and a['ref'] not in {'J3','J4'}) for s in ['F','B'])+meta['pcb_thickness_mm']<=8
 print(f'{len(p)} footprint positions, {sum(z["pads"] for z in p)} pads, local copper objects {len(list(board.GetTracks()))}; placement checks pass')
 
-# Track conservative port volume vs. each unchanged SSD tray footprint.
+# Read back TI examples independently. The bottom footprints mirror local Y.
+def land(ref,number,layer):
+    f=refs[ref]
+    return {tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-f.GetPosition()),*z.GetSize()))
+            for z in f.Pads() if z.IsOnLayer(layer) and z.GetNumber()==number}
+assert land('U39','9',pcbnew.F_Cu)=={(0.,0.,2.95,4.9)}
+assert land('U39','1',pcbnew.F_Cu)=={(-2.7,-1.905,1.55,.6)}
+assert land('U43','1',pcbnew.B_Cu)=={(-1.55,.75,.85,.3)}
+assert land('U43','8',pcbnew.B_Cu)=={(1.55,.75,.85,.3)}
+assert land('U42','1',pcbnew.B_Cu)=={(-1.4,1,.6,.25)}
+assert land('U42','11',pcbnew.B_Cu)=={(0,0,1.65,2.4)}|{(x,y,.25,.6) for x in (-.25,.25) for y in (-1.4,1.4)}
+assert land('U42','',pcbnew.B_Paste)=={(0,y,1.5,1.06) for y in (-.63,.63)}|{(x,y,.25,.34) for x in (-.25,.25) for y in (-1.53,1.53)}
+
+# geometry.json describes the original shell keepouts. Also check the newer
+# E1.S A1 body if the optional drive-board model is present.
+a1=d/'../../storage/pcb/e1s_layout.py'
+if a1.is_file():
+    import runpy
+    layout=runpy.run_path(str(a1))
+    ymax=max(y for socket in layout['SOCKETS'] for x,y in layout['body'](*socket))
+    gap=min(pos[k]['y']-pos[k]['d']/2 for k in ('J3','J4'))-ymax
+    assert gap>=3.1-1e-6
+    print('E1.S A1 drive body to USB envelope Y clearance mm:',round(gap,3))
+# Verify the 42 P2 substitutions on the actual board, including pad numbers,
+# not just the placement log. No fabricated connections on trial footprints.
+from p2_parts import trials
+expected=set('J1 J2 J5 J6 Q41 Q42 Q43 F1 D3 QB1 QB2 RS1 U12 U15 U16 U17 U18'.split())
+expected.update(f'QP{i}' for i in range(1,7))
+expected.update(f'U{i}' for i in (*range(27,38),*range(47,55)))
+assert len(expected)==42 and set(trials)==expected
+for ref,t in trials.items():
+    f=refs[ref]
+    assert pos[ref]['pattern']==t.pattern and t.mpn in f.GetValue(),ref
+    assert f.GetFPID().GetLibItemName()==t.pattern.split('/')[1],ref
+    layer=f.GetLayer()
+    copper=[pad for pad in f.Pads() if pad.IsOnLayer(layer)]
+    numbers=set(map(str,range(1,t.pins+1)))
+    if ref in ('J5','J6'):
+        numbers.add('MP')
+        assert sum(z.GetNumber()=='MP' for z in copper)==2
+    assert {z.GetNumber() for z in copper}==numbers,ref
+    assert all(z.GetNetCode()==0 for z in copper),ref
+    assert f.GetOrientationDegrees()%360==t.rotation,ref
+for i in range(1,7):
+    ref=f'QP{i}'
+    s=1 if i<=3 else -1
+    assert land(ref,'6',pcbnew.F_Cu)=={(-2.35*s,1.25*s,.7,2.85)}
+    assert land(ref,'7',pcbnew.F_Cu)=={(2.35*s,1.25*s,.7,2.85)}
+    assert land(ref,'13',pcbnew.F_Cu)=={(0,0,3.3,5.4)}
+    assert len([w for w in land(ref,'',pcbnew.F_Paste) if w[2]==1.41])==8
+for ref in ('J1','J2'):
+    assert land(ref,'1',pcbnew.F_Cu)=={(-11.8,1.54,.2,.7)}
+    assert land(ref,'120',pcbnew.F_Cu)=={(11.8,-1.54,.2,.7)}
+for ref in ('U27','U28','U17'):
+    assert land(ref,'5',pcbnew.F_Cu)=={(-.25,0,.30,2.4)}
+    assert land(ref,'6',pcbnew.F_Cu)=={(.25,0,.30,2.4)}
+for ref in ('U15','U31','U33','U34','U35','U36','U49'):
+    assert land(ref,'9',pcbnew.F_Cu)=={(0,-1.175,.25,.55)}
+    assert land(ref,'7',pcbnew.F_Cu)=={(.475,0,.95,.2)}
+assert land('U37','17',pcbnew.F_Cu)=={(0,0,1.25,2.25)}
+assert land('U12','49',pcbnew.F_Cu)=={(0,0,5.6,5.6)}
+assert land('U16','49',pcbnew.F_Cu)=={(0,0,4.6,4.6)}
+assert land('RS1','1',pcbnew.F_Cu)==land('R216','1',pcbnew.F_Cu)
+assert land('Q41','4',pcbnew.F_Cu)=={(-1.55,.975,.6,.3)}
+assert len(land('Q41','5',pcbnew.F_Cu))==5
+assert {a for a in land('Q41','',pcbnew.F_Paste) if a[2]==.705}=={
+    (x,y,.705,1.125) for x in (-.2075,.6975) for y in (-.6625,.6625)}
+assert land('U18','3',pcbnew.F_Cu)==land('U51','3',pcbnew.F_Cu)=={(-.4175,0,.565,.4)}
+print('42 P2 candidate footprints, terminal IDs and orientation verified.')
+from verify_p3 import check_p3
+check_p3(board,refs,meta,shell)
+from verify_p4 import check_p4
+check_p4(refs,meta)
+from verify_p5 import check_p5
+check_p5(refs,meta,d)
+# Original geometry only, not the vapor chamber or carrier PCB.
 def overlap(a,b,c,d):return max(0,min(b,d)-max(a,c))
 for part in (i for i in p if i['ref'] in {'J3','J4'}):
     ztop=meta['board_top_z_candidate_mm'] + part['h']
@@ -46,7 +167,7 @@ for part in (i for i in p if i['ref'] in {'J3','J4'}):
             dx=overlap(part['x']-part['w']/2,part['x']+part['w']/2,X-w/2,X+w/2)
             dy=overlap(part['y']-part['d']/2,part['y']+part['d']/2,Y-h/2,Y+h/2)
             if dx and dy:hits.append((i,round(dx,2),round(dy,2)))
-        print(part['ref'],family,'conservative overlap (slot,x mm,y mm):',hits)
+        print(part['ref'],family,'geometry.json overlap (slot,x mm,y mm):',hits)
 
 # Compare populated copper coordinates to independent readings of the vendor drawings.
 # Tuples: pad, x, y, width, height, in mm from the component origin.
@@ -109,7 +230,7 @@ for z in p:
         dy=min(-27,z['y']+z['d']/2)-max(-45,z['y']-z['d']/2)
         if dx>0 and dy>0:
             assert z['ref'] in {'J1','J2'},z['ref'] # only the two existing endpoints
-# Retimer-to-port body edges and EEPROM-to-PD controller distance.
+# Reserved U8-to-port envelope edges and EEPROM-to-PD controller distance.
 from math import hypot
 assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=2.0
 assert hypot(lands['U19']['x']-lands['U6']['x'],lands['U19']['y']-lands['U6']['y'])<13
@@ -241,13 +362,13 @@ for r1,r2 in [('QC1','QC2'),('QC4','QC3')]:
     assert a['x']==b['x']
     assert abs(a['y']-b['y'])-(a['d']+b['d'])/2>.6
 assert lands['L4']['y']-lands['L4']['d']/2>max(lands['QC2']['y']+lands['QC2']['d']/2,lands['QC3']['y']+lands['QC3']['d']/2)
-assert all(lands[r]['pads']==0 for r in ('QB1','QB2'))
+assert all(lands[r]['pattern']=='Package_SO/ONSemi_SO-8FL_488AA' and lands[r]['pads']==5 for r in ('QB1','QB2'))
 assert all(lands[r]['pads']==13 for r in ('QC1','QC2','QC3','QC4'))
 assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==75
+assert len([x for x in p if x['side']=='B'])==216
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
@@ -301,7 +422,7 @@ for vmin,vmax,ov in [(1.095,1.106,False),(1.184,1.206,True),(1.198,1.222,False)]
     print('VAC window corner screen (V):',round(min(corners),4),round(max(corners),4))
 
 print('BQ25756 local control, Kelvin, voltage feedback and common-mode paths (mm):',charge)
-assert all(lands[r]['pads']==0 for r in ('U1','U21','U22','U23','U24'))
+assert lands['U1']['pads']==1270 and all(lands[r]['pads']==315 for r in ('U21','U22','U23','U24'))
 assert (lands['C217']['side'],lands['C217']['w'],lands['C217']['d'],lands['C217']['h'])==('B',1.6,.8,.95)
 assert 'GCJ188R72A104KA01D' in refs['C217'].GetValue()
 assert (lands['C219']['side'],lands['C219']['w'],lands['C219']['d'],lands['C219']['h'])==('B',1.6,.8,1.1)
@@ -321,7 +442,7 @@ print('Zone review: moved copper opens cleanly; mechanical boundaries retained, 
 
 # Independent assembly keepout for the face-up, soldered system drive.
 boot=lands['U26']
-assert (boot['side'],boot['w'],boot['d'],boot['h'],boot['pads'])==('F',16,20,2.0,0)
+assert (boot['side'],boot['w'],boot['d'],boot['h'],boot['pads'])==('F',16,20,2.0,291)
 assert min(max(abs(boot['x']-x['x'])-(boot['w']+x['w'])/2,
                abs(boot['y']-x['y'])-(boot['d']+x['d'])/2)
            for x in p if x['ref'] in ('U1','U21'))>=4
@@ -332,13 +453,13 @@ for x in p:
                abs(boot['y']-x['y'])-(boot['d']+x['d'])/2)>=.99999,x['ref']
 assert lands['U13']['side']=='F' and lands['U13']['pads']>0
 assert min(lands[r]['x']-lands[r]['w']/2 for r in ('U21','U22','U23','U24')) - max(lands[r]['x']+lands[r]['w']/2 for r in ('QC3','QC4'))>=1.3
-print('Boot SSD: real envelope on F, >=1 mm assembly separation, U13 unaffected. No ball map assigned.')
+print('Boot SSD: PM971 trial geometry on F, >=1 mm assembly separation, U13 unaffected. No nets assigned.')
 
 # Whole-zone physical separation on the file as stored, versus checking only
 # its placement JSON. Both shield design and electrical DRC remain separate.
 from math import hypot
 zone_moves={q['ref'] for q in p if q['side']=='F' and q['group'] in
-            {'CHARGE','BOOT_NVME','STBY','12V'}}|{'J5','C202','C203'}
+            {'CHARGE','BOOT_NVME','STBY','12V'}}|{'J5','C202','C203'}|expected
 edge=[]
 records=[]
 for q in p:

@@ -1,6 +1,6 @@
 {
   "platform": "SM128-L50",
-  "status": "hx470_selected_migration_pending_not_for_fabrication",
+  "status": "hx470_p5_provisional_placement_not_for_fabrication",
   "outer_mm": [
     128,
     128,
@@ -53,6 +53,9 @@
     "storage_power": "independent protected 12V feeds",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
+    "cpu_land_trial": {"count": 1270, "source": "FP8 stencil geometry", "pinout": null, "dnp": true, "paste": false},
+    "pcb_placement_revision": "HX470-P5",
+    "pcb_top_z_candidate_mm": 25.05,
     "pcb_baseline_cpu": "Intel Core Ultra 9 386H",
     "pcb_baseline_commit": "4aacbb77c3205fe273490513cfade49651e9f44b",
     "pcie_gen": 4,

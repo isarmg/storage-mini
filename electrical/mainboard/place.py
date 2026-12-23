@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 """Generate SM128-L50 KiCad placement and the routed 12 V and charging subcircuits; PCB coordinates use a (75, 75) datum."""
-import json
+import json, os, sys
+from hx_placement import power_train, peripherals, envelope, inventory
 from pathlib import Path
 import pcbnew as p
 from ti_lands import save as save_ti_lands, save_q5a
@@ -11,8 +12,18 @@ from charge_control import apply as apply_charge_control
 from vishay_so8 import NAME as VISHAY_FET, save as save_vishay_so8
 here=Path(__file__).resolve().parent
 geo=json.loads((here/'../../mechanical/geometry.json').read_text())
-path=Path('/usr/share/kicad/footprints')
+default_root = Path(sys.executable).resolve().parents[1]/'share/kicad/footprints' if os.name=='nt' else Path('/usr/share/kicad/footprints')
+path=Path(os.environ.get('KICAD10_FOOTPRINT_DIR',default_root))
+if not path.is_dir():
+    raise FileNotFoundError('Set KICAD10_FOOTPRINT_DIR to the KiCad 10 footprint library root')
 vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor); save_rrv0036a(vendor)
+from supervision_lands import save as save_supervision
+save_supervision(vendor)
+import p2_parts, p2_lands, p3_parts, p4_parts, p5_parts
+p3_parts.save(here)
+p4_parts.save(here)
+p5_parts.save(here)
+p2_lands.save(vendor)
 save_vishay_so8(here/'SM128_Vishay.pretty')
 models=here/'models'; models.mkdir(exist_ok=True)
 B=p.BOARD(); B.SetCopperLayerCount(10)
@@ -47,8 +58,9 @@ def inset_outline(planes, gap=6):
         return thin(seq[:j+1])[:-1]+thin(seq[j:]) if err>.025 else [seq[0],seq[-1]]
     k=len(poly)//2
     return [(round(x,4),round(y,4)) for x,y in thin(poly[:k+1])[:-1]+thin(poly[k:]+[poly[0]])[:-1]]
-outline=inset_outline(geo['inner_planes'])
-assert max(a*x+b*y+c for x,y in outline for a,b,c in geo['inner_planes']) < -2
+base_outline=inset_outline(geo['inner_planes'])
+outline=p3_parts.io_outline(base_outline)
+assert max(a*x+b*y+c for x,y in outline for a,b,c in geo['inner_planes']) < -1.0
 for a,b in zip(outline,outline[1:]+outline[:1]):seg(B,(a[0]+75,a[1]+75),(b[0]+75,b[1]+75),p.Edge_Cuts,.05)
 colors=dict(cpu=(.24,.38,.20),dram=(.10,.10,.12),ic=(.13,.13,.15),coil=(.34,.34,.36),cap=(.74,.59,.40),res=(.17,.18,.19),metal=(.67,.70,.72),btb=(.12,.14,.17),power=(.7,.68,.62))
 def body_model(w,d,h,kind):
@@ -62,10 +74,9 @@ def body_model(w,d,h,kind):
     c=colors.get(kind, colors["metal"])
     if kind=='cpu':
         cube(0,0,.26,w,d,.52,c)
-        for x,y,ww,dd in [(0,0,38,17)]:
-            cube(x,y,(h+.52)/2,ww,dd,h-.52,(.35,.39,.43))
-        for x in range(-21,22,3):
-            for y in (-10,10): cube(x,y,.57,.8,.42,.1,(.70,.56,.35))
+        # A two-tone volume only. No inferred exposed die or nearby passives.
+        cube(0,0,(h+.52)/2,w-3,d-3,h-.52,(.40,.45,.47))
+        cube(-w/2+1,d/2-1,.53,.65,.65,.02,(.93,.77,.26))
     elif kind=='flag':
         # L-envelope placeholder: flange at board side, vertical shell mouth toward +Y on PCB.
         cube(0,0,.52,w,d,1.04,(.43,.46,.50))
@@ -104,7 +115,7 @@ def body_model(w,d,h,kind):
     q.write_text('\n'.join(text)+'\n');return n
 # SM128-L50 placement review: adjustments are local to each functional zone.
 # Keep the board edge, hole coordinates, PORT_MOUTH_Y, PCIe corridor and
-# CPU/LPDDR5X envelopes fixed; U9 and U5 local subcircuits are net-assigned.
+# LPDDR5X row fixed. U9 and U5 local subcircuits are net-assigned.
 POSITION_REVIEW={
     # U5 between aligned half bridges, then inductor; two distinct shunt ends.
     'U5':(-44.4,15.3), 'L4':(-40.95,26.7),
@@ -118,10 +129,10 @@ POSITION_REVIEW={
     'C37':(-51.3,27.5), 'C38':(-51.3,30.1), 'C202':(-39,33),
     # Place VBUS switch/ESD near the I/O end, keep retimer-to-port position.
     'U17':(46.4,47.9), 'U18':(43.1,49.1),
-    'C208':(34.5,42.85), 'C209':(34.5,45.35), 'C210':(26.2,37.8),
+    'C208':(34.1,42.85), 'C209':(34.1,45.35), 'C210':(26.2,37.8),
     # 12 V: place the switch pair on the gate-drive bank of fixed U9.
-    'QB1':(47,23), 'QB2':(52.5,23), 'L5':(36.4,25.8),
-    'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,26.8), 'C90':(53.3,17.9),
+    'QB1':(47.7,23), 'QB2':(53,23), 'L5':(36.4,25.8),
+    'C204':(41.8,18), 'C205':(50,19), 'C207':(43.7,17.05), 'C206':(39.9,17.85), 'R203':(42,15.8), 'C89':(48.5,27.12), 'C90':(53.3,17.9),
     'C91':(38,33.25), 'C92':(42.85,33.25), 'R206':(38.2,21.5),
     # Keep the common drains facing; reclaim gate-drive distance without
     # moving either of the 100 V selector pairs or the I/O connector.
@@ -139,6 +150,7 @@ ZONE_OVERRIDES={
     'C202':(0,0),'C203':(0,1),'L5':(2.3,-5),
     'L4':(-1.34,.30),'R206':(1.6,-7.4),
 }
+templates = {}
 def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
     x,y=POSITION_REVIEW.get(ref,(x,y))
     if side=='F':
@@ -146,25 +158,59 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         # retain the edge margin and open the 12 V/CPU corridor.
         dx,dy=ZONE_OVERRIDES.get(ref,ZONE_OFFSETS.get(group,(0,0)))
         x,y=round(x+dx,5),round(y+dy,5)
+    val,x,y,w,d,h,kind,lib,rot=p2_parts.apply(ref,val,x,y,w,d,h,kind,lib,rot)
+    if ref in p3_parts.PARTS:
+        assert not lib
+        model,val=p3_parts.PARTS[ref]
+        lib=p3_parts.LIB+'/'+model
+    if ref in p4_parts.PARTS:
+        assert not lib
+        model,val=p4_parts.PARTS[ref]
+        lib=p4_parts.LIB+'/'+model
+    if ref in p5_parts.PARTS:
+        assert not lib
+        model,val=p5_parts.PARTS[ref]
+        lib=p5_parts.LIB+'/'+model
     if lib:
         L,N=lib.split('/')
-        f=p.FootprintLoad(str(here/(L+'.pretty') if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'} else path/(L+'.pretty')),N)
-        if not f: raise ValueError(lib)
-        if L in {'SM128_TI','SM128_Vishay','SM128_Bourns'}: f.SetFPID(p.LIB_ID(L,N))
+        if lib not in templates:
+            root=here if L.startswith('SM128_') else path
+            templates[lib]=p.FootprintLoad(str(root/(L+'.pretty')),N)
+            if not templates[lib]: raise ValueError(lib)
+        f=p.Cast_to_FOOTPRINT(templates[lib].Duplicate(False))
+        if L.startswith('SM128_'): f.SetFPID(p.LIB_ID(L,N))
         f.Models().clear()
     else:
-        f=p.FOOTPRINT(B)
-        f.SetFPID(p.LIB_ID('SM128_Mechanical',ref+'_Envelope_NO_PADS'))
-        pts=[(-w/2,-d/2),(w/2,-d/2),(w/2,d/2),(-w/2,d/2)]
-        for a,b in zip(pts,pts[1:]+pts[:1]):seg(f,a,b,p.F_Fab)
+        f=envelope(here,p,ref,w,d,h,kind)
+    if ref in p3_parts.PARTS:
+        flags=p.FP_EXCLUDE_FROM_POS_FILES|p.FP_EXCLUDE_FROM_BOM
+        if ref in ('J3','J4'):
+            flags|=p.FP_DNP
+        f.SetAttributes(f.GetAttributes()|flags)
     f.SetReference(ref);f.SetValue(val);f.SetPosition(xy(x,y))
     B.Add(f)
     if side=='B':f.Flip(f.GetPosition(),True)
     f.SetOrientationDegrees(rot)
     if h:
         model_w,model_d=(d,w) if rot % 180 == 90 else (w,d)
-        m=p.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/models/'+body_model(model_w,model_d,h,kind);f.Add3DModel(m)
-    f.Value().SetVisible(False); f.Reference().SetVisible(False)
+        mw,md,mh=p4_parts.BODY.get(ref,(model_w,model_d,h))
+        m=p.FP_3DMODEL();m.m_Filename='${KIPRJMOD}/models/'+body_model(mw,md,mh,kind);f.Add3DModel(m)
+    # Preserve the library's existing Fab reference when supplied. Otherwise
+    # place the field on Fab at the body centre, never on a solderable land.
+    f.Value().SetVisible(False)
+    has_id = any(isinstance(z,p.PCB_TEXT) and z.GetText() in ('${REFERENCE}','%R')
+                 and z.GetLayer() in (p.F_Fab,p.B_Fab) for z in f.GraphicalItems())
+    tag=f.Reference()
+    tag.SetVisible(not has_id)
+    if not has_id:
+        size=min(1.1,min(w,d)*.55,max(w,d)*.84/len(ref))
+        tag.SetLayer(p.F_Fab if side=='F' else p.B_Fab)
+        tag.SetPosition(f.GetPosition())
+        tag.SetTextAngleDegrees(90 if d>w*1.8 else 0)
+        tag.SetMirrored(side=='B')
+        tag.SetTextSize(v(size,size))
+        tag.SetTextThickness(p.FromMM(size*.14))
+    x,y=round(x,6),round(y,6)
     items.append(dict(ref=ref,value=val,x=x,y=y,w=w,d=d,h=h,side=side,rot=rot,group=group,pattern=lib or 'envelope_only',pads=len(list(f.Pads()))))
 def label(msg,x,y,side='F',size=1.1):
     z=p.PCB_TEXT(B); z.SetText(msg);z.SetTextSize(v(size,size));z.SetTextThickness(p.FromMM(.16))
@@ -172,13 +218,10 @@ def label(msg,x,y,side='F',size=1.1):
 P='Package_DFN_QFN/'
 cap=lambda code:'Capacitor_SMD/C_'+code
 res=lambda code:'Resistor_SMD/R_'+code
-add('U1','Intel Core Ultra 9 386H - OEM package envelope, not ball map',-2,-11,50,25,1.8,'cpu',group='CPU')
+add('U1',p5_parts.PARTS['U1'][1],-1.55,-11,40,25,1.8,'cpu',group='CPU')
 for j,x in enumerate((-27,-10.3,6.3,23),21):
     add(f'U{j}','Micron MT62F6G32D8DV-020D:B - 24GB x32 target envelope',x,13,12.4,15,1.5,'dram',group='MEM')
-for j,y in enumerate((-21,-12,-3),1):
-    add('QP'+str(j),'CPU VRM power stage reservation',28,y,5,5,1.1,group='CPU_VRM')
-    add('LP'+str(j),'Coilcraft XAL5030 candidate',36,y,5.3,5.5,3.1,'coil','Inductor_SMD/L_Coilcraft_XAL5030-XXX',group='CPU_VRM')
-add('U4','CPU multiphase PWM controller reservation',34,5,6,6,1,group='CPU_VRM')
+power_train(add)
 add('U5','TI BQ25756RRVR',-42.5,16,5,6,1,lib='SM128_TI/TI_RRV0036A',group='CHARGE')
 add('L4','Bourns SRP1038AA-100M - 10uH charge qualification pending',-43,25,11.3,10.3,4.0,'coil','SM128_Bourns/SRP1038AA',group='CHARGE')
 for j,(x,y) in enumerate([(-50,12),(-51,17.5),(-35.95,10.8),(-35.95,16.6)],1):
@@ -225,8 +268,9 @@ add('R229','Vishay TNPW0402 2.49k 0.1% 25ppm/K - ACOV return',-49.6,10.6,1,.5,.4
 
 add('U6','TI TPS26750ASRSMR',-39,36,4,4,1,lib='SM128_TI/TI_RSM0032B',group='EPR')
 add('U7','TI TPD4S480RUKR',-42,43,3,3,.8,lib='SM128_TI/TI_RUK0020B',group='EPR')
-for r,x in [('QE1',-30),('QE2',-24)]:
-    add(r,'EPR input back-to-back MOSFET reservation',x,37,4.5,5.5,1,group='EPR')
+for r,x,angle in [('QE1',-30,180),('QE2',-22.45,0)]:
+    add(r,'TI CSD19531Q5A EPR isolation land trial / SOA TBD',x,37,6.31,5,1.1,
+        lib='SM128_TI/TI_CSD19531Q5A',rot=angle,group='EPR')
 add('U8','Parade PS8835 USB4 / DP candidate',38,44.1,5,6.5,1,group='USB4_DP')
 add('U16','Infineon CYPD8125 CCG8S right-port PD candidate',31,36,6.2,6.2,1,group='USB4_DP')
 add('U17','Right VBUS 5V reverse-block switch',48,35,3,3,1,group='USB4_DP')
@@ -261,14 +305,14 @@ add('J4','USB-C USB4/DP target - flag mechanical envelope only',38,PORT_MOUTH_Y-
 # Physical decoupling reservations, actual standard land patterns, no assigned nets.
 c=1
 for xs,y,code,side,group in [
-    ([-22,-18,-14,-10,-6,-2,2,6,10,14,18,22],-25.7,'0402_1005Metric','F','CPU'),
-    ([-22,-18,-14,-10,-6,-2,2,6,10,14,18,22],3,'0402_1005Metric','F','CPU'),
+    ([-20,-16.75,-13.5,-10.25,-7,-3.75,-.25,3,6.25,9.5,12.75,16],-25.7,'0402_1005Metric','F','CPU'),
+    ([-20,-16.75,-13.5,-10.25,-7,-3.75,-.25,3,6.25,9.5,12.75,16],3,'0402_1005Metric','F','CPU'),
     ([-24,-21,-18,-15,-12,12,15,18,21,24],22,'0402_1005Metric','F','MEM'),
     ([-52,-47,-42,-37],3,'1206_3216Metric','F','CHARGE'),
-    ([-26,-22,-18,-14,-10,-6,-2,2,6,10,14,18,22,26],-18,'0402_1005Metric','B','CPU'),
-    ([-26,-22,-18,-14,-10,-6,-2,2,6,10,14,18,22,26],-14,'0402_1005Metric','B','CPU'),
-    ([-26,-22,-18,-14,-10,-6,-2,2,6,10,14,18,22,26],-10,'0402_1005Metric','B','CPU'),
-    ([-24,-20,-16,-12,12,16,20,24],13,'0402_1005Metric','B','MEM')]:
+    ([-20.2+2.8*k for k in range(14)],-18,'0402_1005Metric','B','CPU'),
+    ([-20.2+2.8*k for k in range(14)],-14,'0402_1005Metric','B','CPU'),
+    ([-20.2+2.8*k for k in range(14)],-10,'0402_1005Metric','B','CPU'),
+    ([-30,-24,-13.3,-7.3,3.3,9.3,20,26],13,'0402_1005Metric','B','MEM')]:
     w,d,h=(1,.5,.5) if code.startswith('04') else (3.2,1.6,1.5)
     for x in xs:
         value='MLCC land / value TBD'
@@ -336,18 +380,25 @@ for ref,val,x,y,group in [
     ('R206','U9 compensation resistor; value pending',41,22,'12V'),
 ]:
     add(ref,val,x,y,1,.5,.42,'res',res('0402_1005Metric'),rot=180 if ref=='R203' else 0,group=group)
-for j,(x,y) in enumerate([(-45,37),(-40,40),(-36,41),(-32,41),(32,41),(35,37),(43,39),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
-    add(f'R{j}','Resistor land / value TBD',x,y,1,.5,.42,'res',res('0402_1005Metric'))
+for j,(x,y) in enumerate([(-45,37),(-40,40),(-36,41),(-32,41),(32,41),(35.6,37),(43,39),(46,40),(-26,-38),(-30,-38),(26,-38),(30,-38),(-5,31),(5,31)],1):
+    group,role = (('PD_BIAS','EPR control') if j<=4 else ('USB_BIAS','USB4 / PD') if j<=8
+                  else ('PCIE','Reference clock') if j<=12 else ('CONTROL','EC'))
+    add(f'R{j}',role+' bias reserve / value TBD',x,y,1,.5,.42,'res',res('0402_1005Metric'),group=group)
 for j,x in enumerate(range(-14,15,4),1):
-    add(f'TP{j}','Test / debug pad - nets TBD',x,35,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
+    add(f'TP{j}','Test / debug pad - nets TBD',x,51,1,1,0,'metal','TestPoint/TestPoint_Pad_D1.0mm',side='B',group='CONTROL')
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('CPU 386H',-2,-10),('96 GB LPDDR5X',-1,26),('PD IN',-29,49),('USB4 / DP',28,49),('BAT BTB',-17,51),('SM128-L50',13,30),('12V BUCK',48.5,29.9),('BOOT NVME',-40,-33.5),('CHARGE',-47.6,-1.5),('CPU VRM',34,-28),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+peripherals(add)
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('96 GB LPDDR5X',14,25.5),('PD IN',-29,50.5),('USB4 / DP',26.5,49),('BAT BTB',-17,51),('SM128   HX470   P5',0,-52),('12V BUCK',47.4,5.2),('BOOT NVME',-38.2,-33.5),('CHARGE',-47.6,-1.5),('VDD  x3',34,-26),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
-for msg,x,y in [('SM128-L50  BACK',0,43),('CPU DECOUPLING',0,5),('LPDDR5X DECOUPLING',0,26)]: label(msg,x,y,'B')
+for msg,x,y in [('SM128-L50  BACK',0,43),('FP8   /   XY TRIAL',-2,-4),('LPDDR5X',0,21.5)]: label(msg,x,y,'B')
+label('SOC x2  /  SR',-26,-26,size=.8)
+label('PLACEMENT ONLY   -   NO FAB',0,-49,'B')
 apply_buck12_control(B)
 apply_charge_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
-(here/'placement.json').write_text(json.dumps(dict(outline=outline,shell_inner_setback_mm=6,pcb_thickness_mm=1.6,board_top_z_candidate_mm=24.3,port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
+(here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=6,usb_tabs=p3_parts.TABS,pcb_thickness_mm=1.6,board_top_z_candidate_mm=25.05,revision="HX470-P5",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 
+inventory(here,items)
+p5_parts.review(here,items)
 print(len(items),'footprints',sum(i['pads'] for i in items),'pads',len(list(B.GetTracks())),'tracks')

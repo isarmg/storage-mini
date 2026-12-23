@@ -10,6 +10,8 @@
 
 ## 电池 BTB＋厚铜 FPC
 
-电池包保护板与主板 J7 用独立的双端载流 BTB＋厚铜 FPC，包端经过保护开关和熔断后再出线；遥测与唤醒采用独立信号触点。主板按 100 W 电池模式估算低电压端约 5.3 A；连接器和排线的整链路连续设计目标至少 8 A，带载环境需实测端子热点、压降及绝缘。选型优先寻找至少 40 V DC 且有整套双端载流资料的方案；[Hirose BM25](https://www.hirose.com/product/series/BM25)虽标 10 A/电源触点，但仅 30 V，对 28.8 V 满充的 8 串候选余量只 1.2 V，暂不锁料。按不带电插拔设计。FPC 沿板端侧廊绕行，不穿过 1 mm 麦拉区，也不与硬盘高速柔板共用。板上 J7 是包络；连接器与排线须装机测温后才能确认额定能力。
+电池包保护板与主板 J7 用独立的双端载流 BTB＋厚铜 FPC，包端经过保护开关和熔断后再出线；遥测与唤醒采用独立信号触点。主板按 100 W 电池模式估算低电压端约 5.3 A；连接器和排线的整链路连续设计目标至少 8 A，带载环境需实测端子热点、压降及绝缘。选型优先寻找至少 40 V DC 且有整套双端载流资料的方案；[Hirose BM25](https://www.hirose.com/product/series/BM25)虽标 10 A/电源触点，但仅 30 V，对 28.8 V 满充的 8 串候选余量只 1.2 V，暂不锁料。按不带电插拔设计。FPC 沿板端侧廊绕行，不穿过 1 mm 麦拉区，也不与硬盘高速柔板共用。板上 J7 保留装配包络；连接器与排线须装机测温后才能确认额定能力。
 
-J7 优先候选更新为 [JAE WP12（50 V）](https://www.jae.com/zh_cn/releases/detail/id=113582)，配对候选为主板 [WP12-S006VA1-R15000](https://products.jae.com/gl/en/connectors/category/board-to-board/wp12/wp12-s006va1-r15000/) 与排线端 WP12-P006VA1-R15000；[JAE 规格](https://www.mouser.com/pdfDocs/MB-0402-1E_WP12.pdf)列主板母座本体 5.00 × 2.23 × 0.65 mm、名义叠高 0.70 mm。15 A 需按原厂定义同时使用功率触点与导电加强脚；它不是排线总成的额定值。CAD 保留整个弯折、应力释放和装配包络，焊盘按 SJ131128/SJ131126 核准后生成；排线截面和低温满载需实测。PD 优先互锁与系统降压的完整连接见 [电源功能图](interfaces/02-Power.kicad_sch) 和 [接口设计](interfaces/DESIGN.md)。
+[P4 主板](mainboard/P4.md)的 J7 先按 Molex 2166560109 / 2166570109 试排。保留原 FPC 包络，两端各自的载流焊盘必须按图并接。PL、PR 表示几何位置，极性待定。尚未接网，整链路持续 8 A 待验证。
+
+P3 原 J7 候选为 [JAE WP12（50 V）](https://www.jae.com/zh_cn/releases/detail/id=113582)，配对候选为主板 [WP12-S006VA1-R15000](https://products.jae.com/gl/en/connectors/category/board-to-board/wp12/wp12-s006va1-r15000/) 与排线端 WP12-P006VA1-R15000；[JAE 规格](https://www.mouser.com/pdfDocs/MB-0402-1E_WP12.pdf)列主板母座本体 5.00 × 2.23 × 0.65 mm、名义叠高 0.70 mm。15 A 需按原厂定义同时使用功率触点与导电加强脚；它不是排线总成的额定值。CAD 保留整个弯折、应力释放和装配包络，焊盘按 SJ131128/SJ131126 核准后生成；排线截面和低温满载需实测。PD 优先互锁与系统降压的完整连接见 [电源功能图](interfaces/02-Power.kicad_sch) 和 [接口设计](interfaces/DESIGN.md)。

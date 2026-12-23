@@ -9,6 +9,7 @@
 
 - [128 mm 外壳 CAD](mechanical/enclosure/README.md) · [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)
 - [硬盘板与 CPU 直连](storage/DRIVE-BOARDS.md)
+- [M.2 与 E1.S 盘板 KiCad 初稿](storage/pcb/README.md) · [装配投影与干涉位置](storage/pcb/fit.png)
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
 
@@ -23,6 +24,6 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ## 96 GB 主板
 
-[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、10 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的目标不变。[选型和资料核验](electrical/mainboard/HX470.md)。现有 KiCad 摆件仍是 386H 迁移基线，不是 HX470 成图；机械规格与已验证通用电源部分保留。
+[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、10 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的目标不变。[选型和资料核验](electrical/mainboard/HX470.md)。HX470 P5 已为原 53 个机械占位全部试排候选封装。[U1 的 1,270 个焊盘](electrical/mainboard/P5.md)按同封装钢网反推，未取得 HX 470 正式电气球表，禁装。J7 试用 Molex 电池座，U8 为禁装的线性重驱动器备选，原 PS8835 仍缺球图。两处 USB-C 板边局部延长，接口禁装，外壳尺寸不变。[坐标与封装清单](electrical/mainboard/placement-review.csv)可供核对。原有通用电源局部布线保留，整板尚未完成接网，禁止投板。
 
 [系统接口、DP/USB-C 与供电功能原理图](electrical/interfaces/DESIGN.md) · [接口放行检查](electrical/interfaces/acceptance.csv)

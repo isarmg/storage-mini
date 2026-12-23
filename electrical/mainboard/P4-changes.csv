@@ -1,0 +1,4 @@
+﻿位号,本次处理,器件,封装,X (mm),Y (mm),状态
+J7,焊盘试排,"Molex 2166560109 / trial only, power groups unconnected",SM128_P4/Molex_2166560109_6plus4P_15A_mode,-17,46,两组功率端未接网，需核对配对排线、方向、并接、绝缘与温升
+U8,焊盘试排,"PI2DPX2020FLAEX / DNP: linear redriver option only, NOT PS8835",SM128_P4/Diodes_PI2DPX2020_FLA32_EP,38,44.1,禁装。线性重驱动器备选，与 PS8835 不兼容，须验证通道与固件
+U1,机械占位,"AMD Ryzen AI 9 HX 470 / FP8 - 40x25 reference only, no ball map",envelope_only,-2,-11,缺 HX470 FP8 正式封装图和球表，保持无焊盘

@@ -1,0 +1,424 @@
+﻿ref,side,x,y,rot,w,d,h,group,value,pattern,pads,placement
+C217,B,45.6,15.9,0,1.6,0.8,0.95,12V,"100nF 100V X7R - Murata GCJ188R72A104KA01D, controller VIN bypass",Capacitor_SMD/C_0603_1608Metric,2,land present
+C218,B,50.55,11,90,0.5,1,0.55,12V,"33pF 50V C0G - Murata GCM1555C1H330JA16D, differential sense filter",Capacitor_SMD/C_0402_1005Metric,2,land present
+C219,B,45.6,17.6,0,1.6,0.8,1.1,12V,"1uF 100V X7T - Murata GRM188D72A105KE01D, VIN bypass candidate",Capacitor_SMD/C_0603_1608Metric,2,land present
+R205,B,52,11.9,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 ISNS+ series filter,Resistor_SMD/R_0402_1005Metric,2,land present
+R218,B,52,10.1,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 VOUT series filter,Resistor_SMD/R_0402_1005Metric,2,land present
+C350,B,-47,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C351,B,-43,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C352,B,-39,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C353,B,-35,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C354,B,-47,-14.9,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C355,B,-43,-14.9,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C356,B,-39,-14.9,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C357,B,-35,-14.9,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C220,B,-46.8,8.4,0,1.6,0.8,0.95,CHARGE_CONTROL,Murata GCJ188R72A104KA01D - 100nF 100V X7R ACP common mode,Capacitor_SMD/C_0603_1608Metric,2,land present
+C221,B,-44.2,20.2,0,1.6,0.8,0.95,CHARGE_CONTROL,Murata GCJ188R72A104KA01D - 100nF 100V X7R SRP common mode,Capacitor_SMD/C_0603_1608Metric,2,land present
+R220,B,-49.2,12.0,180,1,0.5,0.42,CHARGE_CONTROL,49.9k 1% - U5 FSW_SYNC 500kHz nominal,Resistor_SMD/R_0402_1005Metric,2,land present
+R221,B,-48.4,15.95,0,1,0.5,0.42,CHARGE_CONTROL,36.0k 1% - U5 ICHG provisional hardware ceiling,Resistor_SMD/R_0402_1005Metric,2,land present
+R222,B,-48.4,17.15,0,1,0.5,0.42,CHARGE_CONTROL,11.0k 1% - U5 ILIM_HIZ provisional adapter branch ceiling,Resistor_SMD/R_0402_1005Metric,2,land present
+R223,B,-49.05,19.45,0,1.6,0.8,0.42,CHARGE_CONTROL,Vishay TNPW0603 14.7k 0.1% 25ppm/K - FB return,Resistor_SMD/R_0603_1608Metric,2,land present
+R224,B,-52.1,19.9,0,1.6,0.8,0.42,CHARGE_CONTROL,Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense,Resistor_SMD/R_0603_1608Metric,2,land present
+R225,B,-48.4,13.5,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 5.23k 0.1% - TS pull-up from REGN,Resistor_SMD/R_0402_1005Metric,2,land present
+R226,B,-48.4,14.7,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 30.1k 0.1% - TS pull-down to PGND,Resistor_SMD/R_0402_1005Metric,2,land present
+R227,B,-51.5,8.0,0,1.6,0.8,0.42,CHARGE_CONTROL,Vishay TNPW0603 100k 0.1% 25ppm/K - VAC window top,Resistor_SMD/R_0603_1608Metric,2,land present
+R228,B,-51.5,9.3,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 8.87k 0.1% 25ppm/K - ACUV to ACOV,Resistor_SMD/R_0402_1005Metric,2,land present
+R229,B,-49.6,10.6,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 2.49k 0.1% 25ppm/K - ACOV return,Resistor_SMD/R_0402_1005Metric,2,land present
+C436,B,0,31,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C437,B,4,32,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C438,B,22,34,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C439,B,25,34,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C440,B,15,32,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C441,B,-4,36,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C442,B,9,34,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C443,B,9,39,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+R330,B,15,35,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R331,B,18,35,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R332,B,21,38,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R333,B,24,38,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R334,B,0,39,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R335,B,4,39,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R336,B,16,30,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R337,B,20,30,0,1,0.5,0.5,CONTROL,EC / SPI / PD bias TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+TP1,B,-14,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP2,B,-10,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP3,B,-6,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP4,B,-2,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP5,B,2,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP6,B,6,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP7,B,10,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+TP8,B,14,51,0,1,1,0,CONTROL,Test / debug pad - nets TBD,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+C39,B,-20.2,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C40,B,-17.4,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C41,B,-14.6,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C42,B,-11.8,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C43,B,-9.0,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C44,B,-6.2,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C45,B,-3.4,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C46,B,-0.6,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C47,B,2.2,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C48,B,5.0,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C49,B,7.8,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C50,B,10.6,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C51,B,13.4,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C52,B,16.2,-18,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C53,B,-20.2,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C54,B,-17.4,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C55,B,-14.6,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C56,B,-11.8,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C57,B,-9.0,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C58,B,-6.2,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C59,B,-3.4,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C60,B,-0.6,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C61,B,2.2,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C62,B,5.0,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C63,B,7.8,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C64,B,10.6,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C65,B,13.4,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C66,B,16.2,-14,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C67,B,-20.2,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C68,B,-17.4,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C69,B,-14.6,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C70,B,-11.8,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C71,B,-9.0,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C72,B,-6.2,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C73,B,-3.4,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C74,B,-0.6,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C75,B,2.2,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C76,B,5.0,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C77,B,7.8,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C78,B,10.6,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C79,B,13.4,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C80,B,16.2,-10,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C400,B,-24,31.35,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C401,B,-18.5,31.75,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C402,B,-13,31.35,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C403,B,-24,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C404,B,-18.5,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C405,B,-13,37.5,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C406,B,-31,27,0,1,0.5,0.55,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C407,B,-16,39,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C408,B,-11,39,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C409,B,-38.1,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C410,B,-34.7,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+Q42,B,-40.5,22.65,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
+Q43,B,-38.05,-5.3,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
+R310,B,-46.2,22.8,0,1,0.5,0.5,INTERLOCK,CE AON pull-up 10k trial / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R311,B,-43.6,22.8,0,1,0.5,0.5,INTERLOCK,CE gate default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R312,B,-30.5,40.7,0,1,0.5,0.5,INTERLOCK,ARM default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R313,B,-27.5,40.7,0,1,0.5,0.5,INTERLOCK,AON reset pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R314,B,-24.5,40.7,0,1,0.5,0.5,INTERLOCK,WDO fault pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R315,B,-21.5,40.7,0,1,0.5,0.5,INTERLOCK,PD valid default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R316,B,-18.5,40.7,0,1,0.5,0.5,INTERLOCK,BMS permit default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R317,B,-15.5,40.7,0,1,0.5,0.5,INTERLOCK,temperature default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R318,B,-12.5,40.7,0,1,0.5,0.5,INTERLOCK,isolation default off / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R319,B,-30.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV default off / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R320,B,-27.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV upper divider / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R321,B,-24.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV lower divider / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R322,B,-21.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse ILIM / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R323,B,-18.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse UVLO / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R324,B,-15.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse OVP / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R325,B,-12.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV discharge pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+U41,B,-24,29,0,3.2,3,1.25,INTERLOCK,TPS3808G33 supervisor,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U42,B,-18.5,29,0,3,3,1,INTERLOCK,TPS3430 window watchdog,SM128_TI/TI_DRC0010R,21,land present
+U43,B,-13,29,0,3.4,2.4,0.9,INTERLOCK,SN74LVC1G74 arm latch / VSSOP trial,SM128_TI/TI_DCU0008A,8,land present
+U44,B,-24,35,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 permit gate A,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U45,B,-18.5,35,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 permit gate B,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U46,B,-13,35,0,3.2,3,1.25,INTERLOCK,SN74LVC1G11 final gate,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U47,B,-31,24.4,0,3.1,3.1,1.1,INTERLOCK,DRV window comparator / TPS3700DDCR / P2 trial,Package_TO_SOT_SMD/TSOT-23-6,6,land present
+U53,B,-22,47,0,3.1,3.1,1.1,INTERLOCK,pack NTC window comparator / TPS3700DDCR / P2 trial,Package_TO_SOT_SMD/TSOT-23-6,6,land present
+U54,B,2,46,0,3.4,2.4,0.9,INTERLOCK,"dual NAND interlock, arbitration incomplete / SN74LVC2G00DCUR / P2 trial",SM128_TI/TI_DCU0008A,8,land present
+C81,B,-30,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C82,B,-24,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C83,B,-13.3,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C84,B,-7.3,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C85,B,3.3,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C86,B,9.3,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C87,B,20,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C88,B,26,13,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C370,B,-31,8,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C371,B,-27,8,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C372,B,-23,8,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C373,B,-31,18,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C374,B,-27,18,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C375,B,-23,18,0,1,0.5,0.55,MEM_LOCAL,U21 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C376,B,-14.3,8,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C377,B,-10.3,8,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C378,B,-6.3,8,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C379,B,-14.3,18,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C380,B,-10.3,18,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C381,B,-6.3,18,0,1,0.5,0.55,MEM_LOCAL,U22 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C382,B,2.3,8,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C383,B,6.3,8,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C384,B,10.3,8,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C385,B,2.3,18,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C386,B,6.3,18,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C387,B,10.3,18,0,1,0.5,0.55,MEM_LOCAL,U23 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C388,B,19,8,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C389,B,23,8,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C390,B,27,8,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C391,B,19,18,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C392,B,23,18,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C393,B,27,18,0,1,0.5,0.55,MEM_LOCAL,U24 local LPDDR bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C300,B,28.25,-23.1,0,1.6,0.8,0.95,PHASE_BYPASS,QP1 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C301,B,28.25,-21,0,1,0.5,0.55,PHASE_BYPASS,QP1 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C302,B,28.25,-18.9,0,1,0.5,0.55,PHASE_BYPASS,QP1 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C303,B,28.25,-14.1,0,1.6,0.8,0.95,PHASE_BYPASS,QP2 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C304,B,28.25,-12,0,1,0.5,0.55,PHASE_BYPASS,QP2 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C305,B,28.25,-9.9,0,1,0.5,0.55,PHASE_BYPASS,QP2 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C306,B,28.25,-5.1,0,1.6,0.8,0.95,PHASE_BYPASS,QP3 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C307,B,28.25,-3,0,1,0.5,0.55,PHASE_BYPASS,QP3 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C308,B,28.25,-0.9,0,1,0.5,0.55,PHASE_BYPASS,QP3 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C309,B,-31.18,-17.9,0,1.6,0.8,0.95,PHASE_BYPASS,QP4 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C310,B,-31.18,-20,0,1,0.5,0.55,PHASE_BYPASS,QP4 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C311,B,-31.18,-22.1,0,1,0.5,0.55,PHASE_BYPASS,QP4 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C312,B,-31.18,-8.9,0,1.6,0.8,0.95,PHASE_BYPASS,QP5 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C313,B,-31.18,-11,0,1,0.5,0.55,PHASE_BYPASS,QP5 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C314,B,-31.18,-13.1,0,1,0.5,0.55,PHASE_BYPASS,QP5 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C315,B,-31.18,0.1,0,1.6,0.8,0.95,PHASE_BYPASS,QP6 VIN ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C316,B,-31.18,-2,0,1,0.5,0.55,PHASE_BYPASS,QP6 VCC bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C317,B,-31.18,-4.1,0,1,0.5,0.55,PHASE_BYPASS,QP6 BOOT capacitor / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C320,B,22.7,-22,0,1.6,0.8,0.95,PHASE_BYPASS,LP1 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C321,B,22.7,-20,0,1.6,0.8,0.95,PHASE_BYPASS,LP1 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C322,B,22.7,-13,0,1.6,0.8,0.95,PHASE_BYPASS,LP2 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C323,B,22.7,-11,0,1.6,0.8,0.95,PHASE_BYPASS,LP2 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C324,B,22.7,-4,0,1.6,0.8,0.95,PHASE_BYPASS,LP3 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C325,B,22.7,-2,0,1.6,0.8,0.95,PHASE_BYPASS,LP3 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C326,B,-25.3,-21,0,1.6,0.8,0.95,PHASE_BYPASS,LP4 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C327,B,-25.3,-19,0,1.6,0.8,0.95,PHASE_BYPASS,LP4 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C328,B,-25.3,-12,0,1.6,0.8,0.95,PHASE_BYPASS,LP5 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C329,B,-25.3,-10,0,1.6,0.8,0.95,PHASE_BYPASS,LP5 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C330,B,-25.3,-3,0,1.6,0.8,0.95,PHASE_BYPASS,LP6 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C331,B,-25.3,-1,0,1.6,0.8,0.95,PHASE_BYPASS,LP6 output ceramic / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C358,B,-50.0,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C359,B,-46.2,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C360,B,-42.4,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C340,B,-40.5,-41.6,0,1.6,0.8,0.95,TRAY_A,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C341,B,-43.75,-41.6,0,1.6,0.8,0.95,TRAY_A,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C344,B,-27.5,-33,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C345,B,-30.5,-33,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+R301,B,-33,-36.3,0,1,0.5,0.5,TRAY_A,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R302,B,-35,-36.3,0,1,0.5,0.5,TRAY_A,enable default off / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R303,B,-37,-36.3,0,1,0.5,0.5,TRAY_A,reset bias / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+U29,B,-36,-39.8,0,2.4,2.15,1.1,TRAY_A,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
+C342,B,40.5,-27.95,0,1.6,0.8,0.95,TRAY_B,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C343,B,43.75,-27.95,0,1.6,0.8,0.95,TRAY_B,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C346,B,27.5,-33,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C347,B,30.5,-33,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+R304,B,33,-36.3,0,1,0.5,0.5,TRAY_B,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R305,B,35,-36.3,0,1,0.5,0.5,TRAY_B,enable default off / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R306,B,37,-36.3,0,1,0.5,0.5,TRAY_B,reset bias / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+U30,B,36,-39.5,0,2.4,2.15,1.1,TRAY_B,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
+C430,B,35,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C431,B,39,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C432,B,42,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C433,B,29,34,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C434,B,33,34,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C435,B,46,45,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C204,F,41.8,13,90,0.8,1.6,0.95,12V,"4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass",Capacitor_SMD/C_0603_1608Metric,2,land present
+C205,F,50,14,90,0.5,1,0.55,12V,100nF 50V X7R - TDK CGA2B3X7R1H104K050BB,Capacitor_SMD/C_0402_1005Metric,2,land present
+C206,F,39.9,12.85,0,1,0.5,0.5,12V,U9 compensation capacitor; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
+C207,F,43.7,12.05,90,0.5,1,0.5,12V,"100nF 50V X7R - TDK CGA2B3X7R1H104K050BB, VDDA bypass",Capacitor_SMD/C_0402_1005Metric,2,land present
+C89,F,42.2,31.05,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C90,F,53.3,12.9,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C91,F,38,28.25,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C92,F,42.85,28.25,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+L5,F,38.7,20.8,0,11.3,10.3,4.0,12V,Bourns SRP1038AA-4R7M - 4.7uH thermal qualification pending,SM128_Bourns/SRP1038AA,2,land present
+QB1,F,48.95,19.45,270,5.3,6.3,1.1,12V,"12V high side, Vgs pending / NVMFS6H858NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
+QB2,F,48.6,26.65,270,5.3,6.3,1.1,12V,"12V low side, Vgs pending / NVMFS6H848NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
+R203,F,42,10.8,180,1,0.5,0.42,12V,"49.9k 1% 0402 - FB to VDDA, fixed 12V",Resistor_SMD/R_0402_1005Metric,2,land present
+R206,F,39.8,14.1,0,1,0.5,0.42,12V,U9 compensation resistor; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
+R217,F,43.9,9.85,0,1,0.5,0.42,12V,"54.9k 1% 0402 - U9 RT, 396kHz nominal target",Resistor_SMD/R_0402_1005Metric,2,land present
+U9,F,47,12,0,3.5,5.5,1,12V,TI LM5149RGYR,SM128_TI/TI_RGY0024F,28,land present
+J5,F,-48,-37.65,270,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
+J6,F,48,-32,90,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
+D1,F,-19.4,31.4,0,5.3,2.8,2.4,AON,STPS1H100A candidate / AON OR,Diode_SMD/D_SMA,2,land present
+D2,F,-11.65,31.4,0,5.3,2.8,2.4,AON,STPS1H100A candidate / AON OR,Diode_SMD/D_SMA,2,land present
+L14,F,-10.65,36.4,0,4,4,2.1,AON,AON buck / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U38,F,-15.8,36.3,0,3,3,1,AON,LM5165YDRCT candidate / safety AON,Package_SON/Texas_DRC0010J,17,land present
+C362,F,43,-17.55,0,1.6,0.8,0.95,APU_AUX,SoC memory I/O / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C363,F,48,-17.55,0,1.6,0.8,0.95,APU_AUX,SoC memory I/O / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C364,F,43,-8.55,0,1.6,0.8,0.95,APU_AUX,0V75 auxiliary / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C365,F,48,-8.55,0,1.6,0.8,0.95,APU_AUX,0V75 auxiliary / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C366,F,43,0.45,0,1.6,0.8,0.95,APU_AUX,1V8 and 3V3 auxiliary / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C367,F,48,0.45,0,1.6,0.8,0.95,APU_AUX,1V8 and 3V3 auxiliary / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+L10,F,49,-12,0,4,4,2.1,APU_AUX,0V75 auxiliary / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+L11,F,49,-3,0,4,4,2.1,APU_AUX,1V8 and 3V3 auxiliary / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+L9,F,49,-21,0,4,4,2.1,APU_AUX,SoC memory I/O / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U33,F,43,-21,0,1.6,2.6,1,APU_AUX,memory IO / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U34,F,43,-12,0,1.6,2.6,1,APU_AUX,0V75 / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U35,F,43,-3,0,1.6,2.6,1,APU_AUX,"1V8 only, separate 3V3 required / low voltage buck / TPS62867RQYR / P2 trial",SM128_TI/TI_RQY0009A,9,land present
+J7,F,-17,46,0,14,6,2.5,BATT,"Molex 2166560109 / trial only, power groups unconnected",SM128_P4/Molex_2166560109_6plus4P_15A_mode,28,land present
+U26,F,-42.85,-21.8,0,16,20,2.0,BOOT_NVME,"Samsung PM971 KUS040202M-B000TMV / Gen3 x2 trial, 3 rails required",SM128_P3/Samsung_PM971_BGA291_16x20_P0.8,291,land present
+L8,F,-53.4,-8.75,0,4,4,2.1,BOOT_PWR,Boot supply / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U31,F,-53.25,-13.7,0,1.6,2.6,1,BOOT_PWR,3V3 boot / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U32,F,-53.45,-26.1,0,2.4,2.15,1.1,BOOT_PWR,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
+RS1,F,48.4,32.55,0,6.35,3.18,0.89,BUCK_SENSE,12V 5mOhm sense trial / Vishay WSLP2512 5mOhm 1% / P2 trial,SM128_Vishay/WSLP2512_R005,2,land present
+C420,F,-43,1.6,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C421,F,-29.55,3.3,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C422,F,-32.5,24.5,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C423,F,-27.6,24.2,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C424,F,53.65,16.6,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C425,F,53.65,21.28,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C426,F,53.65,25.96,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C427,F,53.65,30.64,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C211,F,-42.15,10.8,90,0.5,1,0.55,CHARGE,Murata GRM155R71E104KE14D - 100nF 25V X7R BTST1-SW1,Capacitor_SMD/C_0402_1005Metric,2,land present
+C212,F,-41.2,13.35,90,0.8,1.6,1.0,CHARGE,Murata GRM188Z71C475ME21 - 4.7uF 16V X7R REGN,Capacitor_SMD/C_0603_1608Metric,2,land present
+C213,F,-41.2,16.46,90,0.8,1.6,1.0,CHARGE,Murata GRM188Z71C475ME21 - 4.7uF 16V X7R DRV_SUP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C214,F,-41.9,18.9,90,0.5,1,0.55,CHARGE,Murata GRM155R71E104KE14D - 100nF 25V X7R BTST2-SW2,Capacitor_SMD/C_0402_1005Metric,2,land present
+C215,F,-44.5,9.5,0,1.6,0.8,0.95,CHARGE,Murata GRM188R71H474KA12D - 0.47uF 50V X7R ACN/ACP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C216,F,-46.5,19.1,0,1.6,0.8,0.95,CHARGE,Murata GRM188R71H474KA12D - 0.47uF 50V X7R SRN/SRP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C35,F,-53.1,1.4,0,3.4,1.8,1.8,CHARGE,TDK C3216X7S2A225K160AB - 2.2uF 100V X7S local ceramic,Capacitor_SMD/C_1206_3216Metric,2,land present
+C36,F,-48.3,1.4,0,3.4,1.8,1.8,CHARGE,TDK C3216X7S2A225K160AB - 2.2uF 100V X7S local ceramic,Capacitor_SMD/C_1206_3216Metric,2,land present
+C37,F,-52.9,26.75,0,3.4,1.8,1.8,CHARGE,TDK C3216X7S2A225K160AB - 2.2uF 100V X7S local ceramic,Capacitor_SMD/C_1206_3216Metric,2,land present
+C38,F,-52.9,29.35,0,3.4,1.8,1.8,CHARGE,TDK C3216X7S2A225K160AB - 2.2uF 100V X7S local ceramic,Capacitor_SMD/C_1206_3216Metric,2,land present
+L4,F,-42.29,27.0,0,11.3,10.3,4.0,CHARGE,Bourns SRP1038AA-100M - 10uH charge qualification pending,SM128_Bourns/SRP1038AA,2,land present
+QC1,F,-52.8,9.55,90,5.26,6.25,1.12,CHARGE,"Vishay SiR606DP-T1-GE3 - 100V switch candidate, 6V min gate qualification",SM128_Vishay/Vishay_SiR606DP_PowerPAK_SO8,13,land present
+QC2,F,-52.8,16.85,90,5.26,6.25,1.12,CHARGE,"Vishay SiR606DP-T1-GE3 - 100V switch candidate, 6V min gate qualification",SM128_Vishay/Vishay_SiR606DP_PowerPAK_SO8,13,land present
+QC3,F,-37.2,16.85,270,5.26,6.25,1.12,CHARGE,"Vishay SiR606DP-T1-GE3 - 100V switch candidate, 6V min gate qualification",SM128_Vishay/Vishay_SiR606DP_PowerPAK_SO8,13,land present
+QC4,F,-37.2,9.55,270,5.26,6.25,1.12,CHARGE,"Vishay SiR606DP-T1-GE3 - 100V switch candidate, 6V min gate qualification",SM128_Vishay/Vishay_SiR606DP_PowerPAK_SO8,13,land present
+R215,F,-51.34,4.3,0,6.35,3.18,0.89,CHARGE,Vishay WSLP2512 2mOhm 1% RAC_SNS,SM128_Vishay/WSLP2512_R002,2,land present
+R216,F,-51.7,23.15,0,6.35,3.18,0.89,CHARGE,Vishay WSLP2512 5mOhm 1% RBAT_SNS,SM128_Vishay/WSLP2512_R005,2,land present
+U5,F,-46.0,14.55,0,5,6,1,CHARGE,TI BQ25756RRVR,SM128_TI/TI_RRV0036A,49,land present
+C222,F,-46.95,9.0,90,0.8,1.6,1.1,CHARGE_CONTROL,Murata GRM188D72A105KE01D - 1uF 100V X7T VAC bypass,Capacitor_SMD/C_0603_1608Metric,2,land present
+C223,F,-45.5,4.3,90,0.9,1.7,1.1,CHARGE_CONTROL,Murata GRM188D72A105KE01D - 1uF 100V X7T ACN local HF,Capacitor_SMD/C_0603_1608Metric,2,land present
+C224,F,-49.8,27.9,90,0.9,1.7,1.1,CHARGE_CONTROL,Murata GRM188D72A105KE01D - 1uF 100V X7T SRP local HF,Capacitor_SMD/C_0603_1608Metric,2,land present
+F1,F,-19.1,25.85,0,6.35,2.8,2.8,CHG_ISO,charge fuse / interrupt and rating TBD / Littelfuse 0451005.MRL / P2 trial,Fuse/Fuse_Littelfuse-NANO2-451_453,2,land present
+Q41,F,-34,45.5,0,3.4,3.4,0.9,CHG_ISO,reverse block / common drain 5 / CSD19538Q3A / P2 trial,SM128_TI/TI_DNH0008A,17,land present
+U40,F,-29,46,0,4,4,1,CHG_ISO,TPS26633RGER option / charger isolation,Package_DFN_QFN/Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,29,land present
+R13,F,-5,31,0,1,0.5,0.42,CONTROL,EC bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R14,F,5,31,0,1,0.5,0.42,CONTROL,EC bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+U12,F,0,36,0,7.1,7.1,0.65,CONTROL,"management / sequencing, EC interface TBD / STM32G0B1CEU6 / P2 trial",Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,65,land present
+U13,F,23,34,0,6,5,0.8,CONTROL,SPI NOR WSON candidate,Package_SON/WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm,13,land present
+U52,F,-6.22,36.35,90,3.1,3.1,1.45,CONTROL,management reset / TPS3808G33DBVR / P2 trial,Package_TO_SOT_SMD/SOT-23-6,6,land present
+Y1,F,15,32,0,3.2,2.5,0.8,CONTROL,Reference oscillator 3225 candidate,Crystal/Crystal_SMD_3225-4Pin_3.2x2.5mm,4,land present
+C1,F,-20,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C10,F,9.5,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C11,F,12.75,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C12,F,16,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C13,F,-20,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C14,F,-16.75,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C15,F,-13.5,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C16,F,-10.25,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C17,F,-7,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C18,F,-3.75,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C19,F,-0.25,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C2,F,-16.75,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C20,F,3,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C21,F,6.25,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C22,F,9.5,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C23,F,12.75,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C24,F,16,3,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C3,F,-13.5,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C4,F,-10.25,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C5,F,-7,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C6,F,-3.75,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C7,F,-0.25,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C8,F,3,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C9,F,6.25,-25.7,0,1,0.5,0.5,CPU,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+U1,F,-1.55,-11,0,40,25,1.8,CPU,"AMD Ryzen AI 9 HX 470 / FP8 1270 trial - DNP, provisional XY, NO PINOUT",SM128_P5/FP8_1270_STUDY_NO_PINOUT_NO_PASTE,1270,land present
+C332,F,32.7,-16.6,0,1,0.5,0.55,CPU_VRM,U4 local rail bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C333,F,34.95,-16.6,0,1,0.5,0.55,CPU_VRM,U4 local rail bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C334,F,37.2,-16.6,0,1,0.5,0.55,CPU_VRM,U4 local rail bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C335,F,39.45,-16.6,0,1,0.5,0.55,CPU_VRM,U4 local rail bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+LP1,F,22,-21,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_VDD / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+LP2,F,22,-12,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_VDD / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+LP3,F,22,-3,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_VDD / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+LP4,F,-25.1,-20,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_SOC / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+LP5,F,-25.1,-11,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_SOC / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+LP6,F,-25.1,-2,0,5.3,5.5,3.1,CPU_VRM,"VDDCR_SR / XAL5030 size trial, current and L TBD",Inductor_SMD/L_Coilcraft_XAL5030-XXX,2,land present
+QP1,F,28.25,-21,0,5.1,6.1,1.05,CPU_VRM,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+QP2,F,28.25,-12,0,5.1,6.1,1.05,CPU_VRM,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+QP3,F,28.25,-3,0,5.1,6.1,1.05,CPU_VRM,"VDDCR_VDD / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+QP4,F,-31.18,-20,180,5.1,6.1,1.05,CPU_VRM,"VDDCR_SOC / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+QP5,F,-31.18,-11,180,5.1,6.1,1.05,CPU_VRM,"VDDCR_SOC / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+QP6,F,-31.18,-2,180,5.1,6.1,1.05,CPU_VRM,"VDDCR_SR / 12V PWM stage, U4 compatibility TBD / CSD95490Q5MC / P2 trial",SM128_TI/TI_CSD95490Q5MC,49,land present
+U4,F,36,-12,0,6,6,1.2,CPU_VRM,"RAA229139GNP#HA0 / SVI3 controller trial, SPS compatibility open",SM128_P3/Renesas_L52.6x6W_52_EP4.7,62,land present
+L15,F,-37.7,0.1,0,4,4,2.1,DRIVER,Driver bias / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U39,F,-38.05,-5.3,0,6.2,5,1.75,DRIVER,LM5164 candidate / gated DRV_SUP,SM128_TI/TI_DDA0008B,10,land present
+C201,F,-34.0,29,0,1,0.5,0.5,EPR,U19 VCC 100nF,Capacitor_SMD/C_0402_1005Metric,2,land present
+C202,F,-39,33,0,1,0.5,0.5,EPR,U6 LDO_3V3 bypass; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
+C203,F,-35,33,0,1,0.5,0.5,EPR,U6 LDO_1V5 bypass; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
+J3,F,-38,56.4,0,6,14,9.89,EPR,"GCT USB4210-GF-A / DNP: 1.20 mm PCB specified, 1.60 mm board",SM128_P3/GCT_USB4210_16P_trial,22,land present
+QE1,F,-30,37,180,6.31,5,1.1,EPR,TI CSD19531Q5A EPR isolation land trial / SOA TBD,SM128_TI/TI_CSD19531Q5A,9,land present
+QE2,F,-22.45,37,0,6.31,5,1.1,EPR,TI CSD19531Q5A EPR isolation land trial / SOA TBD,SM128_TI/TI_CSD19531Q5A,9,land present
+R201,F,-24,27,0,1,0.5,0.42,EPR,I2Cc SDA pull-up; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
+R202,F,-24,31,0,1,0.5,0.42,EPR,I2Cc SCL pull-up; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
+U19,F,-29,29,0,6.2,5,1.75,EPR,Microchip AT24C256C-SSHL-T - EPR configuration,Package_SO/SOIC-8_3.9x4.9mm_P1.27mm,8,land present
+U6,F,-39,36,0,4,4,1,EPR,TI TPS26750ASRSMR,SM128_TI/TI_RSM0032B,37,land present
+U7,F,-42,43,0,3,3,0.8,EPR,TI TPD4S480RUKR,SM128_TI/TI_RUK0020B,22,land present
+D3,F,-45.1,48,0,5.3,2.8,2.4,EPR_FILTER,EPR TVS / clamp unqualified / Vishay SMAJ54A-E3/61 / P2 trial,Diode_SMD/D_SMA,2,land present
+H1,F,-46,-47,0,4,4,0,MECH,2.2mm reference mounting hole,MountingHole/MountingHole_2.2mm_M2,1,land present
+H2,F,46,-47,0,4,4,0,MECH,2.2mm reference mounting hole,MountingHole/MountingHole_2.2mm_M2,1,land present
+H3,F,-47,43,0,4,4,0,MECH,2.2mm reference mounting hole,MountingHole/MountingHole_2.2mm_M2,1,land present
+H4,F,47,43,0,4,4,0,MECH,2.2mm reference mounting hole,MountingHole/MountingHole_2.2mm_M2,1,land present
+C25,F,-24,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C26,F,-21,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C27,F,-18,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C28,F,-15,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C29,F,-12,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C30,F,12,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C31,F,15,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C32,F,18,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C33,F,21,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C34,F,24,22,0,1,0.5,0.5,MEM,MLCC land / value TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+U21,F,-27,13,0,12.4,15,1.5,MEM,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,315,land present
+U22,F,-10.3,13,0,12.4,15,1.5,MEM,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,315,land present
+U23,F,6.3,13,0,12.4,15,1.5,MEM,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,315,land present
+U24,F,23,13,0,12.4,15,1.5,MEM,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,315,land present
+L12,F,-8.7,25.7,0,4,4,2.1,MEM_PWR,LPDDR5X VDD2 / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+L13,F,0.3,25.7,0,4,4,2.1,MEM_PWR,LPDDR5X VDDQ / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+L7,F,9,39,0,4,4,2.1,MEM_PWR,Coilcraft XAL4020 memory supply,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U15,F,8,33,0,1.6,2.6,1,MEM_PWR,LPDDR auxiliary / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U36,F,-13,25.7,0,1.6,2.6,1,MEM_PWR,VDD2 / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U37,F,-4.15,25.7,0,2.65,3.65,1.05,MEM_PWR,VDDQ / settings and startup TBD / TPS62870Z0WRXSR / P2 trial,SM128_TI/TI_RXS0016A,33,land present
+J1,F,-28,-46,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
+J2,F,28,-46,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
+R10,F,-30,-38,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R11,F,26,-38,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R12,F,30,-38,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R9,F,-26,-38,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+U10,F,-29,-33,0,6,6,0.9,PCIE,Renesas 9DBL0853ANDGI - refclk,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm,58,land present
+U11,F,29,-33,0,6,6,0.9,PCIE,Renesas 9DBL0853ANDGI - refclk,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm,58,land present
+R1,F,-45,37,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R2,F,-40,40,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R3,F,-36,41,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R4,F,-32,41,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+CBS1,F,10.5,43,0,1.6,0.8,0.65,SOURCE_B,CAP-VS effective capacitance >=100nF; part pending,Capacitor_SMD/C_0603_1608Metric,2,land present
+CBS2,F,13,38.5,0,1.6,0.8,0.65,SOURCE_B,VS bypass; voltage and capacitance pending,Capacitor_SMD/C_0603_1608Metric,2,land present
+QBS1,F,-6.4,43,180,6.31,5,1.1,SOURCE_B,TI CSD19531Q5A - common-drain pair,SM128_TI/TI_CSD19531Q5A,9,land present
+QBS2,F,1.6,43,0,6.31,5,1.1,SOURCE_B,TI CSD19531Q5A - common-drain pair,SM128_TI/TI_CSD19531Q5A,9,land present
+RBS1,F,16,41,0,1.6,0.8,0.55,SOURCE_B,EN/UVLO top; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RBS2,F,16,43,0,1.6,0.8,0.55,SOURCE_B,EN/UVLO bottom; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RBS3,F,19,41,0,1.6,0.8,0.55,SOURCE_B,OV top; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RBS4,F,19,43,0,1.6,0.8,0.55,SOURCE_B,OV bottom; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+U25,F,7,43,0,3,3,0.8,SOURCE_B,TI LM74800QDRRRQ1 - battery input,SM128_TI/TI_DRR0012E,15,land present
+CPS1,F,10.5,51,0,1.6,0.8,0.65,SOURCE_P,CAP-VS effective capacitance >=100nF; part pending,Capacitor_SMD/C_0603_1608Metric,2,land present
+CPS2,F,10.5,49,0,1.6,0.8,0.65,SOURCE_P,VS bypass; voltage and capacitance pending,Capacitor_SMD/C_0603_1608Metric,2,land present
+QPS1,F,-6.4,51,180,6.31,5,1.1,SOURCE_P,TI CSD19531Q5A - common-drain pair,SM128_TI/TI_CSD19531Q5A,9,land present
+QPS2,F,1.6,51,0,6.31,5,1.1,SOURCE_P,TI CSD19531Q5A - common-drain pair,SM128_TI/TI_CSD19531Q5A,9,land present
+RPS1,F,16,49,0,1.6,0.8,0.55,SOURCE_P,EN/UVLO top; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RPS2,F,16,51,0,1.6,0.8,0.55,SOURCE_P,EN/UVLO bottom; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RPS3,F,19,49,0,1.6,0.8,0.55,SOURCE_P,OV top; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+RPS4,F,19,51,0,1.6,0.8,0.55,SOURCE_P,OV bottom; value pending,Resistor_SMD/R_0603_1608Metric,2,land present
+U20,F,7,51,0,3,3,0.8,SOURCE_P,TI LM74800QDRRRQ1 - PD input,SM128_TI/TI_DRR0012E,15,land present
+L6,F,-48.5,-5,0,4,4,2.1,STBY,Coilcraft XAL4020 standby,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
+U14,F,-43.75,-4.9,0,3,3,1.0,STBY,"TI TPS56637, standby 5V candidate",SM128_TI/TI_RPA0010A,15,land present
+U27,F,-39,-37.7,0,2.1,2.1,1,TRAY_A,12V tray isolation / TPS259470LRPWR / P2 trial,SM128_TI/TI_RPW0010A,30,land present
+U28,F,39,-32,0,2.1,2.1,1,TRAY_B,12V tray isolation / TPS259470LRPWR / P2 trial,SM128_TI/TI_RPW0010A,30,land present
+C208,F,34.1,42.85,0,1,0.5,0.5,USB4_DP,USB4 retimer local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present
+C209,F,34.1,45.35,0,1,0.5,0.5,USB4_DP,USB4 retimer local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present
+C210,F,26.2,37.8,0,1,0.5,0.5,USB4_DP,CCG8S local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present
+J4,F,38,56.25,0,6,14.3,9.83,USB4_DP,Witarea 85.W0028-24-FM1-S1 / DNP: check edge and chamber,SM128_P3/Witarea_W0028_24_FM1_S1_trial,30,land present
+U16,F,31,36,0,6.1,6.1,0.6,USB4_DP,USB-C PD / CYPD8125-48LDXI / P2 trial,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm,58,land present
+U17,F,46.4,47.9,0,2.1,2.1,1,USB4_DP,5V VBUS isolation / TPS259470LRPWR / P2 trial,SM128_TI/TI_RPW0010A,30,land present
+U18,F,43.1,49.1,0,1.1,2.6,0.55,USB4_DP,"signal ESD, channel loss TBD / TPD4E02B04DQAR / P2 trial",SM128_TI/TI_DQA0010A,10,land present
+U8,F,38,44.1,0,5,6.5,1,USB4_DP,"PI2DPX2020FLAEX / DNP: linear redriver option only, NOT PS8835",SM128_P4/Diodes_PI2DPX2020_FLA32_EP,39,land present
+U48,F,39.4,34.8,0,3.1,3.1,1.45,USB_AUX,3V3 load switch / TPS22918DBVR / P2 trial,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U49,F,43.4,35.15,0,1.6,2.6,1,USB_AUX,retimer 0V9 / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
+U50,F,24,43,0,3.1,3.1,1.45,USB_AUX,3V3 load switch / TPS22918DBVR / P2 trial,Package_TO_SOT_SMD/SOT-23-6,6,land present
+U51,F,33,47.5,0,1.1,2.6,0.55,USB_AUX,"signal ESD, channel loss TBD / TPD4E02B04DQAR / P2 trial",SM128_TI/TI_DQA0010A,10,land present
+R5,F,32,41,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R6,F,35.6,37,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R7,F,43,39,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R8,F,46,40,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present

@@ -1,4 +1,8 @@
 (fp_lib_table (version 7) (lib (name "SM128_TI")(type "KiCad")(uri "${KIPRJMOD}/SM128_TI.pretty")(options "")(descr "SM128 TI copper land patterns"))
   (lib (name "SM128_Vishay")(type "KiCad")(uri "${KIPRJMOD}/SM128_Vishay.pretty")(options "")(descr "Vishay WSLP2512 and PowerPAK SO-8 copper lands"))
   (lib (name "SM128_Bourns")(type "KiCad")(uri "${KIPRJMOD}/SM128_Bourns.pretty")(options "")(descr "Bourns manufacturer land patterns"))
+  (lib (name "SM128_Mechanical")(type "KiCad")(uri "${KIPRJMOD}/SM128_Mechanical.pretty")(options "")(descr "Dimensioned keep space, excluded from assembly exports"))
+  (lib (name "SM128_P3")(type "KiCad")(uri "${KIPRJMOD}/SM128_P3.pretty")(options "")(descr "P3 unassigned package trials"))
+  (lib (name "SM128_P4")(type "KiCad")(uri "${KIPRJMOD}/SM128_P4.pretty")(options "")(descr "P4 battery and redriver trial lands"))
+  (lib (name "SM128_P5")(type "KiCad")(uri "${KIPRJMOD}/SM128_P5.pretty")(options "")(descr "FP8 geometry experiment. No AMD pin assignments."))
 )

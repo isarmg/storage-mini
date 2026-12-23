@@ -1,0 +1,6 @@
+(footprint "ic_5x6.5x1_NO_PADS" (version 20241229) (generator pcbnew) (layer "F.Cu")
+(descr "PROVISIONAL VOLUME ONLY - no electrical pads")
+(attr exclude_from_pos_files exclude_from_bom)
+(fp_rect (start -2.5 -3.25) (end 2.5 3.25) (stroke (width 0.05) (type solid)) (fill none) (layer "F.Fab"))
+(fp_rect (start -2.6 -3.35) (end 2.6 3.35) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+)

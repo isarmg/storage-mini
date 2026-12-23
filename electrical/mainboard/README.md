@@ -1,22 +1,25 @@
-# SM128-L50 96 GB 共用主板
+# SM128-L50 共用主板 · HX470 P5
 
-**现行设计目标已选 AMD Ryzen AI 9 HX 470**，见 [HX470 平台选型与迁移](HX470.md)。下方原有 KiCad 文件、图及验证均为 386H 摆件迁移基线；其 CPU、VRM、内存、USB4 与 PCIe 原厂球位不能套给 HX470。通用电源局部实作保留，后续逐项迁移验证。
+[KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/front.png) · [背面](renders/back.png) · [正面铜层](renders/top-copper.png) · [斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-- [KiCad 10 主板文件](SM128-mainboard.kicad_pcb) · [正面渲染](renders/front.png) · [背面渲染](renders/back.png) · [三维斜视](renders/iso.png) · [接口侧正视](renders/io-face.png)
-- 同时下载 `models/`，与板文件保持相对位置；编辑请保留 `fp-lib-table` 与全部 `.pretty/` 原厂封装库，即可在 KiCad 3D 查看器中查看外形。几何和关键位置可在 `placement.json` 中读出。
-- 此文件是含真实局部布线的迁移基线：板框、正式及候选焊盘、部分几何占位、正反面。整板未布完，禁止制板或上电。当前227摆位、758焊盘对象、327段/100孔，DRC 0错误、29条既有警告、已赋网0未连接；见[局部去耦实布与储能资格缺口](CHARGE-CAPS.md)。[U9 偏置、固定反馈、局部接地和频率设定](BUCK12-CONTROL.md)完成了本地铜线，L5 已用原厂推荐焊盘替换错误的系列预留（[功率级候选复核](BUCK12-POWER.md)）。[CPU 原厂球位已核对](ballout/README.md)；U1 板级封装、内存及部分电源与 BTB 仍是摆件。3D 模型是按已有外形信息或标注的预留包络制作，不是器件厂商 STEP 或实物照片。
+**仅供双面布局评审，禁止制板或上电。** 全板 423 个位置，正面 207、背面 216。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,168 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
-## 摆放
+[P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 
-- 板框沿 G4 外壳内轮廓等距内收 6 mm，最大包络 112×112 mm，1.6 mm PCB 放入整机既定 8 mm 主板区。核心区元件外形名义最高 3.1 mm（正面）、0.5 mm（背面），模型包络为 5.2 mm；边缘直焊旗形 USB-C 高约 9.9 mm，不计入核心区且需另验避让。以上不含冷板接触台、支撑、实际 BTB 叠高和公差。四个定位孔为参考位置，未锁定壳体结构。
-- U1 向两组硬盘 BTB 偏移（相对板框中心 X−2 mm、Y−11 mm），50×25 mm [Intel 386H 外形](https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html)；CPU 核心供电在右侧，上边留 PCIe 扇出通道，四颗同向内存在下边。正面左侧为 EPR 与充电，右侧为 USB4/DP 与 12 V 降压。背面为 CPU、内存去耦及测试点，靠电池一侧保留既定麦拉隔离。
-- 内存目标为 **96 GB LPDDR5X**，U21–U24 各 24 GB、x32、192 Gibit ODP，合计八个 x16 子通道。[Intel 数据手册表 60](https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157)列出这一档；[Micron MT62F6G32D8DV-020D:B](https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog)为密度/总线候选。按每颗 12.4×15×1.5 mm 预留机械空间；Z 为摆件暂定上限，量产封装图、球位、训练及稳定速率继续确认。
-- J1/J2 为两硬盘层顶部走线的高速 BTB 位；独立 12 V 线束 J5/J6 不经普通信号排线。J3/J4 为同一主板上的两个侧插直焊旗形 USB-C，中心距 76 mm，不再使用接口副板或 USB 高速排线；设定机械端面 Y=63.4 mm，Z 开孔待确认。左边为 GCT USB4210 包络候选，右边为 24 针旗形目标包络（当前不承诺供应商已认证 40 Gb/s）。J7 在充电侧，用独立载流型 BTB＋厚铜 FPC 接电池包保护板，排线绕板边到电池仓。不新增 PCIe switch。
-- CPU/供电/接口绝大多数盘位是几何预留。普通 0402/1206、标准电感、晶振及测试焊盘已在 KiCad 中实体化。BQ25756、时钟和 SPI 的通用封装需与各制造商的精确焊盘图复核。
+## 布局
 
-## 当前验收范围
+- 沿用 112 × 112 mm 基础板框、四孔和 128 × 128 × 50 mm 外壳。仅在两个 USB-C 座下方延伸板边，板框最大包络 112 × 116.1 mm。所有接口中心沿用 P2。上侧两组盘板各有时钟、12 V 保护和管理预留，中间保留高速扇出空间。左上 U26 为独立系统盘。
+- U1 依照 [HX470 选型依据](HX470.md)和 [Framework FP8 参考机](https://github.com/FrameworkComputer/Framework-Laptop-13/blob/main/Mainboard/Mainboard_Interfaces_Schematic_AMD_Ryzen_AI_300_Series.pdf)暂用 40 × 25 mm 外形，中心 (−1.55, −11) mm。左右布置 2 相 SOC、1 相 SR 和 3 相 VDD。每相电感靠近 APU，背面留出本地旁路。U21–U24 为 4 × 24 GB LPDDR5X 目标，实装支持和球图待确认。原 [386H 球位核验](ballout/README.md)只供历史参考。
+- 左侧排列充电、驱动和 EPR 保护，右侧排列辅助电源、12 V 降压、USB4/DP，下侧布置双输入选路、EC 和电池接口。背面安排 CPU、内存和电源去耦、充电互锁逻辑与测试点。
+- [高度预算](DOUBLE-SIDED-LAYOUT.md)采用 PCB 顶面 Z=25.05 mm 候选。USB-C 中心距 76 mm，端面 Y=63.4 mm。两端口与均热板、开孔和盘板的装配仍待解决。
 
-当前同时校验摆件和已赋网局部实际铜面，局部DRC不能代替整板电气或可生产性。校验板框在参考外壳内、元件外形在板内、同面实体无重叠、四颗内存、76 mm 接口节距和 8 mm 名义包络。下一步核 CPU 封装装配视图、焊盘和受支持的端口配置（见 [根端口预算](ballout/ROOT-PORT-LIMIT.md)），确认内存、硬盘与 USB 连接器图纸，以及冷板接触和安装叠高，再布线。
+## 验收与复现
+
+`placement.json` 与 CSV 坐标以机壳中心为原点，X 向右，Y 向接口侧，单位 mm。两面统一沿正面坐标，KiCad 原点偏移 (+75,+75) mm。CSV 供评审，不能直接下发贴装。3D 模型表达占用空间，未纳入公差。
+
+用含 pcbnew 的 KiCad 10 Python 运行 `verify.py` 读回实际 PCB。重建前请保存手工改动，`place.py` 会覆盖板文件、清单和生成的封装。需要时设置 `KICAD10_FOOTPRINT_DIR`。运行 `kicad-cli pcb drc --refill-zones SM128-mainboard.kicad_pcb` 检查当前规则，`render.sh` 可重建预览。
+
+本版沿用 [充电](CHARGE-CONTROL.md)和 [12 V 控制](BUCK12-CONTROL.md)两处局部铜线，327 段、100 孔、2 处覆铜。按现有工程设置检查为 0 违规、已赋网 0 未连。未建立的网络不在检查范围内。尚缺处理器与内存球图、PCIe 拆分验证、接口定型、完整原理图和整板布线。
 
 ## 历史阶段（供溯源，当前状态以上方及最新章节为准）
 

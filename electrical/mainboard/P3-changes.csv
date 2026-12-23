@@ -1,0 +1,12 @@
+﻿位号,本次处理,器件,封装,X (mm),Y (mm),状态
+J3,焊盘试排,"GCT USB4210-GF-A / DNP: 1.20 mm PCB specified, 1.60 mm board",SM128_P3/GCT_USB4210_16P_trial,-38,56.4,禁装。推荐板厚 1.20 mm，位置与孔型试排
+J4,焊盘试排,Witarea 85.W0028-24-FM1-S1 / DNP: check edge and chamber,SM128_P3/Witarea_W0028_24_FM1_S1_trial,38,56.25,禁装。板边、均热板、插头路径和 USB4 通道待验证
+J7,机械占位,Protected battery - current-rated BTB and heavy-copper FPC,envelope_only,-17,46,WP12-S006VA1-R15000 待 SJ131128 加强脚和焊盘图
+U1,机械占位,"AMD Ryzen AI 9 HX 470 / FP8 - 40x25 reference only, no ball map",envelope_only,-2,-11,缺 HX470 FP8 正式球位、封装朝向与支持资料
+U4,焊盘试排,"RAA229139GNP#HA0 / SVI3 controller trial, SPS compatibility open",SM128_P3/Renesas_L52.6x6W_52_EP4.7,36,-12,待核实与功率级的 PWM、电流反馈和固件配置
+U8,机械占位,Parade PS8835 USB4 / DP candidate,envelope_only,38,44.1,PS8835 仅确认 104 球和外形，缺球阵与空位图
+U21,焊盘试排,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,-27,13,DV 球阵已绘，待 24 GB 版本电气球表
+U22,焊盘试排,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,-10.3,13,DV 球阵已绘，待 24 GB 版本电气球表
+U23,焊盘试排,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,6.3,13,DV 球阵已绘，待 24 GB 版本电气球表
+U24,焊盘试排,"MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",SM128_P3/Micron_DV_LFBGA315_12.4x15_P0.8x0.7,23,13,DV 球阵已绘，待 24 GB 版本电气球表
+U26,焊盘试排,"Samsung PM971 KUS040202M-B000TMV / Gen3 x2 trial, 3 rails required",SM128_P3/Samsung_PM971_BGA291_16x20_P0.8,-42.85,-21.8,PM971 试排，需三路独立电源。不得直接换回 FerriSSD
