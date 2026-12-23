@@ -2,7 +2,7 @@
 
 [P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/front.png) · [背面](renders/back.png) · [正面铜层](renders/top-copper.png) · [斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-**仅供双面布局评审，禁止制板或上电。** 全板 423 个位置，正面 207、背面 216。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,184 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
+**仅供双面布局评审，禁止制板或上电。** 全板 429 个位置，正面 213、背面 216。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,196 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
 [P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 
@@ -19,7 +19,7 @@
 
 用含 pcbnew 的 KiCad 10 Python 运行 `verify.py` 读回实际 PCB。重建前请保存手工改动，`place.py` 会覆盖板文件、清单和生成的封装。需要时设置 `KICAD10_FOOTPRINT_DIR`。运行 `kicad-cli pcb drc --refill-zones SM128-mainboard.kicad_pcb` 检查当前规则，`render.sh` 可重建预览。
 
-本版沿用 [充电](CHARGE-CONTROL.md)和 [12 V 控制](BUCK12-CONTROL.md)两处局部铜线，327 段、100 孔、2 处覆铜。按现有工程设置检查为 0 违规、已赋网 0 未连。未建立的网络不在检查范围内。尚缺处理器与内存球图、PCIe 拆分验证、接口定型、完整原理图和整板布线。
+本版沿用 [充电](CHARGE-CONTROL.md)和 [12 V 控制](BUCK12-CONTROL.md)两处原局部铜线与 [AON 常供候选电路](AON-CONVERTER.md)，380 段、119 孔、3 处覆铜。按现有工程设置检查为 0 违规、已赋网 0 未连。未建立的网络不在检查范围内。尚缺处理器与内存球图、PCIe 拆分验证、接口定型、完整原理图和整板布线。
 
 ## 历史阶段（供溯源，当前状态以上方及最新章节为准）
 

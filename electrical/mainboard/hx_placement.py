@@ -114,12 +114,20 @@ def peripherals(add):
             passive(f'C{370+6*i+n}',f'U{21+i} local LPDDR bypass / TBD',x+dx,13+dy,
                     'MEM_LOCAL','0402','B')
     # AON and drive bias, kept on the top face. D1/D2 are the isolated logic OR candidates.
+    # Independent local AON converter; external protected source inputs not connected yet.
     for i,x in enumerate((-19.4,-11.65),1):
-        add('D'+str(i),'STPS1H100A candidate / AON OR',x,31.4,5.3,2.8,2.4,
-            'metal','Diode_SMD/D_SMA',group='AON')
-    drc='Package_SON/Texas_DRC0010J'
-    chip('U38','LM5165YDRCT candidate / safety AON',-15.8,36.3,3,3,1,'AON',drc)
-    coil('L14','AON buck / L TBD',-10.65,36.4,'AON')
+        add('D'+str(i),'STPS1H100A / isolated AON OR candidate',x,(29.65 if i==1 else 29.95),5.3,2.8,2.4,
+            'metal','Diode_SMD/D_SMA',group='AON',rot=180 if i==1 else 0)
+    add('U38','LM5165YDRCR / 3.3V AON COT',-16.0,33.75,3,3,1,'ic',
+        'Package_SON/Texas_DRC0010J',group='AON',rot=90)
+    add('L14','Coilcraft LPS5030-154MRC / 150uH',-16,40.1,5,5,3,'coil',
+        'Inductor_SMD/L_Coilcraft_LPS5030',group='AON',rot=90)
+    passive('C450','Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input',-12.7,34.15,'AON','1206',rot=90)
+    passive('C451','Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output',-10.8,39.4,'AON','0805')
+    passive('R450','0.50 ohm 5% / AON COT ripple ESR',-9.8,37.9,'AON',rot=180)
+    passive('C452','33nF 10V X7R / AON soft-start',-18.9,34.0,'AON')
+    passive('R451','121k 1% / AON COT frequency',-11.8,37.7,'AON')
+    passive('R452','10k 1% / AON PGOOD pull-up',-9.7,33.1,'AON')
     chip('U39','LM5164 candidate / gated DRV_SUP',-36.5,-5.3,6.2,5,1.75,'DRIVER',
          'SM128_TI/TI_DDA0008B')
     coil('L15','Driver bias / L TBD',-33.1,2.25,'DRIVER')

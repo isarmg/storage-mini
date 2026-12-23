@@ -232,10 +232,16 @@ R217,F,43.9,9.85,0,1,0.5,0.42,12V,"54.9k 1% 0402 - U9 RT, 396kHz nominal target"
 U9,F,47,12,0,3.5,5.5,1,12V,TI LM5149RGYR,SM128_TI/TI_RGY0024F,28,land present
 J5,F,-48,-37.65,270,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
 J6,F,48,-32,90,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
-D1,F,-19.4,31.4,0,5.3,2.8,2.4,AON,STPS1H100A candidate / AON OR,Diode_SMD/D_SMA,2,land present
-D2,F,-11.65,31.4,0,5.3,2.8,2.4,AON,STPS1H100A candidate / AON OR,Diode_SMD/D_SMA,2,land present
-L14,F,-10.65,36.4,0,4,4,2.1,AON,AON buck / L TBD,Inductor_SMD/L_Coilcraft_XAL4020-XXX,2,land present
-U38,F,-15.8,36.3,0,3,3,1,AON,LM5165YDRCT candidate / safety AON,Package_SON/Texas_DRC0010J,17,land present
+C450,F,-12.7,34.15,90,1.6,3.2,1.8,AON,Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input,Capacitor_SMD/C_1206_3216Metric,2,land present
+C451,F,-10.8,39.4,0,2,1.25,1.35,AON,Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output,Capacitor_SMD/C_0805_2012Metric,2,land present
+C452,F,-18.9,34.0,0,1,0.5,0.55,AON,33nF 10V X7R / AON soft-start,Capacitor_SMD/C_0402_1005Metric,2,land present
+D1,F,-19.4,29.65,180,5.3,2.8,2.4,AON,STPS1H100A / isolated AON OR candidate,Diode_SMD/D_SMA,2,land present
+D2,F,-11.65,29.95,0,5.3,2.8,2.4,AON,STPS1H100A / isolated AON OR candidate,Diode_SMD/D_SMA,2,land present
+L14,F,-16,40.1,90,5,5,3,AON,Coilcraft LPS5030-154MRC / 150uH,Inductor_SMD/L_Coilcraft_LPS5030,2,land present
+R450,F,-9.8,37.9,180,1,0.5,0.5,AON,0.50 ohm 5% / AON COT ripple ESR,Resistor_SMD/R_0402_1005Metric,2,land present
+R451,F,-11.8,37.7,0,1,0.5,0.5,AON,121k 1% / AON COT frequency,Resistor_SMD/R_0402_1005Metric,2,land present
+R452,F,-9.7,33.1,0,1,0.5,0.5,AON,10k 1% / AON PGOOD pull-up,Resistor_SMD/R_0402_1005Metric,2,land present
+U38,F,-16.0,33.75,90,3,3,1,AON,LM5165YDRCR / 3.3V AON COT,Package_SON/Texas_DRC0010J,17,land present
 C362,F,43,-17.55,0,1.6,0.8,0.95,APU_AUX,SoC memory I/O / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C363,F,48,-17.55,0,1.6,0.8,0.95,APU_AUX,SoC memory I/O / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C364,F,43,-8.55,0,1.6,0.8,0.95,APU_AUX,0V75 auxiliary / bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
