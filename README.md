@@ -1,5 +1,7 @@
 # Storage Mini · SM128-L50
 
+**热仿真：** [10°C恒温顶盖、三层12盘和相变片接触稳态分析](thermal/README.md)（BTB30几何基线，空间FVM热筛查）。
+
 **现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
 
 **main 唯一主机平台：128 × 128 × 50 mm，2 mm 外壁，电池底置，平放主板，三层可更换 M.2 硬盘板（每层4块、4 mm盘层、2 mm均热板）。** 硬盘板是同一主机的两种选项，不是两套主机架构。旧的 [104 mm 主机](https://github.com/isarmg/storage-mini/tree/archive/104-main-before-128) 与 [E1.S 旧支系](https://github.com/isarmg/storage-mini/tree/archive/e1s-main-before-104) 仍在归档分支。
