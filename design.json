@@ -142,7 +142,15 @@
       "lid_temperature_C_assumed": 10,
       "CPU_thermal_path": "phase change film and copper plate",
       "bridge_to_VC_thermal_interface": "phase change film",
-      "note": "Design targets only; 12-drive full-load supply requires redesign and qualification."
+      "note": "Design targets only; 12-drive full-load supply requires redesign and qualification.",
+      "other_front_components_thermal_interface": {
+        "material": "thermal gel",
+        "nominal_gap_mm": 1,
+        "thermal_design_target_unqualified": true,
+        "requires_stepped_conductive_spreader_for_low_parts": true,
+        "actual_L4_nominal_gap_mm": 0.9,
+        "connectors_and_backside_excluded": true
+      }
     }
   },
   "alternative_drive_boards": {

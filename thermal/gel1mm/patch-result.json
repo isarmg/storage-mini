@@ -1,0 +1,3457 @@
+{
+  "status": "proposed nonqualified PCB-area insulated gel patch, not actual PCB exposed copper or creepage verified",
+  "profiles": [
+    {
+      "profile": "nominal_cold_pcm",
+      "grid_mm": 2,
+      "ambient_C": 25.0,
+      "lid_C": 10.0,
+      "CPU_W": 30,
+      "SSD_W_each": 8.0,
+      "inputs": {
+        "kvc": 1500.0,
+        "kvcz": 50.0,
+        "pcm": 0.00015,
+        "kpad": 3.0,
+        "drive_r": 0.0005,
+        "board_k": 15.0,
+        "ssd_k": 12.0,
+        "joint_h": 500.0,
+        "bat_top_r": 0.02,
+        "bat_bottom_r": 0.01
+      },
+      "cpu_gap_mm": 3.099999999999998,
+      "assumed_cpu_gap_pad_r_areal": 9.220830769230769e-05,
+      "layer_power_loss_W": [
+        4.056667758243314,
+        4.056667758243314,
+        4.056667758243314
+      ],
+      "host_wire_and_protection_heat_W": 13.918996725270055,
+      "assumed_conversion_loss_W": 12.0,
+      "total_heat_W": 183.33899999999997,
+      "lid_heat_W": 181.27787273401242,
+      "room_heat_W": 2.0611272659348985,
+      "energy_balance_W": 5.2665427574538626e-11,
+      "linear_residual_W": 2.484568106808638e-12,
+      "nodes": 26247,
+      "matrix_nnz": 163857,
+      "cpu_case_C": 65.7128676983991,
+      "cpu_estimated_junction_C": 73.2128676983991,
+      "chip_package_C": {
+        "U21": 62.416020157900675,
+        "U22": 63.01976461052423,
+        "U23": 63.115801085567064,
+        "U24": 62.698070605508505,
+        "U26": 66.16380334561066,
+        "QP1": 72.55606609674238,
+        "QP2": 71.88864742195578,
+        "QP3": 70.96254899630412,
+        "QP4": 72.59352406419904,
+        "QP5": 72.26979205220198,
+        "QP6": 71.0566663090586,
+        "U9": 61.7356345157142,
+        "L5": 61.70525660815561,
+        "QB1": 70.59306066887498,
+        "QB2": 70.7459373930859,
+        "RS1": 65.85952786144136,
+        "QPS1": 64.6538134584366,
+        "QPS2": 66.4888744389104,
+        "LP1": 72.11449220979048,
+        "LP2": 71.49849564622899,
+        "LP3": 70.57461335129483,
+        "LP4": 72.06373846933488,
+        "LP5": 71.64475813702921,
+        "LP6": 70.57163758476257,
+        "U27": 100.73107979958357,
+        "U28": 100.98548018139239,
+        "U56": 102.40561436104284
+      },
+      "vc": [
+        {
+          "min_C": 55.61091694934831,
+          "mean_C": 60.04425715629617,
+          "max_C": 63.6737032767347
+        },
+        {
+          "min_C": 43.752442035631695,
+          "mean_C": 45.87802637250741,
+          "max_C": 47.20923634029841
+        },
+        {
+          "min_C": 30.298137206111154,
+          "mean_C": 31.756353373671526,
+          "max_C": 32.88978896111441
+        }
+      ],
+      "ssd": [
+        [
+          {
+            "whole": {
+              "min_C": 53.29506122251053,
+              "mean_C": 56.99756149399745,
+              "max_C": 63.489504789362734
+            },
+            "controller": {
+              "min_C": 61.88833055564111,
+              "mean_C": 62.95697794916072,
+              "max_C": 63.489504789362734
+            }
+          },
+          {
+            "whole": {
+              "min_C": 53.33002410533043,
+              "mean_C": 57.66265870608973,
+              "max_C": 64.50094621233858
+            },
+            "controller": {
+              "min_C": 63.04173844345348,
+              "mean_C": 64.02926734686686,
+              "max_C": 64.50094621233858
+            }
+          },
+          {
+            "whole": {
+              "min_C": 53.41213649287137,
+              "mean_C": 57.65034356380355,
+              "max_C": 64.3765897542218
+            },
+            "controller": {
+              "min_C": 62.91792212039725,
+              "mean_C": 63.908890683108844,
+              "max_C": 64.3765897542218
+            }
+          },
+          {
+            "whole": {
+              "min_C": 53.54556191130879,
+              "mean_C": 57.00273795222174,
+              "max_C": 63.164784513591954
+            },
+            "controller": {
+              "min_C": 61.64489017466999,
+              "mean_C": 62.66310596303574,
+              "max_C": 63.164784513591954
+            }
+          }
+        ],
+        [
+          {
+            "whole": {
+              "min_C": 40.18037291038337,
+              "mean_C": 43.20901424699107,
+              "max_C": 48.82933274407104
+            },
+            "controller": {
+              "min_C": 47.56059925926155,
+              "mean_C": 48.435656320315914,
+              "max_C": 48.82933274407104
+            }
+          },
+          {
+            "whole": {
+              "min_C": 40.15861667815856,
+              "mean_C": 43.514578115633924,
+              "max_C": 49.2693634547359
+            },
+            "controller": {
+              "min_C": 48.080526078153774,
+              "mean_C": 48.89851526089525,
+              "max_C": 49.2693634547359
+            }
+          },
+          {
+            "whole": {
+              "min_C": 40.14781870030431,
+              "mean_C": 43.480505791258985,
+              "max_C": 49.20453061406845
+            },
+            "controller": {
+              "min_C": 48.018945569294004,
+              "mean_C": 48.83786254951637,
+              "max_C": 49.20453061406845
+            }
+          },
+          {
+            "whole": {
+              "min_C": 40.14815107384616,
+              "mean_C": 43.125943728378246,
+              "max_C": 48.66805964645117
+            },
+            "controller": {
+              "min_C": 47.42725652679088,
+              "mean_C": 48.287965902367446,
+              "max_C": 48.66805964645117
+            }
+          }
+        ],
+        [
+          {
+            "whole": {
+              "min_C": 22.370117278959253,
+              "mean_C": 25.017412323913096,
+              "max_C": 30.134495494651144
+            },
+            "controller": {
+              "min_C": 29.05483038158239,
+              "mean_C": 29.805116898528393,
+              "max_C": 30.134495494651144
+            }
+          },
+          {
+            "whole": {
+              "min_C": 22.357516470144724,
+              "mean_C": 25.125621966235652,
+              "max_C": 30.299508417088035
+            },
+            "controller": {
+              "min_C": 29.24479013117024,
+              "mean_C": 29.974218901103924,
+              "max_C": 30.299508417088035
+            }
+          },
+          {
+            "whole": {
+              "min_C": 22.350439010893368,
+              "mean_C": 25.10809383157058,
+              "max_C": 30.268111531318002
+            },
+            "controller": {
+              "min_C": 29.214729771547493,
+              "mean_C": 29.94479082489021,
+              "max_C": 30.268111531318002
+            }
+          },
+          {
+            "whole": {
+              "min_C": 22.349781335439182,
+              "mean_C": 24.974596602984782,
+              "max_C": 30.056094438461674
+            },
+            "controller": {
+              "min_C": 28.989626323366956,
+              "mean_C": 29.733268324500578,
+              "max_C": 30.056094438461674
+            }
+          }
+        ]
+      ],
+      "carrier": [
+        {
+          "min_C": 60.97999104590752,
+          "mean_C": 64.00087356731618,
+          "max_C": 77.20765386741022
+        },
+        {
+          "min_C": 46.01482339598886,
+          "mean_C": 47.96269755154102,
+          "max_C": 60.8930160025407
+        },
+        {
+          "min_C": 31.979630326208703,
+          "mean_C": 33.74239971379791,
+          "max_C": 46.6055574412096
+        }
+      ],
+      "mainboard": {
+        "min_C": 54.3502482587353,
+        "mean_C": 64.70895415637544,
+        "max_C": 86.0034236387314
+      },
+      "battery": {
+        "min_C": 42.7199454044847,
+        "mean_C": 44.37556469154871,
+        "max_C": 47.96506791076258
+      },
+      "battery_cells_C": [
+        42.7199454044847,
+        43.9461629310075,
+        44.22840072091654,
+        44.476740573392256,
+        44.3150809151696,
+        43.71009775980155,
+        47.96506791076258,
+        43.643021316854956
+      ],
+      "shell_C": [
+        32.06906060880313,
+        31.73003135258789,
+        31.196333583401888,
+        30.672549947949335,
+        30.253855958879356,
+        29.90855632729276,
+        29.4785139248642,
+        29.065454080412884,
+        28.858179964807047
+      ],
+      "bridge_C": [
+        [
+          27.946914140893266,
+          26.26209315186321,
+          24.567260612449257,
+          21.74091645385925,
+          18.89332832729145,
+          15.356344276446706
+        ],
+        [
+          27.92678422190604,
+          26.23979425029142,
+          24.542731505522955,
+          21.718926813094765,
+          18.873817779009997,
+          15.344662068998883
+        ],
+        [
+          29.223205772247017,
+          27.656991915007378,
+          26.084659931244794,
+          23.46032815954488,
+          20.819643303851556,
+          17.609046620171405
+        ]
+      ],
+      "pcm_seam_mm2": 91.5,
+      "vc_area_grid_mm2": 14512.0,
+      "model_not_qualified": true,
+      "gel_target_mm": 1.0,
+      "gel_k_W_mK": 3.5,
+      "active_contact_geometry": [
+        {
+          "ref": "U21",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U22",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U23",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U24",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U26",
+          "actual_direct_gap_mm": 2.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.8999999999999986,
+          "contact_area_mm2": 320,
+          "areal_R": 0.0003855860805860806,
+          "power_W": 4
+        },
+        {
+          "ref": "QP1",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP2",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP3",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP4",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP5",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP6",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "U9",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 19.25,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.2
+        },
+        {
+          "ref": "L5",
+          "actual_direct_gap_mm": 1.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.3999999999999986,
+          "contact_area_mm2": 196,
+          "areal_R": 0.00038173992673992674,
+          "power_W": 1.8
+        },
+        {
+          "ref": "QB1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 33.39,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 1.4
+        },
+        {
+          "ref": "QB2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 33.39,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 1.4
+        },
+        {
+          "ref": "RS1",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193,
+          "areal_R": 0.00038843223443223445,
+          "power_W": 0.5
+        },
+        {
+          "ref": "QPS1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 0.8
+        },
+        {
+          "ref": "QPS2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 0.8
+        },
+        {
+          "ref": "LP1",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP2",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP3",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP4",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP5",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP6",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "U27",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        },
+        {
+          "ref": "U28",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        },
+        {
+          "ref": "U56",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        }
+      ],
+      "passive_contact_geometry": [
+        {
+          "ref": "U4",
+          "actual_direct_gap_mm": 3.6999999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.6999999999999984,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U5",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 30
+        },
+        {
+          "ref": "L4",
+          "actual_direct_gap_mm": 0.8999999999999986,
+          "gel_mm": 0.8999999999999986,
+          "nominal_metal_extension_mm": 0,
+          "contact_area_mm2": 116.39000000000001
+        },
+        {
+          "ref": "QC1",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC2",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC3",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC4",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "C211",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C212",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C213",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C214",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C215",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C216",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "R215",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193
+        },
+        {
+          "ref": "R216",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193
+        },
+        {
+          "ref": "C223",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.53
+        },
+        {
+          "ref": "C224",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.53
+        },
+        {
+          "ref": "C222",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U6",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U7",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "QE1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "QE2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "U8",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 32.5
+        },
+        {
+          "ref": "U16",
+          "actual_direct_gap_mm": 4.299999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.299999999999999,
+          "contact_area_mm2": 37.209999999999994
+        },
+        {
+          "ref": "U17",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41
+        },
+        {
+          "ref": "U18",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 2.8600000000000003
+        },
+        {
+          "ref": "U10",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U11",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U12",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 50.41
+        },
+        {
+          "ref": "U13",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 30
+        },
+        {
+          "ref": "U14",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "U15",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L6",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "L7",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "Y1",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 8.0
+        },
+        {
+          "ref": "C13",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C14",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C15",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C16",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C17",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C18",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C19",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C20",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C21",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C22",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C23",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C24",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C25",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C26",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C27",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C28",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C29",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C30",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C31",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C32",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C33",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C34",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C35",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C36",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C37",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C38",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C89",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C90",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C91",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C92",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "U19",
+          "actual_direct_gap_mm": 3.1499999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.1499999999999986,
+          "contact_area_mm2": 31.0
+        },
+        {
+          "ref": "U20",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "CPS1",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "CPS2",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS1",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS2",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS3",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS4",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U25",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "QBS1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "QBS2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "CBS1",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "CBS2",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS1",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS2",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS3",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS4",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C201",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C202",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C203",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C206",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C207",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C208",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C209",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C210",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C204",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C205",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R217",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R201",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R202",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R203",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R206",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R1",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R2",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R3",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R4",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R5",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R6",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R7",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R8",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R9",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R10",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R11",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R12",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R13",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R14",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C332",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C333",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C334",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C335",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "U31",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L8",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U32",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 5.159999999999999
+        },
+        {
+          "ref": "U33",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L9",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C362",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C363",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U34",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L10",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C364",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C365",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U35",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L11",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C366",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C367",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U36",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L12",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U37",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 9.6725
+        },
+        {
+          "ref": "L13",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "D1",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "D2",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "U38",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "L14",
+          "actual_direct_gap_mm": 1.2699999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.2699999999999987,
+          "contact_area_mm2": 38.564099999999996
+        },
+        {
+          "ref": "C450",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C451",
+          "actual_direct_gap_mm": 3.5499999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.5499999999999985,
+          "contact_area_mm2": 2.5
+        },
+        {
+          "ref": "R450",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C452",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R451",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R452",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R453",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "U39",
+          "actual_direct_gap_mm": 3.1499999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.1499999999999986,
+          "contact_area_mm2": 31.0
+        },
+        {
+          "ref": "L15",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U40",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "Q41",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 11.559999999999999
+        },
+        {
+          "ref": "D3",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "F1",
+          "actual_direct_gap_mm": 2.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.0999999999999988,
+          "contact_area_mm2": 17.779999999999998
+        },
+        {
+          "ref": "C420",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C421",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C422",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C423",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C424",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C425",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C426",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C427",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "U48",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        },
+        {
+          "ref": "U49",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "U50",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        },
+        {
+          "ref": "U51",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 2.8600000000000003
+        },
+        {
+          "ref": "U52",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        }
+      ],
+      "extra_wire_loss_W": 1.7652480732396327,
+      "pcb_patch_nominal_area_mm2": 332.0,
+      "pcb_patch_regions": [
+        {
+          "ref": "U27",
+          "nominal_unoccupied_cell_area_mm2": 124.0
+        },
+        {
+          "ref": "U28",
+          "nominal_unoccupied_cell_area_mm2": 112.0
+        },
+        {
+          "ref": "U56",
+          "nominal_unoccupied_cell_area_mm2": 96.0
+        }
+      ]
+    },
+    {
+      "profile": "activated_pcm",
+      "grid_mm": 2,
+      "ambient_C": 25.0,
+      "lid_C": 10.0,
+      "CPU_W": 30,
+      "SSD_W_each": 8.0,
+      "inputs": {
+        "kvc": 1500.0,
+        "kvcz": 50.0,
+        "pcm": 3.2258e-05,
+        "kpad": 3.0,
+        "drive_r": 0.0005,
+        "board_k": 15.0,
+        "ssd_k": 12.0,
+        "joint_h": 500.0,
+        "bat_top_r": 0.02,
+        "bat_bottom_r": 0.01
+      },
+      "cpu_gap_mm": 3.099999999999998,
+      "assumed_cpu_gap_pad_r_areal": 9.220830769230769e-05,
+      "layer_power_loss_W": [
+        4.056667758243314,
+        4.056667758243314,
+        4.056667758243314
+      ],
+      "host_wire_and_protection_heat_W": 13.918996725270055,
+      "assumed_conversion_loss_W": 12.0,
+      "total_heat_W": 183.33899999999997,
+      "lid_heat_W": 182.57823736232882,
+      "room_heat_W": 0.7607626376363712,
+      "energy_balance_W": 3.4788172342814505e-11,
+      "linear_residual_W": 2.5131008385415043e-12,
+      "nodes": 26247,
+      "matrix_nnz": 163857,
+      "cpu_case_C": 48.771965350344594,
+      "cpu_estimated_junction_C": 56.271965350344594,
+      "chip_package_C": {
+        "U21": 45.666500874239745,
+        "U22": 46.37438431621121,
+        "U23": 46.47790003423113,
+        "U24": 46.026550194739706,
+        "U26": 49.11562424457137,
+        "QP1": 55.72435638182403,
+        "QP2": 55.10204064131762,
+        "QP3": 54.26317249885918,
+        "QP4": 55.68895851029116,
+        "QP5": 55.372569086032264,
+        "QP6": 54.2064854135876,
+        "U9": 45.012768271982445,
+        "L5": 44.91151064233113,
+        "QB1": 53.741700948025766,
+        "QB2": 53.90088732669068,
+        "RS1": 49.079011756722565,
+        "QPS1": 48.00106998120008,
+        "QPS2": 49.800023517281275,
+        "LP1": 55.40893539463733,
+        "LP2": 54.750524736053144,
+        "LP3": 53.859740208128116,
+        "LP4": 55.286907486663424,
+        "LP5": 54.823860168381636,
+        "LP6": 53.77686560835715,
+        "U27": 83.6855301840492,
+        "U28": 84.00420823904437,
+        "U56": 85.45394793480254
+      },
+      "vc": [
+        {
+          "min_C": 38.19160923980779,
+          "mean_C": 42.88056630176967,
+          "max_C": 46.664196216638594
+        },
+        {
+          "min_C": 31.40815598225585,
+          "mean_C": 33.47495267770809,
+          "max_C": 34.81654802257583
+        },
+        {
+          "min_C": 23.578944772743146,
+          "mean_C": 24.86394493633883,
+          "max_C": 25.96312358013268
+        }
+      ],
+      "ssd": [
+        [
+          {
+            "whole": {
+              "min_C": 38.58150136802948,
+              "mean_C": 42.233700466936824,
+              "max_C": 48.673338802028965
+            },
+            "controller": {
+              "min_C": 47.0532639172309,
+              "mean_C": 48.134837684900546,
+              "max_C": 48.673338802028965
+            }
+          },
+          {
+            "whole": {
+              "min_C": 38.64569670316043,
+              "mean_C": 43.00111504396925,
+              "max_C": 49.814609921780324
+            },
+            "controller": {
+              "min_C": 48.365763849413504,
+              "mean_C": 49.350130966780995,
+              "max_C": 49.814609921780324
+            }
+          },
+          {
+            "whole": {
+              "min_C": 38.7204283162871,
+              "mean_C": 42.984830652439804,
+              "max_C": 49.69167367911066
+            },
+            "controller": {
+              "min_C": 48.24017986455577,
+              "mean_C": 49.22852863914029,
+              "max_C": 49.69167367911066
+            }
+          },
+          {
+            "whole": {
+              "min_C": 38.8251072651134,
+              "mean_C": 42.23078771933164,
+              "max_C": 48.348765810071924
+            },
+            "controller": {
+              "min_C": 46.80679512702027,
+              "mean_C": 47.83966270726289,
+              "max_C": 48.348765810071924
+            }
+          }
+        ],
+        [
+          {
+            "whole": {
+              "min_C": 30.59250448114748,
+              "mean_C": 33.5645565035917,
+              "max_C": 39.130873214754104
+            },
+            "controller": {
+              "min_C": 37.86017775565255,
+              "mean_C": 38.73723023168823,
+              "max_C": 39.130873214754104
+            }
+          },
+          {
+            "whole": {
+              "min_C": 30.614408538264538,
+              "mean_C": 33.925686788200366,
+              "max_C": 39.63125881969966
+            },
+            "controller": {
+              "min_C": 38.45233014983226,
+              "mean_C": 39.26511095647576,
+              "max_C": 39.63125881969966
+            }
+          },
+          {
+            "whole": {
+              "min_C": 30.605193604683386,
+              "mean_C": 33.893997193578286,
+              "max_C": 39.56940765271345
+            },
+            "controller": {
+              "min_C": 38.39405456398537,
+              "mean_C": 39.2074131471862,
+              "max_C": 39.56940765271345
+            }
+          },
+          {
+            "whole": {
+              "min_C": 30.56432418493337,
+              "mean_C": 33.48867469527326,
+              "max_C": 38.978843932800224
+            },
+            "controller": {
+              "min_C": 37.73678892487188,
+              "mean_C": 38.599065353382876,
+              "max_C": 38.978843932800224
+            }
+          }
+        ],
+        [
+          {
+            "whole": {
+              "min_C": 19.030660538340953,
+              "mean_C": 21.64056704202743,
+              "max_C": 26.721407495172713
+            },
+            "controller": {
+              "min_C": 25.64263379246889,
+              "mean_C": 26.39440785359254,
+              "max_C": 26.721407495172713
+            }
+          },
+          {
+            "whole": {
+              "min_C": 19.048480506073794,
+              "mean_C": 21.78420527728552,
+              "max_C": 26.925257861083406
+            },
+            "controller": {
+              "min_C": 25.876868008795338,
+              "mean_C": 26.6029483153772,
+              "max_C": 26.925257861083406
+            }
+          },
+          {
+            "whole": {
+              "min_C": 19.041882001888574,
+              "mean_C": 21.76813736220614,
+              "max_C": 26.895551319816043
+            },
+            "controller": {
+              "min_C": 25.84871069971286,
+              "mean_C": 26.57520516843131,
+              "max_C": 26.895551319816043
+            }
+          },
+          {
+            "whole": {
+              "min_C": 19.013291225859813,
+              "mean_C": 21.60203855169966,
+              "max_C": 26.64887735190588
+            },
+            "controller": {
+              "min_C": 25.583030497394244,
+              "mean_C": 26.327878371000665,
+              "max_C": 26.64887735190588
+            }
+          }
+        ]
+      ],
+      "carrier": [
+        {
+          "min_C": 43.60376907741053,
+          "mean_C": 46.856598790500264,
+          "max_C": 60.14038775472352
+        },
+        {
+          "min_C": 33.546986392100486,
+          "mean_C": 35.53226377424331,
+          "max_C": 48.478284090051446
+        },
+        {
+          "min_C": 24.96948270984096,
+          "mean_C": 26.791630528311963,
+          "max_C": 39.67831474482281
+        }
+      ],
+      "mainboard": {
+        "min_C": 39.111993491480085,
+        "mean_C": 49.10369783793199,
+        "max_C": 69.97893260907313
+      },
+      "battery": {
+        "min_C": 34.11873053782472,
+        "mean_C": 35.752940519584996,
+        "max_C": 39.801617677679346
+      },
+      "battery_cells_C": [
+        34.11873053782472,
+        35.07959938034771,
+        35.32847109894439,
+        35.604328739818875,
+        35.524193779757944,
+        35.31086033263685,
+        39.801617677679346,
+        35.25572260967013
+      ],
+      "shell_C": [
+        27.708111567306403,
+        27.478250560048348,
+        27.11369467416353,
+        26.752520699757376,
+        26.461751185642008,
+        26.22044821115266,
+        25.896456025736246,
+        25.569785909533856,
+        25.40122963759282
+      ],
+      "bridge_C": [
+        [
+          31.712255996076838,
+          29.540060213429904,
+          27.37697859462245,
+          23.99797709474319,
+          20.613763224258275,
+          16.38073153012395
+        ],
+        [
+          31.67422979150453,
+          29.495161453477834,
+          27.325084007458337,
+          23.950295565237592,
+          20.57016384034316,
+          16.35462580310151
+        ],
+        [
+          31.38260134613662,
+          29.488806197238297,
+          27.603892085707553,
+          24.655398495462563,
+          21.70353260684982,
+          18.221042185183297
+        ]
+      ],
+      "pcm_seam_mm2": 91.5,
+      "vc_area_grid_mm2": 14512.0,
+      "model_not_qualified": true,
+      "gel_target_mm": 1.0,
+      "gel_k_W_mK": 3.5,
+      "active_contact_geometry": [
+        {
+          "ref": "U21",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U22",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U23",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U24",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 186.0,
+          "areal_R": 0.0003868681318681319,
+          "power_W": 1.5
+        },
+        {
+          "ref": "U26",
+          "actual_direct_gap_mm": 2.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.8999999999999986,
+          "contact_area_mm2": 320,
+          "areal_R": 0.0003855860805860806,
+          "power_W": 4
+        },
+        {
+          "ref": "QP1",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP2",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP3",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP4",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP5",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "QP6",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 31.109999999999996,
+          "areal_R": 0.000388021978021978,
+          "power_W": 1.0
+        },
+        {
+          "ref": "U9",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 19.25,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.2
+        },
+        {
+          "ref": "L5",
+          "actual_direct_gap_mm": 1.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.3999999999999986,
+          "contact_area_mm2": 196,
+          "areal_R": 0.00038173992673992674,
+          "power_W": 1.8
+        },
+        {
+          "ref": "QB1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 33.39,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 1.4
+        },
+        {
+          "ref": "QB2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 33.39,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 1.4
+        },
+        {
+          "ref": "RS1",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193,
+          "areal_R": 0.00038843223443223445,
+          "power_W": 0.5
+        },
+        {
+          "ref": "QPS1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 0.8
+        },
+        {
+          "ref": "QPS2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997,
+          "areal_R": 0.0003878937728937729,
+          "power_W": 0.8
+        },
+        {
+          "ref": "LP1",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP2",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP3",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP4",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP5",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "LP6",
+          "actual_direct_gap_mm": 1.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.7999999999999985,
+          "contact_area_mm2": 29.15,
+          "areal_R": 0.00038276556776556777,
+          "power_W": 0.85
+        },
+        {
+          "ref": "U27",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        },
+        {
+          "ref": "U28",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        },
+        {
+          "ref": "U56",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41,
+          "areal_R": 0.00038815018315018315,
+          "power_W": 0.6231521360934701
+        }
+      ],
+      "passive_contact_geometry": [
+        {
+          "ref": "U4",
+          "actual_direct_gap_mm": 3.6999999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.6999999999999984,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U5",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 30
+        },
+        {
+          "ref": "L4",
+          "actual_direct_gap_mm": 0.8999999999999986,
+          "gel_mm": 0.8999999999999986,
+          "nominal_metal_extension_mm": 0,
+          "contact_area_mm2": 116.39000000000001
+        },
+        {
+          "ref": "QC1",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC2",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC3",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "QC4",
+          "actual_direct_gap_mm": 3.7799999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7799999999999985,
+          "contact_area_mm2": 32.875
+        },
+        {
+          "ref": "C211",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C212",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C213",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C214",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C215",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C216",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "R215",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193
+        },
+        {
+          "ref": "R216",
+          "actual_direct_gap_mm": 4.009999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.009999999999999,
+          "contact_area_mm2": 20.193
+        },
+        {
+          "ref": "C223",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.53
+        },
+        {
+          "ref": "C224",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.53
+        },
+        {
+          "ref": "C222",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U6",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U7",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "QE1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "QE2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "U8",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 32.5
+        },
+        {
+          "ref": "U16",
+          "actual_direct_gap_mm": 4.299999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.299999999999999,
+          "contact_area_mm2": 37.209999999999994
+        },
+        {
+          "ref": "U17",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.41
+        },
+        {
+          "ref": "U18",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 2.8600000000000003
+        },
+        {
+          "ref": "U10",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U11",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 36
+        },
+        {
+          "ref": "U12",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 50.41
+        },
+        {
+          "ref": "U13",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 30
+        },
+        {
+          "ref": "U14",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "U15",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L6",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "L7",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "Y1",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 8.0
+        },
+        {
+          "ref": "C13",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C14",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C15",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C16",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C17",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C18",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C19",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C20",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C21",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C22",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C23",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C24",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C25",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C26",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C27",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C28",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C29",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C30",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C31",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C32",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C33",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C34",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C35",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C36",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C37",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C38",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 6.12
+        },
+        {
+          "ref": "C89",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C90",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C91",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C92",
+          "actual_direct_gap_mm": 3.3999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.3999999999999986,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "U19",
+          "actual_direct_gap_mm": 3.1499999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.1499999999999986,
+          "contact_area_mm2": 31.0
+        },
+        {
+          "ref": "U20",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "CPS1",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "CPS2",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS1",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS2",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS3",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RPS4",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U25",
+          "actual_direct_gap_mm": 4.099999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.0999999999999988,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "QBS1",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "QBS2",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 31.549999999999997
+        },
+        {
+          "ref": "CBS1",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "CBS2",
+          "actual_direct_gap_mm": 4.249999999999998,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.2499999999999982,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS1",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS2",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS3",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "RBS4",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C201",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C202",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C203",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C206",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C207",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C208",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C209",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C210",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C204",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C205",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R217",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R201",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R202",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R203",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R206",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R1",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R2",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R3",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R4",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R5",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R6",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R7",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R8",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R9",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R10",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R11",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R12",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R13",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R14",
+          "actual_direct_gap_mm": 4.479999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.4799999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C332",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C333",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C334",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C335",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "U31",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L8",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U32",
+          "actual_direct_gap_mm": 3.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.7999999999999985,
+          "contact_area_mm2": 5.159999999999999
+        },
+        {
+          "ref": "U33",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L9",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C362",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C363",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U34",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L10",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C364",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C365",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U35",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L11",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "C366",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "C367",
+          "actual_direct_gap_mm": 3.9499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9499999999999984,
+          "contact_area_mm2": 1.2800000000000002
+        },
+        {
+          "ref": "U36",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "L12",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U37",
+          "actual_direct_gap_mm": 3.8499999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8499999999999988,
+          "contact_area_mm2": 9.6725
+        },
+        {
+          "ref": "L13",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "D1",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "D2",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "U38",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 9
+        },
+        {
+          "ref": "L14",
+          "actual_direct_gap_mm": 1.2699999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 0.2699999999999987,
+          "contact_area_mm2": 38.564099999999996
+        },
+        {
+          "ref": "C450",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C451",
+          "actual_direct_gap_mm": 3.5499999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.5499999999999985,
+          "contact_area_mm2": 2.5
+        },
+        {
+          "ref": "R450",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "C452",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R451",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R452",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "R453",
+          "actual_direct_gap_mm": 4.399999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3999999999999986,
+          "contact_area_mm2": 0.5
+        },
+        {
+          "ref": "U39",
+          "actual_direct_gap_mm": 3.1499999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.1499999999999986,
+          "contact_area_mm2": 31.0
+        },
+        {
+          "ref": "L15",
+          "actual_direct_gap_mm": 2.7999999999999985,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.7999999999999985,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "U40",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 16
+        },
+        {
+          "ref": "Q41",
+          "actual_direct_gap_mm": 3.9999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.9999999999999987,
+          "contact_area_mm2": 11.559999999999999
+        },
+        {
+          "ref": "D3",
+          "actual_direct_gap_mm": 2.4999999999999987,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.4999999999999987,
+          "contact_area_mm2": 14.839999999999998
+        },
+        {
+          "ref": "F1",
+          "actual_direct_gap_mm": 2.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 1.0999999999999988,
+          "contact_area_mm2": 17.779999999999998
+        },
+        {
+          "ref": "C420",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C421",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C422",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C423",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C424",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C425",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C426",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "C427",
+          "actual_direct_gap_mm": 3.0999999999999988,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.0999999999999988,
+          "contact_area_mm2": 5.120000000000001
+        },
+        {
+          "ref": "U48",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        },
+        {
+          "ref": "U49",
+          "actual_direct_gap_mm": 3.8999999999999986,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.8999999999999986,
+          "contact_area_mm2": 4.16
+        },
+        {
+          "ref": "U50",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        },
+        {
+          "ref": "U51",
+          "actual_direct_gap_mm": 4.349999999999999,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 3.3499999999999988,
+          "contact_area_mm2": 2.8600000000000003
+        },
+        {
+          "ref": "U52",
+          "actual_direct_gap_mm": 3.4499999999999984,
+          "gel_mm": 1.0,
+          "nominal_metal_extension_mm": 2.4499999999999984,
+          "contact_area_mm2": 9.610000000000001
+        }
+      ],
+      "extra_wire_loss_W": 1.7652480732396327,
+      "pcb_patch_nominal_area_mm2": 332.0,
+      "pcb_patch_regions": [
+        {
+          "ref": "U27",
+          "nominal_unoccupied_cell_area_mm2": 124.0
+        },
+        {
+          "ref": "U28",
+          "nominal_unoccupied_cell_area_mm2": 112.0
+        },
+        {
+          "ref": "U56",
+          "nominal_unoccupied_cell_area_mm2": 96.0
+        }
+      ]
+    }
+  ]
+}

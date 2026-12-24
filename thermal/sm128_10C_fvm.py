@@ -45,8 +45,8 @@ class Network:
   bal=float(h.sum()-sum(flux.values()));assert abs(bal)<1e-5
   return t,flux,float(h.sum()),bal,res,len(K.data)
 
-def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None):
- cfg=dict(PROFILES[profile]);n=Network();x=np.arange(-64+dx/2,64,dx);X,Y=np.meshgrid(x,x,indexing='xy');xy=np.stack([X.ravel(),Y.ravel()],axis=1);A=(dx/1000)**2
+def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None,gel_mm=None,gel_k=3.5,placement_override=None,extra_wire_loss_W=0.,pcb_patch=False):
+ cfg=dict(PROFILES[profile]);M=globals()['M'] if placement_override is None else placement_override;F={a['ref']:a for a in M['components']};n=Network();x=np.arange(-64+dx/2,64,dx);X,Y=np.meshgrid(x,x,indexing='xy');xy=np.stack([X.ravel(),Y.ravel()],axis=1);A=(dx/1000)**2
  # Actual inner G4 chord approximation; each unit normal offset by 1 mm gives VC 122 envelope.
  inward=np.ones(X.size,dtype=bool)
  for a,b,c in PLANES:inward &= (a*xy[:,0]+b*xy[:,1]+c<=-1+1e-8)
@@ -54,6 +54,13 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  hostmask=P(np.asarray(M['base_outline'])).contains_points(xy).reshape(X.shape)
  carriermask=P(np.asarray(DG['flattened_KiCad_contours']['outer'])).contains_points(xy).reshape(X.shape)
  def box(cx,cy,w,h):return (abs(X-cx)<=w/2)&(abs(Y-cy)<=h/2)
+ def area_weights(cx,cy,w,h):
+  wx=np.maximum(0,np.minimum(X+dx/2,cx+w/2)-np.maximum(X-dx/2,cx-w/2));wy=np.maximum(0,np.minimum(Y+dx/2,cy+h/2)-np.maximum(Y-dx/2,cy-h/2));return wx*wy*1e-6
+ def to_node_area(i,arr,weights,rpp):
+  ok=(arr>=0)&(weights>0);assert ok.any();n.link(i,arr[ok],weights[ok]/rpp)
+ def join_area(l,r,weights,rpp):
+  ok=(l>=0)&(r>=0)&(weights>0)
+  if ok.any():n.link(l[ok],r[ok],weights[ok]/rpp)
  def sheet(mask,k,t):
   ix=np.full(mask.shape,-1,dtype=int);ix[mask]=n.nodes(int(mask.sum()));
   for axis in (0,1):
@@ -122,7 +129,7 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
   Pstage=(4*ssd+4*.045*(ssd/3.135)**2)/.92
   curr=[(12-math.sqrt(12**2-4*a['assumed_series_ohm']*Pstage))/(2*a['assumed_series_ohm']) for a in PW['supply_power_screen'][0]['layers']]
   layer_loss=[Pstage-4*ssd]*3
-  wire_loss=sum(a['assumed_series_ohm']*i*i for a,i in zip(PW['supply_power_screen'][0]['layers'],curr))
+  wire_loss=sum(a['assumed_series_ohm']*i*i for a,i in zip(PW['supply_power_screen'][0]['layers'],curr))+extra_wire_loss_W
   oldwire=PW['supply_power_screen'][0]['total_12V_source_W']-sum(a['load_W_at_buck_input'] for a in PW['supply_power_screen'][0]['layers']);loss_scale=wire_loss/oldwire
  for lev,s in enumerate(car):
   for cx,w in [(-30,.45),(8,.55)]:heat_map(s,box(cx,-42,12,9),layer_loss[lev]*w)
@@ -136,9 +143,19 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
   cpu_r=(cpu_gap-.05*cpu_pcm_count)*1e-3/390+cpu_pcm_count*cpu_pcm_areal+.001/cfg['kvcz']
  to_node(cpu_node,vc[0],cm,cpu_r);to_node(cpu_node,pcb,cm,.0015);n.heat([cpu_node],cpu)
  # Local package nodes and explicit optional pad contact to VC (requires actual compression).
- parts={}
+ parts={};gelstack=[]
  def component(ref,W,w=None,d=None):
-  a=F[ref];cx,cy=a['x'],a['y'];w=w or a['w'];d=d or a['d'];m=box(cx,cy,w,d);z=int(n.nodes(1)[0]);g=max(.3,30-M['board_top_z_candidate_mm']-a['h']);to_node(z,pcb,m,.0007);to_node(z,vc[0],m,g*1e-3/cfg['kpad']+.0001+.001/cfg['kvcz']);n.heat([z],W);parts[ref]=z
+  a=F[ref];cx,cy=a['x'],a['y'];w=w or a['w'];d=d or a['d'];m=box(cx,cy,w,d);z=int(n.nodes(1)[0]);g=max(.3,30-M['board_top_z_candidate_mm']-a['h'])
+  if gel_mm is None:
+   to_node(z,pcb,m,.0007);to_node(z,vc[0],m,g*1e-3/cfg['kpad']+.0001+.001/cfg['kvcz'])
+  else:
+   # Uniform 1mm target requires stepped thermally bonded metal extension for low parts.
+   # Area-weighted fine contacts prevent small packages vanishing/puffing up with grid pitch.
+   ar=area_weights(cx,cy,w,d);actual_gel=min(g,gel_mm);cu=max(0,g-actual_gel)
+   r=(actual_gel*1e-3/gel_k+cu*1e-3/390+.000075+.001/cfg['kvcz'])
+   to_node_area(z,pcb,ar,.0007);to_node_area(z,vc[0],ar,r)
+   gelstack.append(dict(ref=ref,actual_direct_gap_mm=g,gel_mm=actual_gel,nominal_metal_extension_mm=cu,contact_area_mm2=w*d,areal_R=r,power_W=W))
+  n.heat([z],W);parts[ref]=z
  for ref in ('U21','U22','U23','U24'):component(ref,1.5)
  component('U26',4)
  for ref in ('QP1','QP2','QP3','QP4','QP5','QP6'):component(ref,1.0)
@@ -157,6 +174,34 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  remaining=wire_loss-4.2*loss_scale;assert remaining>=0
  heat_map(pcb,box(0,-48,74,7),remaining*.6)
  for s in car:heat_map(s,box(-20,-44,10,12),remaining*.4/3)
+ # All other front populated solid components (no connector/CPU/mechanical openings) provide
+ # tentative passive PCB-to-VC thermal links via package effective vertical conductivity.
+ # Not a CAD-approved spreader; passive contacts are a sensitivity, not measured paths.
+ passive=[]
+ if gel_mm is not None:
+  for a in M['components']:
+   ref=a['ref'];h=a['h'];w=a['w'];d=a['d']
+   if a['side']!='F' or ref=='U1' or ref in parts or ref.startswith(('J','H','TP','MH')) or h<=0 or w<=0 or d<=0:continue
+   g=30-M['board_top_z_candidate_mm']-h
+   if g<=0:continue
+   gm=min(g,gel_mm);cu=max(0,g-gm);ar=area_weights(a['x'],a['y'],w,d)
+   r=h*1e-3/1.5+gm*1e-3/gel_k+cu*1e-3/390+.00015+.001/cfg['kvcz']
+   join_area(pcb,vc[0],ar,r);passive.append(dict(ref=ref,actual_direct_gap_mm=g,gel_mm=gm,nominal_metal_extension_mm=cu,contact_area_mm2=w*d))
+ # Optional additional electrically insulated contact to available PCB around 12V protectors.
+ pcb_patch_area=0.;pcb_patch_masks=[]
+ if pcb_patch:
+  # Excludes component envelopes plus 0.5mm margin (connector wider); not actual PCB soldermask or HV keepout qualification.
+  vacant=hostmask.copy()
+  for a in M['components']:
+   if a['side']=='F':
+    margin=1.5 if a['ref'].startswith('J') else .5
+    vacant &= ~box(a['x'],a['y'],a['w']+2*margin,a['d']+2*margin)
+  mask=np.zeros(X.shape,dtype=bool)
+  for ref in ('U27','U28','U56'):
+   a=F[ref];m=box(a['x'],a['y'],18,14)&vacant&vc_mask&(~mask)
+   mask|=m;pcb_patch_masks.append({'ref':ref,'nominal_unoccupied_cell_area_mm2':float(m.sum()*dx*dx)})
+  pcb_patch_area=float(mask.sum()*dx*dx)
+  join(pcb,vc[0],mask,.001/gel_k+.00012+.000075+.001/cfg['kvcz']+3.9e-3/390)
  # Gap between bare PCB and VC: enclosed air conduction + radiation as an effective h=10 W/m²K.
  join(pcb,vc[0],hostmask,0.10)
  # Battery pack 8 candidate cells; No charge, small passive pack heat only.
@@ -169,6 +214,8 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  def stat(a):a=np.asarray(a);return {'min_C':float(a.min()),'mean_C':float(a.mean()),'max_C':float(a.max())}
  ds=[[{'whole':stat(vals(s)),'controller':stat(T[controllers[i][j]])} for j,s in enumerate(row)] for i,row in enumerate(drives)]
  q=dict(profile=profile,grid_mm=dx,ambient_C=amb,lid_C=10.,CPU_W=cpu,SSD_W_each=ssd,inputs=cfg,cpu_gap_mm=cpu_gap,assumed_cpu_gap_pad_r_areal=cpu_r,layer_power_loss_W=layer_loss,host_wire_and_protection_heat_W=wire_loss,assumed_conversion_loss_W=12.,total_heat_W=total,lid_heat_W=flux.get('lid10',0),room_heat_W=flux.get('room',0),energy_balance_W=balance,linear_residual_W=res,nodes=n.n,matrix_nnz=nnz,cpu_case_C=float(T[cpu_node]),cpu_estimated_junction_C=float(T[cpu_node]+.25*cpu),chip_package_C={k:float(T[j]) for k,j in parts.items()},vc=[stat(vals(a)) for a in vc],ssd=ds,carrier=[stat(vals(a)) for a in car],mainboard=stat(vals(pcb)),battery=stat(T[battery]),battery_cells_C=T[battery].tolist(),shell_C=T[sz].tolist(),bridge_C=[T[a].tolist() for a in bridge],pcm_seam_mm2=seam_area*1e6,vc_area_grid_mm2=float(vc_mask.sum()*dx**2),model_not_qualified=True)
+ if gel_mm is not None:q.update(gel_target_mm=gel_mm,gel_k_W_mK=gel_k,active_contact_geometry=gelstack,passive_contact_geometry=passive,extra_wire_loss_W=extra_wire_loss_W)
+ if pcb_patch:q.update(pcb_patch_nominal_area_mm2=pcb_patch_area,pcb_patch_regions=pcb_patch_masks)
  arrays={}
  def arr(s):out=np.full(s.shape,np.nan);out[s>=0]=T[s[s>=0]];return out
  for i,s in enumerate(vc):arrays[f'VC{i+1}']=arr(s)

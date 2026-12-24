@@ -1,0 +1,1857 @@
+{
+  "CPU_W": 30.0,
+  "disk_W": 8.0,
+  "storage_disk_count": 12,
+  "per_disk_A_at_3p135V": 2.5518341307814993,
+  "per_disk_hot_efuse_loss_W": 0.29303358439596167,
+  "branch_min_current_screen_A": 2.2627754710954964,
+  "branch_max_current_screen_A": 3.1232486151840986,
+  "branch_screen": [
+    {
+      "disk": 1,
+      "hot_efuse_loss_W": 0.29303358439596167,
+      "route_resistance_ohm": 0.01159441770974364,
+      "plane_effective_resistance_ohm_at_full_load": 0.005975022564629812,
+      "route_and_plane_loss_W": 0.11440969020956492,
+      "socket_worst_screen_V": 3.12739362856936,
+      "passes_socket_min": false,
+      "passes_min_current_ability": false
+    },
+    {
+      "disk": 2,
+      "hot_efuse_loss_W": 0.29303358439596167,
+      "route_resistance_ohm": 0.01083125715813444,
+      "plane_effective_resistance_ohm_at_full_load": 0.004856687617322881,
+      "route_and_plane_loss_W": 0.10215765976351465,
+      "socket_worst_screen_V": 3.132194893000406,
+      "passes_socket_min": false,
+      "passes_min_current_ability": false
+    },
+    {
+      "disk": 3,
+      "hot_efuse_loss_W": 0.29303358439596167,
+      "route_resistance_ohm": 0.01754120745970747,
+      "plane_effective_resistance_ohm_at_full_load": 0.0009752652626092773,
+      "route_and_plane_loss_W": 0.12057663049312282,
+      "socket_worst_screen_V": 3.124976958845741,
+      "passes_socket_min": false,
+      "passes_min_current_ability": false
+    },
+    {
+      "disk": 4,
+      "hot_efuse_loss_W": 0.29303358439596167,
+      "route_resistance_ohm": 0.012405547205831818,
+      "plane_effective_resistance_ohm_at_full_load": 0.0013949439153334055,
+      "route_and_plane_loss_W": 0.08986683065910421,
+      "socket_worst_screen_V": 3.137011361655697,
+      "passes_socket_min": true,
+      "passes_min_current_ability": false
+    }
+  ],
+  "actual_branch_admission_qualified": false,
+  "actual_master_admission_qualified": false,
+  "same_A27_basis_full_load": [
+    {
+      "source_V": 12,
+      "layers": [
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.3463349451502498,
+          "source_W": 40.156019341802995,
+          "local_input_V": 10.774972723665705
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.340412643320172,
+          "source_W": 40.08495171984207,
+          "local_input_V": 10.79407594458304
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.3415869655144923,
+          "source_W": 40.099043586173906,
+          "local_input_V": 10.790282620309359
+        }
+      ],
+      "source_A": 10.028334553984914,
+      "source_W": 120.34001464781898,
+      "CPU30W_plus_storage_source_W_excludes_master_losses_and_other": 150.34001464781898,
+      "illustrative_90pct_master_input_plus_CPU30W_W": 163.71112738646553,
+      "peak_A_48V_worst_ripple_screen": 12.955959783764325,
+      "passes_master_5p5_A": false,
+      "all_host_efuse_3p235A_min_screen_passes": false
+    },
+    {
+      "source_V": 11.4,
+      "layers": [
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.572768810691568,
+          "source_W": 40.72956444188388,
+          "local_input_V": 10.092079747881575
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.565434122406822,
+          "source_W": 40.64594899543777,
+          "local_input_V": 10.112840826772452
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.056667758243314,
+          "input_A": 3.56688775243532,
+          "source_W": 40.662520377762654,
+          "local_input_V": 10.10871949464217
+        }
+      ],
+      "source_A": 10.70509068553371,
+      "source_W": 122.0380338150843,
+      "CPU30W_plus_storage_source_W_excludes_master_losses_and_other": 152.0380338150843,
+      "illustrative_90pct_master_input_plus_CPU30W_W": 165.59781535009367,
+      "peak_A_48V_worst_ripple_screen": 13.63271591531312,
+      "passes_master_5p5_A": false,
+      "all_host_efuse_3p235A_min_screen_passes": false
+    }
+  ],
+  "extra_route_plane_loss_sensitivity_full_load": [
+    {
+      "source_V": 12,
+      "layers": [
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.3950273851226807,
+          "source_W": 40.740328621472166,
+          "local_input_V": 10.757147380986263
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.3889090849429744,
+          "source_W": 40.666909019315696,
+          "local_input_V": 10.776568219700005
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.3901222002160365,
+          "source_W": 40.681466402592434,
+          "local_input_V": 10.772711951776188
+        }
+      ],
+      "source_A": 10.174058670281692,
+      "source_W": 122.0887040433803,
+      "CPU30W_plus_storage_source_W_excludes_master_losses_and_other": 152.0887040433803,
+      "illustrative_90pct_master_input_plus_CPU30W_W": 165.65411560375588,
+      "peak_A_48V_worst_ripple_screen": 13.101683900061104,
+      "passes_master_5p5_A": false,
+      "all_host_efuse_3p235A_min_screen_passes": false
+    },
+    {
+      "source_V": 11.4,
+      "layers": [
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.6257242216497034,
+          "source_W": 41.33325612680662,
+          "local_input_V": 10.072693815535734
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.6181376948979267,
+          "source_W": 41.246769721836365,
+          "local_input_V": 10.093814283449868
+        },
+        {
+          "active_disks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "local_load_W": 36.52080994424908,
+          "input_A": 3.6196411262245816,
+          "source_W": 41.26390883896023,
+          "local_input_V": 10.089621780361863
+        }
+      ],
+      "source_A": 10.863503042772212,
+      "source_W": 123.84393468760322,
+      "CPU30W_plus_storage_source_W_excludes_master_losses_and_other": 153.84393468760322,
+      "illustrative_90pct_master_input_plus_CPU30W_W": 167.60437187511468,
+      "peak_A_48V_worst_ripple_screen": 13.791128272551624,
+      "passes_master_5p5_A": false,
+      "all_host_efuse_3p235A_min_screen_passes": false
+    }
+  ],
+  "hypothetical_partial": [
+    {
+      "source_V": 12,
+      "battery_100W_30W_CPU_10W_other_10W_reserve_90pct": {
+        "budget_W": 45.0,
+        "master_limit_W": 66.0,
+        "effective_budget_W": 45.0,
+        "best_packable_count_if_all_other_electrical_qualified": 4,
+        "count_guaranteed_by_budget_across_all_slot_placements_only": 4,
+        "per_count": {
+          "0": {
+            "minimum_source_W": 0.0,
+            "maximum_source_W": 0.0,
+            "config_at_minimum": [
+              [],
+              [],
+              []
+            ],
+            "config_at_maximum": null
+          },
+          "1": {
+            "minimum_source_W": 9.330085377926217,
+            "maximum_source_W": 9.368349267044255,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              []
+            ],
+            "config_at_maximum": [
+              [
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "2": {
+            "minimum_source_W": 18.660810305001963,
+            "maximum_source_W": 19.223183959647002,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "3": {
+            "minimum_source_W": 27.994113113234057,
+            "maximum_source_W": 29.642803430528417,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "4": {
+            "minimum_source_W": 37.82114731391153,
+            "maximum_source_W": 40.740328621472166,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              []
+            ]
+          },
+          "5": {
+            "minimum_source_W": 47.65038567638062,
+            "maximum_source_W": 50.10608013101202,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                3
+              ]
+            ]
+          },
+          "6": {
+            "minimum_source_W": 57.48851811132784,
+            "maximum_source_W": 59.951975292317556,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "7": {
+            "minimum_source_W": 67.8986742389026,
+            "maximum_source_W": 70.35401043888209,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3
+              ]
+            ]
+          },
+          "8": {
+            "minimum_source_W": 78.31317727843343,
+            "maximum_source_W": 81.42179502406461,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "9": {
+            "minimum_source_W": 88.7452460767836,
+            "maximum_source_W": 90.78690205510607,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "10": {
+            "minimum_source_W": 99.84487938992085,
+            "maximum_source_W": 100.63058180189087,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "11": {
+            "minimum_source_W": 110.95187946343762,
+            "maximum_source_W": 111.02826547217254,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "12": {
+            "minimum_source_W": 122.08870404338029,
+            "maximum_source_W": 122.08870404338029,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        }
+      },
+      "EPR_240W_30W_CPU_10W_other_10W_reserve_90pct": {
+        "budget_W": 171.0,
+        "master_limit_W": 66.0,
+        "effective_budget_W": 66.0,
+        "best_packable_count_if_all_other_electrical_qualified": 6,
+        "count_guaranteed_by_budget_across_all_slot_placements_only": 6,
+        "per_count": {
+          "0": {
+            "minimum_source_W": 0.0,
+            "maximum_source_W": 0.0,
+            "config_at_minimum": [
+              [],
+              [],
+              []
+            ],
+            "config_at_maximum": null
+          },
+          "1": {
+            "minimum_source_W": 9.330085377926217,
+            "maximum_source_W": 9.368349267044255,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              []
+            ],
+            "config_at_maximum": [
+              [
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "2": {
+            "minimum_source_W": 18.660810305001963,
+            "maximum_source_W": 19.223183959647002,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "3": {
+            "minimum_source_W": 27.994113113234057,
+            "maximum_source_W": 29.642803430528417,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "4": {
+            "minimum_source_W": 37.82114731391153,
+            "maximum_source_W": 40.740328621472166,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              []
+            ]
+          },
+          "5": {
+            "minimum_source_W": 47.65038567638062,
+            "maximum_source_W": 50.10608013101202,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                3
+              ]
+            ]
+          },
+          "6": {
+            "minimum_source_W": 57.48851811132784,
+            "maximum_source_W": 59.951975292317556,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "7": {
+            "minimum_source_W": 67.8986742389026,
+            "maximum_source_W": 70.35401043888209,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3
+              ]
+            ]
+          },
+          "8": {
+            "minimum_source_W": 78.31317727843343,
+            "maximum_source_W": 81.42179502406461,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "9": {
+            "minimum_source_W": 88.7452460767836,
+            "maximum_source_W": 90.78690205510607,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "10": {
+            "minimum_source_W": 99.84487938992085,
+            "maximum_source_W": 100.63058180189087,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "11": {
+            "minimum_source_W": 110.95187946343762,
+            "maximum_source_W": 111.02826547217254,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "12": {
+            "minimum_source_W": 122.08870404338029,
+            "maximum_source_W": 122.08870404338029,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "source_V": 11.4,
+      "battery_100W_30W_CPU_10W_other_10W_reserve_90pct": {
+        "budget_W": 45.0,
+        "master_limit_W": 62.7,
+        "effective_budget_W": 45.0,
+        "best_packable_count_if_all_other_electrical_qualified": 4,
+        "count_guaranteed_by_budget_across_all_slot_placements_only": 4,
+        "per_count": {
+          "0": {
+            "minimum_source_W": 0.0,
+            "maximum_source_W": 0.0,
+            "config_at_minimum": [
+              [],
+              [],
+              []
+            ],
+            "config_at_maximum": null
+          },
+          "1": {
+            "minimum_source_W": 9.354952976891411,
+            "maximum_source_W": 9.393798745212363,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              []
+            ],
+            "config_at_maximum": [
+              [
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "2": {
+            "minimum_source_W": 18.71062229160139,
+            "maximum_source_W": 19.33704065735188,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "3": {
+            "minimum_source_W": 28.069179244929366,
+            "maximum_source_W": 29.932798622168516,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "4": {
+            "minimum_source_W": 37.982620845842206,
+            "maximum_source_W": 41.33325612680662,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              []
+            ]
+          },
+          "5": {
+            "minimum_source_W": 47.89857312664607,
+            "maximum_source_W": 50.72414484173364,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                3
+              ]
+            ]
+          },
+          "6": {
+            "minimum_source_W": 57.82465867759727,
+            "maximum_source_W": 60.65720074127518,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "7": {
+            "minimum_source_W": 68.40712241738026,
+            "maximum_source_W": 71.23245386766713,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3
+              ]
+            ]
+          },
+          "8": {
+            "minimum_source_W": 78.99465204667149,
+            "maximum_source_W": 82.59716496576685,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "9": {
+            "minimum_source_W": 89.60266259805121,
+            "maximum_source_W": 91.98733179043498,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "10": {
+            "minimum_source_W": 100.99857400230034,
+            "maximum_source_W": 101.91786395943706,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "11": {
+            "minimum_source_W": 112.4033316164555,
+            "maximum_source_W": 112.48804532211554,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "12": {
+            "minimum_source_W": 123.84393468760322,
+            "maximum_source_W": 123.84393468760322,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        }
+      },
+      "EPR_240W_30W_CPU_10W_other_10W_reserve_90pct": {
+        "budget_W": 171.0,
+        "master_limit_W": 62.7,
+        "effective_budget_W": 62.7,
+        "best_packable_count_if_all_other_electrical_qualified": 6,
+        "count_guaranteed_by_budget_across_all_slot_placements_only": 6,
+        "per_count": {
+          "0": {
+            "minimum_source_W": 0.0,
+            "maximum_source_W": 0.0,
+            "config_at_minimum": [
+              [],
+              [],
+              []
+            ],
+            "config_at_maximum": null
+          },
+          "1": {
+            "minimum_source_W": 9.354952976891411,
+            "maximum_source_W": 9.393798745212363,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              []
+            ],
+            "config_at_maximum": [
+              [
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "2": {
+            "minimum_source_W": 18.71062229160139,
+            "maximum_source_W": 19.33704065735188,
+            "config_at_minimum": [
+              [],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "3": {
+            "minimum_source_W": 28.069179244929366,
+            "maximum_source_W": 29.932798622168516,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3
+              ],
+              [],
+              []
+            ]
+          },
+          "4": {
+            "minimum_source_W": 37.982620845842206,
+            "maximum_source_W": 41.33325612680662,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              []
+            ]
+          },
+          "5": {
+            "minimum_source_W": 47.89857312664607,
+            "maximum_source_W": 50.72414484173364,
+            "config_at_minimum": [
+              [
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                3
+              ]
+            ]
+          },
+          "6": {
+            "minimum_source_W": 57.82465867759727,
+            "maximum_source_W": 60.65720074127518,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "7": {
+            "minimum_source_W": 68.40712241738026,
+            "maximum_source_W": 71.23245386766713,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3
+              ]
+            ]
+          },
+          "8": {
+            "minimum_source_W": 78.99465204667149,
+            "maximum_source_W": 82.59716496576685,
+            "config_at_minimum": [
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "9": {
+            "minimum_source_W": 89.60266259805121,
+            "maximum_source_W": 91.98733179043498,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "10": {
+            "minimum_source_W": 100.99857400230034,
+            "maximum_source_W": 101.91786395943706,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "11": {
+            "minimum_source_W": 112.4033316164555,
+            "maximum_source_W": 112.48804532211554,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          },
+          "12": {
+            "minimum_source_W": 123.84393468760322,
+            "maximum_source_W": 123.84393468760322,
+            "config_at_minimum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "config_at_maximum": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
