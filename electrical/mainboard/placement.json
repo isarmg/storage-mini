@@ -2071,6 +2071,20 @@
       "pads": 120
     },
     {
+      "ref": "J8",
+      "value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
+      "x": 0,
+      "y": -46,
+      "w": 27.0,
+      "d": 3.9,
+      "h": 1.5,
+      "side": "F",
+      "rot": 0,
+      "group": "PCIE",
+      "pattern": "Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm",
+      "pads": 120
+    },
+    {
       "ref": "J5",
       "value": "12V harness / outward cable exit / Molex 205338-0002 / P2 trial",
       "x": -48,

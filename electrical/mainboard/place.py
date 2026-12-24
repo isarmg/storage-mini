@@ -218,6 +218,7 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         if ref in ('J3','J4'):
             flags|=p.FP_DNP
         f.SetAttributes(f.GetAttributes()|flags)
+    if ref=='J8':f.SetAttributes(f.GetAttributes()|p.FP_DNP)
     if ref=="R455":f.SetAttributes(f.GetAttributes()|p.FP_DNP)
     f.SetReference(ref);f.SetValue(val);f.SetPosition(xy(x,y))
     B.Add(f)
@@ -326,9 +327,10 @@ add('U26','FerriSSD SM681Gx-Ax PCIe Gen3 x2 boot SSD - package reserve',
 add('Y1','Reference oscillator 3225 candidate',15,32,3.2,2.5,.8,'metal','Crystal/Crystal_SMD_3225-4Pin_3.2x2.5mm',group='CONTROL')
 for ref,val,x,y,w,d,h,group in [
  ('J1','Bay A PCIe BTB + flex envelope',-28,-46,27,6,2.2,'PCIE'),('J2','Bay B PCIe BTB + flex envelope',28,-46,27,6,2.2,'PCIE'),
+ ('J8','Bay C PCIe BTB + flex envelope',0,-46,27,6,2.2,'PCIE'),
  ('J5','SSD A dedicated 12V harness',-48,-32,8,5,2.5,'12V_OUT'),('J6','SSD B dedicated 12V harness',48,-32,8,5,2.5,'12V_OUT'),
  ('J7','Protected battery - current-rated BTB and heavy-copper FPC',-17,46,14,6,2.5,'BATT')]:
-    add(ref,val,x,y,w,d,h,'btb' if ref in ['J1','J2','J7'] else 'power',group=group)
+    add(ref,val,x,y,w,d,h,'btb' if ref in ['J1','J2','J8','J7'] else 'power',group=group)
 # Direct side-entry flag receptacles: footprint anchor is on this PCB; body may overhang.
 # The 122 mm centered G4 board has no local extensions. Nominal port centres at X +/-38 mm.
 PORT_MOUTH_Y=p7_ports.MOUTH
@@ -421,7 +423,7 @@ for j,x in enumerate(range(-14,15,4),1):
 for j,(x,y) in enumerate([(-46,-47),(46,-47),(-47,43),(47,43)],1):
     add(f'H{j}','2.2mm reference mounting hole',x,y,4,4,0,'metal','MountingHole/MountingHole_2.2mm_M2',group='MECH')
 peripherals(add)
-for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('96 GB LPDDR5X',14,25.5),('PD IN',-29,50.5),('USB4 / DP',26.5,49),('BAT BTB',-17,51),('SM128   HX470   P7',0,-52),('12V BUCK',47.4,5.2),('BOOT NVME',-38.2,-33.5),('CHARGE',-47.6,-1.5),('VDD  x3',34,-26),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
+for msg,x,y in [('STORAGE A',-28,-51),('STORAGE B',28,-51),('STORAGE C',0,-42.2),('96 GB LPDDR5X',14,25.5),('PD IN',-29,50.5),('USB4 / DP',26.5,49),('BAT BTB',-17,51),('SM128   HX470   P7',0,-52),('12V BUCK',47.4,5.2),('BOOT NVME',-38.2,-33.5),('CHARGE',-47.6,-1.5),('VDD  x3',34,-26),('PACK PATH',17,46.5),('PD PATH',-2,55)]:
     label(msg,x,y)
 for msg,x,y in [('SM128-L50  BACK',0,43),('FP8   /   XY TRIAL',-2,-4),('LPDDR5X',0,21.5)]: label(msg,x,y,'B')
 label('SOC x2  /  SR',-26,-26,size=.8)

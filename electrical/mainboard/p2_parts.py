@@ -21,7 +21,7 @@ def add(refs,*args):
 sot='Package_TO_SOT_SMD/'
 ti='SM128_TI/TI_'
 qfn='Package_DFN_QFN/QFN-48-1EP_'
-add('J1 J2','Hirose DF40C-120DS-0.4V(51)','Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm',
+add('J1 J2 J8','Hirose DF40C-120DS-0.4V(51)','Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm',
     (27.0,3.9,1.5),120,'PCIe flex / pair map and channel unqualified')
 for ref,angle in [('J5',270),('J6',90)]:
     add(ref,'Molex 205338-0002','Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal',

@@ -1,0 +1,64 @@
+{
+  "all_434_original_footprints_and_5213_pad_objects_unchanged": true,
+  "assigned_unconnected": 0,
+  "baseline_board_sha256": "7389d5c6fe5340dee660fdda0423e25a7b9d1f60c6c4b42eaabe8e87aeabdb5d",
+  "baseline_commit": "939df4a94aff1c051cf124a4ce0d4034dbcc881a",
+  "candidate_board_sha256": "f0321fcc960f3de5edac363410a12c46f4762d1c571468bf6d64cd25e080dbb7",
+  "connectors": {
+    "J1": {
+      "DNP": false,
+      "F_Paste_pad_count": 120,
+      "bbox_mm": [
+        -41.825,
+        -48.415,
+        -14.175,
+        -43.275
+      ],
+      "center_mm": [
+        -28.0,
+        -46.0
+      ],
+      "orientation_deg": 0,
+      "pads": 120
+    },
+    "J2": {
+      "DNP": false,
+      "F_Paste_pad_count": 120,
+      "bbox_mm": [
+        14.175,
+        -48.415,
+        41.825,
+        -43.275
+      ],
+      "center_mm": [
+        28.0,
+        -46.0
+      ],
+      "orientation_deg": 0,
+      "pads": 120
+    },
+    "J8": {
+      "DNP": true,
+      "F_Paste_pad_count": 120,
+      "bbox_mm": [
+        -13.825,
+        -48.415,
+        13.825,
+        -43.275
+      ],
+      "center_mm": [
+        0.0,
+        -46.0
+      ],
+      "orientation_deg": 0,
+      "pads": 120
+    }
+  },
+  "drc": 0,
+  "native_edges_exact": true,
+  "new_footprint": "J8",
+  "old_666_tracks_vias_unchanged": true,
+  "pad_objects": 5333,
+  "root_port_pinout_or_full_FPC_qualified": false,
+  "total_footprints": 435
+}

@@ -14,10 +14,10 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==434
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==435
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
-assert sum(a['side']=='F' for a in p)==214
+assert sum(a['side']=='F' for a in p)==215
 pending=set()
 assert {a['ref'] for a in p if not a['pads']}==pending
 assert pcbnew.ToMM(board.GetDesignSettings().GetBoardThickness())==meta['pcb_thickness_mm']==1.6
@@ -116,10 +116,10 @@ if a1.is_file():
 # Verify the 42 P2 substitutions on the actual board, including pad numbers,
 # not just the placement log. No fabricated connections on trial footprints.
 from p2_parts import trials
-expected=set('J1 J2 J5 J6 Q41 Q42 Q43 F1 D3 QB1 QB2 RS1 U12 U15 U16 U17 U18'.split())
+expected=set('J1 J2 J8 J5 J6 Q41 Q42 Q43 F1 D3 QB1 QB2 RS1 U12 U15 U16 U17 U18'.split())
 expected.update(f'QP{i}' for i in range(1,7))
 expected.update(f'U{i}' for i in (*range(27,38),*range(47,55)))
-assert len(expected)==42 and set(trials)==expected
+assert len(expected)==43 and set(trials)==expected
 for ref,t in trials.items():
     f=refs[ref]
     assert pos[ref]['pattern']==t.pattern and t.mpn in f.GetValue(),ref
@@ -143,7 +143,7 @@ for i in range(1,7):
     assert land(ref,'7',pcbnew.F_Cu)=={(2.35*s,1.25*s,.7,2.85)}
     assert land(ref,'13',pcbnew.F_Cu)=={(0,0,3.3,5.4)}
     assert len([w for w in land(ref,'',pcbnew.F_Paste) if w[2]==1.41])==8
-for ref in ('J1','J2'):
+for ref in ('J1','J2','J8'):
     assert land(ref,'1',pcbnew.F_Cu)=={(-11.8,1.54,.2,.7)}
     assert land(ref,'120',pcbnew.F_Cu)=={(11.8,-1.54,.2,.7)}
 for ref in ('U27','U28','U17'):
@@ -161,7 +161,7 @@ assert len(land('Q41','5',pcbnew.F_Cu))==5
 assert {a for a in land('Q41','',pcbnew.F_Paste) if a[2]==.705}=={
     (x,y,.705,1.125) for x in (-.2075,.6975) for y in (-.6625,.6625)}
 assert land('U18','3',pcbnew.F_Cu)==land('U51','3',pcbnew.F_Cu)=={(-.4175,0,.565,.4)}
-print('42 P2 candidate footprints, terminal IDs and orientation verified.')
+print('43 P2 candidate footprints, terminal IDs and orientation verified.')
 from verify_p3 import check_p3
 check_p3(board,refs,meta,shell)
 from verify_p4 import check_p4
@@ -244,7 +244,7 @@ for z in p:
         dx=min(24,z['x']+z['w']/2)-max(-24,z['x']-z['w']/2)
         dy=min(-27,z['y']+z['d']/2)-max(-45,z['y']-z['d']/2)
         if dx>0 and dy>0:
-            assert z['ref'] in {'J1','J2'},z['ref'] # only the two existing endpoints
+            assert z['ref'] in {'J1','J2','J8'},z['ref'] # three original-side endpoints
 # Reserved U8-to-port envelope edges and EEPROM-to-PD controller distance.
 from math import hypot
 assert 0<lands['J4']['y']-lands['J4']['d']/2-lands['U8']['y']-lands['U8']['d']/2<=3.1+1e-6
