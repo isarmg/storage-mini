@@ -1,0 +1,12 @@
+{
+  "input-buck": {
+    "physical_assigned_pins": 96,
+    "matched": 96,
+    "mismatch": 0
+  },
+  "branches": {
+    "physical_assigned_pins": 180,
+    "matched": 180,
+    "mismatch": 0
+  }
+}

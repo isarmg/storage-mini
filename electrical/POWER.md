@@ -15,3 +15,7 @@
 [P4 主板](mainboard/P4.md)的 J7 先按 Molex 2166560109 / 2166570109 试排。保留原 FPC 包络，两端各自的载流焊盘必须按图并接。PL、PR 表示几何位置，极性待定。尚未接网，整链路持续 8 A 待验证。
 
 P3 原 J7 候选为 [JAE WP12（50 V）](https://www.jae.com/zh_cn/releases/detail/id=113582)，配对候选为主板 [WP12-S006VA1-R15000](https://products.jae.com/gl/en/connectors/category/board-to-board/wp12/wp12-s006va1-r15000/) 与排线端 WP12-P006VA1-R15000；[JAE 规格](https://www.mouser.com/pdfDocs/MB-0402-1E_WP12.pdf)列主板母座本体 5.00 × 2.23 × 0.65 mm、名义叠高 0.70 mm。15 A 需按原厂定义同时使用功率触点与导电加强脚；它不是排线总成的额定值。CAD 保留整个弯折、应力释放和装配包络，焊盘按 SJ131128/SJ131126 核准后生成；排线截面和低温满载需实测。PD 优先互锁与系统降压的完整连接见 [电源功能图](interfaces/02-Power.kicad_sch) 和 [接口设计](interfaces/DESIGN.md)。
+
+## A25 M.2实际供电候选
+
+[A25原厂功率级与原理图](../storage/pcb/M2-A25-POWER.md)：每层独立12V输入保护接TPS56C215RNNR 3.3V级，四个TPS259474LRPWR分别接真实M.2供电焊盘。两实填铜层和多层分路回归0/0。所有新件DNP、使能下拉，主板端互锁未接；动态电压余量、热态、容量降额及12V母线预算均不放行。

@@ -1,0 +1,160 @@
+{
+  "status": "engineering_screen_not_qualified",
+  "feedback_nominal_V": 3.3510121457489874,
+  "feedback_dc_min_V": 3.312060461805401,
+  "feedback_dc_max_V": 3.390084874348032,
+  "plane_thickness_assumed_mm": {
+    "In4": 0.018,
+    "B": 0.035
+  },
+  "plane_temperature_assumed_C": 80,
+  "plane_mesh_convergence": [
+    {
+      "mesh_mm": 0.25,
+      "cells": 43594,
+      "raster_cells_disconnected_and_discarded": 3,
+      "estimated_drop_V": [
+        0.013576208403638039,
+        0.011043907523346976,
+        0.0022099240171211125,
+        0.0031478021863467947
+      ],
+      "max_abs_plane_drop_V": 0.013657258335646964,
+      "all_four_loads_A_each": 2.2328548644338118
+    },
+    {
+      "mesh_mm": 0.125,
+      "cells": 174638,
+      "raster_cells_disconnected_and_discarded": 0,
+      "estimated_drop_V": [
+        0.013341358198535463,
+        0.010844278571374854,
+        0.0021776257857304437,
+        0.003114707306964542
+      ],
+      "max_abs_plane_drop_V": 0.013391449828656992,
+      "all_four_loads_A_each": 2.2328548644338118
+    }
+  ],
+  "branch_screen": [
+    {
+      "disk": 1,
+      "load_A_at_7W_3p135V": 2.2328548644338118,
+      "actual_parallel_route_drop_V": 0.02588865198347862,
+      "hot_efuse_max_Ron_drop_V": 0.10047846889952153,
+      "estimated_plane_drop_V": 0.013341358198535463,
+      "other_drop_allowance_V": 0.025,
+      "screened_low_socket_V": 3.1473519827238654
+    },
+    {
+      "disk": 2,
+      "load_A_at_7W_3p135V": 2.2328548644338118,
+      "actual_parallel_route_drop_V": 0.02418462523347403,
+      "hot_efuse_max_Ron_drop_V": 0.10047846889952153,
+      "estimated_plane_drop_V": 0.010844278571374854,
+      "other_drop_allowance_V": 0.025,
+      "screened_low_socket_V": 3.1515530891010304
+    },
+    {
+      "disk": 3,
+      "load_A_at_7W_3p135V": 2.2328548644338118,
+      "actual_parallel_route_drop_V": 0.03916697040445049,
+      "hot_efuse_max_Ron_drop_V": 0.10047846889952153,
+      "estimated_plane_drop_V": 0.0021776257857304437,
+      "other_drop_allowance_V": 0.025,
+      "screened_low_socket_V": 3.1452373967156984
+    },
+    {
+      "disk": 4,
+      "load_A_at_7W_3p135V": 2.2328548644338118,
+      "actual_parallel_route_drop_V": 0.027699786424504855,
+      "hot_efuse_max_Ron_drop_V": 0.10047846889952153,
+      "estimated_plane_drop_V": 0.003114707306964542,
+      "other_drop_allowance_V": 0.025,
+      "screened_low_socket_V": 3.15576749917441
+    }
+  ],
+  "drive_3V3_min_assumed_3p135_V": 3.135,
+  "worst_screen_passes": true,
+  "caps": [
+    {
+      "refs": "C51-C56",
+      "part": "GRM31C81E226KE11L",
+      "nominal_each_uF": 22,
+      "qty": 6,
+      "tol": 0.1,
+      "temp": 0.22,
+      "aging": 0.1,
+      "required": 40,
+      "voltage": 12,
+      "minimum_DC_bias_retention_fraction_needed": 0.4796301092597389,
+      "manufacturer_curve_at_operating_condition_verified": false
+    },
+    {
+      "refs": "C57-C62",
+      "part": "GRM31CR61C476ME44L",
+      "nominal_each_uF": 47,
+      "qty": 6,
+      "tol": 0.2,
+      "temp": 0.15,
+      "aging": 0.1,
+      "required": 88,
+      "voltage": 3.3510121457489874,
+      "minimum_DC_bias_retention_fraction_needed": 0.5098966300468177,
+      "manufacturer_curve_at_operating_condition_verified": false
+    },
+    {
+      "refs": "C65",
+      "part": "GRM21BR61C106KE15L",
+      "nominal_each_uF": 10,
+      "qty": 1,
+      "tol": 0.1,
+      "temp": 0.15,
+      "aging": 0.1,
+      "required": 4.7,
+      "voltage": 4.7,
+      "minimum_DC_bias_retention_fraction_needed": 0.682643427741467,
+      "manufacturer_curve_at_operating_condition_verified": false
+    }
+  ],
+  "inductor_nominal_ripple_A_pp_12V": 1.6772490363443644,
+  "inductor_worst_L_minus20_percent_ripple_A_pp_12V": 2.0965612954304556,
+  "inductor_DC_load_A_4x7W_at_min_voltage": 8.931419457735247,
+  "inductor_DCRmax_80C_ohm": 0.01581824,
+  "inductor_copper_loss_W_80C_only": 1.2676191959967615,
+  "inductor_40C_rise_reference_A": 10,
+  "inductor_20C_rise_reference_A": 7,
+  "per_branch_eFuse_hot_loss_W": 0.22435383805315812,
+  "input_current_A_4x7W_12V_92percent_excluding_protection": 2.5362318840579707,
+  "three_layer_input_current_A_same_assumption": 7.608695652173912,
+  "input_eFuse_typical_threshold_A_before_tolerance": 4.445333333333333,
+  "branch_eFuse_typical_threshold_A": 2.6887096774193546,
+  "branch_threshold_screen_min_A_assuming_15percent_and_1percent_R": 2.2627754710954964,
+  "branch_threshold_screen_max_A_assuming_15percent_and_1percent_R": 3.1232486151840986,
+  "hot_assembly_and_BMS_available_power_qualified": false,
+  "supplier_copper_stack_and_WC_capacitance_verified": false,
+  "static_low_voltage_margin_V_assumed": 0.010237396715698566,
+  "static_high_voltage_margin_V_to_3p465": 0.07491512565196778,
+  "branch_OVLO_nominal_V": 3.492,
+  "branch_OVLO_min_max_V_ref_and_0p1pct_dividers": [
+    3.438015454545455,
+    3.5636065365365366
+  ],
+  "OVLO_is_secondary_not_SSD_absmax_guarantee": true,
+  "single_switching_cycle_no_control_response_cap_bound_uF": {
+    "single_7W_disk_step": 181.7564014272165,
+    "simultaneous_four_disk_step": 727.025605708866,
+    "assumes_ideal_ESR_and_zero_local_SSD_capacitance": true
+  },
+  "ideal_88uF_single_cycle_droop_mV": {
+    "single_disk": 21.144458943502006,
+    "four_disks": 84.57783577400802
+  },
+  "minimum_required_hot_Ron_max_ohm_if_only_switch_improves": {
+    "30mV_dynamic_margin_target": 0.03614917695767357,
+    "50mV_dynamic_margin_target": 0.027192034100530713
+  },
+  "dynamic_min_max_and_OSC_validation_qualified": false,
+  "three_layer_input_W_incl_hot_branch_switch_loss_92pct_assumption": 94.23070223547597,
+  "three_layer_input_W_basis_excludes_input_efuse_wire_buck_standby_and_CPU": true
+}

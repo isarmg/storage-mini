@@ -15,7 +15,7 @@ LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 候选；须重新验证HX
 数据USB-C母座,JAE DX07BD24JJ4R1100,J4横装沉板试排禁装；USB4通道待验证；限受保护5V,https://products.jae.com/gl/en/connectors/category/io/usb-type-c-dx07-receptacle/dx07bd24jj4r1100/
 供电USB-C母座,JAE DX07BD24JJ4R1100,J3横装沉板试排禁装；EPR输入候选48V/5A；防护及温升待验证,https://products.jae.com/gl/en/connectors/category/io/usb-type-c-dx07-receptacle/dx07bd24jj4r1100/
 电池BTB,JAE WP12,50V候选；额定按指定电源触点和加强脚配置；温升和排线待测,https://www.jae.com/zh_cn/releases/detail/id=113582
-M.2盘板3.3V降压,TI TPS546B24A,20A级候选每层一颗；热态不能按20A铭牌代替测试,https://www.ti.com/product/TPS546B24A
+M.2盘板U1 3.3V降压,TI TPS56C215RNNR,每层一颗12A级；实焊盘和实际网铜全DNP；热态不放行,https://www.ti.com/product/TPS56C215
 主输入反流隔离,TI LM7480,两个支路各一套且另做硬件互锁,https://www.ti.com/product/LM7480
 12V主母线降压,TI LM5149,80V控制器候选；外部FET与电感按峰值选型,https://www.ti.com/product/LM5149
 EPR配置EEPROM U19,Microchip AT24C256C-SSHL-T,32 KiB SOIC-8；I2C地址0x50；配置镜像待定,https://www.microchip.com/en-us/product/at24c256c
@@ -61,4 +61,8 @@ A22三根同端独立柔板,120DP至120DP定制FPC ×3,厚0.15mm端宽26颈18名
 A22均热板,完整122×122mm G4轮廓2mm定制VC ×3,前边外绕FPC，无浅凹或贯穿槽；尾柱实心区厂制；禁止切蒸汽腔,
 A22三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,4mm盘湾内独立翼；热接缝/TIM/制造公差未验证,
 A22 VC尾部小固定座,M2×0.4定制表面安装Ø4 ×12,VC工厂实心区；绝缘/扭矩待验；无PCB地焊盘,
-A22低矮电感,Coilcraft XGL6020-681MEC 0.68µH H2.1mm max,DNP实焊盘无网无锡膏；Buck闭环/热态未验证,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl6020/xgl6020-681/
+A25低矮电感,Coilcraft XAL7020-122MEC 1.2µH H2.0mm max,DNP真实厂家焊盘与SW/输出实布；热态未放行,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal7020/xal7020-122/
+A25每盘独立eFuse U11-U14,TI TPS259474LRPWR ×4/层,True RCB锁断和过温；实网铜；EN独立下拉；PG和ITIMER暂留空,https://www.ti.com/product/TPS25947
+A25 C51-C56输入MLCC,Murata GRM31C81E226KE11L ×6/层,22uF 25V X6S 1206；DC偏置有效容量要求40uF总值未放行,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31C81E226KE11%22%5D
+A25 C57-C62输出MLCC,Murata GRM31CR61C476ME44L ×6/层,47uF 16V X5R 1206；总有效88-500uF及温度≤85°C待验,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR61C476ME44%22%5D
+A25 C65 VREG5,Murata GRM21BR61C106KE15L 10uF 16V 0805,实际连接；有效≥4.7uF待原厂曲线和实测,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM21BR61C106KE15%22%5D

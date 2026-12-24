@@ -124,7 +124,7 @@ def check(code):
     # Reject accidental high-speed copper before a host pinout is defined.
     tracks = list(b.GetTracks())
     assert all(t.GetNetname() in {'GND'} | {f"S{i}_"+('3V3' if m else '12V')
-               for i in range(1,len(slots)+1)} | ({'M2_12V_RAW','M2_12V_PROT','M2_12V_EN','M2_12V_OVLO','M2_12V_PG','M2_12V_PGTH','M2_12V_ILM','M2_12V_DVDT'} if m else set()) for t in tracks)
+               for i in range(1,len(slots)+1)} | ({'M2_12V_RAW','M2_12V_PROT','M2_12V_EN','M2_12V_OVLO','M2_12V_PG','M2_12V_PGTH','M2_12V_ILM','M2_12V_DVDT'} if m else set()) | ({'M2_3V3_BUS','M2_BUCK_SW','M2_BUCK_BOOT','M2_BUCK_FB','M2_BUCK_SS','M2_BUCK_EN','M2_BUCK_PG','M2_BUCK_VREG5','M2_BUCK_MODE'} | {f'S{i}_{k}' for i in range(1,5) for k in ('EN','OVLO','DVDT','ILM')} if m else set()) for t in tracks)
     vias = sum(t.Type()==p.PCB_VIA_T for t in tracks)
     report = dict(thickness_mm=thickness,substrate_clearance_mm=clearance(outline),
                   footprints=len(fp),pads_including_holes=sum(f.GetPadCount() for f in fp.values()),

@@ -1,0 +1,217 @@
+{
+  "actual_footprints": 83,
+  "actual_pad_objects": 911,
+  "all_other_old_footprint_pads_and_position_exact": true,
+  "all_top_mounted": true,
+  "assigned_unconnected": 0,
+  "baseline_PCB_sha256": "0fd6c384f4ce94a7a5c972aa6df206f06c975755ef8de347f9767a20c8f946c0",
+  "branch_power_nets_isolated_by_assignments": true,
+  "branch_trace_DC_drop_study": [
+    {
+      "actual_routes": [
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 7.07606955151909,
+          "resistance_ohm_at_80C_assumed_copper": 0.010469844792168049
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 6.889013519372245,
+          "resistance_ohm_at_80C_assumed_copper": 0.0041937219761065325
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.01744588386784016
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        }
+      ],
+      "estimated_efuse_hot_drop_V_45mohm": 0.0954,
+      "estimated_trace_drop_V_2p12A": 0.02458016554465652,
+      "not_including_plane_pads_vias_terminals": true,
+      "parallel_trace_resistance_ohm": 0.01159441770974364,
+      "slot": 1
+    },
+    {
+      "actual_routes": [
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 4.6474731902227315,
+          "resistance_ohm_at_80C_assumed_copper": 0.006876461943049745
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 5.42554187867693,
+          "resistance_ohm_at_80C_assumed_copper": 0.003302826180397325
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.01744588386784016
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        }
+      ],
+      "estimated_efuse_hot_drop_V_45mohm": 0.0954,
+      "estimated_trace_drop_V_2p12A": 0.022962265175245015,
+      "not_including_plane_pads_vias_terminals": true,
+      "parallel_trace_resistance_ohm": 0.01083125715813444,
+      "slot": 2
+    },
+    {
+      "actual_routes": [
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 20.368682106809523,
+          "resistance_ohm_at_80C_assumed_copper": 0.030137767686797847
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 20.88302899629672,
+          "resistance_ohm_at_80C_assumed_copper": 0.012712649987282928
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.01744588386784016
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        }
+      ],
+      "estimated_efuse_hot_drop_V_45mohm": 0.0954,
+      "estimated_trace_drop_V_2p12A": 0.03718735981457984,
+      "not_including_plane_pads_vias_terminals": true,
+      "parallel_trace_resistance_ohm": 0.01754120745970747,
+      "slot": 3
+    },
+    {
+      "actual_routes": [
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 8.933479978892413,
+          "resistance_ohm_at_80C_assumed_copper": 0.013218093484237272
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 8.778550508912986,
+          "resistance_ohm_at_80C_assumed_copper": 0.005343987217337366
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        },
+        {
+          "copper_thickness_mm_assumed": 0.035,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.01744588386784016
+        },
+        {
+          "copper_thickness_mm_assumed": 0.018,
+          "length_mm": 10.030403941342154,
+          "resistance_ohm_at_80C_assumed_copper": 0.03392255196524477
+        }
+      ],
+      "estimated_efuse_hot_drop_V_45mohm": 0.0954,
+      "estimated_trace_drop_V_2p12A": 0.026299760076363456,
+      "not_including_plane_pads_vias_terminals": true,
+      "parallel_trace_resistance_ohm": 0.012405547205831818,
+      "slot": 4
+    }
+  ],
+  "candidate_PCB_sha256": "d1027b3c8c0f2aeaba9d84d60b5125b4081f06e88307a56499ffae725b894f5e",
+  "common_3V3_plane_copper_mm2": 2729.3842734031,
+  "drc_violations": 0,
+  "minimum_shell_clearance_mm": 0.8843,
+  "native_edges_exact_A22": true,
+  "new_DNP": [
+    "C100",
+    "C101",
+    "C102",
+    "C110",
+    "C111",
+    "C112",
+    "C50",
+    "C51",
+    "C52",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C57",
+    "C58",
+    "C59",
+    "C60",
+    "C61",
+    "C62",
+    "C63",
+    "C64",
+    "C65",
+    "C80",
+    "C81",
+    "C82",
+    "C90",
+    "C91",
+    "C92",
+    "L1",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R50",
+    "R51",
+    "R52",
+    "R53",
+    "R54",
+    "R55",
+    "R80",
+    "R81",
+    "R82",
+    "R83",
+    "R90",
+    "R91",
+    "R92",
+    "R93",
+    "U1",
+    "U11",
+    "U12",
+    "U13",
+    "U14"
+  ],
+  "new_total_copper_objects": 742,
+  "old_copper_objects_retained_exact": 286,
+  "plane_layer_areas_mm2": {
+    "10": 1558.1357595342286,
+    "2": 1171.2485138688714
+  },
+  "qualified_for_power_up": false
+}

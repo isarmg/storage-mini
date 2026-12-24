@@ -159,7 +159,7 @@
       "carrier_support_insulation_mm": 0.2,
       "carrier_back_components": 0,
       "mother_mount": "top SMT, no recess",
-      "low_inductor_candidate": "Coilcraft XGL6020-681MEC DNP, H2.1mm max",
+      "low_inductor_candidate": "Coilcraft XAL7020-122MEC 1.2uH DNP; 2.0mm max",
       "VC_nominal_outline_mm": [
         122,
         122
@@ -225,6 +225,16 @@
             48
           ]
         ]
+      },
+      "local_power_a25": {
+        "stage": "TPS56C215RNNR",
+        "branch_efuse": "TPS259474LRPWR",
+        "branch_count": 4,
+        "nominal_feedback_V": 3.3510121457489874,
+        "default_off": true,
+        "all_new_DNP": true,
+        "complete_system_enable_validated": false,
+        "electrical_powerup_qualified": false
       }
     },
     "e1s": {

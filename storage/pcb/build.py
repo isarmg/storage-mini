@@ -8,7 +8,8 @@ import e1s_layout as E
 import power_input as P
 import m2_outline_a21
 import m2_topmount_a15 as M
-import inductor_a15 as IND
+import buck_a25
+import branches_a25
 import input_connector as IC
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"electrical"))
@@ -123,14 +124,8 @@ def service(m):
     block('U2','CLK',32 if m else 26,-44.7 if m else y,'Local clock fanout')
     block('R1','ID',41 if m else 32,-44.7 if m else y,'Passive board ID')
     if m:
-        block('U1','BUCK',7,-43.9,'TPS546B24A candidate')
-        IND.lands()
-        f=part('L1',IND.NAME,'XGL6020-681MEC 0.68uH | DNP unassigned', (19,-44.2))
-        f.SetAttributes(f.GetAttributes() | p.FP_DNP)
-        for i,x in enumerate([-36.75,-5,13,36.75],1):
-            block(f'U{10+i}','SW',x,-40.7,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   4X',-16,-53.8,.9,layer=p.B_SilkS)
-        label('REV A22    NO FAB',20,-53.8,.85,layer=p.Dwgs_User)
+        label('REV A25    NO FAB',20,-53.8,.85,layer=p.Dwgs_User)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -185,6 +180,9 @@ def m2():
     service(True)
     P.make(sys.modules[__name__])
     IC.make(sys.modules[__name__])
+    bl=branches_a25.prepare(sys.modules[__name__])
+    buck_a25.make(sys.modules[__name__])
+    branches_a25.finish(sys.modules[__name__],bl)
 
 
 def e1s_outline():
@@ -287,7 +285,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A22' if code == 'M2' else 'A1'
+        rev = 'A25' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)
