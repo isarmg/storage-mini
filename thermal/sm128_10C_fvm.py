@@ -45,7 +45,7 @@ class Network:
   bal=float(h.sum()-sum(flux.values()));assert abs(bal)<1e-5
   return t,flux,float(h.sum()),bal,res,len(K.data)
 
-def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None,gel_mm=None,gel_k=3.5,placement_override=None,extra_wire_loss_W=0.,pcb_patch=False):
+def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None,gel_mm=None,gel_k=3.5,placement_override=None,extra_wire_loss_W=0.,pcb_patch=False,pcb_spread=None,pcb_copper_contact=None):
  cfg=dict(PROFILES[profile]);M=globals()['M'] if placement_override is None else placement_override;F={a['ref']:a for a in M['components']};n=Network();x=np.arange(-64+dx/2,64,dx);X,Y=np.meshgrid(x,x,indexing='xy');xy=np.stack([X.ravel(),Y.ravel()],axis=1);A=(dx/1000)**2
  # Actual inner G4 chord approximation; each unit normal offset by 1 mm gives VC 122 envelope.
  inward=np.ones(X.size,dtype=bool)
@@ -61,17 +61,23 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  def join_area(l,r,weights,rpp):
   ok=(l>=0)&(r>=0)&(weights>0)
   if ok.any():n.link(l[ok],r[ok],weights[ok]/rpp)
- def sheet(mask,k,t):
+ def sheet(mask,k,t,extra=None):
   ix=np.full(mask.shape,-1,dtype=int);ix[mask]=n.nodes(int(mask.sum()));
   for axis in (0,1):
-   a=np.take(ix,np.arange(ix.shape[axis]-1),axis);b=np.take(ix,np.arange(1,ix.shape[axis]),axis);ok=(a>=0)&(b>=0);n.link(a[ok],b[ok],k*t/1000)
+   a=np.take(ix,np.arange(ix.shape[axis]-1),axis);b=np.take(ix,np.arange(1,ix.shape[axis]),axis);ok=(a>=0)&(b>=0)
+   if extra is None: n.link(a[ok],b[ok],k*t/1000)
+   else:
+    assert extra.shape==mask.shape and np.all(extra>=0)
+    aa=np.take(extra,np.arange(ix.shape[axis]-1),axis);bb=np.take(extra,np.arange(1,ix.shape[axis]),axis)
+    # Homogenized sheet upper-bound with continuous filled copper fraction.
+    n.link(a[ok],b[ok],k*t/1000+np.minimum(aa,bb)[ok])
   return ix
  def join(l,r,m,rpp):
   ok=m&(l>=0)&(r>=0);assert ok.any();n.link(l[ok],r[ok],A/rpp)
  def to_node(i,arr,mask,rpp):
   ids=arr[mask&(arr>=0)];assert len(ids);n.link(i,ids,A/rpp)
  def heat_map(arr,mask,W):n.heat(arr[mask&(arr>=0)],W)
- vc=[sheet(vc_mask,cfg['kvc'],2) for _ in range(3)];pcb=sheet(hostmask,cfg['board_k'],1.6);bot=sheet(shell_bottom,160,2)
+ vc=[sheet(vc_mask,cfg['kvc'],2) for _ in range(3)];pcb=sheet(hostmask,cfg['board_k'],1.6,pcb_spread);bot=sheet(shell_bottom,160,2)
  car=[sheet(carriermask,10,0.8) for _ in range(3)]
  # Shell ring reduced vertical columns (actual perimeter, 2mm wall) with convection.
  zc=np.array([1,6,14,22,28,33,39,45,48.5]);sz=n.nodes(len(zc));h=8.;wall_area=PERIM*2*1e-6
@@ -202,6 +208,9 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
    mask|=m;pcb_patch_masks.append({'ref':ref,'nominal_unoccupied_cell_area_mm2':float(m.sum()*dx*dx)})
   pcb_patch_area=float(mask.sum()*dx*dx)
   join(pcb,vc[0],mask,.001/gel_k+.00012+.000075+.001/cfg['kvcz']+3.9e-3/390)
+ if pcb_copper_contact is not None:
+  assert pcb_copper_contact.shape==X.shape and np.all((pcb_copper_contact>=0)&(pcb_copper_contact<=1))
+  join_area(pcb,vc[0],pcb_copper_contact*A,.001/gel_k+.00012+.000075+.001/cfg['kvcz']+3.9e-3/390)
  # Gap between bare PCB and VC: enclosed air conduction + radiation as an effective h=10 W/m²K.
  join(pcb,vc[0],hostmask,0.10)
  # Battery pack 8 candidate cells; No charge, small passive pack heat only.
@@ -215,6 +224,8 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  ds=[[{'whole':stat(vals(s)),'controller':stat(T[controllers[i][j]])} for j,s in enumerate(row)] for i,row in enumerate(drives)]
  q=dict(profile=profile,grid_mm=dx,ambient_C=amb,lid_C=10.,CPU_W=cpu,SSD_W_each=ssd,inputs=cfg,cpu_gap_mm=cpu_gap,assumed_cpu_gap_pad_r_areal=cpu_r,layer_power_loss_W=layer_loss,host_wire_and_protection_heat_W=wire_loss,assumed_conversion_loss_W=12.,total_heat_W=total,lid_heat_W=flux.get('lid10',0),room_heat_W=flux.get('room',0),energy_balance_W=balance,linear_residual_W=res,nodes=n.n,matrix_nnz=nnz,cpu_case_C=float(T[cpu_node]),cpu_estimated_junction_C=float(T[cpu_node]+.25*cpu),chip_package_C={k:float(T[j]) for k,j in parts.items()},vc=[stat(vals(a)) for a in vc],ssd=ds,carrier=[stat(vals(a)) for a in car],mainboard=stat(vals(pcb)),battery=stat(T[battery]),battery_cells_C=T[battery].tolist(),shell_C=T[sz].tolist(),bridge_C=[T[a].tolist() for a in bridge],pcm_seam_mm2=seam_area*1e6,vc_area_grid_mm2=float(vc_mask.sum()*dx**2),model_not_qualified=True)
  if gel_mm is not None:q.update(gel_target_mm=gel_mm,gel_k_W_mK=gel_k,active_contact_geometry=gelstack,passive_contact_geometry=passive,extra_wire_loss_W=extra_wire_loss_W)
+ if pcb_spread is not None:q.update(copper_spread_sheet_max_W_K=float(pcb_spread.max()),copper_spread_assumption='35um per actual new filled zone; homogenized added sheet conductance, upper bound ignoring existing overlap and vertical resistance')
+ if pcb_copper_contact is not None:q.update(copper_contact_candidate_area_mm2=float(pcb_copper_contact.sum()*dx**2),copper_contact_qualified=False)
  if pcb_patch:q.update(pcb_patch_nominal_area_mm2=pcb_patch_area,pcb_patch_regions=pcb_patch_masks)
  arrays={}
  def arr(s):out=np.full(s.shape,np.nan);out[s>=0]=T[s[s>=0]];return out

@@ -1,5 +1,7 @@
 # SM128-L50 共用主板 · HX470 P7
 
+**现行热面优化：** [三路保护器实际铜面、过孔与热仿真](../../thermal/tray-heatspread/README.md)。
+
 **现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](../../mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
 
 [A27 主12V局部实际PCB、磁件及安全准入](A27-MASTER12.md)。

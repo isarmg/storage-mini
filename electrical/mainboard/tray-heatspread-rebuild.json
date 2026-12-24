@@ -1,0 +1,21 @@
+{
+  "original_copper_exact": 1027,
+  "added_vias": 24,
+  "power_vias": 23,
+  "ground_stitch_vias": 1,
+  "original_footprints_exact": 454,
+  "original_pad_objects_exact": 5401,
+  "original_zone_outlines_exact": 13,
+  "added_zones": 12,
+  "front_area_mm2": 480.77754467161753,
+  "inner_area_mm2": 438.794496744179,
+  "native_edges_exact": true,
+  "baseline_sha256": "86a9b9d7968929b30de1e91aab9f079ed289c5be9d5b7a6e0c6cb572e7623b3a",
+  "actual_pcb_sha256": "81575b60b10b41b01a1a71063034c8e939844e810aea9f8e907ddb42121f0b49",
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "powerup_qualified": false,
+  "front_area_delta_mm2": 0.0015220308610537359,
+  "inner_area_delta_mm2": 0.0,
+  "full_place_rebuild_exit": 0
+}

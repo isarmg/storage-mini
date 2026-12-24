@@ -1,5 +1,7 @@
 # Storage Mini · SM128-L50
 
+**最新主板散热铜面：** [U27/U28/U56真实填铜、24过孔、复算温度](thermal/tray-heatspread/README.md)。
+
 **现行设计功率：CPU30W、每盘8W共12盘、顶盖10°C。** [最新热仿真](thermal/TARGET30-8.md) · [新电气预算及未放行条件](electrical/mainboard/A27-8W-30W-BUDGET.md)。CPU铜板+相变片、铜桥/VC相变片。
 
 **现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
