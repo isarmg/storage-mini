@@ -6,9 +6,13 @@ import pcbnew as p
 import lands as L
 import e1s_layout as E
 import power_input as P
-import m2_outline_a6
+import m2_outline_a21
+import m2_topmount_a15 as M
+import inductor_a15 as IND
 import input_connector as IC
 import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"electrical"))
+import btb60
 
 HERE = Path(__file__).resolve().parent
 G = json.loads((HERE/'../../mechanical/geometry.json').read_text())
@@ -109,42 +113,35 @@ def block(ref, kind, x, y, value):
 def service(m):
     y = -54.0 if m else -55.5
     if m:
-        f=part('J10',L.DATA80,'DF40TC(2.0)-80DS candidate | DNP position IDs',(-44,-52.55))
-        f.SetAttributes(f.GetAttributes() | p.FP_DNP)
+        btb60.make(HERE,'SM128_Drive')
+        for ref,x,y,rot in btb60.DRIVES:
+            f=part(ref,btb60.NAME,'DF40TC-60DS-0.4V(51) | DNP ALT population', (x,y),rot)
+            f.SetAttributes(f.GetAttributes() | p.FP_DNP)
     else:
         block('J10','BTB',-23,y,'PCIe / sideband flex')
     if not m: block('J11','12V',-3,y,'Dedicated protected input')
-    block('U2','CLK',26,y,'Local clock fanout')
-    block('R1','ID',32,y,'Passive board ID')
+    block('U2','CLK',32 if m else 26,-44.7 if m else y,'Local clock fanout')
+    block('R1','ID',41 if m else 32,-44.7 if m else y,'Passive board ID')
     if m:
-        block('U1','BUCK',7,y,'TPS546B24A candidate')
-        block('L1','IND',16,y,'Buck inductor')
-        for i,x in enumerate([-25,-16,-7,2],1):
-            block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
-        label('SM128   /   M.2   4X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A6    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        block('U1','BUCK',7,-43.9,'TPS546B24A candidate')
+        IND.lands()
+        f=part('L1',IND.NAME,'XGL6020-681MEC 0.68uH | DNP unassigned', (19,-44.2))
+        f.SetAttributes(f.GetAttributes() | p.FP_DNP)
+        for i,x in enumerate([-36.75,-5,13,36.75],1):
+            block(f'U{10+i}','SW',x,-40.7,f'S{i} TPS25947 family candidate')
+        label('SM128   /   M.2   4X',-16,-53.8,.9,layer=p.B_SilkS)
+        label('REV A21    NO FAB',20,-53.8,.85,layer=p.Dwgs_User)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
             block(f'U{10+i}','SW',x,y,f'S{i} 12V protection')
         label('SM128    /    E1.S   3X',-21,-51.8,.82)
         label('A1    NO FAB',7,-51.8,.82)
-    label('J10 DATA',-44 if m else -23,-52.55 if m else -59.7,.8,layer=p.B_SilkS if m else p.F_SilkS)
-    label('12V IN',0 if m else -3,-60.1 if m else -59.3,.8,layer=p.F_SilkS)
-
-
-def m2_window(t):
-    # Profile of the mid-mount pocket. Opposed 60/120-degree R0.5 arcs
-    # lead into the 21.30 opening. Extend through the SSD hot area.
-    line(t(-10.65,1.8),t(10.65,1.8))
-    for s in (-1,1):
-        a = 2.3 + sqrt(3)/4
-        d = a + sqrt(3)/4
-        line(t(s*10.65,1.8),t(s*10.9,a),mid=t(s*11.15,2.3))
-        line(t(s*10.9,a),t(s*10.65,d),mid=t(s*(11.15-sqrt(3)/4),d-.25))
-        line(t(s*10.65,d),t(s*10.65,78.75))
-        line(t(s*10.65,78.75),t(s*9.65,79.75),mid=t(s*(9.65+sqrt(.5)),78.75+sqrt(.5)))
-    line(t(-9.65,79.75),t(9.65,79.75))
+    
+    if m:
+        for ref,x,y,_ in btb60.DRIVES:label(ref+' ALT',x,-58.0,.8,layer=p.B_SilkS)
+    else:label('J10 DATA',-23,-59.7,.8,layer=p.F_SilkS)
+    label('12V IN',-10 if m else -3,-49.5 if m else -59.3,.8,layer=p.F_SilkS)
 
 
 def drive(t, start, end, width, text, angle):
@@ -154,39 +151,37 @@ def drive(t, start, end, width, text, angle):
 
 
 def m2():
-    # A6: 97x122 mm, four horizontal sockets, external copper bridge.
-    m2_outline_a6.draw(sys.modules[__name__])
+    # A16: 102mm short complete G4 rectangle, surface mount connectors, VC-mounted tail anchors.
+    m2_outline_a21.draw(sys.modules[__name__])
+    M.lands()
     for i,g in enumerate(G['m2'],1):
         x,y = g['center']
-        rot = 90 if g['size'][0]>g['size'][1] else 0
-        xy = (-54.5,y) if rot else (x,-45)
-        t = local(*xy,rot)
-        m2_window(t)
-        power = f'S{i}_3V3'
-        pins = {str(j):'GND' for j in L.M2_GND}
+        xy=(x,-27.45);rot=0;t=local(*xy,rot)
+        power=f'S{i}_3V3'
+        pins={str(j):'GND' for j in L.M2_GND}
         pins.update({str(j):power for j in L.M2_PWR})
         pins.update({str(j):f'S{i}_{name}' for j,name in
                      [(41,'PER0_N'),(43,'PER0_P'),(47,'PET0_N'),(49,'PET0_P'),
                       (50,'PERST#'),(52,'CLKREQ#'),(53,'REFCLK_N'),(55,'REFCLK_P'),(54,'PEWAKE#')]})
-        part(f'J{i}',L.M2,'10181068-002RLF',xy,rot,pins)
-        part(f'H{i}','Anchor_2280','2280 RETENTION TBD',t(0,84.5),signals={'1':'GND'})
-        drive(t,4.5,84.5,22,f'J{i}   /   M.2  2280    +    S{i}   /   3V3',rot)
+        part(f'J{i}',M.NAME,'10185344-M2RHLF Gen5 2.3H Top SMT',xy,rot,pins)
+        drive(t,-1.75,78.25,22,f'J{i} / M.2 2280 / S{i} 3V3',rot)
         for j in L.M2_GND:
-            u = L.pin_x(j)
-            track('GND',t(u,.35),t(u,-.85),.2)
+            u=M.pin_x(j)
+            track('GND',t(u,-5.275),t(u,-6.65),.2)
             if j in (3,71,75):
-                track('GND',t(u,-.85),t(L.pin_x(1 if j==3 else 73),-.85),.2)
-            else:
-                via(t(u,-.85))
-        # A local power comb on the rear of each socket. No bridge between slots.
+                track('GND',t(u,-6.65),t(M.pin_x(1 if j==3 else 73),-6.65),.2)
+            else:via(t(u,-6.65))
+        # Power pins on front row route inward, outside mating card projection.
         for j in L.M2_PWR:
-            u = L.pin_x(j)
-            track(power,t(u,-2.05),t(u,-3.45),.28)
-        track(power,t(-9,-3.45),t(9,-3.45),.7)
-        part(f'TP{i}','Probe_1mm',power,t(0,-4.65),signals={'1':power})
-        track(power,t(0,-3.45),t(0,-4.65),.6)
-        label(f'J{i}   M.2    /    3V3',*t(-12.5 if rot else 12.4,40),.9,angle=rot-90)
-        label('1',*t(10,-3.75),.8,angle=rot-90)
+            u=M.pin_x(j)
+            track(power,t(u,2.275),t(u,.85),.28)
+            if abs(u)>8.5:track(power,t(u,.85),t(8.5 if u>0 else -8.5,.85),.28)
+        track(power,t(-8.5,.85),t(8.5,.85),.7)
+        part(f'TP{i}','Probe_1mm',power,t(0,-9.),signals={'1':power})
+        for q in ((0,.85),(0,-8.2)):
+            v=p.PCB_VIA(b);v.SetPosition(pt(*t(*q)));v.SetWidth(MM(.55));v.SetDrill(MM(.30));v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(net(power));b.Add(v)
+        for aa,bb in zip(((0,.85),(1.,.25),(1.,-7.2),(0,-8.2)),((1.,.25),(1.,-7.2),(0,-8.2))):track(power,t(*aa),t(*bb),.35,p.In2_Cu)
+        track(power,t(0,-8.2),t(0,-9.),.45)
     service(True)
     P.make(sys.modules[__name__])
     IC.make(sys.modules[__name__])
@@ -287,14 +282,12 @@ def generate(only=None):
     global b,nets
     if only is None:
         L.generate()
-    if only == 'M2':
-        L.data80()
     if only != 'M2':
         L.save('Sense_05',(0,0,.5,.5),[L.smd(1,0,0,.5,.5,paste=False)])
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A6' if code == 'M2' else 'A1'
+        rev = 'A21' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)
@@ -316,18 +309,6 @@ def generate(only=None):
             poly.Append(pt(x,y))
         poly.SetClosed(True)
         z.AddPolygon(poly)
-        if code == 'M2':
-            # Give the plane extra clearance at the R0.5 reliefs and the thermal windows.
-            for i in range(1,len(G['m2'])+1):
-                f = b.FindFootprintByReference(f'J{i}')
-                pos = f.GetPosition()
-                t = local(p.ToMM(pos.x)-75,p.ToMM(pos.y)-75,f.GetOrientationDegrees())
-                loop = p.SHAPE_LINE_CHAIN()
-                for u,v in [(-11.85,1.1),(-11.85,4),(-11.35,5),(-11.35,80.5),
-                            (11.35,80.5),(11.35,5),(11.85,4),(11.85,1.1)]:
-                    loop.Append(pt(*t(u,v)))
-                loop.SetClosed(True)
-                z.Outline().AddHole(loop)
         b.Add(z)
         b.BuildConnectivity()
         p.ZONE_FILLER(b).Fill(b.Zones())

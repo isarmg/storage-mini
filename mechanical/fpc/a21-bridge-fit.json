@@ -1,0 +1,60 @@
+{
+  "bridges": [
+    {
+      "bridge": "left",
+      "spine_mm2": 29.8865861531428,
+      "wing_mm2": 757.979164407485,
+      "face_contact_each_mm2": 709.848000515718,
+      "side_contact_each_mm2": 91.5,
+      "VC_contact_each_mm2": [
+        801.348000515718,
+        1511.196001031436,
+        1511.196001031436
+      ],
+      "volume_mm3": 9275.069489808677,
+      "mass_kg": 0.08310462262868575,
+      "ideal_R_K_W": 0.5553603365990438,
+      "minimum_shell_gap_mm": 0.2740724292831658
+    },
+    {
+      "bridge": "right",
+      "spine_mm2": 29.886586153142794,
+      "wing_mm2": 757.9791644074851,
+      "face_contact_each_mm2": 709.8480005157163,
+      "side_contact_each_mm2": 91.5,
+      "VC_contact_each_mm2": [
+        801.3480005157163,
+        1511.1960010314326,
+        1511.1960010314326
+      ],
+      "volume_mm3": 9275.069489808679,
+      "mass_kg": 0.08310462262868576,
+      "ideal_R_K_W": 0.555360336599044,
+      "minimum_shell_gap_mm": 0.2740724292831658
+    },
+    {
+      "bridge": "rear",
+      "spine_mm2": 29.886586153142808,
+      "wing_mm2": 462.26981102983154,
+      "face_contact_each_mm2": 414.9594413490921,
+      "side_contact_each_mm2": 91.5,
+      "VC_contact_each_mm2": [
+        506.4594413490921,
+        921.4188826981842,
+        921.4188826981842
+      ],
+      "volume_mm3": 5726.557249276835,
+      "mass_kg": 0.05130995295352045,
+      "ideal_R_K_W": 0.5813277624703674,
+      "minimum_shell_gap_mm": 0.2824756434382607
+    }
+  ],
+  "nominal_total_mass_kg": 0.21751919821089194,
+  "total_nominal_VC_contact_mm2": [
+    2109.1554423805264,
+    3943.810884761053,
+    3943.810884761053
+  ],
+  "ideal_parallel_vertical_R_K_W": 0.1879181613320845,
+  "note": "Contact is ideal coincident interface only; TIM, contact pressure, practical bridge fabrication and thermal performance not qualified."
+}

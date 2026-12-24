@@ -1,13 +1,13 @@
 function,part,disposition,source
 CPU,AMD Ryzen AI 9 HX 470（100-000001936）,用户选定FP8；球位和13端口并发待核；现存PCB为386H迁移基线,https://www.amd.com/en/products/processors/laptop/ryzen/ai-400-series/amd-ryzen-ai-9-hx-470.html
-M2母座,Amphenol MDT420M01001,4.2mm旧候选不满足4mm整层；优先下沉座,https://www.amphenol-cs.com/product/mdt420m01001.html
+M2母座,Amphenol MDT420M01001,历史参考，不采用；A21为2.3H顶贴,https://www.amphenol-cs.com/product/mdt420m01001.html
 E1S母座,TE 2327679-1,1C参考；6.15mm与6mm层高冲突，端部PCB至少1.5mm，需避让,https://www.te.com/en/product-2327679-1.html
 PD前端,TI TPS26750A + TPD4S480,候选；EPR路径及USB母座待验证,https://www.ti.com/tool/TPS26750AEVM
 SSD限流,TI TPS259474LRPWR,3.3V盘位保护候选；12V用法需另验E1S,https://www.ti.com/lit/ds/symlink/tps25947.pdf
 电池充电,TI BQ25756,LiFePO4充电候选；尚未完成安全测试,https://www.ti.com/product/BQ25756
 电池保护,TI BQ76942,电池监测与硬件保护候选,https://www.ti.com/product/BQ76942
 高速连接,受控阻抗FPC或微同轴 + BTB,端接、针脚、电气与插合待核,
-M2下沉母座,Amphenol 10181068-002RLF,Gen5 M-key反向下沉1.88mm；4mm整层实际双面插合及导热界面待验,https://www.amphenol-cs.com/product/10181068002rlf.html
+M2顶贴母座,Amphenol 10185344-M2RHLF,Gen5 Key M 2.3H，卡下表面参考0.40；盘板绝缘抬0.2；双面盘公差仍待验,https://www.amphenol-cs.com/product/10185344m2rhlf.html
 E1S夹板式端座,Amphenol ME1005613401311,1C Gen5；需1.93mm端板；外高/插合还是未定,https://www.amphenol-cs.com/product/me1005613401311.html
 LPDDR5X,Micron MT62F6G32D8DV-020D:B ×4,96 GB x32 ODP 候选；须重新验证HX470颗粒组织与训练,https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog
 数据USB-C控制,Infineon CYPD8125-48LDXIT,右侧单口USB4及DP协商候选；平台固件待核,https://www.infineon.com/part/CYPD8125-48LDXIT
@@ -26,18 +26,18 @@ U9 VCC旁路 C204,Murata GRM188Z71A475ME15D,4.7uF/10V/0603；按EVM C25摆放并
 U9固定12V R203,49.9k 1% 0402,FB至VDDA；局部已布线,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=20
 U9 RT R217,54.9k 1% 0402,名义396.3kHz；接AGND已布线；闭环待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=18
 L5 12V电感候选,Bourns SRP1038AA-4R7M,原厂焊盘已放；4.7uH 8.8A典型40C温升；未接功率网,https://www.bourns.com/docs/product-datasheets/srp1038aa.pdf
-U9 VIN旁路 C217,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；背面局部接网；有效容量及EMI待验证,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
+U9 VIN旁路 C217,Murata GCJ188R72A164KA01D,100nF 100V X7R 0603；背面局部接网；有效容量及EMI待验证,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
 U9 ISNS+及VOUT滤波 R205/R218,49.9 ohm 1% 0402,TI参考序列；内端已接差分网络外端待电流采样分流器,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=15
 U9差分滤波 C218,Murata GCM1555C1H330JA16D,33pF 50V C0G 0402；背面连接,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
-U9 VIN并联旁路 C219,Murata GRM188D72A105KE01D,1uF 100V X7T 0603；有效容量随偏压待核,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+U9 VIN并联旁路 C219,Murata GRM188D72A165KE01D,1uF 100V X7T 0603；有效容量随偏压待核,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
 L4 电池充电电感候选,Bourns SRP1038AA-100M,原厂焊盘已接SW1/SW2功率铜；10uH 4mm最大高；充电限流/温升/开关波形待验证,https://www.bourns.com/docs/product-datasheets/srp1038aa.pdf
 U5 FSW_SYNC R220,49.9k 1% 0402,~500kHz原厂50k参考；真实局部布线,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=22
 U5 ICHG R221,36.0k 1% 0402,1.389A名义候选；低电流外推需实测,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=24
 U5 ILIM_HIZ R222,11.0k 1% 0402,4.545A名义充电器支路候选；需总源监控,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=29
 U5 输入采样 R215,Vishay WSLP25122L000FEA,2mΩ±1%；中心Kelvin及功率主路径已实布；电流热与精度待验,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
 U5 电池采样 R216,Vishay WSLP25125L000FEA,5mΩ±1%；中心Kelvin及功率主路径已实布；电流热与精度待验,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=72
-U5 差分滤波 C215/C216,Murata GRM188R71H474KA12D,0.47uF 50V X7R 0603候选；已接采样两端,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
-U5 正输入共模 C220/C221,Murata GCJ188R72A104KA01D,100nF 100V X7R 0603；已布线；偏压有效电容和EMI待验证,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
+U5 差分滤波 C215/C216,Murata GRM188R71H474KA16D,0.47uF 50V X7R 0603候选；已接采样两端,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
+U5 正输入共模 C220/C221,Murata GCJ188R72A164KA01D,100nF 100V X7R 0603；已布线；偏压有效电容和EMI待验证,https://www.ti.com/lit/ds/symlink/bq25756.pdf#page=5
 U5 FBG R223,Vishay TNPW0603 14.7k 0.1% 25ppm/K,真实FB返回分压；精确订货后缀待核,https://www.vishay.com/docs/31006/tnpw.pdf
 U5 FB R224,Vishay TNPW0603 249k 0.1% 25ppm/K,真实电池端分压；名义27.496V默认；需每节保护,https://www.ti.com/lit/an/sluaat5/sluaat5.pdf
 U5 REGN C212,Murata GRM188Z71C475ME21,4.7uF 16V X7R 0603；局部旁路已连接；有效容量和订货后缀待核,https://www.ti.com/lit/ds/symlink/bq25756.pdf
@@ -46,12 +46,19 @@ U5 TS R225,Vishay TNPW0402 5.23k 0.1% 25ppm/K,REGN到TS；局部铜线已连接�
 U5 TS R226,Vishay TNPW0402 30.1k 0.1% 25ppm/K,TS到局部PGND；局部铜线已连接,https://www.vishay.com/docs/31006/tnpw.pdf
 电池温度源候选,Semitec 103AT-2,10k NTC；安装与电池BTB线路未接；不能取代每节BMS保护,https://www.semitec.co.jp/products/thermistor_at/
 U5 QC1-QC4功率管候选,Vishay SiR606DP-T1-GE3 ×4,100V PowerPAK SO-8 单管；原厂铜面实装及功率节点接通；6V/10A Rds(on)最大20mΩ；四门极及参考回流已实布；独立驱动电源未接；热/瞬态/DFM未放行,https://www.vishay.com/docs/65147/sir606dp.pdf
-U5 VAC C222,Murata GRM188D72A105KE01D,1uF 100V X7T 0603；已实布；直流偏置有效容量及完整输入隔离待确认,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+U5 VAC C222,Murata GRM188D72A165KE01D,1uF 100V X7T 0603；已实布；直流偏置有效容量及完整输入隔离待确认,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
 U5 ACUV/ACOV R227,Vishay TNPW0603 100k 0.1% 25ppm/K,VAC到ACUV；已实布；订货后缀待核,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 ACUV/ACOV R228,Vishay TNPW0402 8.87k 0.1% 25ppm/K,ACUV到ACOV；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 ACUV/ACOV R229,Vishay TNPW0402 2.49k 0.1% 25ppm/K,ACOV到局部PGND；已实布,https://www.vishay.com/docs/28758/tnpw_e3.pdf
 U5 高侧自举 C211/C214,Murata GRM155R71E104KE14D,100nF 25V X7R 0402；两组同面BTST至SW局部已布线；有效容量及动态验证待完成,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM155R71E104KE14%22%5D
 
 U5输入/输出陶瓷C35–38,TDK C3216X7S2A225K160AB,4×2.2uF 100V X7S实际接网；偏压降容及储能不足待核,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7S2A225K160AB
-U5输入/输出局部旁路C223–224,Murata GRM188D72A105KE01D,2×1uF 100V X7T实际接网；每侧标称5.4uF局部组合不含完整储能,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+U5输入/输出局部旁路C223–224,Murata GRM188D72A165KE01D,2×1uF 100V X7T实际接网；每侧标称5.4uF局部组合不含完整储能,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
 M.2盘板J11独立12V输入,Molex 2053380002 Pico-Lock 2.0mm 2P,原厂实焊盘与RAW/GND铜线已实现；三层名义余量0.55mm；线束/载流/上游许可待验,https://www.molex.com/zh-cn/products/part-detail/2053380002
+A21盘板60针BTB（每层仅1只）,Hirose DF40TC-60DS-0.4V(51) ×3,三位置DNP选配每板1只；电气针表及装配未放行,https://www.hirose.com/en/product/p/CL0684-4270-0-51
+A21柔板盘侧插头,Hirose DF40TC-60DP-0.4V(51) ×3,与60DS候选配套；主板端为另一个120DP；SI未验证,https://www.hirose.com/en/product/p/CL0684-4281-0-51
+A21三根异端独立柔板,60DP至120DP定制FPC ×3,厚0.15mm宽12mm名义R1.5；无实际针表或供应商叠层,
+A21均热板,完整122×122mm G4轮廓2mm定制VC ×3,前边外绕FPC，无浅凹或贯穿槽；尾柱实心区厂制；禁止切蒸汽腔,
+A21三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,4mm盘湾内独立翼；热接缝/TIM/制造公差未验证,
+A21 VC尾部小固定座,M2×0.4定制表面安装Ø4 ×12,VC工厂实心区；绝缘/扭矩待验；无PCB地焊盘,
+A21低矮电感,Coilcraft XGL6020-681MEC 0.68µH H2.1mm max,DNP实焊盘无网无锡膏；Buck闭环/热态未验证,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl6020/xgl6020-681/

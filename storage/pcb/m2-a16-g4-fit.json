@@ -1,0 +1,11 @@
+{
+  "source_original_G4": true,
+  "source_corner_tangent_setback_mm": 6.923076923076923,
+  "native_cubics": 128,
+  "native_straights": 4,
+  "max_sampled_point_fit_error_mm": 3.201758758511821e-06,
+  "max_tangent_discontinuity_deg": 1.2074182697257333e-06,
+  "max_native_curvature_jump_per_mm": 0.00016744035008762651,
+  "exact_G4_in_native_cubic_representation": false,
+  "note": "Source is original analytic G4 law scaled; KiCad native cubic approximates it tangent-matched. Exact high-order G4 in cubic Edge.Cuts not claimed."
+}

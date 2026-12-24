@@ -1,0 +1,46 @@
+{
+  "DRC_violations": 0,
+  "actual_board_mm": [
+    103.75,
+    35.8,
+    0.8
+  ],
+  "all_modified_pin_numbers_and_assigned_nets_preserved": true,
+  "assigned_unconnected": 0,
+  "back_footprints": 0,
+  "baseline_A14_PCB_sha256": "8b017d7ad6c572c64521d20057e52cf60fdf810c139c2bd913f5991199339585",
+  "candidate_PCB_sha256": "0ddd6fd1289f8f7a8f2dbde10a2f2915da92de9aa92eea5952a5bbf3173fd5d0",
+  "changed_footprints": [
+    "J1",
+    "J10",
+    "J12",
+    "J13",
+    "J2",
+    "J3",
+    "J4",
+    "L1",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP32",
+    "TP34",
+    "TP4"
+  ],
+  "four_R7_true_arcs": true,
+  "identical_copper_objects_retained": 72,
+  "new_copper_objects": 214,
+  "no_closed_board_outline_holes_or_reliefs": true,
+  "old_copper_replaced_or_removed": 162,
+  "old_new_track_objects": [
+    234,
+    286
+  ],
+  "pad_objects": 517,
+  "shell_min_clearance_mm": 1.0259,
+  "top_footprints": 33,
+  "unchanged_non_modified_pads_exact": true
+}

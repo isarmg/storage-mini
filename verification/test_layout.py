@@ -30,11 +30,15 @@ class Layout(unittest.TestCase):
         self.assertGreater(ports['internal_relief_mm']['end_y'],61.9)
     def test_m2(self):
         p=G['m2'];self.assertEqual(len(p),4)
-        self.assertEqual(sum(x['size'][0]>x['size'][1] for x in p),4)
+        self.assertEqual(sum(x['size'][0]<x['size'][1] for x in p),4)
         self.assertGreaterEqual(min(gap(a,b) for a,b in combinations(p,2)),.5)
         self.assertGreater(min(map(enclosure,p)),3.7)
         self.assertEqual(D['alternative_drive_boards']['m2']['layers'],3)
-        self.assertEqual(D['alternative_drive_boards']['m2']['carrier_nominal_size_mm'],[97,122])
+        self.assertEqual(D['alternative_drive_boards']['m2']['carrier_outline']['rear_edge_y_mm'],-23.2)
+        self.assertEqual(D['alternative_drive_boards']['m2']['carrier_outline']['maximum_width_mm'],102)
+        self.assertAlmostEqual(D['alternative_drive_boards']['m2']['carrier_outline']['G4_corner_tangent_setback_mm'],36*20/104)
+        self.assertEqual(D['alternative_drive_boards']['m2']['carrier_bottom_z_mm'],[32.2,38.2,44.2])
+        self.assertEqual(D['alternative_drive_boards']['m2']['independent_copper_bridges']['count'],3)
         self.assertEqual(D['shared_mainboard']['required_external_root_ports'],13)
     def test_e1s_planar_and_z_gate(self):
         p=G['e1s'];self.assertEqual(len(p),3)

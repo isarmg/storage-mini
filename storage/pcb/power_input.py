@@ -7,7 +7,7 @@ R='Passive_0402_nominal'; C='MLCC_0402_nominal'; C12='MLCC_1206_nominal'
 PROBE='Probe_1500x2000'
 VIN='M2_12V_RAW'; OUT='M2_12V_PROT'; EN='M2_12V_EN'; OV='M2_12V_OVLO'
 PG='M2_12V_PG'; PGTH='M2_12V_PGTH'; ILM='M2_12V_ILM'; DVDT='M2_12V_DVDT'; GND='GND'
-CENTER=(-19,-54.0)
+CENTER=(-29,-44.2)
 
 def rounded_poly(poly,r=.05):
     a=sum(x*v-y*u for (x,y),(u,v) in zip(poly,poly[1:]+poly[:1]))
@@ -70,8 +70,7 @@ def make(B):
     lands()
     def xy(x,y): return CENTER[0]+x,CENTER[1]+y
     def add(ref,name,val,x,y,signals,back=False,angle=0):
-        f=B.part(ref,name,val,xy(x,y),angle,signals)
-        if back:f.Flip(B.pt(*xy(x,y)),p.FLIP_DIRECTION_LEFT_RIGHT)
+        f=B.part(ref,name,val,xy(x,y),angle+(180 if back else 0),signals)
         return f
     def pad(f,n):
         q=f.FindPadByNumber(str(n)).GetPosition()
@@ -89,16 +88,16 @@ def make(B):
     # OV, PG and PGTH escape separately to the rear.
     for n,pn,pt in [(OV,2,(-2,-.225)),(PG,3,(-3.1,.8)),(PGTH,4,(-2,1.65))]:
         route(n,[pad(u,pn),(-1.45,pad(u,pn)[1]),pt]);via(n,pt)
-    ovh=add('R32',R,'100k 1%',-4,-2.8,{'1':VIN,'2':OV},True)
-    ovl=add('R33',R,'10k 1%',-4,-1.3,{'2':OV,'1':GND},True)
+    ovh=add('R32',R,'100k 1%',-11.5,-3.0,{'1':VIN,'2':OV},True)
+    ovl=add('R33',R,'10k 1%',-11.5,-1.3,{'2':OV,'1':GND},True)
     pg=add('TP32',PROBE,'PG OPEN DRAIN',-7.2,1,{'1':PG},True)
     pgh=add('R34',R,'82k 1%',-4.5,2.65,{'1':OUT,'2':PGTH},True)
     pgl=add('R35',R,'10k 1%',-4.5,3.8,{'2':PGTH,'1':GND},True)
     route(OV,[(-2,-.225),(-4.475,-.225),pad(ovl,2),pad(ovh,2)],layer=p.B_Cu)
-    route(GND,[pad(ovl,1),(-2.8,-.82)],layer=p.B_Cu);via(GND,(-2.8,-.82))
+    route(GND,[pad(ovl,1),(-11.025,-.35)]);via(GND,(-11.025,-.35))
     route(PG,[(-3.1,.8),pad(pg,1)],layer=p.B_Cu)
     route(PGTH,[(-2,1.65),(-4.975,1.65),pad(pgh,2),pad(pgl,2)],layer=p.B_Cu)
-    route(GND,[pad(pgl,1),(-3,3.8)],layer=p.B_Cu);via(GND,(-3,3.8))
+    via(GND,(-3,3.8))
     # Top-side 12V input access and capacitor from the upper central power land.
     cin=add('C31',C12,'GRM31CR71H475KA12L 4.7uF 50V',.0,-3.2,{'1':VIN,'2':GND})
     raw=add('TP33',PROBE,'RAW 12V PROBE',-6.5,-3.15,{'1':VIN})
@@ -126,3 +125,18 @@ def make(B):
     for f,pt in [(cd,(4.4,1.4)),(ri,(4.4,-1.2))]:
         route(GND,[pad(f,2),pt]);via(GND,pt)
     route(GND,[pad(u,8),(2.25,.225)]);via(GND,(2.25,.225))
+
+    # All six formerly backside parts now top-mounted at unchanged XY. The
+    # old back traces retain functional topology but reach top pads through
+    # short external escapes, not via-in-pad. Pad orientation mirrored by 180.
+    for f in (ovh,ovl,pgh,pgl):
+        for pin in ('1','2'):
+            q=pad(f,pin);side=1 if q[0]>round(p.ToMM(f.GetPosition().x)-75-CENTER[0],6) else -1
+            n=f.FindPadByNumber(pin).GetNetname()
+            if f==ovl and n==GND:continue
+            if f==pgl and n==GND:route(GND,[q,(-3,3.8)]);continue
+            pt=(q[0]+side*.82,q[1])
+            route(n,[q,pt]);via(n,pt);route(n,[q,pt],layer=p.B_Cu)
+    for f,pin,dy in ((pg,'1',1.4),(out,'1',1.4)):
+        q=pad(f,pin);pt=(q[0],q[1]+dy);n=f.FindPadByNumber(pin).GetNetname()
+        route(n,[q,pt]);via(n,pt);route(n,[q,pt],layer=p.B_Cu)

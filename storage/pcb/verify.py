@@ -32,7 +32,7 @@ def check(code):
     b = p.LoadBoard(str(HERE/f'SM128-{code}.kicad_pcb'))
     poly = p.SHAPE_POLY_SET()
     assert b.GetBoardPolygonOutlines(poly,False) and poly.OutlineCount()==1
-    assert poly.HoleCount(0)==(len(G['m2']) if m else 0)
+    assert poly.HoleCount(0)==0
     outline = points(poly.COutline(0))
     windows = [points(poly.CHole(0,i)) for i in range(poly.HoleCount(0))]
     assert clearance(outline)>0
@@ -44,19 +44,22 @@ def check(code):
     for f in fp.values():
         for pad in f.Pads():
             assert poly.Contains(pad.GetPosition()), (f.GetReference(),pad.GetNumber())
+    if m:
+        assert all(f.GetLayer()==p.F_Cu for f in fp.values())
+        assert all(not a.IsOnLayer(p.B_Cu) or a.GetAttribute()!=p.PAD_ATTRIB_SMD for f in fp.values() for a in f.Pads())
     slots = []
     for i,g in enumerate(G[code.lower()],1):
         f = fp[f'J{i}']
         x,y = pos(f.GetPosition())
         deg = f.GetOrientationDegrees()
-        assert deg == 90
+        assert deg == (0 if m else 90)
         if m:
-            assert (x==g['center'][0] if deg==0 else y==g['center'][1])
+            assert (x,y)==(g['center'][0],-27.45)
         else:
             assert (x,y)==E.SOCKETS[i-1]
         contacts = {a.GetNumber():a for a in f.Pads() if a.GetNumber()}
         pegs = sorted(p.ToMM(a.GetDrillSize().x) for a in f.Pads() if not a.GetNumber())
-        assert pegs == ([1.2,1.7] if m else [2.4,2.4])
+        assert pegs == ([1.15,1.65] if m else [2.4,2.4])
         if m:
             assert set(contacts)=={str(n) for n in range(1,76) if not 59<=n<=66}|{'MP1','MP2'}
             for k in range(1,76):
@@ -64,11 +67,11 @@ def check(code):
                     continue
                 a = contacts[str(k)]
                 assert a.IsOnLayer(p.F_Cu)
-                u,v = 9.25-(k-1)*.25, .35 if k%2 else -2.05
+                u,v = -9.25+(k-1)*.25, -5.275 if k%2 else 2.275
                 assert pos(a.GetPosition()) == ((x+v,y-u) if deg else (x+u,y+v))
-            hole = pos(fp[f'H{i}'].GetPosition())
-            assert hole==((x+84.5,y) if deg else (x,y+84.5))
-            rect = (x+44.5,y,80,22) if deg else (x,y+44.5,22,80)
+            assert f'H{i}' not in fp
+            assert not poly.Contains(p.VECTOR2I(p.FromMM(75+x),p.FromMM(75+y+84.5)))
+            rect = (x+38.25,y,80,22) if deg else (x,y+38.25,22,80)
             supply = [str(j) for j in (2,4,12,14,16,18,70,72,74)]
             assert clearance(corners(*rect))>0
             # The opening passes through the body centre.
@@ -100,21 +103,22 @@ def check(code):
     if m:
         j11=fp['J11'];assert j11.GetLayer()==p.F_Cu and j11.GetPadCount()==4
         assert {j11.FindPadByNumber(i).GetNetname() for i in ('MP1','MP2')}=={''}
-        assert pos(j11.FindPadByNumber('1').GetPosition())==(-10,-54.25)
-        assert pos(j11.FindPadByNumber('2').GetPosition())==(-10,-56.25)
+        assert pos(j11.FindPadByNumber('1').GetPosition())==(-20,-44.45)
+        assert pos(j11.FindPadByNumber('2').GetPosition())==(-20,-46.45)
         assert j11.FindPadByNumber('1').GetNetname()=='M2_12V_RAW'
         assert j11.FindPadByNumber('2').GetNetname()=='GND'
     else:
         assert not fp['J11'].GetPadCount()
     if m:
-        datum=fp['J10']; assert datum.GetPadCount()==80 and datum.GetAttributes() & p.FP_DNP
-        assert pos(datum.GetPosition())==(-44,-52.55)
-        assert all(not a.GetNetname() and not a.IsOnLayer(p.F_Paste) for a in datum.Pads())
-        for row,y in [('A',1.54),('B',-1.54)]:
-            for i in range(40):
-                a=datum.FindPadByNumber(f'{row}{i+1:02}')
-                assert pos(a.GetPosition())==(round(-44-7.8+.4*i,6),round(-52.55+y,6))
-                assert tuple(p.ToMM(x) for x in (a.GetSize().x,a.GetSize().y))==(.2,.7)
+        for ref,cx in [('J10',-28),('J12',0),('J13',28)]:
+            datum=fp[ref]; assert datum.GetPadCount()==60 and datum.GetAttributes() & p.FP_DNP
+            assert pos(datum.GetPosition())==(cx,-55.5)
+            assert all(not a.GetNetname() and not a.IsOnLayer(p.F_Paste) for a in datum.Pads())
+            for row,y in [('A',1.54),('B',-1.54)]:
+                for i in range(30):
+                    a=datum.FindPadByNumber(f'{row}{i+1:02}')
+                    assert pos(a.GetPosition())==(round(cx-5.8+.4*i,6),round(-55.5+y,6))
+                    assert tuple(p.ToMM(x) for x in (a.GetSize().x,a.GetSize().y))==(.2,.7)
     else:
         assert not fp['J10'].GetPadCount()
     # Reject accidental high-speed copper before a host pinout is defined.
@@ -124,7 +128,7 @@ def check(code):
     vias = sum(t.Type()==p.PCB_VIA_T for t in tracks)
     report = dict(thickness_mm=thickness,substrate_clearance_mm=clearance(outline),
                   footprints=len(fp),pads_including_holes=sum(f.GetPadCount() for f in fp.values()),
-                  segments=len(tracks)-vias,vias=vias,windows=len(G['m2']) if m else 0,bridge_through_holes=0,slots=slots)
+                  segments=len(tracks)-vias,vias=vias,windows=0,FPC_through_slots=0,open_ended_reliefs=0,bridge_through_holes=0,slots=slots)
     if not m:
         report['nominal_connector_excess_mm']=9-SYS['alternative_drive_boards']['e1s']['nominal_drive_bay_mm']
         report['nominal_drive_left_mm']=[round(a['body'][0]-111.49/2,3) for a in slots]

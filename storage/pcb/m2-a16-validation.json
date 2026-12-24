@@ -1,0 +1,22 @@
+{
+  "FPC_slots": 0,
+  "GND_plane_fill_area_mm2_old_new": [
+    3495.1543685333413,
+    3441.9321630770805
+  ],
+  "actual_maximum_PCB_width_mm": 101.0,
+  "assigned_unconnected": 0,
+  "baseline_A15_PCB_sha256": "0ddd6fd1289f8f7a8f2dbde10a2f2915da92de9aa92eea5952a5bbf3173fd5d0",
+  "candidate_PCB_sha256": "b1bd2cb6b05a7d51d5b298263fd0d82270b2bc57edf66decb95c9ec041d1cbbb",
+  "drc_violations": 0,
+  "footprints": 33,
+  "minimum_shell_clearance_mm": 1.0762,
+  "native_bezier_count": 128,
+  "new_drc": 0,
+  "open_ended_reliefs": 0,
+  "pad_objects": 517,
+  "retained_copper_objects": 286,
+  "retained_pads_exact": true,
+  "tail_ground_footprints_remain_removed": true,
+  "tail_mounts_on_VC_not_electrically_connected_to_GND": true
+}

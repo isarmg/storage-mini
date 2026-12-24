@@ -1,12 +1,10 @@
 # 两种盘板，共用同一主机
 
-[KiCad 盘板与检查结果](pcb/README.md) · [四槽 M.2 A6](pcb/SM128-M2.kicad_pcb) · [三槽 E1.S A1](pcb/SM128-E1S.kicad_pcb)。已画候选母座、开槽和局部电源铜线。[M.2 A2](../mechanical/fpc/README.md)实际左角双柔板局部出口与80位置焊盘，旧前后2mm外侧热桥已被A6右侧铜桥替代；整条柔板、均热板专用开口及电气待定。M.2 固定脚边距和 E1.S 装配冲突尚未解决，禁止投板。
-
-A6 M.2 三块同型更换，E1.S旧双层方案另作配置，不在一层混插两个协议脚位。两种都是 NVMe/PCIe，但母座、供电和边带不同。BTB 的最终针脚表必须包含足够地针、REFCLK、PERST# 与所需控制、在位与板型识别。主板保持电源默认关闭，识别正确的盘板后才选择对应电源/复位时序。最终互换性不以连接器外观判定。
+[KiCad 盘板](pcb/README.md) · [M.2 A21](pcb/M2-A21-G4-SMT-THREE-BRIDGES.md) · [E1.S A1](pcb/SM128-E1S.kicad_pcb)。M.2 A21 三层相同PCB，每层仅装一个对应主板的BTB，三独立铜桥；E1.S旧双层另作配置。盘板识别、针脚、不同供电和复位时序均待电气核验。
 
 ## A：M.2 2280
 
-每层4块，全部横着平放，三层共12块；97×122×0.8 mm 承载 PCB，右侧铜桥独立。裸盘可按 [SN850X 4/8 TB 的 3.88 mm](https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-black-ssd/data-sheet-wd-black-sn850x-nvme-ssd.pdf#page=2)查验双面占位，[Amphenol MDT420M01001](https://www.amphenol-cs.com/product/mdt420m01001.html) 高 4.2 mm 为候选；以母座插合基准以及 PCB 下方净空决定实装 Z，而不是把 4.2 mm 加整个 SSD 厚度。每层给母座、盘体、承载板、固定及导热界面合计4 mm，须实测配合。
+每层四个纵向同向盘，母座前方集中供电和BTB，三层共12盘。102×36mm四角G4、0.8mm前短板，中心距24.5 mm；普通顶贴母座Amphenol 10185344-M2RHLF。VC完整122×122mm G4，左右及后部三独立铜桥；尾柱由VC预制实心安装区承载。4mm盘层是名义占位，实际双面盘与压紧待实物复核；[名义装配与实际KiCad回归](pcb/M2-A21-G4-SMT-THREE-BRIDGES.md)。
 
 ## B：薄型 E1.S
 
@@ -16,4 +14,4 @@ A6 M.2 三块同型更换，E1.S旧双层方案另作配置，不在一层混插
 
 ## CPU 直连逻辑
 
-主板已选 AMD Ryzen AI 9 HX 470（16 条 Gen4），见 [平台资料](../electrical/mainboard/HX470.md)。12 个可换盘位和 U26 板载 NVMe 共要求13个独立CPU根端口，无交换芯片。目标按三层各4×Gen4 x1、系统盘 x4（共16 lane）；x2 亦可评估但不预判实际拆分或启动支持。第三组主板BTB位置、三层柔板端口映射和同时枚举均未核实。旧 Intel 386H 的 Gen5 x4 组合不作为现行要求，旧逻辑网表/FPC、时钟、复位与带宽均须逐项重审，不用被动分线替代根端口。E1.S 盘板复用其中三路，需验证盘的 x1 协商及机械高度。
+主板已选 AMD Ryzen AI 9 HX 470（16 条 Gen4），见 [平台资料](../electrical/mainboard/HX470.md)。12 个可换盘位和 U26 板载 NVMe 共要求13个独立CPU根端口，无交换芯片。目标按三层各4×Gen4 x1、系统盘 x4（共16 lane）；x2 亦可评估但不预判实际拆分或启动支持。主板J1/J8/J2与盘板三选一位置已确定，三层柔板电气端口映射和同时枚举未核实。旧 Intel 386H 的 Gen5 x4 组合不作为现行要求，旧逻辑网表/FPC、时钟、复位与带宽均须逐项重审，不用被动分线替代根端口。E1.S 盘板复用其中三路，需验证盘的 x1 协商及机械高度。

@@ -102,35 +102,119 @@
     "root_ports_validated": false,
     "pcb_local_max_y_mm": 61.9,
     "storage_data_btb_target": 3,
-    "storage_data_btb_existing_candidate": 2
+    "storage_data_btb_existing_candidate": 3
   },
   "alternative_drive_boards": {
     "m2": {
       "type": "M.2 2280",
       "layers": 3,
       "slots_each": 4,
-      "horizontal_each": 4,
-      "rotated_90deg_each": 0,
+      "horizontal_each": 0,
+      "rotated_90deg_each": 4,
       "carrier_pcb_mm": 0.8,
       "drive_voltage": 3.3,
       "module_selection_validated": false,
       "nominal_drive_bay_mm": 4,
       "vapor_chamber_mm": 2,
       "carrier_bottom_z_mm": [
-        32,
-        38,
-        44
+        32.2,
+        38.2,
+        44.2
       ],
       "assembly_qualified": false,
-      "carrier_nominal_size_mm": [
-        97,
+      "mother_datum_y_mm": -27.45,
+      "mother_pitch_mm": 24.5,
+      "three_data_btb_alternative_population": {
+        "left_J10": -28,
+        "middle_J12": 0,
+        "right_J13": 28,
+        "y_mm": -55.5,
+        "one_fitted_per_layer": true,
+        "pinmap_qualified": false
+      },
+      "carrier_outline": {
+        "type": "independent short rectangle with four original-law G4 corners, no through slots or reliefs",
+        "maximum_width_mm": 102,
+        "nominal_height_mm": 36,
+        "front_edge_y_mm": -59.2,
+        "rear_edge_y_mm": -23.2,
+        "FPC_route": "outside anterior edge; no through PCB or VC slots",
+        "FPC_column_y_mm": -61.4,
+        "G4_corner_tangent_setback_mm": 6.923076923076923
+      },
+      "tail_mounting": "factory VC solid surface mount (electrically isolated; no PCB tail holes)",
+      "VC_front_edge_y_mm": -61,
+      "mother_part": "Amphenol 10185344-M2RHLF",
+      "carrier_support_insulation_mm": 0.2,
+      "carrier_back_components": 0,
+      "mother_mount": "top SMT, no recess",
+      "low_inductor_candidate": "Coilcraft XGL6020-681MEC DNP, H2.1mm max",
+      "VC_nominal_outline_mm": [
+        122,
         122
       ],
-      "copper_bridge_external_nominal_mm": [
-        16,
-        9.5,
-        16
-      ]
+      "independent_copper_bridges": {
+        "count": 3,
+        "planform": "independent rounded rectangles, ordinary circular arcs short side*20/104",
+        "wing_xy_mm": [
+          [
+            -61.65,
+            -37.5,
+            -51.5,
+            37.5
+          ],
+          [
+            51.5,
+            -37.5,
+            61.65,
+            37.5
+          ],
+          [
+            -36.5,
+            55.3,
+            36.5,
+            61.65
+          ]
+        ],
+        "spine_xy_mm": [
+          [
+            -61.65,
+            -23,
+            -61,
+            23
+          ],
+          [
+            61,
+            -23,
+            61.65,
+            23
+          ],
+          [
+            -23,
+            61,
+            23,
+            61.65
+          ]
+        ],
+        "z_span_mm": [
+          30,
+          48
+        ],
+        "wing_z_spans_mm": [
+          [
+            32,
+            36
+          ],
+          [
+            38,
+            42
+          ],
+          [
+            44,
+            48
+          ]
+        ]
+      }
     },
     "e1s": {
       "type": "E1.S 5.9 mm",

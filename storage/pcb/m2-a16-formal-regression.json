@@ -1,0 +1,17 @@
+{
+  "baseline_commit": "8304d20a8f7af6911a0db863a51130c57e7d4b0b",
+  "baseline_PCB_sha256": "2c3030370fdae06ddd34b43da3df452fb601bb4581e0a015828a12dc2a76e9ed",
+  "candidate_PCB_sha256": "b1bd2cb6b05a7d51d5b298263fd0d82270b2bc57edf66decb95c9ec041d1cbbb",
+  "retained_pin_number_and_assigned_net_sets_exact": true,
+  "back_footprints": 0,
+  "formal_to_A16_old_DRCS": 8,
+  "new_DRC_violations": 0,
+  "assigned_unconnected": 0,
+  "old_copper_objects": 234,
+  "old_copper_objects_exact_after_A14_transform": 72,
+  "new_copper_objects_total": 286,
+  "local_SMT_and_eFuse_reworked_intentionally": true,
+  "removed_H1_H2_H3_H4": true,
+  "new_60pin_BTB_alt_DNP": true,
+  "new_L1_real_footprint_DNP": true
+}

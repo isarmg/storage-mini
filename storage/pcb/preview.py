@@ -42,7 +42,7 @@ def panel(cx,code):
     def tag(x,y,s,color='white',size=16):
         u,v = px(x,y)
         text(u/S,v/S,s,size,color,True,'mm')
-    title = 'M.2  2280   ·   A6' if m else 'E1.S  1C   ·   A1'
+    title = 'M.2  2280   ·   A21' if m else 'E1.S  1C   ·   A1'
     info = '4 槽   /   板厚 0.80 mm' if m else '3 槽   /   板厚 1.93 mm'
     text(cx-334,138,title,31,ink,True)
     text(cx+334,140,info,21,sub,False,'rm')
@@ -60,8 +60,8 @@ def panel(cx,code):
                 tag(x,y,'J10   PCIe',size=14)
             if kind=='12V':
                 tag(x,y,'12V',size=13)
-        if m and ref=='J10':
-            rect(x,y,18.6,3.38,connector)
+        if m and ref in ('J10','J12','J13'):
+            rect(x,y,14.6,3.38,connector)
             for a in f.Pads():
                 u,v=pos(a.GetPosition())
                 rect(u,v,.2,.7,'#fff8b1')
@@ -75,12 +75,12 @@ def panel(cx,code):
         if m:
             rect(x,y,w,h,'#bbdbcf','#4b9484')
             if vert:
-                rect(a,v+3.315,23.8,8.75,connector)
+                rect(a,v-1.5,22.1,9.1,connector)
             else:
                 rect(a+3.315,v,8.75,23.8,connector)
-            u,q = pos(fp['H'+row['ref'][1:]].GetPosition())
-            d.ellipse([px(u-3.25,q-3.25),px(u+3.25,q+3.25)],'#f6d67b')
-            d.ellipse([px(u-2.1,q-2.1),px(u+2.1,q+2.1)],'#f4f7f8')
+            u,q = a,v+78.25
+            d.ellipse([px(u-2.2,q-2.2),px(u+2.2,q+2.2)],'#f6d67b')
+            d.ellipse([px(u-1.45,q-1.45),px(u+1.45,q+1.45)],'#f4f7f8')
         else:
             poly(E.body(a,v),'#cbddeb','#7698b0')
             # Highlight only the portion of the nominal SSD beyond the actual inner wall.
@@ -98,8 +98,8 @@ def panel(cx,code):
         if item['ref'] in ('J3','J4'):
             rect(item['x'],item['y'],item['w'],item['d'],'#8596a0','#617886')
     if m:
-        notes = ['4 个下沉开窗，尾孔中心距定位孔基线 84.50 mm。',
-                 '固定脚距槽边最窄 0.135 mm，低于默认 0.50 mm。']
+        notes = ['4 个顶贴母座，尾柱由VC直接支撑。',
+                 '不再开沉板槽；KiCad DRC 0，电气仍未完成。']
     else:
         notes = ['中槽净空 1.97 mm，上下两槽左端仍与内壁干涉。',
                  '夹板座名义总高 9.00 mm，超过层高 3.00 mm。']
