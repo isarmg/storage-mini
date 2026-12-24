@@ -7403,6 +7403,20 @@
       "group": "12V_MASTER_A27",
       "pattern": "Resistor_SMD/R_0402_1005Metric",
       "pads": 2
+    },
+    {
+      "ref": "C503",
+      "value": "Murata GCJ188R72A104KA01D 100nF 100V X7R / local hot-loop bypass / DNP",
+      "x": 49.45,
+      "y": 22.4,
+      "w": 0.8,
+      "d": 1.6,
+      "h": 0.95,
+      "side": "B",
+      "rot": 90.0,
+      "group": "12V_MASTER_A29",
+      "pattern": "Capacitor_SMD/C_0603_1608Metric",
+      "pads": 2
     }
   ]
 }

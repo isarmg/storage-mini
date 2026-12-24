@@ -1,0 +1,104 @@
+{
+  "status": "rebuild-only bounded zone-fill order variation; strict candidate regression remains required independently",
+  "baseline_sha256": "e45c2132373a3d9d63524b86c1bbd0fa648f9f2f2776f18c75c227270afd0d4d",
+  "candidate_sha256": "74918b47bea8e481dc34de51f93a350b0d5736236b9ed9483febd9c692d7c7de",
+  "rebuilt_sha256": "d4f82e5d26ce53d0215837d70d2ba89945f0ec64fdeb02fb3971248341815247",
+  "exact_candidate_rebuild_physical": {
+    "footprints": 455,
+    "pad_objects": 5403,
+    "tracks": 1268,
+    "via_flags_exact": true,
+    "zone_outlines": 25,
+    "native_edges_exact": true
+  },
+  "old_copper_exact": 1162,
+  "new_track_delta_exact": true,
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "filled_polygon_xor_per_zone": [
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "old_area_mm2": 73.689382274553,
+      "new_area_mm2": 73.706306908751,
+      "xor_mm2": 0.016925663418,
+      "relative_xor_pct": 0.02296893
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "old_area_mm2": 77.317041768062,
+      "new_area_mm2": 77.331208921448,
+      "xor_mm2": 0.014167839217,
+      "relative_xor_pct": 0.01832434
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "F.Cu",
+      "old_area_mm2": 86.349427041521,
+      "new_area_mm2": 86.336710604215,
+      "xor_mm2": 0.012717160617,
+      "relative_xor_pct": 0.01472756
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "F.Cu",
+      "old_area_mm2": 90.873213812695,
+      "new_area_mm2": 90.86173282534,
+      "xor_mm2": 0.011481516018,
+      "relative_xor_pct": 0.01263465
+    }
+  ],
+  "other_zone_filled_polygon_xor_zero": true,
+  "allowance_mm2_per_zone": 0.02,
+  "relative_allowance_pct": 0.03,
+  "a28_predecessor_source_rebuild": {
+    "official_sha256": "e45c2132373a3d9d63524b86c1bbd0fa648f9f2f2776f18c75c227270afd0d4d",
+    "rebuilt_sha256": "56738376abf20efe01fad09a87febbba5011725686c7afe945736748d791119f",
+    "physical_exact": {
+      "footprints": 454,
+      "pad_objects": 5401,
+      "tracks": 1162,
+      "via_flags_exact": true,
+      "zone_outlines": 25,
+      "native_edges_exact": true
+    },
+    "filled_polygon_xor_per_zone": [
+      {
+        "net": "TRAY12_SRC",
+        "layer": "F.Cu",
+        "old_area_mm2": 76.424314005017,
+        "new_area_mm2": 76.367374660783,
+        "xor_mm2": 0.056939923663,
+        "relative_xor_pct": 0.07450498
+      },
+      {
+        "net": "TRAY12_SRC",
+        "layer": "F.Cu",
+        "old_area_mm2": 77.317041768062,
+        "new_area_mm2": 77.331208921448,
+        "xor_mm2": 0.014167839217,
+        "relative_xor_pct": 0.01832434
+      },
+      {
+        "net": "TRAY2_12V",
+        "layer": "F.Cu",
+        "old_area_mm2": 90.873213812695,
+        "new_area_mm2": 90.86173282534,
+        "xor_mm2": 0.011481516018,
+        "relative_xor_pct": 0.01263465
+      },
+      {
+        "net": "TRAY3_12V",
+        "layer": "F.Cu",
+        "old_area_mm2": 76.160774303869,
+        "new_area_mm2": 76.176896917113,
+        "xor_mm2": 0.016123106871,
+        "relative_xor_pct": 0.02116983
+      }
+    ],
+    "drc_0_0": true,
+    "observed_predecessor_only_allowance_mm2": 0.06,
+    "relative_allowance_pct": 0.08
+  }
+}

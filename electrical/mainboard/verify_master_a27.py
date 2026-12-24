@@ -22,9 +22,13 @@ def verify(b):
   for n,v in ps.items():assert net(f[ref],n)=={v},(ref,n,v,net(f[ref],n))
  for ref in ('R501','R502','U9','QB1','QB2','L5','RS1'):
   assert f[ref].GetAttributes()&p.FP_DNP
- assert net(f['L5'],2)=={''}
- for ref in ('QB1','QB2'):
-  assert all(net(f[ref],n)=={''} for n in ('1','2','3','5'))
+ if 'C503' in f:
+  from verify_halfbridge_a29 import verify as verify_halfbridge
+  verify_halfbridge(b)
+ else:
+  assert net(f['L5'],2)=={''}
+  for ref in ('QB1','QB2'):
+   assert all(net(f[ref],n)=={''} for n in ('1','2','3','5'))
  assert net(f['U9'],3)=={''} and net(f['U9'],17)=={''}
  for n,refs in [(PERMIT,{'R502'}),(EN,{'U9','R501','R502'})]:
   assert {r for r,z in f.items() if any(a.GetNetname()==n for a in z.Pads())}==refs

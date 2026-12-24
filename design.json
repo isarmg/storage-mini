@@ -76,7 +76,7 @@
     },
     "pcie_switch": false,
     "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends",
-    "storage_power": "A26 three protected 12V feeds; A27 master local EN, gate, Kelvin and 6.8uH output-side DNP candidate; switch loop, EC and harness not qualified",
+    "storage_power": "A26 three protected 12V feeds; A27 EN/gate/Kelvin and 6.8uH; A28 VIN/output reservoirs; A29 master local half-bridge power nodes and rear hot-loop bypass routed, DNP; source, driver, compensation, EC, transients, harness and full-load not qualified",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
     "cpu_land_trial": {

@@ -6,6 +6,7 @@ R205,B,52,11.9,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 ISNS+ series filter,Resist
 R218,B,52,10.1,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 VOUT series filter,Resistor_SMD/R_0402_1005Metric,2,land present
 R501,B,50.3,15.4,0,1,0.5,0.42,12V_MASTER_A27,10k 1% / U9 EN default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 R502,B,52.4,15.4,0,1,0.5,0.42,12V_MASTER_A27,1k 1% / isolated permit input / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+C503,B,49.45,22.4,90.0,0.8,1.6,0.95,12V_MASTER_A29,Murata GCJ188R72A104KA01D 100nF 100V X7R / local hot-loop bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
 C350,B,-47,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C351,B,-43,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C352,B,-39,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present

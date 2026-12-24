@@ -1,0 +1,63 @@
+{
+  "parent": "1288c70415e63a557ebc8a774085db27e8343eb7",
+  "old_pcb_sha256": "e45c2132373a3d9d63524b86c1bbd0fa648f9f2f2776f18c75c227270afd0d4d",
+  "new_pcb_sha256": "74918b47bea8e481dc34de51f93a350b0d5736236b9ed9483febd9c692d7c7de",
+  "old_footprints_geometry_exact": 454,
+  "old_assigned_pads_exact": 309,
+  "old_copper_exact": 1162,
+  "new_footprints": 455,
+  "new_pads": 5403,
+  "new_copper_total": 1268,
+  "new_copper_added": 106,
+  "new_vias": {
+    "BUCK12_SW": 13,
+    "BUCK12_VIN": 4,
+    "GND": 2
+  },
+  "new_track_lengths_mm": {
+    "BUCK12_SW F.Cu": 12.958271,
+    "BUCK12_SW In3.Cu": 45.443011,
+    "BUCK12_SW In5.Cu": 45.443011,
+    "BUCK12_VIN F.Cu": 5.159079,
+    "BUCK12_VIN B.Cu": 0.742041,
+    "BUCK12_VIN In2.Cu": 18.832475,
+    "BUCK12_VIN In3.Cu": 18.832475,
+    "GND F.Cu": 5.759116,
+    "GND B.Cu": 0.758845,
+    "GND In8.Cu": 7.586274
+  },
+  "changed_existing_empty_pad_refs": [
+    "L5",
+    "QB1",
+    "QB2"
+  ],
+  "new_ref": "C503",
+  "new_cap_local_rear_leads_mm": {
+    "VIN": 0.742041,
+    "GND": 0.758845
+  },
+  "all_19_via_annuli_inside_actual_pad_polygon_and_filled_capped": true,
+  "old_zone_outlines_exact": true,
+  "actual_zone_fill_changes": {
+    "TRAY12_SRC In4.Cu": {
+      "old_mm2": 3383.387172,
+      "new_mm2": 3360.225402,
+      "change_pct": -0.684573
+    },
+    "TRAY12_SRC In6.Cu": {
+      "old_mm2": 3383.387172,
+      "new_mm2": 3360.225402,
+      "change_pct": -0.684573
+    },
+    "GND In8.Cu": {
+      "old_mm2": 3562.451961,
+      "new_mm2": 3541.035273,
+      "change_pct": -0.601178
+    }
+  },
+  "all_other_filled_areas_exact": true,
+  "old_edges_exact": true,
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "powerup_qualified": false
+}

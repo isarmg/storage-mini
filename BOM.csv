@@ -76,3 +76,4 @@ A27主级默认停机R501,R 10k 1% 0402,背面真实下拉DNP；EC许可未连,h
 A27主级许可隔离R502,R 1k 1% 0402,背面真实串联许可局部端DNP；最终EC脚及许可待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf
 A28 input MLCC C90 C424–C427,TDK C3216X7R2A105K160AA,5×1uF 100V X7R DNP; actual input copper; no upstream connection or qualified effective C,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R2A105K160AA
 A28 output MLCC C89 C91 C92,Murata GRM31CC71E226ME15L,3×22uF 25V X7S DNP; downstream reservoir actually connected; no powerup qualification,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=GRM31CC71E226ME15
+A29 rear hot-loop bypass C503,Murata GCJ188R72A104KA01D,100nF 100V X7R actual VIN/return copper behind FETs DNP; 0.95mm reserved height; bias/ripple/thermal unqualified,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCJ188R72A104KA01-02B.pdf

@@ -16,7 +16,7 @@ def verify(b):
    v,=[t for t in b.GetTracks() if isinstance(t,p.PCB_VIA) and pp(t.GetPosition())==pos]
    assert v.GetNetname()==name and v.GetWidth(p.F_Cu)==700000 and v.GetDrillValue()==350000
  assert net(f['RS1'],1)=={'BUCK12_PRE_SHUNT'} and net(f['RS1'],2)=={O}
- assert net(f['L5'],2)=={''} and net(f['U9'],3)=={''} and net(f['U9'],17)=={''}
+ assert net(f['L5'],2)==({'BUCK12_SW'} if 'C503' in f else {''}) and net(f['U9'],3)=={''} and net(f['U9'],17)=={''}
  return f
 def main(old,new,drc):
  old,new=map(Path,(old,new));a=p.LoadBoard(str(old));b=p.LoadBoard(str(new));f=verify(b)

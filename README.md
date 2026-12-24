@@ -41,3 +41,6 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ### A28 局部主12V电容组（DNP）
 [原厂选型、实际PCB回路、容量/分流计算及未放行事项](electrical/mainboard/A28-BULK12.md)；[实际物理焊盘原理图](electrical/mainboard/SM128-A28-master12.kicad_sch)，[旧版回归](electrical/mainboard/a28-bulk-validation.json)。5颗100V输入、3颗25V输出实际连铜，保留三层独立保护及30mm BTB。非完整开关功率级、不放行通电；此前机械/热桥不变。
+
+### A29 主12V半桥实际功率网（DNP）
+[真实焊盘、SW/输入/返回铜、限流与未放行条件](electrical/mainboard/A29-HALFBRIDGE12.md)；[主级物理原理图](electrical/mainboard/SM128-A29-master12.kicad_sch)；[原PCB对象回归](electrical/mainboard/a29-halfbridge-validation.json)。QB1/QB2与L5实际连接新增C503、19只填孔铜帽过孔；主板原BTB和机械不变。局部半桥连铜不等于上电、电源完成或12盘满载资格。

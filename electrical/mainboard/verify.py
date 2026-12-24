@@ -14,7 +14,7 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==454
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==455
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
 assert sum(a['side']=='F' for a in p)==205
@@ -49,13 +49,15 @@ front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4
 assert z==25.10 and round(back,4)>=.25 and round(front,4)>=.90
 assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
-assert len(list(board.GetTracks()))==1162
+assert len(list(board.GetTracks()))==1268
 from verify_host12_a26 import verify as verify_host12_a26
 verify_host12_a26(board, pitch=json.loads((d/'../../design.json').read_text())['shared_mainboard']['storage_data_btb_center_pitch_mm'],allow_master_a27=True)
 from verify_master_a27 import verify as verify_master_a27
 verify_master_a27(board)
 from verify_bulk12_a28 import verify as verify_bulk12_a28
 verify_bulk12_a28(board)
+from verify_halfbridge_a29 import verify as verify_halfbridge_a29
+verify_halfbridge_a29(board)
 aon.verify(board)
 latch.verify(board)
 ce.verify(board)
@@ -389,7 +391,7 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==249
+assert len([x for x in p if x['side']=='B'])==250
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
@@ -457,7 +459,7 @@ for r in ('R205','R218'):
 # this is local geometry, not a completed current sensing network.
 lengths=verify_buck12_control(board)
 assert all(abs(lengths['ISNS_'+name]-lengths['VOUT_'+name])<1e-4 for name in ('top','back','R'))
-print('Rear differential filter and VIN bypass candidate checked; A27 shunt-side terminals routed with source-pour exclusion; full switching stage not closed.')
+print('Rear differential filter and VIN bypass candidate checked; A27 shunt-side terminals routed with source-pour exclusion; A29 switch power nets connected; upstream supply/control still absent.')
 
 print('Zone review: moved copper opens cleanly; mechanical boundaries retained, rear VIN bypass verified.')
 
@@ -537,8 +539,8 @@ l5=refs['L5']
 assert 'SRP1238A-6R8M' in l5.GetValue()
 assert (lands['L5']['w'],lands['L5']['d'],lands['L5']['h'])==(14,14,3.5)
 assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l5.GetPosition()),*z.GetSize())) for z in l5.Pads()}=={'1':(-5.55,0.,3.1,5.0),'2':(5.55,0.,3.1,5.0)}
-assert {z.GetNumber():z.GetNetname() for z in l5.Pads()}=={'1':'BUCK12_PRE_SHUNT','2':''}
-print('Bourns 6.8 uH candidate: exact two-pad geometry, 3.5 mm maximum height, cold-side output copper only.')
+assert {z.GetNumber():z.GetNetname() for z in l5.Pads()}=={'1':'BUCK12_PRE_SHUNT','2':'BUCK12_SW'}
+print('Bourns 6.8 uH candidate: exact two-pad geometry, 3.5 mm maximum height, both power terminals connected; DNP.')
 
 # BQ25756 L4: manufacturer land pattern, not a generic XAL1030 envelope.
 l4=refs['L4']
@@ -640,7 +642,7 @@ for ref, nets in CAPS.items():
     power=pads[str(2-nets.index('CHG_PGND'))]
     assert any(not isinstance(t,pcbnew.PCB_VIA) and t.GetLayer()==pcbnew.F_Cu and t.GetNetname()==power.GetNetname() and power.GetPosition() in (t.GetStart(),t.GetEnd()) for t in board.GetTracks())
 assert 228 < charge['In1_ground_mm2'] < 230
-assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==242
+assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==261
 print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')
 
 # Coilcraft document 587-2: actual F.Cu land outlines after rotation,
