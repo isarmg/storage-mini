@@ -77,7 +77,7 @@
     "pcie_switch": false,
     "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends",
     "reference_clock": "A31 independent fused LMR38010 5V and 2xTPS7A21-Q1 local 3.3V rails actually routed to A30 dual 9DBL0853ANDGI filter groups; DNP/default disable; upstream protection, EC permit, clock input/output and CPU roots unresolved",
-    "storage_power": "A26 three protected 12V feeds; A27 EN/gate/Kelvin and 6.8uH; A28 VIN/output reservoirs; A29 master local half-bridge power nodes and rear hot-loop bypass routed, DNP; source, driver, compensation, EC, transients, harness and full-load not qualified",
+    "storage_power": "A26 three protected 12V feeds; A27 EN/gate/Kelvin and 6.8uH; A28 VIN/output reservoirs; A29 actual local half-bridge/hot-loop bypass; A32 LM5149 single-phase CNFG and real external Type-II/5V PG monitor, DNP; protected upstream, measured compensation, source permit/EC, harness and full-load not qualified",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
     "cpu_land_trial": {

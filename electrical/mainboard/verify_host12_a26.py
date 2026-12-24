@@ -22,7 +22,9 @@ def verify(b,pitch=28.,allow_master_a27=False):
   assert all(f[k].GetAttributes()&p.FP_DNP for k in (j,u,er,f'R{base+2}',f'R{base+3}',f'R{base+4}',f'C{base+2}'))
   assert all(q.GetNetname()!=P+'EN' for r,z in f.items() if r not in (u,er) for q in z.Pads())
  assert net(f['RS1'],2)=={BUS} and net(f['RS1'],1)==({'BUCK12_PRE_SHUNT'} if allow_master_a27 else {''}) and f['RS1'].GetAttributes()&p.FP_DNP
- assert net(f['U9'],3)=={''} # no new master power EN
+ if 'R547' in f:
+  assert net(f['U9'],3)=={'BUCK12_CNFG'} and net(f['U9'],19)=={'BUCK12_EN_SAFE'}
+ else:assert net(f['U9'],3)=={''} # pre-A32 no configuration
  assert [pp(f[z].GetPosition()) for z in ('J1','J8','J2')]==[(-pitch,-55.),(0.,-55.),(pitch,-55.)]
  assert pp(f['J9'].GetPosition())==(38.,-41.) and pp(f['U56'].GetPosition())==(38.,-48.75)
  return f

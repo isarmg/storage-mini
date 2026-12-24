@@ -89,3 +89,10 @@ A31 clock 5V U59,TI LMR38010FDDAR,Actual DDA0008B 400kHz local buck; DNP,https:/
 A31 clock L17,Bourns SRP1038AA-330M,33uH 75V 4mm; DNP,https://www.bourns.com/docs/product-datasheets/SRP1038AA.pdf
 A31 dual LDO U57/U58,TI TPS7A2133PQWDSGRQ1,Fixed 3.3V 500mA DSG0008B rear 0.8mm; DNP,https://www.ti.com/lit/ds/symlink/tps7a21-q1.pdf
 A31 input MLCC C556/C557,TDK CGA5L1X7R2A475K160AC,Actual 4.7uF 100V nominal; effective capacitance measurement pending,https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/cga5l1x7r2a475k160ac.pdf
+
+A32 LM5149 external RCOMP R206,Panasonic ERJ2RKF1201X,1.2k 1% 0402; DNP,https://industrial.panasonic.com/tw/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1201X
+A32 CCOMP C206,TDK C1005X7R1H473K050BB,47nF 50V X7R 0402; DNP,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X7R1H473K050BB
+A32 CHF C561,TDK C1005C0G1H101J050BA,100pF 50V C0G 0402; DNP,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005C0G1H101J050BA
+A32 CNFG R547,Panasonic ERJ2RKF3012X,30.1k 1% 0402; single phase DRSS disabled DNP,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3012X
+A32 PG R548,Panasonic ERJ2RKF1003X,100k 1% 0402 local 5V pullup DNP,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1003X
+A32 PG R549,Panasonic ERJ2RKF1004X,1M 1% 0402 default low DNP,https://industrial.panasonic.com/kr/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1004X

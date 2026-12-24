@@ -121,6 +121,10 @@ def verify(board):
     if ('F2','1') in port:
         assert port[('F2','2')].GetNetname()=='CLK5V_FUSED_IN'
         expected[('F2','1')]='BUCK12_VIN'
+    a32=('R547','1') in port
+    if a32:
+        expected.update({('U9','1'):'GND',('U9','24'):'GND',('R548','1'):'BUCK12_VDDA'})
+        assert port[('R548','2')].GetNetname()=='BUCK12_PGOOD_LOCAL'
     assert actual==expected,(actual,expected)
     def q(xy):
         pt=mm(xy)
@@ -131,7 +135,7 @@ def verify(board):
         for a,b in zip(pts,pts[1:]))
     traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
     got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) for t in traces)
-    assert not (wanted-got) and all(k[0] in ('GND','BUCK12_VIN','BUCK12_SW') for k in got-wanted),(got-wanted,wanted-got)
+    assert not (wanted-got) and all(k[0] in (('GND','BUCK12_VIN','BUCK12_SW','BUCK12_VDDA') if a32 else ('GND','BUCK12_VIN','BUCK12_SW')) for k in got-wanted),(got-wanted,wanted-got)
     traces=[t for t in traces if edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) in wanted]
     vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
     expected_vias=Counter([('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA),('BUCK12_ISNS_FILTERED',ISNS_VIA),('BUCK12_VOUT_FILTERED',VOUT_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
@@ -149,6 +153,12 @@ def verify(board):
     assert all(filled.Contains(mm(v)) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,))
     assert all(not filled.Contains(mm(v)) for v in BIAS_VIAS+(ISNS_VIA,VOUT_VIA))
     area=zone.GetFilledArea()/p.FromMM(1)**2
-    assert 45<area<51,area
+    if a32:
+        ext,=[z for z in board.Zones() if z.GetLayer()==p.In1_Cu and z.GetNetname()=='GND' and u_mm(z.GetPosition())==(115.5,81.0)]
+        assert ext.GetAssignedPriority()==1 and ext.GetFilledPolysList(p.In1_Cu).OutlineCount()==1
+        extended=ext.GetFilledArea()/p.FromMM(1)**2
+        # New short HDI control escapes consume measured area in original return, compensated by the connected added return plane.
+        assert 41.5<area<43 and 29.5<extended<31 and area+extended>71
+    else:assert 45<area<51,area
     return {**{k:round(sum(math.dist(a,b) for a,b in zip(pts,pts[1:])),4)
         for k,_,_,_,pts in paths(port)},'traces':len(traces),'vias':len(vias),'In1_ground_mm2':round(area,4)}

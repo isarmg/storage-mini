@@ -1,0 +1,410 @@
+{
+  "parent": "bf852fcb10a3a08eed61cec275018cfc8adde830",
+  "old_sha256": "5779887514a2f9794e94206a10dc6482a470f123cae1b89e3c0bf5dbf4ea8c12",
+  "new_sha256": "2cc4aaf2fc74910e3804706ee5f8c7844ba31bdfca88664da4b91199ba30bda2",
+  "old_footprints_exact": 505,
+  "intentional_changed_footprints": [
+    "C206",
+    "R206",
+    "U9"
+  ],
+  "old_U9_populated_pins_exact": true,
+  "old_assigned_pad_objects_preserved": 501,
+  "old_copper_exact": 1848,
+  "old_copper_removed": 0,
+  "old_outline_and_zone_priorities_exact": true,
+  "new_footprints": 513,
+  "new_pads": 5548,
+  "new_copper": 1923,
+  "microvias": 3,
+  "zone_readback": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "origin": [
+        -32.45,
+        -44.45
+      ],
+      "old_mm2": 22.9500001847585,
+      "new_mm2": 22.9500001847585,
+      "old_anchors": 16,
+      "new_anchor_additions": 0,
+      "priority": 1
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "origin": [
+        31.0,
+        -38.5
+      ],
+      "old_mm2": 76.583839252488,
+      "new_mm2": 76.583839252488,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "F.Cu",
+      "origin": [
+        30.0,
+        -48.3
+      ],
+      "old_mm2": 73.302530346986,
+      "new_mm2": 73.302530346986,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "origin": [
+        -47.0,
+        -44.2
+      ],
+      "old_mm2": 71.021459130347,
+      "new_mm2": 71.021459130347,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "origin": [
+        25.55,
+        -44.45
+      ],
+      "old_mm2": 22.9500001847585,
+      "new_mm2": 22.9500001847585,
+      "old_anchors": 16,
+      "new_anchor_additions": 0,
+      "priority": 1
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "F.Cu",
+      "origin": [
+        31.0,
+        -31.55
+      ],
+      "old_mm2": 90.8732138126945,
+      "new_mm2": 90.8732138126945,
+      "old_anchors": 16,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "F.Cu",
+      "origin": [
+        -47.0,
+        -37.25
+      ],
+      "old_mm2": 85.7656886777025,
+      "new_mm2": 85.7656886777025,
+      "old_anchors": 9,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "origin": [
+        30.0,
+        -55.25
+      ],
+      "old_mm2": 76.4243140050175,
+      "new_mm2": 76.4243140050175,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "origin": [
+        -49.0,
+        -53.0
+      ],
+      "old_mm2": 2450.7798307618896,
+      "new_mm2": 2450.7798307618896,
+      "old_anchors": 100,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "origin": [
+        2.0,
+        21.0
+      ],
+      "old_mm2": 410.284082796312,
+      "new_mm2": 410.284082796312,
+      "old_anchors": 14,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "origin": [
+        40.5,
+        9.15
+      ],
+      "old_mm2": 46.2994952154315,
+      "new_mm2": 41.905887309396,
+      "old_anchors": 8,
+      "new_anchor_additions": 1,
+      "priority": 0
+    },
+    {
+      "net": "CHG_PGND",
+      "layer": "In1.Cu",
+      "origin": [
+        -50.0,
+        5.8
+      ],
+      "old_mm2": 229.7866675909155,
+      "new_mm2": 229.7866675909155,
+      "old_anchors": 24,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "AON_GND",
+      "layer": "In1.Cu",
+      "origin": [
+        -23.5,
+        28.0
+      ],
+      "old_mm2": 203.5889955341145,
+      "new_mm2": 203.5889955341145,
+      "old_anchors": 8,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "origin": [
+        -34.5,
+        -46.5
+      ],
+      "old_mm2": 107.02704684783,
+      "new_mm2": 107.02704684783,
+      "old_anchors": 7,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "origin": [
+        23.5,
+        -46.5
+      ],
+      "old_mm2": 103.624483064784,
+      "new_mm2": 103.624483064784,
+      "old_anchors": 8,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "origin": [
+        22.0,
+        24.0
+      ],
+      "old_mm2": 94.8179678820275,
+      "new_mm2": 94.8179678820275,
+      "old_anchors": 8,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "BUCK12_PRE_SHUNT",
+      "layer": "In3.Cu",
+      "origin": [
+        29.6,
+        19.0
+      ],
+      "old_mm2": 89.9147550398555,
+      "new_mm2": 89.9147550398555,
+      "old_anchors": 7,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "In3.Cu",
+      "origin": [
+        31.0,
+        -48.15
+      ],
+      "old_mm2": 71.9825415735075,
+      "new_mm2": 71.9825415735075,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "In3.Cu",
+      "origin": [
+        -46.0,
+        -37.1
+      ],
+      "old_mm2": 71.799598149345,
+      "new_mm2": 71.799598149345,
+      "old_anchors": 15,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "In3.Cu",
+      "origin": [
+        32.0,
+        -31.4
+      ],
+      "old_mm2": 73.5402003998795,
+      "new_mm2": 73.5402003998795,
+      "old_anchors": 21,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "In4.Cu",
+      "origin": [
+        -42.0,
+        -53.0
+      ],
+      "old_mm2": 3298.8346395118883,
+      "new_mm2": 3295.3268086292087,
+      "old_anchors": 24,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "In5.Cu",
+      "origin": [
+        32.0,
+        -31.4
+      ],
+      "old_mm2": 73.5402003998795,
+      "new_mm2": 73.5402003998795,
+      "old_anchors": 21,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "In5.Cu",
+      "origin": [
+        -46.0,
+        -37.1
+      ],
+      "old_mm2": 71.799598149345,
+      "new_mm2": 71.799598149345,
+      "old_anchors": 15,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "BUCK12_PRE_SHUNT",
+      "layer": "In5.Cu",
+      "origin": [
+        29.6,
+        19.0
+      ],
+      "old_mm2": 89.9147550398555,
+      "new_mm2": 89.9147550398555,
+      "old_anchors": 7,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "In5.Cu",
+      "origin": [
+        31.0,
+        -48.15
+      ],
+      "old_mm2": 72.11331557318,
+      "new_mm2": 72.11331557318,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "In6.Cu",
+      "origin": [
+        -42.0,
+        -53.0
+      ],
+      "old_mm2": 3298.8346394791524,
+      "new_mm2": 3295.3268085964705,
+      "old_anchors": 23,
+      "new_anchor_additions": 0,
+      "priority": 0
+    },
+    {
+      "net": "GND",
+      "layer": "In8.Cu",
+      "origin": [
+        2.0,
+        21.0
+      ],
+      "old_mm2": 817.421180634978,
+      "new_mm2": 817.421180634978,
+      "old_anchors": 10,
+      "new_anchor_additions": 0,
+      "priority": 1
+    },
+    {
+      "net": "GND",
+      "layer": "In8.Cu",
+      "origin": [
+        -49.0,
+        -53.0
+      ],
+      "old_mm2": 3494.765531242244,
+      "new_mm2": 3492.13024193173,
+      "old_anchors": 53,
+      "new_anchor_additions": 1,
+      "priority": 0
+    }
+  ],
+  "new_ground_mm2": 30.099495925114,
+  "new_ground_anchors": 3,
+  "total_connected_analog_reference_mm2": 72.00538323450999,
+  "DRC_0_0": true,
+  "hardware_powerup_qualified": false,
+  "source_rebuild_physical_exact": {
+    "footprints": 513,
+    "pad_objects": 5548,
+    "tracks": 1923,
+    "via_flags_exact": true,
+    "zone_outlines": 33,
+    "native_edges_exact": true
+  },
+  "source_rebuild_XOR": [
+    {
+      "net": "TRAY2_12V",
+      "origin": [
+        31.0,
+        -31.55
+      ],
+      "xor_mm2": 0.0114815160175,
+      "anchors_exact": 16
+    }
+  ]
+}

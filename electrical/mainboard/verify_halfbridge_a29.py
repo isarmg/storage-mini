@@ -26,7 +26,9 @@ def verify(b):
     assert all(poly.Contains(xy(x+rr*math.cos(i*math.pi/32),y+rr*math.sin(i*math.pi/32))) for i in range(64)),(r,n,x,y)
  assert f['C503'].GetLayer()==p.B_Cu and pos(f['C503'].GetPosition())==(49.45,22.4)
  assert 'GCJ188R72A104KA01D' in f['C503'].GetValue()
- assert net(f['U9'],3)=={''} and net(f['U9'],5)=={''} and net(f['U9'],17)=={''}
+ if 'R547' in f:
+  assert net(f['U9'],3)=={'BUCK12_CNFG'} and net(f['U9'],5)=={'BUCK12_EXTCOMP'} and net(f['U9'],17)=={'BUCK12_PGOOD_LOCAL'}
+ else:assert net(f['U9'],3)=={''} and net(f['U9'],5)=={''} and net(f['U9'],17)=={''}
  assert net(f['RS1'],1)=={'BUCK12_PRE_SHUNT'} and net(f['RS1'],2)=={'TRAY12_SRC'}
  return f
 def zone_key(z):

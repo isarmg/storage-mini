@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A31：** [真实独立5V和两路低噪声3.3V时钟供电候选](electrical/mainboard/A31-CLOCK-POWER.md)。[正面](electrical/mainboard/renders/A31-clock-power-populated.png) · [背面](electrical/mainboard/renders/A31-clock-power-populated-back.png) · [真实局部铜](electrical/mainboard/renders/A31-clock-power-copper.png)。维持DNP默认禁用，未接保护上游/EC许可，不可上电。
+**最新主板A32：** [实际LM5149主12V配置、外补偿及PG健康读回](electrical/mainboard/A32-MASTER-CONTROL.md)。[正面](electrical/mainboard/renders/A32-master-control-populated.png) · [背面](electrical/mainboard/renders/A32-master-control-populated-back.png) · [局部F/In1/B真实铜](electrical/mainboard/renders/A32-master-control-copper.png)。原5.5A策略、DNP和默认禁用保持，不可上电。
+
+**历史主板A31：** [真实独立5V和两路低噪声3.3V时钟供电候选](electrical/mainboard/A31-CLOCK-POWER.md)。[正面](electrical/mainboard/renders/A31-clock-power-populated.png) · [背面](electrical/mainboard/renders/A31-clock-power-populated-back.png) · [真实局部铜](electrical/mainboard/renders/A31-clock-power-copper.png)。维持DNP默认禁用，未接保护上游/EC许可，不可上电。
 
 **历史主板A30：** [U10/U11原厂49针真实局部时钟供电、地铜和去耦](electrical/mainboard/A30-REFCLK.md)。[当前正面](electrical/mainboard/renders/A30-refclk-populated.png) · [背面](electrical/mainboard/renders/A30-refclk-populated-back.png) · [实际局部铜层](electrical/mainboard/renders/A30-refclk-copper.png)。仍DNP，不可上电。
 

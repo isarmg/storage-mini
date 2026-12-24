@@ -1,0 +1,15 @@
+# A32 — 主12V LM5149配置、外补偿与电源健康读回（DNP）
+
+正式A31 `bf852fcb10a3a08eed61cec275018cfc8adde830` 唯一父。本轮不更换功率架构与RS1、不碰原A31时钟供电及全部机械尺寸，不连接未知CPU球、不上电。真实新增5个封装（4个实际阻容与一个PG测试焊盘），从原闲置R206/C206迁至背面；U9仅原本空的1/3/5/17/24五针获得实际网，原501已赋网焊盘全部保留。最终513封装、5548焊盘、1923铜对象、363过孔（3枚新增盲微孔）、33原生填铜/规则区；旧1848铜对象无删除或改线。正面高件全部原位。
+
+## 真实局部电路
+- TI [LM5149RGYR原厂数据手册](https://www.ti.com/lit/ds/symlink/lm5149.pdf) 表6-1、8.3.11、8.3.16、9.2.1.2.9。CNFG 3脚由R547 Panasonic [ERJ2RKF3012X](https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3012X) 30.1kΩ 1%、±100ppm/K 下拉，保证单相且不启用DRSS的原厂识别窗28.7–31kΩ。按±125°C敏感性，29.4265–30.7810kΩ；配置上电锁存，配置后CNFG低，AEF不启用；AVSS、REFAGND接地，INJ/AEFVDDA/SEN保留未接，不声称已完成EMI滤波或EMC资格。
+- EXTCOMP 5脚接实际外置Type-II补偿，R206 Panasonic [ERJ2RKF1201X](https://industrial.panasonic.com/tw/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1201X) 1.20kΩ±1%，串C206 TDK [C1005X7R1H473K050BB](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X7R1H473K050BB) 47nF±10%、50V、X7R，CHF C561 TDK [C1005C0G1H101J050BA](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005C0G1H101J050BA) 100pF±5%、50V、C0G独立接地，均实际落板。现行固定12V反馈/54.9k RT/5mΩ RS1保留。按实际局部66µF名义输出电容，13.2–66µF假设有效值、0.5–5.5A电流，原厂式29–33、46–48的简化连续峰值电流模型；敏感性加入元件容差/温度、GCS 9–10.8、GM偏低/假设偏高、340kHz下一个开关周期延迟。额外256组容差组合、假设340kHz下一个周期延迟筛查最小46.63°、最高交越30.67kHz（不是实测相位裕量）。补偿仅为保守初始选值；未实测DC bias、ESR/ESL、采样模型/上游LC/Bode/GPM/动态电压，不能放行；电感饱和、电流限制、实际整机负载策略仍未验证。
+- PG/SYNCOUT 17脚已由单相配置设为开集电极PG。R548 Panasonic [ERJ2RKF1003X](https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1003X) 100kΩ拉到现有VDDA本地5V；R549 Panasonic [ERJ2RKF1004X](https://industrial.panasonic.com/kr/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1004X) 1MΩ下拉，偏置消失时默认低，TP9实际背面测试点（5V领域，仅供后续监控，不直连CPU/EC/任何盘使能）。PG典型滤波25µs，12V设定下UV下降门槛10.8–11.28V、OV上升12.96–13.44V；含VDDA最小4.75V与1%分压电阻高电平保守4.31V。**不以PG当独立OVP或实际EC许可。** 原EN仍R501 10k默认低、R502隔离许可未连。
+- 0.5mm间距U9外围3/5/17针的原生0.3/0.1mm F→In1填孔盖铜激光微孔，现有工程已有该微孔规则且未修改项目规则。真实新微孔避开旧RT/FB/EN/功率铜；实际F-In1介质厚度、激光孔深径比、填孔盖铜可靠性、制造公差需与板厂确认，不凭DRC承诺可生产。局部旧In1地铜面积46.299→41.906mm²，原8锚全部保留、新增1，新的上方连续GND 30.099mm²（独立优先级1）用真实0.35mm地桥连接，局部合计72.005mm²。原两层TRAY12大面仍99.893%以上、现有In8地99.924%以上，旧同网锚全保留、异网填铜无交叠。新区域及全部旧区域轮廓/旧priority验证见独立报告。
+
+## 交付证据与安全边界
+- `buck12_a32.py` 可重建真实源；`SM128-A32-master-control.kicad_sch` 实际逐针网、`a32-master-control-pins.csv`、`a32-master-control-schematic-validation.json` 独立原生XML逐针回读，不用假原理图。
+- `verify_master_control_a32.py` / `a32-master-control-validation.json` 两板实际DRC与铜/焊盘/区源回归；`a32-master-control-drc.json` 为真实KiCad DRC。`power_budget_master_control_a32.py` / `a32-master-control-budget.json` 可复算参数敏感性，非电气资格。
+- [真实主板正面](renders/A32-master-control-populated.png) · [真实背面](renders/A32-master-control-populated-back.png) · [局部F/In1/B真实铜](renders/A32-master-control-copper.png)。实际名义机械最小前间距4.48mm、后0.95mm，STEP相交体积均为0；完整DNP渲染作位置信息，临时显示元件不表示实际安装。`mechanical/fpc/verify_a32_master_control_fit.py` 验实际壳与统一铜框，原机械不改。
+- CPU30W、12×8W SSD是目标，原5.5A筛查策略保持，12块满载不是现行可供电能力；没有实际受保护上游、EC连接、过压/大信号/短路实测及线束资格，不投板/上电。A31高压buck故障下独立OVP/TPS26630候选不可冒充完成：原厂OVP关断延迟最大14µs且上游25V储能也存在失效风险，需单独真正解决。

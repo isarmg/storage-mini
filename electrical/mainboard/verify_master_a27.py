@@ -29,7 +29,9 @@ def verify(b):
   assert net(f['L5'],2)=={''}
   for ref in ('QB1','QB2'):
    assert all(net(f[ref],n)=={''} for n in ('1','2','3','5'))
- assert net(f['U9'],3)=={''} and net(f['U9'],17)=={''}
+ if 'R547' in f:
+  assert net(f['U9'],3)=={'BUCK12_CNFG'} and net(f['U9'],17)=={'BUCK12_PGOOD_LOCAL'}
+ else:assert net(f['U9'],3)=={''} and net(f['U9'],17)=={''}
  for n,refs in [(PERMIT,{'R502'}),(EN,{'U9','R501','R502'})]:
   assert {r for r,z in f.items() if any(a.GetNetname()==n for a in z.Pads())}==refs
  assert 'SRP1238A-6R8M' in f['L5'].GetValue()

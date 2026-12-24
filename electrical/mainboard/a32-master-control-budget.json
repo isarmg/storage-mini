@@ -1,0 +1,381 @@
+{
+  "source": "https://www.ti.com/lit/ds/symlink/lm5149.pdf",
+  "hardware_powerup_qualified": false,
+  "master_current_policy_A": 5.5,
+  "full_load_12x8W_not_admitted": true,
+  "comp_values": {
+    "R_ohm": 1200.0,
+    "C_F": 4.7e-08,
+    "CHF_F": 1e-10
+  },
+  "comp_zero_Hz": 2821.8961541116196,
+  "comp_HF_pole_Hz": 1326291.192432461,
+  "config_R_ohm": 30100,
+  "config_1pct_100ppm_125C_delta_screen_ohm": [
+    29426.5125,
+    30781.012499999997
+  ],
+  "manufacturer_config_single_phase_no_DRSS_ohm_range": [
+    28700,
+    31000
+  ],
+  "PG_UV_falling_screen_V": [
+    10.8,
+    11.28
+  ],
+  "PG_OV_rising_screen_V": [
+    12.96,
+    13.440000000000001
+  ],
+  "PG_filter_typ_us": 25,
+  "PG_open_collector_max_low_V_at_2mA": 0.8,
+  "PG_5V_domain_high_resistor_worst_V": 4.3102658111824015,
+  "PG_no_bias_default_pulldown_ohm": 1000000.0,
+  "PG_direct_EC_or_tray_enable": false,
+  "output_caps_nominal_uF": 66,
+  "output_caps_effective_measured": false,
+  "ideal_loop_sensitivity": [
+    {
+      "effective_C_assumed_uF": 13.200000000000001,
+      "load_A": 0.5,
+      "typical": {
+        "fc_Hz": 23260.61126696204,
+        "ideal_continuous_phase_margin_deg": 83.31768748485294,
+        "sensitivity_one_switch_period_delay_margin_deg": 62.17167724216017,
+        "fc_over_nominal_Fsw": 0.05873891734081323
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 18207.01087899838,
+        "ideal_continuous_phase_margin_deg": 81.98576137970677,
+        "sensitivity_one_switch_period_delay_margin_deg": 65.43393330789007,
+        "fc_over_nominal_Fsw": 0.04597730019949085
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 29935.47809318047,
+        "ideal_continuous_phase_margin_deg": 84.28620738495798,
+        "sensitivity_one_switch_period_delay_margin_deg": 57.07213639115755,
+        "fc_over_nominal_Fsw": 0.07559464164944563
+      }
+    },
+    {
+      "effective_C_assumed_uF": 13.200000000000001,
+      "load_A": 2.75,
+      "typical": {
+        "fc_Hz": 23103.741560020786,
+        "ideal_continuous_phase_margin_deg": 88.86059241954048,
+        "sensitivity_one_switch_period_delay_margin_deg": 67.85719100133977,
+        "fc_over_nominal_Fsw": 0.05834278171722421
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 18007.97621710775,
+        "ideal_continuous_phase_margin_deg": 89.04127964247539,
+        "sensitivity_one_switch_period_delay_margin_deg": 72.67039217237743,
+        "fc_over_nominal_Fsw": 0.04547468741693876
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 29813.070193141826,
+        "ideal_continuous_phase_margin_deg": 88.60314973975755,
+        "sensitivity_one_switch_period_delay_margin_deg": 61.50035865508316,
+        "fc_over_nominal_Fsw": 0.07528553079076218
+      }
+    },
+    {
+      "effective_C_assumed_uF": 13.200000000000001,
+      "load_A": 5.5,
+      "typical": {
+        "fc_Hz": 22610.539234974836,
+        "ideal_continuous_phase_margin_deg": 95.6458973375666,
+        "sensitivity_one_switch_period_delay_margin_deg": 75.09086166940766,
+        "fc_over_nominal_Fsw": 0.057097321300441504
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 17377.425760155424,
+        "ideal_continuous_phase_margin_deg": 97.66868985387025,
+        "sensitivity_one_switch_period_delay_margin_deg": 81.87103007191077,
+        "fc_over_nominal_Fsw": 0.04388238828322077
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 29430.169324040096,
+        "ideal_continuous_phase_margin_deg": 93.88942502570711,
+        "sensitivity_one_switch_period_delay_margin_deg": 67.13472564021612,
+        "fc_over_nominal_Fsw": 0.07431860940414166
+      }
+    },
+    {
+      "effective_C_assumed_uF": 26.400000000000002,
+      "load_A": 0.5,
+      "typical": {
+        "fc_Hz": 11868.943819396292,
+        "ideal_continuous_phase_margin_deg": 77.3270145536137,
+        "sensitivity_one_switch_period_delay_margin_deg": 66.53706562688978,
+        "fc_over_nominal_Fsw": 0.02997208035201084
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 9394.075338226769,
+        "ideal_continuous_phase_margin_deg": 74.4072635520575,
+        "sensitivity_one_switch_period_delay_margin_deg": 65.86719506276043,
+        "fc_over_nominal_Fsw": 0.023722412470269617
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 15160.53232674414,
+        "ideal_continuous_phase_margin_deg": 79.75188063822335,
+        "sensitivity_one_switch_period_delay_margin_deg": 65.96957852300142,
+        "fc_over_nominal_Fsw": 0.03828417254228318
+      }
+    },
+    {
+      "effective_C_assumed_uF": 26.400000000000002,
+      "load_A": 2.75,
+      "typical": {
+        "fc_Hz": 11794.967415386967,
+        "ideal_continuous_phase_margin_deg": 82.71760879386397,
+        "sensitivity_one_switch_period_delay_margin_deg": 71.99491114351218,
+        "fc_over_nominal_Fsw": 0.02978527125097719
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 9303.0568651078,
+        "ideal_continuous_phase_margin_deg": 81.17216850341408,
+        "sensitivity_one_switch_period_delay_margin_deg": 72.71484408058882,
+        "fc_over_nominal_Fsw": 0.02349256784118131
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 15101.544304621459,
+        "ideal_continuous_phase_margin_deg": 83.99204329120579,
+        "sensitivity_one_switch_period_delay_margin_deg": 70.26336665064083,
+        "fc_over_nominal_Fsw": 0.03813521289045823
+      }
+    },
+    {
+      "effective_C_assumed_uF": 26.400000000000002,
+      "load_A": 5.5,
+      "typical": {
+        "fc_Hz": 11563.084550939315,
+        "ideal_continuous_phase_margin_deg": 89.22656722344635,
+        "sensitivity_one_switch_period_delay_margin_deg": 78.71467217713789,
+        "fc_over_nominal_Fsw": 0.029199708461967965
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 9016.755120047166,
+        "ideal_continuous_phase_margin_deg": 89.27077750425161,
+        "sensitivity_one_switch_period_delay_margin_deg": 81.07372739511783,
+        "fc_over_nominal_Fsw": 0.022769583636482744
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 14917.244853187502,
+        "ideal_continuous_phase_margin_deg": 89.13902525375451,
+        "sensitivity_one_switch_period_delay_margin_deg": 75.5778935690386,
+        "fc_over_nominal_Fsw": 0.037669810235321975
+      }
+    },
+    {
+      "effective_C_assumed_uF": 39.6,
+      "load_A": 0.5,
+      "typical": {
+        "fc_Hz": 8147.0230255932065,
+        "ideal_continuous_phase_margin_deg": 71.72209485109082,
+        "sensitivity_one_switch_period_delay_margin_deg": 64.31571028236972,
+        "fc_over_nominal_Fsw": 0.02057329046866971
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 6533.730121211298,
+        "ideal_continuous_phase_margin_deg": 67.82764116937105,
+        "sensitivity_one_switch_period_delay_margin_deg": 61.88788651372441,
+        "fc_over_nominal_Fsw": 0.016499318487907318
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 10302.745766367627,
+        "ideal_continuous_phase_margin_deg": 75.16987517907063,
+        "sensitivity_one_switch_period_delay_margin_deg": 65.80374266419096,
+        "fc_over_nominal_Fsw": 0.026017034763554613
+      }
+    },
+    {
+      "effective_C_assumed_uF": 39.6,
+      "load_A": 2.75,
+      "typical": {
+        "fc_Hz": 8101.478259043436,
+        "ideal_continuous_phase_margin_deg": 76.93291961367699,
+        "sensitivity_one_switch_period_delay_margin_deg": 69.56793937818296,
+        "fc_over_nominal_Fsw": 0.02045827843192787
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 6479.390230843159,
+        "ideal_continuous_phase_margin_deg": 74.27743667395784,
+        "sensitivity_one_switch_period_delay_margin_deg": 68.38708191864588,
+        "fc_over_nominal_Fsw": 0.01636209654253323
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 10265.48755152702,
+        "ideal_continuous_phase_margin_deg": 79.31424694900004,
+        "sensitivity_one_switch_period_delay_margin_deg": 69.98198553852093,
+        "fc_over_nominal_Fsw": 0.02592294836244197
+      }
+    },
+    {
+      "effective_C_assumed_uF": 39.6,
+      "load_A": 5.5,
+      "typical": {
+        "fc_Hz": 7959.184516021468,
+        "ideal_continuous_phase_margin_deg": 83.1666143561956,
+        "sensitivity_one_switch_period_delay_margin_deg": 75.93099206890335,
+        "fc_over_nominal_Fsw": 0.02009895079803401
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 6309.535917641073,
+        "ideal_continuous_phase_margin_deg": 81.90742606055454,
+        "sensitivity_one_switch_period_delay_margin_deg": 76.17148431724448,
+        "fc_over_nominal_Fsw": 0.01593317150919463
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 10149.255125939053,
+        "ideal_continuous_phase_margin_deg": 84.31185026663499,
+        "sensitivity_one_switch_period_delay_margin_deg": 75.08525469759948,
+        "fc_over_nominal_Fsw": 0.025629432136209728
+      }
+    },
+    {
+      "effective_C_assumed_uF": 52.800000000000004,
+      "load_A": 0.5,
+      "typical": {
+        "fc_Hz": 6322.7986758165725,
+        "ideal_continuous_phase_margin_deg": 66.81444966748437,
+        "sensitivity_one_switch_period_delay_margin_deg": 61.066450871287486,
+        "fc_over_nominal_Fsw": 0.015966663322769123
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 5133.668820512215,
+        "ideal_continuous_phase_margin_deg": 62.38386267866379,
+        "sensitivity_one_switch_period_delay_margin_deg": 57.716891023652686,
+        "fc_over_nominal_Fsw": 0.012963810152808623
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 7912.48280485377,
+        "ideal_continuous_phase_margin_deg": 70.94049298752753,
+        "sensitivity_one_switch_period_delay_margin_deg": 63.747326801296836,
+        "fc_over_nominal_Fsw": 0.019981017183974166
+      }
+    },
+    {
+      "effective_C_assumed_uF": 52.800000000000004,
+      "load_A": 2.75,
+      "typical": {
+        "fc_Hz": 6291.478321675453,
+        "ideal_continuous_phase_margin_deg": 71.83749123684268,
+        "sensitivity_one_switch_period_delay_margin_deg": 66.117965489865,
+        "fc_over_nominal_Fsw": 0.015887571519382457
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 5097.167322520798,
+        "ideal_continuous_phase_margin_deg": 68.52885791184663,
+        "sensitivity_one_switch_period_delay_margin_deg": 63.895069436827725,
+        "fc_over_nominal_Fsw": 0.012871634652830298
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 7886.258574427284,
+        "ideal_continuous_phase_margin_deg": 74.97788044981262,
+        "sensitivity_one_switch_period_delay_margin_deg": 67.80855447306054,
+        "fc_over_nominal_Fsw": 0.019914794379866877
+      }
+    },
+    {
+      "effective_C_assumed_uF": 52.800000000000004,
+      "load_A": 5.5,
+      "typical": {
+        "fc_Hz": 6193.891446138912,
+        "ideal_continuous_phase_margin_deg": 77.81383741936651,
+        "sensitivity_one_switch_period_delay_margin_deg": 72.18302701378568,
+        "fc_over_nominal_Fsw": 0.015641140015502302
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 4983.557019311488,
+        "ideal_continuous_phase_margin_deg": 75.76000747518813,
+        "sensitivity_one_switch_period_delay_margin_deg": 71.22950109399586,
+        "fc_over_nominal_Fsw": 0.012584739947756282
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 7804.568725929685,
+        "ideal_continuous_phase_margin_deg": 79.82392116480959,
+        "sensitivity_one_switch_period_delay_margin_deg": 72.7288586866917,
+        "fc_over_nominal_Fsw": 0.01970850688366082
+      }
+    },
+    {
+      "effective_C_assumed_uF": 66.0,
+      "load_A": 0.5,
+      "typical": {
+        "fc_Hz": 5245.2164524603195,
+        "ideal_continuous_phase_margin_deg": 62.59189045509925,
+        "sensitivity_one_switch_period_delay_margin_deg": 57.8235118619535,
+        "fc_over_nominal_Fsw": 0.013245496092071514
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 4303.813631112217,
+        "ideal_continuous_phase_margin_deg": 57.90076795802298,
+        "sensitivity_one_switch_period_delay_margin_deg": 53.98821011155733,
+        "fc_over_nominal_Fsw": 0.010868216240182367
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 6499.885323122697,
+        "ideal_continuous_phase_margin_deg": 67.13803402023484,
+        "sensitivity_one_switch_period_delay_margin_deg": 61.22904736285057,
+        "fc_over_nominal_Fsw": 0.016413851826067416
+      }
+    },
+    {
+      "effective_C_assumed_uF": 66.0,
+      "load_A": 2.75,
+      "typical": {
+        "fc_Hz": 5222.216291746233,
+        "ideal_continuous_phase_margin_deg": 67.43091452059916,
+        "sensitivity_one_switch_period_delay_margin_deg": 62.68344516446622,
+        "fc_over_nominal_Fsw": 0.013187414878147053
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 4277.435471269096,
+        "ideal_continuous_phase_margin_deg": 63.764335608654804,
+        "sensitivity_one_switch_period_delay_margin_deg": 59.87575790750108,
+        "fc_over_nominal_Fsw": 0.01080160472542701
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 6480.266979370313,
+        "ideal_continuous_phase_margin_deg": 71.0641801846148,
+        "sensitivity_one_switch_period_delay_margin_deg": 65.17302838518724,
+        "fc_over_nominal_Fsw": 0.016364310553965436
+      }
+    },
+    {
+      "effective_C_assumed_uF": 66.0,
+      "load_A": 5.5,
+      "typical": {
+        "fc_Hz": 5150.695834463366,
+        "ideal_continuous_phase_margin_deg": 73.1726201209795,
+        "sensitivity_one_switch_period_delay_margin_deg": 68.49016936237645,
+        "fc_over_nominal_Fsw": 0.013006807662786278
+      },
+      "low_GM_high_GCS_sensitivity": {
+        "fc_Hz": 4195.549116117314,
+        "ideal_continuous_phase_margin_deg": 70.65362850164136,
+        "sensitivity_one_switch_period_delay_margin_deg": 66.83949294153471,
+        "fc_over_nominal_Fsw": 0.010594821000296248
+      },
+      "high_GM_assumed_low_GCS_sensitivity": {
+        "fc_Hz": 6419.23165101081,
+        "ideal_continuous_phase_margin_deg": 75.76267040201175,
+        "sensitivity_one_switch_period_delay_margin_deg": 69.92700526472919,
+        "fc_over_nominal_Fsw": 0.016210180936895986
+      }
+    }
+  ],
+  "additional_corner_sensitivity": {
+    "count": 256,
+    "assumed_Fsw_Hz": 340000,
+    "min_one_period_delay_margin_deg": 46.634394057556136,
+    "max_fc_Hz": 30668.56866360907
+  },
+  "guardrails": [
+    "The 13.2\u201366uF range is hypothetical, not a bound or measured capacitance. Source LC, peak-current sampling, parasitic pole, ESR, temperature, saturation, skip/startup and large-signal nonlinear dynamics excluded.",
+    "Worst-case GM upper bound not specified; high 1.38mS is sensitivity only. Need measured impedance, compensation loop analyzer and load transient qualification before powering.",
+    "AEF bias/injection/sensing left unconnected intentionally for disabled AEF candidate; no EMC authorization. PG is local health readback; no real protected upstream, no EC permission, no link to independent tray EN.",
+    "High-voltage clock fault isolation and upstream energy/current-limited protection remain open. RS1 and all power copper unchanged."
+  ]
+}

@@ -7,6 +7,12 @@ R218,B,52,10.1,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 VOUT series filter,Resisto
 R501,B,50.3,15.4,0,1,0.5,0.42,12V_MASTER_A27,10k 1% / U9 EN default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 R502,B,52.4,15.4,0,1,0.5,0.42,12V_MASTER_A27,1k 1% / isolated permit input / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 C503,B,49.45,22.4,90.0,0.8,1.6,0.95,12V_MASTER_A29,Murata GCJ188R72A104KA01D 100nF 100V X7R / local hot-loop bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C206,B,42.7,8.5,0,1,0.5,0.55,12V_MASTER_A32,TDK C1005X7R1H473K050BB 47nF 50V X7R / CCOMP / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C561,B,44.6,5.7,0.0,1,0.5,0.55,12V_MASTER_A32,TDK C1005C0G1H101J050BA 100pF 50V C0G / CHF / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+R206,B,42.7,7.15,0,1,0.5,0.42,12V_MASTER_A32,Panasonic ERJ2RKF1201X 1.20k 1% 0402 / LM5149 external RCOMP / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R548,B,46.4,7.1,0.0,1,0.5,0.42,12V_MASTER_A32,Panasonic ERJ2RKF1003X 100k 1% / master PG pullup to local analog bias / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R549,B,49.0,7.1,0.0,1,0.5,0.42,12V_MASTER_A32,Panasonic ERJ2RKF1004X 1M 1% / master PG default low if bias absent / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+TP9,B,49.2,5.2,0.0,1,1,0,12V_MASTER_A32,MASTER PGOOD monitor 5V domain only / not permission / DNP,TestPoint/TestPoint_Pad_D1.0mm,1,land present
 C350,B,-47,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C351,B,-43,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C352,B,-39,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
@@ -294,7 +300,6 @@ C434,B,33,34,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1
 C435,B,46,45,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C204,F,41.8,13,90,0.8,1.6,0.95,12V,"4.7uF 10V X7R - Murata GRM188Z71A475ME15D, VCC bypass",Capacitor_SMD/C_0603_1608Metric,2,land present
 C205,F,50,14,90,0.5,1,0.55,12V,100nF 50V X7R - TDK CGA2B3X7R1H104K050BB,Capacitor_SMD/C_0402_1005Metric,2,land present
-C206,F,39.9,12.85,0,1,0.5,0.5,12V,U9 compensation capacitor; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
 C207,F,43.7,12.05,90,0.5,1,0.5,12V,"100nF 50V X7R - TDK CGA2B3X7R1H104K050BB, VDDA bypass",Capacitor_SMD/C_0402_1005Metric,2,land present
 C89,F,55,36.5,0,3.2,1.6,2.0,12V,Murata GRM31CC71E226ME15L 22uF 25V X7S / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
 C90,F,53.3,12.9,0,3.2,1.6,1.8,12V,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
@@ -304,9 +309,9 @@ L5,F,37.8,23.0,0,14,14,3.5,12V,Bourns SRP1238A-6R8M / 6.8uH / DNP,SM128_Bourns/S
 QB1,F,48.95,19.45,270,5.3,6.3,1.1,12V,"12V high side, Vgs pending / NVMFS6H858NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
 QB2,F,48.6,26.65,270,5.3,6.3,1.1,12V,"12V low side, Vgs pending / NVMFS6H848NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
 R203,F,42,10.8,180,1,0.5,0.42,12V,"49.9k 1% 0402 - FB to VDDA, fixed 12V",Resistor_SMD/R_0402_1005Metric,2,land present
-R206,F,39.6,11.7,0,1,0.5,0.42,12V,U9 compensation resistor; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
 R217,F,43.9,9.85,0,1,0.5,0.42,12V,"54.9k 1% 0402 - U9 RT, 396kHz nominal target",Resistor_SMD/R_0402_1005Metric,2,land present
 U9,F,47,12,0,3.5,5.5,1,12V,TI LM5149RGYR,SM128_TI/TI_RGY0024F,28,land present
+R547,F,42.0,8.2,0.0,1,0.5,0.42,12V_MASTER_A32,"Panasonic ERJ2RKF3012X 30.1k 1% 0402 / CNFG single phase, no DRSS, AEF low / DNP",Resistor_SMD/R_0402_1005Metric,2,land present
 J5,F,-48,-37.65,270,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
 J6,F,48,-32,90,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
 C450,F,-12.7,33.75,90,1.6,3.2,1.8,AON,Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input,Capacitor_SMD/C_1206_3216Metric,2,land present
