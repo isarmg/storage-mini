@@ -45,7 +45,7 @@ class Network:
   bal=float(h.sum()-sum(flux.values()));assert abs(bal)<1e-5
   return t,flux,float(h.sum()),bal,res,len(K.data)
 
-def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None):
+def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None):
  cfg=dict(PROFILES[profile]);n=Network();x=np.arange(-64+dx/2,64,dx);X,Y=np.meshgrid(x,x,indexing='xy');xy=np.stack([X.ravel(),Y.ravel()],axis=1);A=(dx/1000)**2
  # Actual inner G4 chord approximation; each unit normal offset by 1 mm gives VC 122 envelope.
  inward=np.ones(X.size,dtype=bool)
@@ -119,7 +119,12 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None):
   join(s,vc[lev],s>=0,.0008+.001/cfg['kvcz'])
  # CPU equivalent package node: actual nominal z-top 26.9 -> lower VC z30; no assumed CPU copper shim.
  cpu_node=int(n.nodes(1)[0]);cf=F['U1'];cm=box(cf['x'],cf['y'],cf['w'],cf['d']);cpu_gap=30-(M['board_top_z_candidate_mm']+cf['h']);assert abs(cpu_gap-3.1)<1e-8
- cpu_r=(cpu_gap*1e-3/(cfg['kpad'] if pad_override is None else pad_override))+.00007+.001/cfg['kvcz'];to_node(cpu_node,vc[0],cm,cpu_r);to_node(cpu_node,pcb,cm,.0015);n.heat([cpu_node],cpu)
+ cpu_r=(cpu_gap*1e-3/(cfg['kpad'] if pad_override is None else pad_override))+.00007+.001/cfg['kvcz']
+ if cpu_pcm_count is not None:
+  assert pad_override==390 and cpu_pcm_count in (1,2) and cpu_pcm_areal>0
+  # A 0.05mm compressed PCM bondline is only a geometrical screen. Its measured/assumed R'' includes bondline/interface.
+  cpu_r=(cpu_gap-.05*cpu_pcm_count)*1e-3/390+cpu_pcm_count*cpu_pcm_areal+.001/cfg['kvcz']
+ to_node(cpu_node,vc[0],cm,cpu_r);to_node(cpu_node,pcb,cm,.0015);n.heat([cpu_node],cpu)
  # Local package nodes and explicit optional pad contact to VC (requires actual compression).
  parts={}
  def component(ref,W,w=None,d=None):
