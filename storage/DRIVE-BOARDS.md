@@ -1,10 +1,10 @@
 # 两种盘板，共用同一主机
 
-[KiCad 盘板](pcb/README.md) · [M.2 A21](pcb/M2-A21-G4-SMT-THREE-BRIDGES.md) · [E1.S A1](pcb/SM128-E1S.kicad_pcb)。M.2 A21 三层相同PCB，每层仅装一个对应主板的BTB，三独立铜桥；E1.S旧双层另作配置。盘板识别、针脚、不同供电和复位时序均待电气核验。
+[KiCad 盘板](pcb/README.md) · [M.2 A22](pcb/M2-A22-G4-SMT-THREE-BRIDGES.md) · [E1.S A1](pcb/SM128-E1S.kicad_pcb)。M.2 A22 三层相同PCB，每层仅装一个120针对应主板的BTB，三独立铜桥；E1.S旧双层另作配置。盘板识别、针脚、不同供电和复位时序均待电气核验。
 
 ## A：M.2 2280
 
-每层四个纵向同向盘，母座前方集中供电和BTB，三层共12盘。102×36mm四角G4、0.8mm前短板，中心距24.5 mm；普通顶贴母座Amphenol 10185344-M2RHLF。VC完整122×122mm G4，左右及后部三独立铜桥；尾柱由VC预制实心安装区承载。4mm盘层是名义占位，实际双面盘与压紧待实物复核；[名义装配与实际KiCad回归](pcb/M2-A21-G4-SMT-THREE-BRIDGES.md)。
+每层四个纵向同向盘，母座前方集中供电和BTB，三层共12盘。102×36mm四角G4、0.8mm前短板，中心距24.5 mm；普通顶贴母座Amphenol 10185344-M2RHLF。VC完整122×122mm G4，左右及后部三独立铜桥；尾柱由VC预制实心安装区承载。4mm盘层是名义占位，实际双面盘与压紧待实物复核；[名义装配与实际KiCad回归](pcb/M2-A22-G4-SMT-THREE-BRIDGES.md)。
 
 ## B：薄型 E1.S
 

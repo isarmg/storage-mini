@@ -42,7 +42,7 @@ def panel(cx,code):
     def tag(x,y,s,color='white',size=16):
         u,v = px(x,y)
         text(u/S,v/S,s,size,color,True,'mm')
-    title = 'M.2  2280   ·   A21' if m else 'E1.S  1C   ·   A1'
+    title = 'M.2  2280   ·   A22' if m else 'E1.S  1C   ·   A1'
     info = '4 槽   /   板厚 0.80 mm' if m else '3 槽   /   板厚 1.93 mm'
     text(cx-334,138,title,31,ink,True)
     text(cx+334,140,info,21,sub,False,'rm')

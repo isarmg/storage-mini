@@ -111,13 +111,13 @@ def check(code):
         assert not fp['J11'].GetPadCount()
     if m:
         for ref,cx in [('J10',-28),('J12',0),('J13',28)]:
-            datum=fp[ref]; assert datum.GetPadCount()==60 and datum.GetAttributes() & p.FP_DNP
+            datum=fp[ref]; assert datum.GetPadCount()==120 and datum.GetAttributes() & p.FP_DNP
             assert pos(datum.GetPosition())==(cx,-55.5)
             assert all(not a.GetNetname() and not a.IsOnLayer(p.F_Paste) for a in datum.Pads())
-            for row,y in [('A',1.54),('B',-1.54)]:
-                for i in range(30):
-                    a=datum.FindPadByNumber(f'{row}{i+1:02}')
-                    assert pos(a.GetPosition())==(round(cx-5.8+.4*i,6),round(-55.5+y,6))
+            for row,y in [(1,1.54),(2,-1.54)]:
+                for i in range(60):
+                    a=datum.FindPadByNumber(str(2*i+row))
+                    assert pos(a.GetPosition())==(round(cx-11.8+.4*i,6),round(-55.5+y,6))
                     assert tuple(p.ToMM(x) for x in (a.GetSize().x,a.GetSize().y))==(.2,.7)
     else:
         assert not fp['J10'].GetPadCount()

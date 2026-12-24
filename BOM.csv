@@ -55,10 +55,10 @@ U5 高侧自举 C211/C214,Murata GRM155R71E104KE14D,100nF 25V X7R 0402；两组�
 U5输入/输出陶瓷C35–38,TDK C3216X7S2A225K160AB,4×2.2uF 100V X7S实际接网；偏压降容及储能不足待核,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7S2A225K160AB
 U5输入/输出局部旁路C223–224,Murata GRM188D72A165KE01D,2×1uF 100V X7T实际接网；每侧标称5.4uF局部组合不含完整储能,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
 M.2盘板J11独立12V输入,Molex 2053380002 Pico-Lock 2.0mm 2P,原厂实焊盘与RAW/GND铜线已实现；三层名义余量0.55mm；线束/载流/上游许可待验,https://www.molex.com/zh-cn/products/part-detail/2053380002
-A21盘板60针BTB（每层仅1只）,Hirose DF40TC-60DS-0.4V(51) ×3,三位置DNP选配每板1只；电气针表及装配未放行,https://www.hirose.com/en/product/p/CL0684-4270-0-51
-A21柔板盘侧插头,Hirose DF40TC-60DP-0.4V(51) ×3,与60DS候选配套；主板端为另一个120DP；SI未验证,https://www.hirose.com/en/product/p/CL0684-4281-0-51
-A21三根异端独立柔板,60DP至120DP定制FPC ×3,厚0.15mm宽12mm名义R1.5；无实际针表或供应商叠层,
-A21均热板,完整122×122mm G4轮廓2mm定制VC ×3,前边外绕FPC，无浅凹或贯穿槽；尾柱实心区厂制；禁止切蒸汽腔,
-A21三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,4mm盘湾内独立翼；热接缝/TIM/制造公差未验证,
-A21 VC尾部小固定座,M2×0.4定制表面安装Ø4 ×12,VC工厂实心区；绝缘/扭矩待验；无PCB地焊盘,
-A21低矮电感,Coilcraft XGL6020-681MEC 0.68µH H2.1mm max,DNP实焊盘无网无锡膏；Buck闭环/热态未验证,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl6020/xgl6020-681/
+A22盘板120针BTB（每层仅1只）,Hirose DF40C-120DS-0.4V(51) ×3,三位置DNP选配每板1只；原厂20Gbps；针表和SI未放行,https://www.hirose.com/en/product/p/CL0684-4108-1-51
+A22柔板双端插头,Hirose DF40C-120DP-0.4V(51) ×6,与120DS候选配套；两端相同；SI未验证,https://www.hirose.com/en/product/p/CL0684-4107-9-51
+A22三根同端独立柔板,120DP至120DP定制FPC ×3,厚0.15mm端宽26颈18名义R1.5补强0.5；无实际针表或供应商叠层,
+A22均热板,完整122×122mm G4轮廓2mm定制VC ×3,前边外绕FPC，无浅凹或贯穿槽；尾柱实心区厂制；禁止切蒸汽腔,
+A22三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,4mm盘湾内独立翼；热接缝/TIM/制造公差未验证,
+A22 VC尾部小固定座,M2×0.4定制表面安装Ø4 ×12,VC工厂实心区；绝缘/扭矩待验；无PCB地焊盘,
+A22低矮电感,Coilcraft XGL6020-681MEC 0.68µH H2.1mm max,DNP实焊盘无网无锡膏；Buck闭环/热态未验证,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xgl/xgl6020/xgl6020-681/

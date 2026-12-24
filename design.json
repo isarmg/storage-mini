@@ -130,7 +130,11 @@
         "right_J13": 28,
         "y_mm": -55.5,
         "one_fitted_per_layer": true,
-        "pinmap_qualified": false
+        "pinmap_qualified": false,
+        "connector": "Hirose DF40C-120DS-0.4V(51)",
+        "matching_flex_plug": "DF40C-120DP-0.4V(51)",
+        "pins": 120,
+        "manufacturer_max_data_rate_Gbps": 20
       },
       "carrier_outline": {
         "type": "independent short rectangle with four original-law G4 corners, no through slots or reliefs",
@@ -139,8 +143,11 @@
         "front_edge_y_mm": -59.2,
         "rear_edge_y_mm": -23.2,
         "FPC_route": "outside anterior edge; no through PCB or VC slots",
-        "FPC_column_y_mm": -61.4,
-        "G4_corner_tangent_setback_mm": 6.923076923076923
+        "FPC_column_y_mm": -61.35,
+        "G4_corner_tangent_setback_mm": 6.923076923076923,
+        "FPC_end_width_mm": 26,
+        "FPC_neck_width_mm": 18,
+        "FPC_stiffener_thickness_mm": 0.5
       },
       "tail_mounting": "factory VC solid surface mount (electrically isolated; no PCB tail holes)",
       "VC_front_edge_y_mm": -61,

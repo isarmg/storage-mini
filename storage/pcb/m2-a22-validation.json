@@ -1,0 +1,26 @@
+{
+  "BTB_location_and_orientation_unchanged": true,
+  "FPC_slots": 0,
+  "GND_plane_fill_area_mm2_old_new": [
+    3476.931163077081,
+    3476.931163077081
+  ],
+  "actual_maximum_PCB_width_mm": 102.0,
+  "all_non_BTB_retained_pads_exact": true,
+  "alternate_DNP_no_paste_no_net": true,
+  "assigned_unconnected": 0,
+  "baseline_A21_PCB_sha256": "1c1fd856d9248bb3574a12fc23fca5317b31549697de924f42ab1242ff6006bb",
+  "candidate_PCB_sha256": "0fd6c384f4ce94a7a5c972aa6df206f06c975755ef8de347f9767a20c8f946c0",
+  "drc_violations": 0,
+  "exact_host120_footprint_land_geometry": true,
+  "footprints": 33,
+  "minimum_shell_clearance_mm": 0.8843,
+  "native_bezier_count": 128,
+  "new_drc": 0,
+  "new_pad_count_per_BTB": 120,
+  "open_ended_reliefs": 0,
+  "pad_objects": 697,
+  "retained_copper_objects": 286,
+  "tail_ground_footprints_remain_removed": true,
+  "tail_mounts_on_VC_not_electrically_connected_to_GND": true
+}

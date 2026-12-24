@@ -12,7 +12,7 @@ import inductor_a15 as IND
 import input_connector as IC
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"electrical"))
-import btb60
+import btb120
 
 HERE = Path(__file__).resolve().parent
 G = json.loads((HERE/'../../mechanical/geometry.json').read_text())
@@ -113,9 +113,9 @@ def block(ref, kind, x, y, value):
 def service(m):
     y = -54.0 if m else -55.5
     if m:
-        btb60.make(HERE,'SM128_Drive')
-        for ref,x,y,rot in btb60.DRIVES:
-            f=part(ref,btb60.NAME,'DF40TC-60DS-0.4V(51) | DNP ALT population', (x,y),rot)
+        btb120.make(HERE,'SM128_Drive')
+        for ref,x,y,rot in btb120.DRIVES:
+            f=part(ref,btb120.NAME,'DF40C-120DS-0.4V(51) | DNP ALT population', (x,y),rot)
             f.SetAttributes(f.GetAttributes() | p.FP_DNP)
     else:
         block('J10','BTB',-23,y,'PCIe / sideband flex')
@@ -130,7 +130,7 @@ def service(m):
         for i,x in enumerate([-36.75,-5,13,36.75],1):
             block(f'U{10+i}','SW',x,-40.7,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   4X',-16,-53.8,.9,layer=p.B_SilkS)
-        label('REV A21    NO FAB',20,-53.8,.85,layer=p.Dwgs_User)
+        label('REV A22    NO FAB',20,-53.8,.85,layer=p.Dwgs_User)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -139,7 +139,7 @@ def service(m):
         label('A1    NO FAB',7,-51.8,.82)
     
     if m:
-        for ref,x,y,_ in btb60.DRIVES:label(ref+' ALT',x,-58.0,.8,layer=p.B_SilkS)
+        for ref,x,y,_ in btb120.DRIVES:label(ref+' ALT',x,-58.0,.8,layer=p.B_SilkS)
     else:label('J10 DATA',-23,-59.7,.8,layer=p.F_SilkS)
     label('12V IN',-10 if m else -3,-49.5 if m else -59.3,.8,layer=p.F_SilkS)
 
@@ -287,7 +287,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A21' if code == 'M2' else 'A1'
+        rev = 'A22' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)
