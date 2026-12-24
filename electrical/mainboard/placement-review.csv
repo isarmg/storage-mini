@@ -4,6 +4,8 @@ C218,B,50.55,11,90,0.5,1,0.55,12V,"33pF 50V C0G - Murata GCM1555C1H330JA16D, dif
 C219,B,45.6,17.6,0,1.6,0.8,1.1,12V,"1uF 100V X7T - Murata GRM188D72A105KE01D, VIN bypass candidate",Capacitor_SMD/C_0603_1608Metric,2,land present
 R205,B,52,11.9,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 ISNS+ series filter,Resistor_SMD/R_0402_1005Metric,2,land present
 R218,B,52,10.1,0,1,0.5,0.42,12V,49.9 ohm 1% 0402 - U9 VOUT series filter,Resistor_SMD/R_0402_1005Metric,2,land present
+R501,B,50.3,15.4,0,1,0.5,0.42,12V_MASTER_A27,10k 1% / U9 EN default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R502,B,52.4,15.4,0,1,0.5,0.42,12V_MASTER_A27,1k 1% / isolated permit input / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 C350,B,-47,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C351,B,-43,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C352,B,-39,-28.7,0,1.6,0.8,0.95,BOOT_PWR,U26 bypass bank / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
@@ -250,15 +252,15 @@ C204,F,41.8,13,90,0.8,1.6,0.95,12V,"4.7uF 10V X7R - Murata GRM188Z71A475ME15D, V
 C205,F,50,14,90,0.5,1,0.55,12V,100nF 50V X7R - TDK CGA2B3X7R1H104K050BB,Capacitor_SMD/C_0402_1005Metric,2,land present
 C206,F,39.9,12.85,0,1,0.5,0.5,12V,U9 compensation capacitor; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
 C207,F,43.7,12.05,90,0.5,1,0.5,12V,"100nF 50V X7R - TDK CGA2B3X7R1H104K050BB, VDDA bypass",Capacitor_SMD/C_0402_1005Metric,2,land present
-C89,F,42.2,31.05,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C89,F,55,36.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
 C90,F,53.3,12.9,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C91,F,38,28.25,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C92,F,42.85,28.25,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-L5,F,38.7,20.8,0,11.3,10.3,4.0,12V,Bourns SRP1038AA-4R7M - 4.7uH thermal qualification pending,SM128_Bourns/SRP1038AA,2,land present
+C91,F,50,37.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C92,F,42.0,31.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+L5,F,37.8,23.0,0,14,14,3.5,12V,Bourns SRP1238A-6R8M / 6.8uH / DNP,SM128_Bourns/SRP1238A,2,land present
 QB1,F,48.95,19.45,270,5.3,6.3,1.1,12V,"12V high side, Vgs pending / NVMFS6H858NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
 QB2,F,48.6,26.65,270,5.3,6.3,1.1,12V,"12V low side, Vgs pending / NVMFS6H848NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
 R203,F,42,10.8,180,1,0.5,0.42,12V,"49.9k 1% 0402 - FB to VDDA, fixed 12V",Resistor_SMD/R_0402_1005Metric,2,land present
-R206,F,39.8,14.1,0,1,0.5,0.42,12V,U9 compensation resistor; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
+R206,F,39.6,11.7,0,1,0.5,0.42,12V,U9 compensation resistor; value pending,Resistor_SMD/R_0402_1005Metric,2,land present
 R217,F,43.9,9.85,0,1,0.5,0.42,12V,"54.9k 1% 0402 - U9 RT, 396kHz nominal target",Resistor_SMD/R_0402_1005Metric,2,land present
 U9,F,47,12,0,3.5,5.5,1,12V,TI LM5149RGYR,SM128_TI/TI_RGY0024F,28,land present
 J5,F,-48,-37.65,270,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present

@@ -76,7 +76,7 @@
     },
     "pcie_switch": false,
     "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends",
-    "storage_power": "A26 three independent protected 12V feeds J5/J6/J9, master buck and harness not qualified",
+    "storage_power": "A26 three protected 12V feeds; A27 master local EN, gate, Kelvin and 6.8uH output-side DNP candidate; switch loop, EC and harness not qualified",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
     "cpu_land_trial": {
@@ -133,7 +133,17 @@
       "host_12V_powerup_qualified": false,
       "complete_harness_qualified": false
     },
-    "storage_data_btb_center_pitch_mm": 30
+    "storage_data_btb_center_pitch_mm": 30,
+    "storage_power_design_target": {
+      "CPU_W": 30,
+      "SSD_W_each": 8,
+      "SSD_count": 12,
+      "qualified_for_powerup": false,
+      "lid_temperature_C_assumed": 10,
+      "CPU_thermal_path": "phase change film and copper plate",
+      "bridge_to_VC_thermal_interface": "phase change film",
+      "note": "Design targets only; 12-drive full-load supply requires redesign and qualification."
+    }
   },
   "alternative_drive_boards": {
     "m2": {

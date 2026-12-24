@@ -442,6 +442,8 @@ from move_layout_a24 import apply as apply_a24
 apply_a24(B,items)
 from host12_a26 import apply as apply_host12_a26
 apply_host12_a26(B,items)
+from buck12_a27 import apply as apply_buck12_a27
+apply_buck12_a27(B,items)
 from move_btb_pitch import apply as apply_btb_pitch
 apply_btb_pitch(B,items)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)

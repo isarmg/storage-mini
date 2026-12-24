@@ -25,7 +25,7 @@ EPR配置EEPROM U19,Microchip AT24C256C-SSHL-T,32 KiB SOIC-8；I2C地址0x50；�
 U9 VCC旁路 C204,Murata GRM188Z71A475ME15D,4.7uF/10V/0603；按EVM C25摆放并布线，实机降额待测,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
 U9固定12V R203,49.9k 1% 0402,FB至VDDA；局部已布线,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=20
 U9 RT R217,54.9k 1% 0402,名义396.3kHz；接AGND已布线；闭环待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf#page=18
-L5 12V电感候选,Bourns SRP1038AA-4R7M,原厂焊盘已放；4.7uH 8.8A典型40C温升；未接功率网,https://www.bourns.com/docs/product-datasheets/srp1038aa.pdf
+L5 12V电感候选,Bourns SRP1238A-6R8M,原厂焊盘与冷端功率铜已实际连接；6.8uH 9A典型40C温升；DNP且SW侧未闭合,https://www.bourns.com/docs/product-datasheets/srp1238a.pdf
 U9 VIN旁路 C217,Murata GCJ188R72A164KA01D,100nF 100V X7R 0603；背面局部接网；有效容量及EMI待验证,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
 U9 ISNS+及VOUT滤波 R205/R218,49.9 ohm 1% 0402,TI参考序列；内端已接差分网络外端待电流采样分流器,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=15
 U9差分滤波 C218,Murata GCM1555C1H330JA16D,33pF 50V C0G 0402；背面连接,https://www.ti.com/lit/ug/snvu820/snvu820.pdf#page=16
@@ -71,3 +71,5 @@ A26主板三路保护U27/U28/U56,TI TPS259470LRPWR ×3,True RCB主动限流与�
 A26配对电源壳端,2053410202 + 2053425028 AWG22,原厂配套候选；前侧柔板端部尚未完成；禁止带电插拔,https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/205/205341/2053410000-PS-000.pdf
 A26宿主输入输出旁路C340–343/C490–491,Murata GRM188R71E105KA12D 1uF 25V X7R ×6,实际焊盘及铜；有效容量及瞬态钳位未放行；DNP,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM188R71E105KA12%22%5D
 A26功率FPC局部候选,双1.65mm×70µm导体 4×0.2mm外形 ×3,只名义竖段及R1.5弯折；连接器端部与热压降未完成，不是采购定型,
+A27主级默认停机R501,R 10k 1% 0402,背面真实下拉DNP；EC许可未连,https://www.ti.com/lit/ds/symlink/lm5149.pdf
+A27主级许可隔离R502,R 1k 1% 0402,背面真实串联许可局部端DNP；最终EC脚及许可待定,https://www.ti.com/lit/ds/symlink/lm5149.pdf

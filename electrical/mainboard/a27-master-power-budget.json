@@ -1,0 +1,247 @@
+{
+  "cold_side_plane_screen": [
+    {
+      "mesh_mm": 0.25,
+      "cells": 2924,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.010789198308467456
+      ],
+      "max_drop_V": 0.011038125931155569
+    },
+    {
+      "mesh_mm": 0.125,
+      "cells": 11540,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.010501792188756721
+      ],
+      "max_drop_V": 0.01076993054354702
+    }
+  ],
+  "status": "engineering_screen_not_powerup_qualified",
+  "assumed_plane_temperature_C": 80,
+  "copper_thickness_mm": {
+    "In4": 0.018,
+    "In6": 0.018,
+    "In8": 0.018,
+    "B": 0.035
+  },
+  "screen_current_A_each": 3.0,
+  "source_plane_screen": [
+    {
+      "mesh_mm": 0.5,
+      "cells": 27178,
+      "excluded_island_cells": 4,
+      "drop_V_by_layer": [
+        0.03673904707177375,
+        0.030374575684700603,
+        0.03217364046653564
+      ],
+      "max_drop_V": 0.036781205079328375
+    },
+    {
+      "mesh_mm": 0.25,
+      "cells": 108718,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.03622804380618752,
+        0.02994015196141597,
+        0.03157541330129357
+      ],
+      "max_drop_V": 0.036295224613524885
+    }
+  ],
+  "return_plane_screen": [
+    {
+      "mesh_mm": 0.5,
+      "cells": 24724,
+      "excluded_island_cells": 18,
+      "drop_V_by_layer": [
+        0.04778561574747861,
+        0.03828297683233851,
+        0.03963757286073945
+      ],
+      "max_drop_V": 0.04817586592072452
+    },
+    {
+      "mesh_mm": 0.25,
+      "cells": 99135,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.04699173260244359,
+        0.03807026134933167,
+        0.03945995341632278
+      ],
+      "max_drop_V": 0.04748841082915688
+    }
+  ],
+  "wire_AWG22_loop_ohm_0p4m_80C_est": 0.026446120000000004,
+  "connector_4contact_40mOhm_each_screen_ohm": 0.16,
+  "two_efuse_hot_max_ohm": 0.09,
+  "power_flex_1p65mm_70um_100mm_each_conductor_loop_est_ohm": 0.03689424727272727,
+  "supply_power_screen": [
+    {
+      "source_V": 12,
+      "layers": [
+        {
+          "layer": 1,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.366080292742271,
+          "input_A": 2.8685454266769304,
+          "input_source_W": 34.42254512012316,
+          "buck_input_V": 10.949882050457607
+        },
+        {
+          "layer": 2,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36101050504297655,
+          "input_A": 2.8643444723612705,
+          "input_source_W": 34.372133668335245,
+          "buck_input_V": 10.9659415554158
+        },
+        {
+          "layer": 3,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.3620188228452661,
+          "input_A": 2.8651779274182347,
+          "input_source_W": 34.38213512901882,
+          "buck_input_V": 10.962751659473811
+        }
+      ],
+      "total_12V_source_W": 103.17681391747723,
+      "CPU_not_included": true
+    },
+    {
+      "source_V": 11.4,
+      "layers": [
+        {
+          "layer": 1,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.366080292742271,
+          "input_A": 3.054985878670517,
+          "input_source_W": 34.8268390168439,
+          "buck_input_V": 10.281629875212793
+        },
+        {
+          "layer": 2,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36101050504297655,
+          "input_A": 3.049840648475199,
+          "input_source_W": 34.76818339261727,
+          "buck_input_V": 10.29897548719337
+        },
+        {
+          "layer": 3,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.3620188228452661,
+          "input_A": 3.0508610441126063,
+          "input_source_W": 34.77981590288371,
+          "buck_input_V": 10.295530876145875
+        }
+      ],
+      "total_12V_source_W": 104.37483831234488,
+      "CPU_not_included": true
+    }
+  ],
+  "host_L5_48to12V_worst_L_minus20_ripple_A_pp": 4.174644876875807,
+  "host_RS1_5mOhm_min_ideal_peak_trip_A": 9.702970297029704,
+  "A25_board_unchanged": true,
+  "capacitors_dc_bias_and_harness_thermal_qualified": false,
+  "host_12V_min_peak_current_at_three_layer_11p4V_A": 11.243010009696226,
+  "A27": {
+    "L5": "Bourns SRP1238A-6R8M",
+    "L5_max_DCR_25C_ohm": 0.024,
+    "L5_Irms_A_typ_40C": 9,
+    "L5_Isat_A_typ_20percent": 18,
+    "f_min_scenario_Hz": 353189.7943846747,
+    "shunt_TCR_bound_ppm_C": 110,
+    "shunt_temp_screen_C": 100,
+    "reserved_sense_error_V": 0.002,
+    "min_trip_A_screen": 9.230776784596387,
+    "max_trip_A_screen": 15.277554980100982,
+    "screen_storage_limit_A": 5.5,
+    "stress_screen": [
+      {
+        "vin_V": 20,
+        "conservative_L_uH": 4.352000000000001,
+        "ripple_pp_A": 3.1228002450980394,
+        "peak_A": 7.06140012254902,
+        "margin_to_min_trip_A": 2.169376662047367,
+        "L5_rms_A": 5.5733882675531135,
+        "L5_copper_W_100C_screen": 0.9652409968096461,
+        "shunt_W_100C_screen": 0.1581605646816726,
+        "input_cap_ac_rms_A_screen": 2.7834500298261546,
+        "high_side_Ron_loss_4p5V_25C_screen_W": 0.4659398517134804,
+        "low_side_Ron_loss_4p5V_25C_screen_W": 0.13667568983595427,
+        "high_side_switch_overlap_W_at_20ns_screen": 0.43593000000000004,
+        "short_current_overshoot_65ns_typ_only_A": 0.2987132352941176
+      },
+      {
+        "vin_V": 26.4,
+        "conservative_L_uH": 4.352000000000001,
+        "ripple_pp_A": 4.258363970588235,
+        "peak_A": 7.629181985294117,
+        "margin_to_min_trip_A": 1.6015947993022692,
+        "L5_rms_A": 5.635702142782832,
+        "L5_copper_W_100C_screen": 0.9869456221666976,
+        "shunt_W_100C_screen": 0.16171699858162267,
+        "input_cap_ac_rms_A_screen": 2.8612726540798246,
+        "high_side_Ron_loss_4p5V_25C_screen_W": 0.36092203002462514,
+        "low_side_Ron_loss_4p5V_25C_screen_W": 0.190566831853002,
+        "high_side_switch_overlap_W_at_20ns_screen": 0.5754275999999999,
+        "short_current_overshoot_65ns_typ_only_A": 0.39430147058823517
+      },
+      {
+        "vin_V": 28.8,
+        "conservative_L_uH": 4.352000000000001,
+        "ripple_pp_A": 4.554083690767973,
+        "peak_A": 7.7770418453839865,
+        "margin_to_min_trip_A": 1.4537349392124002,
+        "L5_rms_A": 5.654936473725993,
+        "L5_copper_W_100C_screen": 0.9936938968607926,
+        "shunt_W_100C_screen": 0.16282274413094433,
+        "input_cap_ac_rms_A_screen": 2.841224783962741,
+        "high_side_Ron_loss_4p5V_25C_screen_W": 0.33310735960288085,
+        "low_side_Ron_loss_4p5V_25C_screen_W": 0.20519413351537463,
+        "high_side_switch_overlap_W_at_20ns_screen": 0.6277392,
+        "short_current_overshoot_65ns_typ_only_A": 0.4301470588235294
+      },
+      {
+        "vin_V": 48,
+        "conservative_L_uH": 4.352000000000001,
+        "ripple_pp_A": 5.855250459558823,
+        "peak_A": 8.427625229779412,
+        "margin_to_min_trip_A": 0.8031515548169752,
+        "L5_rms_A": 5.753867959498809,
+        "L5_copper_W_100C_screen": 1.0287668090964124,
+        "shunt_W_100C_screen": 0.16856965254298967,
+        "input_cap_ac_rms_A_screen": 2.527078179209489,
+        "high_side_Ron_loss_4p5V_25C_screen_W": 0.20691872809591866,
+        "low_side_Ron_loss_4p5V_25C_screen_W": 0.2731327210866126,
+        "high_side_switch_overlap_W_at_20ns_screen": 1.046232,
+        "short_current_overshoot_65ns_typ_only_A": 0.7169117647058821
+      },
+      {
+        "vin_V": 60,
+        "conservative_L_uH": 4.352000000000001,
+        "ripple_pp_A": 6.245600490196079,
+        "peak_A": 8.62280024509804,
+        "margin_to_min_trip_A": 0.6079765394983472,
+        "L5_rms_A": 5.787972626368821,
+        "L5_copper_W_100C_screen": 1.0409984872385842,
+        "shunt_W_100C_screen": 0.17057388685169042,
+        "input_cap_ac_rms_A_screen": 2.3431016676019327,
+        "high_side_Ron_loss_4p5V_25C_screen_W": 0.16750313561797392,
+        "low_side_Ron_loss_4p5V_25C_screen_W": 0.2948055186876341,
+        "high_side_switch_overlap_W_at_20ns_screen": 1.30779,
+        "short_current_overshoot_65ns_typ_only_A": 0.8961397058823527
+      }
+    ],
+    "three_layer_48V_to_12V_at_low_bus_peak_A_screen": 12.083312801037735,
+    "storage_source_W_cap_at_11p4V": 62.7,
+    "example_100W_with_45W_CPU_plus_system_10W_reserve_90pct_storage_W": 40.5,
+    "heat_and_mosfet_gate_and_dynamic_not_qualified": true,
+    "current_software_hardware_qualified_false_admission_W": 0.0
+  }
+}

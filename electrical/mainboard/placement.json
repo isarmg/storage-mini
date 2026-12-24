@@ -1834,16 +1834,16 @@
     },
     {
       "ref": "L5",
-      "value": "Bourns SRP1038AA-4R7M - 4.7uH thermal qualification pending",
-      "x": 38.7,
-      "y": 20.8,
-      "w": 11.3,
-      "d": 10.3,
-      "h": 4.0,
+      "value": "Bourns SRP1238A-6R8M / 6.8uH / DNP",
+      "x": 37.8,
+      "y": 23.0,
+      "w": 14,
+      "d": 14,
+      "h": 3.5,
       "side": "F",
       "rot": 0,
       "group": "12V",
-      "pattern": "SM128_Bourns/SRP1038AA",
+      "pattern": "SM128_Bourns/SRP1238A",
       "pads": 2
     },
     {
@@ -3361,8 +3361,8 @@
     {
       "ref": "C89",
       "value": "12V MLCC land / value TBD",
-      "x": 42.2,
-      "y": 31.05,
+      "x": 55,
+      "y": 36.5,
       "w": 3.2,
       "d": 1.6,
       "h": 1.5,
@@ -3389,8 +3389,8 @@
     {
       "ref": "C91",
       "value": "12V MLCC land / value TBD",
-      "x": 38,
-      "y": 28.25,
+      "x": 50,
+      "y": 37.5,
       "w": 3.2,
       "d": 1.6,
       "h": 1.5,
@@ -3403,8 +3403,8 @@
     {
       "ref": "C92",
       "value": "12V MLCC land / value TBD",
-      "x": 42.85,
-      "y": 28.25,
+      "x": 42.0,
+      "y": 31.5,
       "w": 3.2,
       "d": 1.6,
       "h": 1.5,
@@ -3949,8 +3949,8 @@
     {
       "ref": "R206",
       "value": "U9 compensation resistor; value pending",
-      "x": 39.8,
-      "y": 14.1,
+      "x": 39.6,
+      "y": 11.7,
       "w": 1,
       "d": 0.5,
       "h": 0.42,
@@ -7374,6 +7374,34 @@
       "rot": 0.0,
       "group": "TRAY_C",
       "pattern": "Capacitor_SMD/C_0402_1005Metric",
+      "pads": 2
+    },
+    {
+      "ref": "R501",
+      "value": "10k 1% / U9 EN default OFF / DNP",
+      "x": 50.3,
+      "y": 15.4,
+      "w": 1,
+      "d": 0.5,
+      "h": 0.42,
+      "side": "B",
+      "rot": 0,
+      "group": "12V_MASTER_A27",
+      "pattern": "Resistor_SMD/R_0402_1005Metric",
+      "pads": 2
+    },
+    {
+      "ref": "R502",
+      "value": "1k 1% / isolated permit input / DNP",
+      "x": 52.4,
+      "y": 15.4,
+      "w": 1,
+      "d": 0.5,
+      "h": 0.42,
+      "side": "B",
+      "rot": 0,
+      "group": "12V_MASTER_A27",
+      "pattern": "Resistor_SMD/R_0402_1005Metric",
       "pads": 2
     }
   ]

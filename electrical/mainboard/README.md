@@ -2,20 +2,22 @@
 
 **现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](../../mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
 
+[A27 主12V局部实际PCB、磁件及安全准入](A27-MASTER12.md)。
+
 [A26三路独立12V保护实际PCB与原理图](A26-HOST12.md)（第三母座、三路局部功率铜已完成；主级及线束未放行）。
 
 [A24正反面优化及USB齐平内移](A24-LAYOUT.md) · [A23三组BTB及CPU/内存组整体前移](A23-LAYOUT.md)：BTB Y−55，CPU/LPDDR及相关器件前移8mm；[BTB120原三位置](BTB120-HOST.md)为历史。
 
-[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面三座装配预览](renders/BTB30-populated.png) · [背面](renders/A26-host12-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
+[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [候选装配正面](renders/A27-master12-populated.png) · [DNP正面](renders/A27-master12-top.png) · [背面](renders/A27-master12-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-**仅供双面布局评审，禁止制板或上电。** 全板452个位置，正面205、背面247。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,397 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
+**仅供双面布局评审，禁止制板或上电。** 全板454个位置，正面205、背面249。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,401 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
 [P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 
 ## 布局
 
 - 122 × 122 mm 居中主体板框，两个沉板缺口和局部固定脚支撑耳，主体沿壳内轮廓内收 1 mm。四孔位置不动，外壳仍为 128 × 128 × 50 mm。上侧三组盘板BTB位置已设，原两组时钟保留，A26三路12V保护及母座已实布，三路数据针表/EC管理及主级仍未完成，中间保留高速扇出空间。左上 U26 为独立系统盘。
-- U1 依照 [HX470 选型依据](HX470.md)和 [Framework FP8 参考机](https://github.com/FrameworkComputer/Framework-Laptop-13/blob/main/Mainboard/Mainboard_Interfaces_Schematic_AMD_Ryzen_AI_300_Series.pdf)暂用 40 × 25 mm 外形，中心 (−1.55, −11) mm。左右布置 2 相 SOC、1 相 SR 和 3 相 VDD。每相电感靠近 APU，背面留出本地旁路。U21–U24 为 4 × 24 GB LPDDR5X 目标，实装支持和球图待确认。原 [386H 球位核验](ballout/README.md)只供历史参考。
+- U1 依照 [HX470 选型依据](HX470.md)和 [Framework FP8 参考机](https://github.com/FrameworkComputer/Framework-Laptop-13/blob/main/Mainboard/Mainboard_Interfaces_Schematic_AMD_Ryzen_AI_300_Series.pdf)暂用 40 × 25 mm 外形，中心 (−1.55, −19) mm。左右布置 2 相 SOC、1 相 SR 和 3 相 VDD。每相电感靠近 APU，背面留出本地旁路。U21–U24 为 4 × 24 GB LPDDR5X 目标，实装支持和球图待确认。原 [386H 球位核验](ballout/README.md)只供历史参考。
 - 左侧排列充电、驱动和 EPR 保护，右侧排列辅助电源、12 V 降压、USB4/DP，下侧布置双输入选路、EC 和电池接口。背面安排 CPU、内存和电源去耦、充电互锁逻辑与测试点。
 - [P7 高度预算](P7.md)采用 PCB 顶面 Z=25.10 mm。两只横装沉板母座中心距 76 mm，轴高 25.00 mm，端面 Y=63.00 mm；外孔 10.00 × 4.20 mm / R1.20。请将同名 .kicad_pro 和 .kicad_dru 与板文件一起打开。
 

@@ -112,8 +112,18 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
    else:n.fixed(s[contact&(s>=0)],A/cfg['drive_r'],10.,'lid10')
   drives.append(row);controllers.append(ctrl)
  # each carrier PCB 3.41 W based on actual A26 load-at-buck-input & 4x7W; scale with SSD load.
- layer_loss=[(a['load_W_at_buck_input']-28)*(ssd/7) for a in PW['supply_power_screen'][0]['layers']]
- wire_loss=(PW['supply_power_screen'][0]['total_12V_source_W']-sum(a['load_W_at_buck_input'] for a in PW['supply_power_screen'][0]['layers']))*(ssd/7)
+ if ssd==7.:
+  # Historical A26 exact benchmark, preserved for byte-level reproduction.
+  layer_loss=[a['load_W_at_buck_input']-28 for a in PW['supply_power_screen'][0]['layers']]
+  wire_loss=PW['supply_power_screen'][0]['total_12V_source_W']-sum(a['load_W_at_buck_input'] for a in PW['supply_power_screen'][0]['layers'])
+  loss_scale=1.
+ else:
+  # 3.135V lower screening voltage, each 45mohm hot eFuse; 92% drive buck.
+  Pstage=(4*ssd+4*.045*(ssd/3.135)**2)/.92
+  curr=[(12-math.sqrt(12**2-4*a['assumed_series_ohm']*Pstage))/(2*a['assumed_series_ohm']) for a in PW['supply_power_screen'][0]['layers']]
+  layer_loss=[Pstage-4*ssd]*3
+  wire_loss=sum(a['assumed_series_ohm']*i*i for a,i in zip(PW['supply_power_screen'][0]['layers'],curr))
+  oldwire=PW['supply_power_screen'][0]['total_12V_source_W']-sum(a['load_W_at_buck_input'] for a in PW['supply_power_screen'][0]['layers']);loss_scale=wire_loss/oldwire
  for lev,s in enumerate(car):
   for cx,w in [(-30,.45),(8,.55)]:heat_map(s,box(cx,-42,12,9),layer_loss[lev]*w)
   join(s,vc[lev],s>=0,.0008+.001/cfg['kvcz'])
@@ -141,10 +151,10 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  # The A26 series loss includes wire/contact/input protection; split candidate dissipation
  # 0.4 W per host eFuse (max 45mohm x approaching 3 A), 1 W per host interface,
  # remaining distributed along front wiring and carrier input, not concentrated on a tiny IC.
- for ref in ('U27','U28','U56'):component(ref,.4*(ssd/7))
+ for ref in ('U27','U28','U56'):component(ref,.4*loss_scale)
  for ref in ('J5','J6','J9'):
-  f=F[ref];heat_map(pcb,box(f['x'],f['y'],f['w'],f['d']),1.0*(ssd/7))
- remaining=wire_loss-4.2*(ssd/7);assert remaining>=0
+  f=F[ref];heat_map(pcb,box(f['x'],f['y'],f['w'],f['d']),1.0*loss_scale)
+ remaining=wire_loss-4.2*loss_scale;assert remaining>=0
  heat_map(pcb,box(0,-48,74,7),remaining*.6)
  for s in car:heat_map(s,box(-20,-44,10,12),remaining*.4/3)
  # Gap between bare PCB and VC: enclosed air conduction + radiation as an effective h=10 W/m²K.

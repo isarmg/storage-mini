@@ -1,0 +1,10 @@
+{
+  "candidate_sha256": "86a9b9d7968929b30de1e91aab9f079ed289c5be9d5b7a6e0c6cb572e7623b3a",
+  "rebuild_sha256": "a926bf4613ac3c2ae341d7fd1fa560a814dd2fdde4817cb829ab3542a03390ef",
+  "exact_track_objects": 1027,
+  "exact_footprint_pad_signatures": 454,
+  "exact_filled_zone_areas": 13,
+  "both_drc_zero_violations_zero_unconnected": true,
+  "rules_unchanged": true,
+  "btb_center_pitch_mm": 30
+}

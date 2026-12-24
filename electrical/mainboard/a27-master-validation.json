@@ -1,0 +1,32 @@
+{
+  "parent": "30ee31217cca735b1e18fcd25aa5bf8a7c9f4c34",
+  "old_pcb_sha256": "21f9035898fe63ab2364b739121b3ffcdc721967e20e95752694a4a6b91ce7c4",
+  "new_pcb_sha256": "86a9b9d7968929b30de1e91aab9f079ed289c5be9d5b7a6e0c6cb572e7623b3a",
+  "original_copper_exact": 965,
+  "original_assigned_pads_exact": 278,
+  "original_unchanged_footprints_geometry": 447,
+  "locally_changed_unassigned_geometry": [
+    "C89",
+    "C91",
+    "C92",
+    "L5",
+    "R206"
+  ],
+  "new_refs": [
+    "R501",
+    "R502"
+  ],
+  "footprints": 454,
+  "pad_objects": 5401,
+  "copper_objects": 1027,
+  "via_objects": 202,
+  "native_edges_exact": true,
+  "pre_shunt_plane_areas_mm2": {
+    "8": 90.470659229904,
+    "12": 90.470659229904
+  },
+  "kelvin_vias_isolated_from_source_pours": true,
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "master_not_powerup_qualified": true
+}

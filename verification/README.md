@@ -7,3 +7,5 @@
 A25盘板真实DRC和电源网回归：[A25电源](../storage/pcb/M2-A25-POWER.md)。静态模型不是电气放行，动态及热实测仍为明确门槛。
 
 A26主板三路供电：[实际局部PCB、原理图、DRC、源重建和名义功率通道](../electrical/mainboard/A26-HOST12.md)。仍无完整主板供电、EC许可、真实线束装配或电气放行。
+
+A27主级局部：[真实DNP PCB、原对象与Kelvin回归、实际BTB30装配净空和保守分时模型](../electrical/mainboard/A27-MASTER12.md)。硬件不放行，EC逻辑单测不等于真实控制器连接。

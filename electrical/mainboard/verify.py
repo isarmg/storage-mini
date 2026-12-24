@@ -14,7 +14,7 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==452
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==454
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
 assert sum(a['side']=='F' for a in p)==205
@@ -49,14 +49,16 @@ front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4
 assert z==25.10 and round(back,4)>=.25 and round(front,4)>=.90
 assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
-assert len(list(board.GetTracks()))==965
+assert len(list(board.GetTracks()))==1027
 from verify_host12_a26 import verify as verify_host12_a26
-verify_host12_a26(board, json.loads((d/'../../design.json').read_text())['shared_mainboard']['storage_data_btb_center_pitch_mm'])
+verify_host12_a26(board, pitch=json.loads((d/'../../design.json').read_text())['shared_mainboard']['storage_data_btb_center_pitch_mm'],allow_master_a27=True)
+from verify_master_a27 import verify as verify_master_a27
+verify_master_a27(board)
 aon.verify(board)
 latch.verify(board)
 ce.verify(board)
-assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)|{t.GetNetname() for t in board.GetTracks() if t.GetNetname().startswith('TRAY')}
-assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)|{t.GetNetname() for t in board.GetTracks() if t.GetNetname().startswith('TRAY')}
+assert {t.GetNetname() for t in board.GetTracks()}|{'BUCK12_PERMIT_LOCAL'}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)|{'BUCK12_EN_SAFE','BUCK12_HO','BUCK12_LO','BUCK12_PRE_SHUNT','BUCK12_PERMIT_LOCAL'}|{t.GetNetname() for t in board.GetTracks() if t.GetNetname().startswith('TRAY')}
+assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)|{'BUCK12_EN_SAFE','BUCK12_HO','BUCK12_LO','BUCK12_PRE_SHUNT','BUCK12_PERMIT_LOCAL'}|{t.GetNetname() for t in board.GetTracks() if t.GetNetname().startswith('TRAY')}
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
 assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) <= -.9999
@@ -136,7 +138,7 @@ for ref,t in trials.items():
     if ref=='Q42':
         assert {z.GetNumber():z.GetNetname() for z in copper}=={'1':'CHG_CE_REQ','2':'CHG_PGND','3':'CHG_CE_N'}
         assert all(tuple(pcbnew.ToMM(v) for v in z.GetSize())==(.9,.7) for z in copper)
-    elif ref not in ('J5','J6','U27','U28','RS1'):assert all(z.GetNetCode()==0 for z in copper),ref
+    elif ref not in ('J5','J6','U27','U28','RS1','QB1','QB2'):assert all(z.GetNetCode()==0 for z in copper),ref
     assert f.GetOrientationDegrees()%360==t.rotation,ref
 for i in range(1,7):
     ref=f'QP{i}'
@@ -385,7 +387,7 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==247
+assert len([x for x in p if x['side']=='B'])==249
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
@@ -448,12 +450,12 @@ assert all(lands[r]['side']=='B' and '49.9 ohm 1%' in refs[r].GetValue() for r i
 assert lands['C218']['side']=='B' and 'GCM1555C1H330JA16D' in refs['C218'].GetValue()
 for r in ('R205','R218'):
     pads={z.GetNumber():z for z in refs[r].Pads()}
-    assert pads['1'].GetNetCode() and not pads['2'].GetNetCode()
+    assert pads['1'].GetNetCode() and pads['2'].GetNetname()==('BUCK12_PRE_SHUNT' if r=='R205' else 'TRAY12_SRC')
 # The two sense-input paths are exactly symmetric before the two outer pads;
 # this is local geometry, not a completed current sensing network.
 lengths=verify_buck12_control(board)
 assert all(abs(lengths['ISNS_'+name]-lengths['VOUT_'+name])<1e-4 for name in ('top','back','R'))
-print('Rear differential filter and VIN bypass candidate checked; shunt-side terminals intentionally unassigned.')
+print('Rear differential filter and VIN bypass candidate checked; A27 shunt-side terminals routed with source-pour exclusion; full switching stage not closed.')
 
 print('Zone review: moved copper opens cleanly; mechanical boundaries retained, rear VIN bypass verified.')
 
@@ -519,18 +521,22 @@ gaps={'boot_standby_y':yz(zone('BOOT_NVME'),zone('STBY')),
       'buck_cpu_vrm':physical_gap(zone('12V'),zone('CPU_VRM')),
       'buck_usb4_dp':physical_gap(zone('12V'),zone('USB4_DP'))}
 assert gaps['boot_standby_y']>=4.7 and gaps['standby_charge_y']>=3.5
-assert gaps['buck_dram']>=3.8 and gaps['buck_cpu_vrm']>=2.3 and gaps['buck_usb4_dp']>=4.3
+assert gaps['buck_dram']>=3.8 and gaps['buck_cpu_vrm']>=2.3
+# Larger L5 actual nominal body clearance to U16 is 2.95mm, not the old 4.3mm routing reserve.
+# Preserve that original reserve for every other 12V component, and retain full DRC rules.
+assert physical_gap([x for x in zone('12V') if x['ref']!='L5'],zone('USB4_DP'))>=4.3
+assert abs(gaps['buck_usb4_dp']-2.95)<1e-6
 print('Zone-to-zone body gaps (mm):',{k:round(v,3) for k,v in gaps.items()},
       'minimum moved F.Cu edge distance:',(round(min(edge)[0],4),*min(edge)[1:]))
 
 # Bourns SRP1038AA recommended land pattern (p.1): 12.5 mm overall,
 # 5.4 mm inner gap, 3.5 mm height, two equal pads. No final switch net yet.
 l5=refs['L5']
-assert 'SRP1038AA-4R7M' in l5.GetValue()
-assert (lands['L5']['w'],lands['L5']['d'],lands['L5']['h'])==(11.3,10.3,4.0)
-assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l5.GetPosition()),*z.GetSize())) for z in l5.Pads()}=={'1':(-4.475,0.,3.55,3.5),'2':(4.475,0.,3.55,3.5)}
-assert all(not z.GetNetCode() for z in l5.Pads())
-print('Bourns 4.7 uH candidate: exact two-pad geometry, 4 mm maximum height, unqualified power stage.')
+assert 'SRP1238A-6R8M' in l5.GetValue()
+assert (lands['L5']['w'],lands['L5']['d'],lands['L5']['h'])==(14,14,3.5)
+assert {z.GetNumber():tuple(round(pcbnew.ToMM(v),4) for v in (*tuple(z.GetPosition()-l5.GetPosition()),*z.GetSize())) for z in l5.Pads()}=={'1':(-5.55,0.,3.1,5.0),'2':(5.55,0.,3.1,5.0)}
+assert {z.GetNumber():z.GetNetname() for z in l5.Pads()}=={'1':'BUCK12_PRE_SHUNT','2':''}
+print('Bourns 6.8 uH candidate: exact two-pad geometry, 3.5 mm maximum height, cold-side output copper only.')
 
 # BQ25756 L4: manufacturer land pattern, not a generic XAL1030 envelope.
 l4=refs['L4']
@@ -632,7 +638,7 @@ for ref, nets in CAPS.items():
     power=pads[str(2-nets.index('CHG_PGND'))]
     assert any(not isinstance(t,pcbnew.PCB_VIA) and t.GetLayer()==pcbnew.F_Cu and t.GetNetname()==power.GetNetname() and power.GetPosition() in (t.GetStart(),t.GetEnd()) for t in board.GetTracks())
 assert 228 < charge['In1_ground_mm2'] < 230
-assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==189
+assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==202
 print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')
 
 # Coilcraft document 587-2: actual F.Cu land outlines after rotation,

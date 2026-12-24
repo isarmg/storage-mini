@@ -1,6 +1,6 @@
 # Storage Mini · SM128-L50
 
-**热仿真：** [10°C恒温顶盖、三层12盘和相变片接触稳态分析](thermal/README.md)（BTB30几何基线，空间FVM热筛查）。
+**现行设计功率：CPU30W、每盘8W共12盘、顶盖10°C。** [最新热仿真](thermal/TARGET30-8.md) · [新电气预算及未放行条件](electrical/mainboard/A27-8W-30W-BUDGET.md)。CPU铜板+相变片、铜桥/VC相变片。
 
 **现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
 
@@ -11,6 +11,7 @@
 | M.2 | 2280，每层4纵，共12块；每层 12 V→3.3 V | 母座插合、TIM、4 mm层高、实板高速验证 |
 | E1.S | 5.9 mm 薄型，保留旧双层、6mm层高独立待验证方案，平面每层3块；各槽原生 12 V | **尚未验证能装进 6 mm 层高**，硬盘板需要端部连接器布局、料号与公差复核 |
 
+- [A27 主12V局部电路：真实磁件、Kelvin与默认停机](electrical/mainboard/A27-MASTER12.md)
 - [A26 主板三路独立12V供电实布、局部原理图及线束边界](electrical/mainboard/A26-HOST12.md)
 - [A25 真实12V→3.3V及四盘独立保护](storage/pcb/M2-A25-POWER.md) · [真实局部STEP](mechanical/fpc/A25-122-VC-three-bridge-stack.step)
 - [128 mm 外壳 CAD](mechanical/enclosure/README.md) · [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)

@@ -112,6 +112,9 @@ def verify(board):
     port=pads(board)
     expected={key:name for name,seq in SCHEME.items() for key in seq}
     actual={key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME and (z.GetNetname()!='GND' or key[0] in {k[0] for k in expected})}
+    # A27 grounds U9 PFM/SYNC and unused VCCX; old pins remain exact.
+    if actual.get(('U9','16'))=='GND' and actual.get(('U9','18'))=='GND':
+        expected.update({('U9','16'):'GND',('U9','18'):'GND'})
     assert actual==expected,(actual,expected)
     def q(xy):
         pt=mm(xy)

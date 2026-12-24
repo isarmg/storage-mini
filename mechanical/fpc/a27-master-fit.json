@@ -1,0 +1,432 @@
+{
+  "status": "actual_current_STEP_nominal_collision_check_not_production_qualification",
+  "stack_sha256": "613825ff9ac1298b75ab2fd5a7d28b4c145220838403a78afe337369eba488e6",
+  "power_corridor_sha256": "8f19fde5ebb8e6c061f2bcbf3d501f8a2ec8e940791ec2e19aeb61fe67ae7e06",
+  "shell_fit_sha256": "34c309b5cd0dacdd60dc4ef716f17e9652982f366cb75511cd9d1c4ea011c527",
+  "placement_sha256": "b496def288babed5dae394ff43eac3f3fc13a24839195be0466aeaeec1e26b0c",
+  "parts": [
+    {
+      "ref": "L5",
+      "side": "F",
+      "center_mm": [
+        37.8,
+        23.0
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        14,
+        14,
+        3.5
+      ],
+      "z_span_mm": [
+        25.1,
+        28.6
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 1.4,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 17.196908,
+        "carrier_1": 39.364958,
+        "carrier_2": 40.358394,
+        "carrier_3": 42.190046,
+        "VC_nominal_1": 1.4,
+        "VC_nominal_2": 7.4,
+        "VC_nominal_3": 13.4,
+        "carrier_insulator_1": 39.347172,
+        "carrier_insulator_2": 40.311288,
+        "carrier_insulator_3": 42.116505,
+        "copper_independent_bridge_1": 82.370201,
+        "copper_independent_bridge_2": 7.513322,
+        "copper_independent_bridge_3": 25.527436,
+        "data_FPC_1": 84.103983,
+        "data_FPC_2": 71.452642,
+        "data_FPC_3": 69.2,
+        "power_vertical_and_bends_only_1": 77.280415,
+        "power_vertical_and_bends_only_2": 88.34768,
+        "power_vertical_and_bends_only_3": 85.891283
+      }
+    },
+    {
+      "ref": "C89",
+      "side": "F",
+      "center_mm": [
+        55,
+        36.5
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        3.2,
+        1.6,
+        1.5
+      ],
+      "z_span_mm": [
+        25.1,
+        26.6
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 3.4,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 5.246783,
+        "carrier_1": 59.586764,
+        "carrier_2": 60.446525,
+        "carrier_3": 61.878772,
+        "VC_nominal_1": 3.4,
+        "VC_nominal_2": 9.4,
+        "VC_nominal_3": 15.4,
+        "carrier_insulator_1": 59.568301,
+        "carrier_insulator_2": 60.408463,
+        "carrier_insulator_3": 61.822184,
+        "copper_independent_bridge_1": 105.039005,
+        "copper_independent_bridge_2": 5.4,
+        "copper_independent_bridge_3": 25.767481,
+        "data_FPC_1": 113.399162,
+        "data_FPC_2": 97.649219,
+        "data_FPC_3": 89.506257,
+        "power_vertical_and_bends_only_1": 102.608784,
+        "power_vertical_and_bends_only_2": 117.218653,
+        "power_vertical_and_bends_only_3": 114.394985
+      }
+    },
+    {
+      "ref": "C91",
+      "side": "F",
+      "center_mm": [
+        50,
+        37.5
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        3.2,
+        1.6,
+        1.5
+      ],
+      "z_span_mm": [
+        25.1,
+        26.6
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 3.4,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 10.168583,
+        "carrier_1": 60.219528,
+        "carrier_2": 61.070382,
+        "carrier_3": 62.488331,
+        "VC_nominal_1": 3.4,
+        "VC_nominal_2": 9.4,
+        "VC_nominal_3": 15.4,
+        "carrier_insulator_1": 60.201258,
+        "carrier_insulator_2": 61.032708,
+        "carrier_insulator_3": 62.432295,
+        "copper_independent_bridge_1": 100.052344,
+        "copper_independent_bridge_2": 5.404855,
+        "copper_independent_bridge_3": 21.908609,
+        "data_FPC_1": 111.171804,
+        "data_FPC_2": 96.618683,
+        "data_FPC_3": 90.062034,
+        "power_vertical_and_bends_only_1": 101.841359,
+        "power_vertical_and_bends_only_2": 115.23156,
+        "power_vertical_and_bends_only_3": 112.580249
+      }
+    },
+    {
+      "ref": "C92",
+      "side": "F",
+      "center_mm": [
+        42.0,
+        31.5
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        3.2,
+        1.6,
+        1.5
+      ],
+      "z_span_mm": [
+        25.1,
+        26.6
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 3.4,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 18.383993,
+        "carrier_1": 54.190128,
+        "carrier_2": 55.134109,
+        "carrier_3": 56.700705,
+        "VC_nominal_1": 3.4,
+        "VC_nominal_2": 9.4,
+        "VC_nominal_3": 15.4,
+        "carrier_insulator_1": 54.169826,
+        "carrier_insulator_2": 55.092377,
+        "carrier_insulator_3": 56.638944,
+        "copper_independent_bridge_1": 92.058514,
+        "copper_independent_bridge_2": 9.569221,
+        "copper_independent_bridge_3": 24.147017,
+        "data_FPC_1": 101.656136,
+        "data_FPC_2": 88.260807,
+        "data_FPC_3": 83.9,
+        "power_vertical_and_bends_only_1": 93.779862,
+        "power_vertical_and_bends_only_2": 105.892929,
+        "power_vertical_and_bends_only_3": 103.389131
+      }
+    },
+    {
+      "ref": "R206",
+      "side": "F",
+      "center_mm": [
+        39.6,
+        11.7
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        1,
+        0.5,
+        0.42
+      ],
+      "z_span_mm": [
+        25.1,
+        25.520000000000003
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 4.48,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 21.9,
+        "carrier_1": 35.288028,
+        "carrier_2": 36.897221,
+        "carrier_3": 39.364513,
+        "VC_nominal_1": 4.48,
+        "VC_nominal_2": 10.48,
+        "VC_nominal_3": 16.48,
+        "carrier_insulator_1": 35.250715,
+        "carrier_insulator_2": 36.828968,
+        "carrier_insulator_3": 39.27,
+        "copper_independent_bridge_1": 90.831439,
+        "copper_independent_bridge_2": 13.112986,
+        "copper_independent_bridge_3": 43.99335,
+        "data_FPC_1": 85.603732,
+        "data_FPC_2": 69.728035,
+        "data_FPC_3": 64.65902,
+        "power_vertical_and_bends_only_1": 74.953815,
+        "power_vertical_and_bends_only_2": 89.204397,
+        "power_vertical_and_bends_only_3": 86.292667
+      }
+    },
+    {
+      "ref": "R501",
+      "side": "B",
+      "center_mm": [
+        50.3,
+        15.4
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        1,
+        0.5,
+        0.42
+      ],
+      "z_span_mm": [
+        23.08,
+        23.5
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 1.08,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 11.2,
+        "carrier_1": 39.492724,
+        "carrier_2": 41.231969,
+        "carrier_3": 43.731856,
+        "VC_nominal_1": 6.5,
+        "VC_nominal_2": 12.5,
+        "VC_nominal_3": 18.5,
+        "carrier_insulator_1": 39.449148,
+        "carrier_insulator_2": 41.161089,
+        "carrier_insulator_3": 43.637544,
+        "copper_independent_bridge_1": 101.655989,
+        "copper_independent_bridge_2": 8.528775,
+        "copper_independent_bridge_3": 43.001435,
+        "data_FPC_1": 95.622029,
+        "data_FPC_2": 77.688947,
+        "data_FPC_3": 68.757345,
+        "power_vertical_and_bends_only_1": 82.315551,
+        "power_vertical_and_bends_only_2": 98.832687,
+        "power_vertical_and_bends_only_3": 95.65511
+      }
+    },
+    {
+      "ref": "R502",
+      "side": "B",
+      "center_mm": [
+        52.4,
+        15.4
+      ],
+      "body_max_or_nominal_envelope_mm": [
+        1,
+        0.5,
+        0.42
+      ],
+      "z_span_mm": [
+        23.08,
+        23.5
+      ],
+      "VC_plane_or_battery_nominal_clearance_mm": 1.08,
+      "overlaps_mm3": {
+        "P7_shell_full": 0.0,
+        "carrier_1": 0.0,
+        "carrier_2": 0.0,
+        "carrier_3": 0.0,
+        "VC_nominal_1": 0.0,
+        "VC_nominal_2": 0.0,
+        "VC_nominal_3": 0.0,
+        "carrier_insulator_1": 0.0,
+        "carrier_insulator_2": 0.0,
+        "carrier_insulator_3": 0.0,
+        "copper_independent_bridge_1": 0.0,
+        "copper_independent_bridge_2": 0.0,
+        "copper_independent_bridge_3": 0.0,
+        "data_FPC_1": 0.0,
+        "data_FPC_2": 0.0,
+        "data_FPC_3": 0.0,
+        "power_vertical_and_bends_only_1": 0.0,
+        "power_vertical_and_bends_only_2": 0.0,
+        "power_vertical_and_bends_only_3": 0.0
+      },
+      "gaps_mm": {
+        "P7_shell_full": 9.1,
+        "carrier_1": 39.702677,
+        "carrier_2": 41.433109,
+        "carrier_3": 43.92155,
+        "VC_nominal_1": 6.5,
+        "VC_nominal_2": 12.5,
+        "VC_nominal_3": 18.5,
+        "carrier_insulator_1": 39.659331,
+        "carrier_insulator_2": 41.362574,
+        "carrier_insulator_3": 43.827646,
+        "copper_independent_bridge_1": 103.748783,
+        "copper_independent_bridge_2": 8.5,
+        "copper_independent_bridge_3": 43.734388,
+        "data_FPC_1": 97.100682,
+        "data_FPC_2": 78.705416,
+        "data_FPC_3": 68.996685,
+        "power_vertical_and_bends_only_1": 83.19988,
+        "power_vertical_and_bends_only_2": 100.211626,
+        "power_vertical_and_bends_only_3": 96.970975
+      }
+    }
+  ],
+  "all_nominal_overlap_zero": true,
+  "partial_power_flex_end_transitions_not_qualified": true,
+  "battery_plane_z22_nominal_only": true
+}

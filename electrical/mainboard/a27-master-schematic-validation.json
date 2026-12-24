@@ -1,0 +1,7 @@
+{
+  "physical_pins_all": 63,
+  "physical_assigned_pins": 46,
+  "exact_native_XML_network_match": true,
+  "unassigned_pins": 17,
+  "not_full_circuit_or_powerup_qualified": true
+}
