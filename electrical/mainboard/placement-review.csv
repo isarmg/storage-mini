@@ -27,6 +27,40 @@ R226,B,-48.4,14.7,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 30.1k 0.1% - TS pu
 R227,B,-51.5,8.0,0,1.6,0.8,0.42,CHARGE_CONTROL,Vishay TNPW0603 100k 0.1% 25ppm/K - VAC window top,Resistor_SMD/R_0603_1608Metric,2,land present
 R228,B,-51.5,9.3,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 8.87k 0.1% 25ppm/K - ACUV to ACOV,Resistor_SMD/R_0402_1005Metric,2,land present
 R229,B,-49.6,10.6,0,1,0.5,0.42,CHARGE_CONTROL,Vishay TNPW0402 2.49k 0.1% 25ppm/K - ACOV return,Resistor_SMD/R_0402_1005Metric,2,land present
+C344,B,-27.5,-41,0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C345,B,-30.5,-41,0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C346,B,27.5,-41,0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C347,B,30.5,-41,0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C510,B,-33.75,-39.8,90.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C511,B,-28.65,-35.4,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C512,B,-26.95,-46.25,0.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C513,B,-31.2,-35.5,270.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C514,B,-26.95,-35.7,270.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C515,B,-29.05,-46.95,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C516,B,-31.65,-46.85,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C517,B,-33.5,-46.6,90.0,0.8,1.6,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C518,B,-29.45,-43.25,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C519,B,-24.2,-37.5,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C520,B,-26.45,-33.75,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C530,B,23.5,-38.8,90.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C531,B,29.35,-35.4,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C532,B,30.55,-46.5,90.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C533,B,26.8,-35.5,0.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C534,B,31.05,-35.7,270.0,0.5,1,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C535,B,28.95,-46.2,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C536,B,26.95,-46.9,180.0,1,0.5,0.55,CLOCK_A30,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+C537,B,24.75,-47.85,90.0,0.8,1.6,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C538,B,28.05,-43.25,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C539,B,33.55,-35.0,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C540,B,31.55,-33.25,0.0,1.6,0.8,0.95,CLOCK_A30,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+FB20,B,-32.0,-43.0,0.0,1,0.5,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+FB21,B,-26.0,-39.0,0.0,1,0.5,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+FB22,B,-29.0,-34.25,0.0,1,0.5,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+FB23,B,26.0,-43.0,90.0,0.5,1,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+FB24,B,32.0,-39.0,0.0,1,0.5,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+FB25,B,29.0,-33.75,0.0,1,0.5,0.55,CLOCK_A30,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R520,B,29.0,-47.7,0.0,1,0.5,0.5,CLOCK_A30,1k 1% / unused OE pins high / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R521,B,24.1,-44.2,0.0,1,0.5,0.5,CLOCK_A30,10k 1% / SMBus address high / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 C436,B,0,31,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C437,B,4,32,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C438,B,19,21.5,0,1,0.5,0.55,CONTROL,Logic bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
@@ -214,8 +248,6 @@ C359,B,-46.2,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor
 C360,B,-42.4,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C340,B,-40.5,-41.6,0,1.6,0.8,0.95,TRAY_A,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
 C341,B,-43.75,-41.6,0,1.6,0.8,0.95,TRAY_A,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
-C344,B,-27.5,-41,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
-C345,B,-30.5,-41,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C472,B,-34.0,-33.2,0.0,1,0.5,0.55,TRAY_A,6.8nF 25V X7R / slew candidate / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
 R301,B,-33,-36.3,0,1,0.5,0.5,TRAY_A,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R302,B,-35,-36.3,0,1,0.5,0.5,TRAY_A,10k 1% / tray enable default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -226,8 +258,6 @@ R474,B,-35.0,-37.7,0.0,1,0.5,0.5,TRAY_A,909R 1% / local OCP screening / DNP,Resi
 U29,B,-36,-39.8,0,2.4,2.15,1.1,TRAY_A,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
 C342,B,40.5,-27.95,0,1.6,0.8,0.95,TRAY_B,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
 C343,B,43.75,-27.95,0,1.6,0.8,0.95,TRAY_B,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
-C346,B,27.5,-41,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
-C347,B,30.5,-41,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C482,B,42.5,-30.0,0.0,1,0.5,0.55,TRAY_B,6.8nF 25V X7R / slew candidate / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
 R304,B,33,-36.3,0,1,0.5,0.5,TRAY_B,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R305,B,35,-36.3,0,1,0.5,0.5,TRAY_B,10k 1% / tray enable default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -327,6 +357,12 @@ C224,F,-49.8,27.9,90,0.9,1.7,1.1,CHARGE_CONTROL,Murata GRM188D72A105KE01D - 1uF 
 F1,F,-19.1,25.85,0,6.35,2.8,2.8,CHG_ISO,charge fuse / interrupt and rating TBD / Littelfuse 0451005.MRL / P2 trial,Fuse/Fuse_Littelfuse-NANO2-451_453,2,land present
 Q41,F,-34,45.5,0,3.4,3.4,0.9,CHG_ISO,reverse block / common drain 5 / CSD19538Q3A / P2 trial,SM128_TI/TI_DNH0008A,17,land present
 U40,F,-29,46,0,4,4,1,CHG_ISO,TPS26633RGER option / charger isolation,Package_DFN_QFN/Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,29,land present
+R10,F,-30,-46,0,1,0.5,0.42,CLOCK_A30,4.7k 1% / refclk CKPWRGD_PD default low / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R11,F,26,-46,0,1,0.5,0.42,CLOCK_A30,4.7k 1% / refclk CKPWRGD_PD default low / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R12,F,30,-46,0,1,0.5,0.42,CLOCK_A30,10k 1% / refclk LOS local pull-up / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R9,F,-26,-46,0,1,0.5,0.42,CLOCK_A30,10k 1% / refclk LOS local pull-up / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+U10,F,-29,-41,0,6,6,1.0,CLOCK_A30,Renesas 9DBL0853ANDGI - refclk,SM128_Renesas/NDG48P1_6x6_P0.4_EP4.10,58,land present
+U11,F,29,-41,0,6,6,1.0,CLOCK_A30,Renesas 9DBL0853ANDGI - refclk,SM128_Renesas/NDG48P1_6x6_P0.4_EP4.10,58,land present
 R13,F,-5,31,0,1,0.5,0.42,CONTROL,EC bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R14,F,5,31,0,1,0.5,0.42,CONTROL,EC bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 U12,F,0,36,0,7.1,7.1,0.65,CONTROL,"management / sequencing, EC interface TBD / STM32G0B1CEU6 / P2 trial",Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,65,land present
@@ -404,12 +440,6 @@ U37,F,-4.15,17.7,0,2.65,3.65,1.05,MEM_PWR,VDDQ / settings and startup TBD / TPS6
 J1,F,-30,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
 J2,F,30,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
 J8,F,0,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
-R10,F,-30,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-R11,F,26,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-R12,F,30,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-R9,F,-26,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-U10,F,-29,-41,0,6,6,0.9,PCIE,Renesas 9DBL0853ANDGI - refclk,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm,58,land present
-U11,F,29,-41,0,6,6,0.9,PCIE,Renesas 9DBL0853ANDGI - refclk,Package_DFN_QFN/QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm,58,land present
 R1,F,-45,40,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R2,F,-40,40,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R3,F,-36,40,0,1,0.5,0.42,PD_BIAS,EPR control bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present

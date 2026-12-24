@@ -1,3 +1,6 @@
+# A30 当前主板状态
+[原厂49针REFCLK实际局部电路](A30-REFCLK.md) · [完整正面候选](renders/A30-refclk-populated.png) · [完整背面候选](renders/A30-refclk-populated-back.png) · [U10/U11实际铜层](renders/A30-refclk-copper.png)。485封装、5,463焊盘对象、1,678铜对象；U10/U11仍默认禁用DNP，未接真实时钟输入输出或EC。
+
 # SM128-L50 共用主板 · HX470 P7
 
 **现行热面优化：** [三路保护器实际铜面、过孔与热仿真](../../thermal/tray-heatspread/README.md)。

@@ -1,5 +1,7 @@
 # Storage Mini · SM128-L50
 
+**最新主板A30：** [U10/U11原厂49针真实局部时钟供电、地铜和去耦](electrical/mainboard/A30-REFCLK.md)。[当前正面](electrical/mainboard/renders/A30-refclk-populated.png) · [背面](electrical/mainboard/renders/A30-refclk-populated-back.png) · [实际局部铜层](electrical/mainboard/renders/A30-refclk-copper.png)。仍DNP，不可上电。
+
 **现行层间铜桥：** [每层一个最大连通面积一体式铜框，真实STEP及热仿真](mechanical/fpc/unified-bridge/README.md)，替代原三独立纵向窄铜桥；三片122mm均热板及硬盘、BTB坐标不变。
 
 **最新主板散热铜面：** [U27/U28/U56真实填铜、24过孔、复算温度](thermal/tray-heatspread/README.md)。

@@ -1,0 +1,36 @@
+{
+  "exact_physical": {
+    "footprints": 485,
+    "pad_objects": 5463,
+    "tracks": 1678,
+    "via_flags_exact": true,
+    "zone_outlines": 29,
+    "native_edges_exact": true
+  },
+  "zones_with_XOR": [],
+  "all_other_filled_zone_XOR_zero": true,
+  "all_original_zone_priorities_preserved": true,
+  "allowance_only_historical_F_Cu_corner_rounding": [
+    {
+      "net": "TRAY12_SRC",
+      "origin_mm": [
+        30.0,
+        -55.25
+      ],
+      "absolute_xor_mm2_max": 0.06,
+      "relative_xor_pct_max": 0.08
+    },
+    {
+      "net": "TRAY2_12V",
+      "origin_mm": [
+        31.0,
+        -31.55
+      ],
+      "absolute_xor_mm2_max": 0.012,
+      "relative_xor_pct_max": 0.015
+    }
+  ],
+  "candidate_sha256": "ff92724e3e0e30d38044c75e5db91fa4423f79bae2abdcc52eff4c420cd6f7e7",
+  "rebuilt_sha256": "ed20c29465a350077358c7d0de9cfcb6701ca82d02f5ac2bacd631864c38a26e",
+  "both_native_DRC_0_0": true
+}

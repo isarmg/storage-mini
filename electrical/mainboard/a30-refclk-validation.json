@@ -1,0 +1,263 @@
+{
+  "parent": "c09256b5ec4905be9f87af2770ad2a55d3ec1960",
+  "old_sha256": "74918b47bea8e481dc34de51f93a350b0d5736236b9ed9483febd9c692d7c7de",
+  "new_sha256": "ff92724e3e0e30d38044c75e5db91fa4423f79bae2abdcc52eff4c420cd6f7e7",
+  "old_footprints": 455,
+  "old_untouched_footprint_exact": 445,
+  "old_assigned_pads_exact": 320,
+  "old_copper_exact": 1268,
+  "new_footprint_count": 485,
+  "new_pad_count": 5463,
+  "copper_count": 1678,
+  "new_copper_added": 410,
+  "vias": 320,
+  "old_zone_outlines_exact": true,
+  "new_GND_local": [
+    {
+      "layer": "F.Cu",
+      "area_mm2": 22.9500001847585,
+      "center": [
+        -32.45,
+        -44.45
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "area_mm2": 22.9500001847585,
+      "center": [
+        25.55,
+        -44.45
+      ]
+    },
+    {
+      "layer": "In1.Cu",
+      "area_mm2": 107.02704684783,
+      "center": [
+        -34.5,
+        -46.5
+      ]
+    },
+    {
+      "layer": "In1.Cu",
+      "area_mm2": 103.624483064784,
+      "center": [
+        23.5,
+        -46.5
+      ]
+    }
+  ],
+  "existing_zone_fill": [
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "old_mm2": 77.3170417680615,
+      "new_mm2": 76.583839252488,
+      "preservation_pct": 99.05169352214357
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "F.Cu",
+      "old_mm2": 76.160774303869,
+      "new_mm2": 73.302530346986,
+      "preservation_pct": 96.24709178312831
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "old_mm2": 73.6893822745525,
+      "new_mm2": 71.021459130347,
+      "preservation_pct": 96.37950127704241
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "F.Cu",
+      "old_mm2": 90.8732138126945,
+      "new_mm2": 90.8732138126945,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "F.Cu",
+      "old_mm2": 86.349427041521,
+      "new_mm2": 85.7656886777025,
+      "preservation_pct": 99.32398119614874
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "old_mm2": 76.4243140050175,
+      "new_mm2": 76.4243140050175,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "old_mm2": 2587.256693798986,
+      "new_mm2": 2475.485968877075,
+      "preservation_pct": 95.67995223706261
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "old_mm2": 46.2994952154315,
+      "new_mm2": 46.2994952154315,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "CHG_PGND",
+      "layer": "In1.Cu",
+      "old_mm2": 229.7866675909155,
+      "new_mm2": 229.7866675909155,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "AON_GND",
+      "layer": "In1.Cu",
+      "old_mm2": 203.5889955341145,
+      "new_mm2": 203.5889955341145,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "BUCK12_PRE_SHUNT",
+      "layer": "In3.Cu",
+      "old_mm2": 89.9147550398555,
+      "new_mm2": 89.9147550398555,
+      "preservation_pct": 99.99999999999999
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "In3.Cu",
+      "old_mm2": 74.0574498232855,
+      "new_mm2": 71.9825415735075,
+      "preservation_pct": 97.19824507226606
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "In3.Cu",
+      "old_mm2": 71.7995981489245,
+      "new_mm2": 71.799598149345,
+      "preservation_pct": 100.00000000058566
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "In3.Cu",
+      "old_mm2": 73.5402003998795,
+      "new_mm2": 73.5402003998795,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "In4.Cu",
+      "old_mm2": 3360.2254016182906,
+      "new_mm2": 3308.9845263791626,
+      "preservation_pct": 98.47507624891918
+    },
+    {
+      "net": "TRAY2_12V",
+      "layer": "In5.Cu",
+      "old_mm2": 73.5402003998795,
+      "new_mm2": 73.5402003998795,
+      "preservation_pct": 100.0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "In5.Cu",
+      "old_mm2": 71.7995981489245,
+      "new_mm2": 71.799598149345,
+      "preservation_pct": 100.00000000058566
+    },
+    {
+      "net": "BUCK12_PRE_SHUNT",
+      "layer": "In5.Cu",
+      "old_mm2": 89.9147550398555,
+      "new_mm2": 89.9147550398555,
+      "preservation_pct": 99.99999999999999
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "In5.Cu",
+      "old_mm2": 74.0574498232855,
+      "new_mm2": 72.11331557318,
+      "preservation_pct": 97.37482960222835
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "In6.Cu",
+      "old_mm2": 3360.2254015855547,
+      "new_mm2": 3308.9845263464267,
+      "preservation_pct": 98.47507624890433
+    },
+    {
+      "net": "GND",
+      "layer": "In8.Cu",
+      "old_mm2": 3541.0352729002184,
+      "new_mm2": 3502.711796363379,
+      "preservation_pct": 98.9177324261599
+    }
+  ],
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "live_regulator": false,
+  "actual_CPU_clock_source": false,
+  "qualified_powerup": false,
+  "source_rebuild_exact": {
+    "footprints": 485,
+    "pad_objects": 5463,
+    "tracks": 1678,
+    "via_flags_exact": true,
+    "zone_outlines": 29,
+    "native_edges_exact": true
+  },
+  "source_rebuild_zone_order_audit": {
+    "exact_physical": {
+      "footprints": 485,
+      "pad_objects": 5463,
+      "tracks": 1678,
+      "via_flags_exact": true,
+      "zone_outlines": 29,
+      "native_edges_exact": true
+    },
+    "zones_with_XOR": [
+      {
+        "net": "TRAY12_SRC",
+        "layer": "F.Cu",
+        "zone_origin_mm": [
+          30.0,
+          -55.25
+        ],
+        "priority_before": 0,
+        "priority_after": 0,
+        "candidate_mm2": 76.4243140050175,
+        "rebuilt_mm2": 76.367374660783,
+        "xor_mm2": 0.0569399236625,
+        "added_mm2": 1.528015e-07,
+        "removed_mm2": 0.056939770863,
+        "continuous_outline_count": 1,
+        "same_net_contact_anchors_exact": 10,
+        "different_net_filled_intersection_mm2": 0
+      }
+    ],
+    "all_other_filled_zone_XOR_zero": true,
+    "all_original_zone_priorities_preserved": true,
+    "allowance_only_historical_F_Cu_corner_rounding": [
+      {
+        "net": "TRAY12_SRC",
+        "origin_mm": [
+          30.0,
+          -55.25
+        ],
+        "absolute_xor_mm2_max": 0.06,
+        "relative_xor_pct_max": 0.08
+      },
+      {
+        "net": "TRAY2_12V",
+        "origin_mm": [
+          31.0,
+          -31.55
+        ],
+        "absolute_xor_mm2_max": 0.012,
+        "relative_xor_pct_max": 0.015
+      }
+    ]
+  }
+}

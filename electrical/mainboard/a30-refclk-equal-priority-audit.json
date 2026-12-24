@@ -1,0 +1,126 @@
+{
+  "exact_physical": {
+    "footprints": 485,
+    "pad_objects": 5463,
+    "tracks": 1678,
+    "via_flags_exact": true,
+    "zone_outlines": 29,
+    "native_edges_exact": true
+  },
+  "zones_with_XOR": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        -32.45,
+        -44.45
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 22.738401559405,
+      "rebuilt_mm2": 22.9500001847585,
+      "xor_mm2": 0.2115989800235,
+      "added_mm2": 0.211598848617,
+      "removed_mm2": 1.323635e-07,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 16,
+      "different_net_filled_intersection_mm2": 0
+    },
+    {
+      "net": "TRAY3_12V",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        30.0,
+        -48.3
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 73.302530346986,
+      "rebuilt_mm2": 73.319531437491,
+      "xor_mm2": 0.0170017457915,
+      "added_mm2": 0.0170016157255,
+      "removed_mm2": 1.454265e-07,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 10,
+      "different_net_filled_intersection_mm2": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        -47.0,
+        -44.2
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 71.335016015785,
+      "rebuilt_mm2": 71.021459130347,
+      "xor_mm2": 0.313556903002,
+      "added_mm2": 0.0,
+      "removed_mm2": 0.3135568904615,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 10,
+      "different_net_filled_intersection_mm2": 0
+    },
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        25.55,
+        -44.45
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 22.9500001847585,
+      "rebuilt_mm2": 22.926454176881,
+      "xor_mm2": 0.0235461697325,
+      "added_mm2": 1.347975e-07,
+      "removed_mm2": 0.023546034938,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 16,
+      "different_net_filled_intersection_mm2": 0
+    },
+    {
+      "net": "TRAY1_12V",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        -47.0,
+        -37.25
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 85.7793424384135,
+      "rebuilt_mm2": 85.7656886777025,
+      "xor_mm2": 0.0136547312165,
+      "added_mm2": 2.285305e-07,
+      "removed_mm2": 0.013654507928,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 9,
+      "different_net_filled_intersection_mm2": 0
+    },
+    {
+      "net": "TRAY12_SRC",
+      "layer": "F.Cu",
+      "zone_origin_mm": [
+        30.0,
+        -55.25
+      ],
+      "priority_before": 0,
+      "priority_after": 0,
+      "candidate_mm2": 76.4243140050175,
+      "rebuilt_mm2": 76.367374660783,
+      "xor_mm2": 0.0569399236625,
+      "added_mm2": 1.528015e-07,
+      "removed_mm2": 0.056939770863,
+      "continuous_outline_count": 1,
+      "same_net_contact_anchors_exact": 10,
+      "different_net_filled_intersection_mm2": 0
+    }
+  ],
+  "all_other_filled_zone_XOR_zero": true,
+  "all_original_zone_priorities_preserved": true,
+  "allowance_only_historical_right_front_TRAY12_SRC": null,
+  "candidate_sha256": "6fb7af5669c34d5a2f6f61e5697efc812a21ec502cfae5d06edaf639c8f37870",
+  "rebuilt_sha256": "fe5cd485335f0badb1df65a3a92994b482142dc8d8309338db56bb875aefbab1",
+  "both_native_DRC_0_0": true
+}

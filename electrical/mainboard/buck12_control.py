@@ -138,7 +138,7 @@ def verify(board):
         v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
     ep=port[('U9','25')].GetBoundingBox()
     assert all(ep.Contains(mm(v)) for v in THERMAL_VIAS+((121.2,87.25),(121.2,88.75)))
-    zone,=[z for z in board.Zones() if z.GetNetname()=='GND' and z.GetLayer()==p.In1_Cu]
+    zone,=[z for z in board.Zones() if z.GetNetname()=='GND' and z.GetLayer()==p.In1_Cu and z.GetFilledPolysList(p.In1_Cu).Contains(mm(THERMAL_VIAS[0]))]
     assert zone.GetLayer()==p.In1_Cu and zone.GetNetname()=='GND' and zone.IsFilled()
     filled=zone.GetFilledPolysList(p.In1_Cu)
     assert filled.OutlineCount()==1
