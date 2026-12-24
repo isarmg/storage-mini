@@ -5,6 +5,8 @@ from math import sqrt
 import pcbnew as p
 import lands as L
 import e1s_layout as E
+import power_input as P
+import sys
 
 HERE = Path(__file__).resolve().parent
 G = json.loads((HERE/'../../mechanical/geometry.json').read_text())
@@ -118,7 +120,7 @@ def service(m):
         for i,x in enumerate([-25,-16,-7,2,11],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A2    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        label('REV A3    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -199,6 +201,7 @@ def m2():
         label(f'J{i}   M.2    /    3V3',*t(-12.5 if rot else 12.4,40),.9,angle=rot-90)
         label('1',*t(10,-3.75),.8,angle=rot-90)
     service(True)
+    P.make(sys.modules[__name__])
 
 
 def e1s_outline():
@@ -303,7 +306,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A2' if code == 'M2' else 'A1'
+        rev = 'A3' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)

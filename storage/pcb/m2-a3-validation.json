@@ -1,0 +1,52 @@
+{
+  "added_tracks": 45,
+  "added_vias": 15,
+  "all_old_footprints_preserved": 26,
+  "base": "2426a20fecc03c4fea747f53b6c90c01eef7ee1f",
+  "closest_planar_pair": [
+    "R31",
+    "TP33"
+  ],
+  "enable_pulldown_only": true,
+  "exact_old_clearance_violations": 10,
+  "ground_zone_after": [
+    [
+      "GND",
+      4,
+      4405.971947540096
+    ]
+  ],
+  "ground_zone_before": [
+    [
+      "GND",
+      4,
+      4410.334655947986
+    ]
+  ],
+  "min_new_via_to_face_pad_bbox_clearance_mm": 0.075,
+  "min_nominal_planar_gap_mm": 0.2,
+  "new_drc": 0,
+  "new_refs": [
+    "C31",
+    "C32",
+    "C33",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "TP32",
+    "TP33",
+    "TP34",
+    "U3"
+  ],
+  "old_pads_preserved": 445,
+  "old_tracks_vias_preserved": 195,
+  "outer_and_five_windows_exact": true,
+  "pg_no_pullup": true,
+  "source_and_buck_unconnected": true,
+  "total_footprints": 39,
+  "total_pad_objects": 488,
+  "unconnected_items": 0
+}
