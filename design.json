@@ -76,7 +76,7 @@
     },
     "pcie_switch": false,
     "storage_connection": "CPU directly via controlled-impedance flex and BTB at both ends",
-    "storage_power": "independent protected 12V feeds",
+    "storage_power": "A26 three independent protected 12V feeds J5/J6/J9, master buck and harness not qualified",
     "cpu_package": "FP8",
     "cpu_ballout_verified": false,
     "cpu_land_trial": {
@@ -106,7 +106,33 @@
     "storage_data_btb_center_y_mm": -55,
     "CPU_center_y_mm": -19,
     "LPDDR_center_y_mm": 5,
-    "pcb_flush_lower_edge_y_mm": 61.9
+    "pcb_flush_lower_edge_y_mm": 61.9,
+    "storage_power_a26": {
+      "host_header_count": 3,
+      "header_refs": [
+        "J5",
+        "J6",
+        "J9"
+      ],
+      "isolator_refs": [
+        "U27",
+        "U28",
+        "U56"
+      ],
+      "third_header_xy_mm": [
+        38,
+        -41
+      ],
+      "third_isolator_xy_mm": [
+        38,
+        -48.75
+      ],
+      "source_terminal": "RS1.2 only; RS1.1 and main converter power remain unassigned",
+      "independent_en_default_low": true,
+      "power_flex_partial_corridors_only": true,
+      "host_12V_powerup_qualified": false,
+      "complete_harness_qualified": false
+    }
   },
   "alternative_drive_boards": {
     "m2": {

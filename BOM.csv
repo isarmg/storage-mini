@@ -66,3 +66,8 @@ A25每盘独立eFuse U11-U14,TI TPS259474LRPWR ×4/层,True RCB锁断和过温�
 A25 C51-C56输入MLCC,Murata GRM31C81E226KE11L ×6/层,22uF 25V X6S 1206；DC偏置有效容量要求40uF总值未放行,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31C81E226KE11%22%5D
 A25 C57-C62输出MLCC,Murata GRM31CR61C476ME44L ×6/层,47uF 16V X5R 1206；总有效88-500uF及温度≤85°C待验,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM31CR61C476ME44%22%5D
 A25 C65 VREG5,Murata GRM21BR61C106KE15L 10uF 16V 0805,实际连接；有效≥4.7uF待原厂曲线和实测,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM21BR61C106KE15%22%5D
+A26主板三路12V母座J5/J6/J9,Molex 2053380002 ×3,实际母座及供电铜；U27/U28/U56各独立保护；DNP,https://www.molex.com/en-us/products/part-detail/2053380002
+A26主板三路保护U27/U28/U56,TI TPS259470LRPWR ×3,True RCB主动限流与故障锁断；EN下拉；909R筛选及温升实测未放行,https://www.ti.com/product/TPS25947
+A26配对电源壳端,2053410202 + 2053425028 AWG22,原厂配套候选；前侧柔板端部尚未完成；禁止带电插拔,https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/205/205341/2053410000-PS-000.pdf
+A26宿主输入输出旁路C340–343/C490–491,Murata GRM188R71E105KA12D 1uF 25V X7R ×6,实际焊盘及铜；有效容量及瞬态钳位未放行；DNP,https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM188R71E105KA12%22%5D
+A26功率FPC局部候选,双1.65mm×70µm导体 4×0.2mm外形 ×3,只名义竖段及R1.5弯折；连接器端部与热压降未完成，不是采购定型,

@@ -209,22 +209,37 @@ C331,B,-25.3,-9,0,1.6,0.8,0.95,PHASE_BYPASS,LP6 output ceramic / TBD,Capacitor_S
 C358,B,-50.0,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C359,B,-46.2,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C360,B,-42.4,-5,0,1.6,0.8,0.95,STBY_FILTER,5V standby I/O bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
-C340,B,-40.5,-41.6,0,1.6,0.8,0.95,TRAY_A,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
-C341,B,-43.75,-41.6,0,1.6,0.8,0.95,TRAY_A,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C340,B,-40.5,-41.6,0,1.6,0.8,0.95,TRAY_A,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C341,B,-43.75,-41.6,0,1.6,0.8,0.95,TRAY_A,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
 C344,B,-27.5,-41,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C345,B,-30.5,-41,0,1,0.5,0.55,TRAY_A,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C472,B,-34.0,-33.2,0.0,1,0.5,0.55,TRAY_A,6.8nF 25V X7R / slew candidate / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
 R301,B,-33,-36.3,0,1,0.5,0.5,TRAY_A,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-R302,B,-35,-36.3,0,1,0.5,0.5,TRAY_A,enable default off / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R302,B,-35,-36.3,0,1,0.5,0.5,TRAY_A,10k 1% / tray enable default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 R303,B,-37,-36.3,0,1,0.5,0.5,TRAY_A,reset bias / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R472,B,-42.5,-35.2,0.0,1,0.5,0.5,TRAY_A,100k 0.1% / OVLO top / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R473,B,-40.5,-36.7,0.0,1,0.5,0.5,TRAY_A,10k 0.1% / OVLO bottom / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R474,B,-35.0,-37.7,0.0,1,0.5,0.5,TRAY_A,909R 1% / local OCP screening / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 U29,B,-36,-39.8,0,2.4,2.15,1.1,TRAY_A,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
-C342,B,40.5,-27.95,0,1.6,0.8,0.95,TRAY_B,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
-C343,B,43.75,-27.95,0,1.6,0.8,0.95,TRAY_B,Tray 12V bypass / TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
+C342,B,40.5,-27.95,0,1.6,0.8,0.95,TRAY_B,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C343,B,43.75,-27.95,0,1.6,0.8,0.95,TRAY_B,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
 C346,B,27.5,-41,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C347,B,30.5,-41,0,1,0.5,0.55,TRAY_B,Clock buffer bypass / TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C482,B,42.5,-30.0,0.0,1,0.5,0.55,TRAY_B,6.8nF 25V X7R / slew candidate / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
 R304,B,33,-36.3,0,1,0.5,0.5,TRAY_B,ID sense / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
-R305,B,35,-36.3,0,1,0.5,0.5,TRAY_B,enable default off / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R305,B,35,-36.3,0,1,0.5,0.5,TRAY_B,10k 1% / tray enable default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 R306,B,37,-36.3,0,1,0.5,0.5,TRAY_B,reset bias / TBD,Resistor_SMD/R_0402_1005Metric,2,land present
+R482,B,35.0,-31.0,0.0,1,0.5,0.5,TRAY_B,100k 0.1% / OVLO top / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R483,B,35.0,-29.5,0.0,1,0.5,0.5,TRAY_B,10k 0.1% / OVLO bottom / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R484,B,42.0,-34.0,0.0,1,0.5,0.5,TRAY_B,909R 1% / local OCP screening / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 U30,B,36,-39.5,0,2.4,2.15,1.1,TRAY_B,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,Package_TO_SOT_SMD/SOT-353_SC-70-5,5,land present
+C490,B,35.0,-51.75,0.0,1.6,0.8,0.95,TRAY_C,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C491,B,41.0,-51.25,0.0,1.6,0.8,0.95,TRAY_C,1uF 25V X7R 0603 / local 12V bypass / DNP,Capacitor_SMD/C_0603_1608Metric,2,land present
+C492,B,41.5,-47.25,0.0,1,0.5,0.55,TRAY_C,6.8nF 25V X7R / slew candidate / DNP,Capacitor_SMD/C_0402_1005Metric,2,land present
+R491,B,34.0,-50.25,0.0,1,0.5,0.5,TRAY_C,10k 1% / tray enable default OFF / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R492,B,34.0,-47.75,0.0,1,0.5,0.5,TRAY_C,100k 0.1% / OVLO top / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R493,B,34.0,-46.25,0.0,1,0.5,0.5,TRAY_C,10k 0.1% / OVLO bottom / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
+R494,B,42.0,-49.75,0.0,1,0.5,0.5,TRAY_C,909R 1% / local OCP screening / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 C430,B,35,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C431,B,39,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C432,B,42,39,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
@@ -418,6 +433,8 @@ L6,F,-48.5,-5,0,4,4,2.1,STBY,Coilcraft XAL4020 standby,Inductor_SMD/L_Coilcraft_
 U14,F,-43.75,-4.9,0,3,3,1.0,STBY,"TI TPS56637, standby 5V candidate",SM128_TI/TI_RPA0010A,15,land present
 U27,F,-39,-37.7,0,2.1,2.1,1,TRAY_A,12V tray isolation / TPS259470LRPWR / P2 trial,SM128_TI/TI_RPW0010A,30,land present
 U28,F,39,-32,0,2.1,2.1,1,TRAY_B,12V tray isolation / TPS259470LRPWR / P2 trial,SM128_TI/TI_RPW0010A,30,land present
+J9,F,38,-41,90.0,8.4,9.2,2.6,TRAY_C,12V tray C dedicated / Molex 205338-0002 / DNP,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
+U56,F,38,-48.75,0.0,2.1,2.1,1,TRAY_C,TPS259470LRPWR / tray C isolation / DNP,SM128_TI/TI_RPW0010A,30,land present
 C208,F,34.5,45.05,0,1,0.5,0.5,USB4_DP,USB4 retimer local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present
 C209,F,34.5,49.7,0,1,0.5,0.5,USB4_DP,USB4 retimer local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present
 C210,F,26.2,37.8,0,1,0.5,0.5,USB4_DP,CCG8S local bypass reservation,Capacitor_SMD/C_0402_1005Metric,2,land present

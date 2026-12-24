@@ -7,6 +7,7 @@
 | M.2 | 2280，每层4纵，共12块；每层 12 V→3.3 V | 母座插合、TIM、4 mm层高、实板高速验证 |
 | E1.S | 5.9 mm 薄型，保留旧双层、6mm层高独立待验证方案，平面每层3块；各槽原生 12 V | **尚未验证能装进 6 mm 层高**，硬盘板需要端部连接器布局、料号与公差复核 |
 
+- [A26 主板三路独立12V供电实布、局部原理图及线束边界](electrical/mainboard/A26-HOST12.md)
 - [A25 真实12V→3.3V及四盘独立保护](storage/pcb/M2-A25-POWER.md) · [真实局部STEP](mechanical/fpc/A25-122-VC-three-bridge-stack.step)
 - [128 mm 外壳 CAD](mechanical/enclosure/README.md) · [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)
 - [硬盘板与 CPU 直连](storage/DRIVE-BOARDS.md)
@@ -14,7 +15,7 @@
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
 
-PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A25硬盘板与A24主板三层102mm G4正面SMT短盘板、三独立铜桥与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
+PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A25硬盘板与A26主板三层102mm G4正面SMT短盘板、三独立铜桥与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（CadQuery、matplotlib、Pillow + Noto Sans CJK 字体）。
 

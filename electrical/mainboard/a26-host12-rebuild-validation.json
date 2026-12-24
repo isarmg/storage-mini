@@ -1,0 +1,9 @@
+{
+  "candidate_sha256": "7fea778d8cdf2b9f55c0d296e1de8a17e744b873bafada93ab31bcecaea585d8",
+  "rebuild_sha256": "051e9191d52fd8161704644b10c0542eb8a989c3dc6f4de60ddc5c3851b42487",
+  "exact_track_objects": 965,
+  "exact_footprint_pad_signatures": 452,
+  "exact_filled_zone_areas": 7,
+  "both_drc_zero_violations_zero_unconnected": true,
+  "rules_unchanged": true
+}

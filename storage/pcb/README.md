@@ -46,3 +46,5 @@ kicad-cli pcb render -w 1584 -h 1584 --zoom 0.87 --background opaque -o E1S.png 
 ```
 
 `verify.py` 直接读回板框、孔位、两面焊盘、盘体间隔、电源网络、铜线类别和铺地，输出基于壳体内法向的净空。负值表示冲突。若仅重建 E1.S，先另存手工修改，再运行 `python build.py --only E1S`，需保留当前封装库。要同时重建两板则运行 `python build.py`。它会调用 `lands.py` 并覆盖两块 PCB、封装和简化模型。
+
+[A26低阻反灌保护初筛](M2-A26-LOW-RCB-SCREEN.md)仅作选型证据；现行A25真实盘板及所有安全DNP不变。

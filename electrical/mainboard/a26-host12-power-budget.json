@@ -1,0 +1,132 @@
+{
+  "status": "engineering_screen_not_powerup_qualified",
+  "assumed_plane_temperature_C": 80,
+  "copper_thickness_mm": {
+    "In4": 0.018,
+    "In6": 0.018,
+    "In8": 0.018,
+    "B": 0.035
+  },
+  "screen_current_A_each": 3.0,
+  "source_plane_screen": [
+    {
+      "mesh_mm": 0.5,
+      "cells": 27266,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.035702253282430006,
+        0.02932167860730467,
+        0.031045664674123858
+      ],
+      "max_drop_V": 0.035748577058682784
+    },
+    {
+      "mesh_mm": 0.25,
+      "cells": 109120,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.03505114208089412,
+        0.028761927387815557,
+        0.030396473522143162
+      ],
+      "max_drop_V": 0.03511700469899073
+    }
+  ],
+  "return_plane_screen": [
+    {
+      "mesh_mm": 0.5,
+      "cells": 24756,
+      "excluded_island_cells": 16,
+      "drop_V_by_layer": [
+        0.047814350805119775,
+        0.03823276315813621,
+        0.03958964941847529
+      ],
+      "max_drop_V": 0.04809663453258614
+    },
+    {
+      "mesh_mm": 0.25,
+      "cells": 99270,
+      "excluded_island_cells": 0,
+      "drop_V_by_layer": [
+        0.04699585078107008,
+        0.03810796223997902,
+        0.039468260130590065
+      ],
+      "max_drop_V": 0.04746182447601986
+    }
+  ],
+  "wire_AWG22_loop_ohm_0p4m_80C_est": 0.026446120000000004,
+  "connector_4contact_40mOhm_each_screen_ohm": 0.16,
+  "two_efuse_hot_max_ohm": 0.09,
+  "power_flex_1p65mm_70um_100mm_each_conductor_loop_est_ohm": 0.03689424727272727,
+  "supply_power_screen": [
+    {
+      "source_V": 12,
+      "layers": [
+        {
+          "layer": 1,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36568936489338205,
+          "input_A": 2.8682205701185595,
+          "input_source_W": 34.418646841422714,
+          "buck_input_V": 10.95112224133921
+        },
+        {
+          "layer": 2,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36063033048199217,
+          "input_A": 2.864030492515411,
+          "input_source_W": 34.368365910184934,
+          "buck_input_V": 10.967143736973664
+        },
+        {
+          "layer": 3,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36162861182363837,
+          "input_A": 2.8648552658396875,
+          "input_source_W": 34.378263190076254,
+          "buck_input_V": 10.963986367138753
+        }
+      ],
+      "total_12V_source_W": 103.1652759416839,
+      "CPU_not_included": true
+    },
+    {
+      "source_V": 11.4,
+      "layers": [
+        {
+          "layer": 1,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36568936489338205,
+          "input_A": 3.054587821971067,
+          "input_source_W": 34.82230117047016,
+          "buck_input_V": 10.282969719372343
+        },
+        {
+          "layer": 2,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36063033048199217,
+          "input_A": 3.0494562955080258,
+          "input_source_W": 34.763801768791495,
+          "buck_input_V": 10.300273568360549
+        },
+        {
+          "layer": 3,
+          "load_W_at_buck_input": 31.410234078491992,
+          "assumed_series_ohm": 0.36162861182363837,
+          "input_A": 3.05046598738305,
+          "input_source_W": 34.77531225616677,
+          "buck_input_V": 10.296864219567443
+        }
+      ],
+      "total_12V_source_W": 104.36141519542844,
+      "CPU_not_included": true
+    }
+  ],
+  "host_L5_48to12V_worst_L_minus20_ripple_A_pp": 6.039911736756487,
+  "host_RS1_5mOhm_min_ideal_peak_trip_A": 9.702970297029704,
+  "A25_board_unchanged": true,
+  "capacitors_dc_bias_and_harness_thermal_qualified": false,
+  "host_12V_min_peak_current_at_three_layer_11p4V_A": 12.174465973240386
+}

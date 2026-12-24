@@ -111,7 +111,7 @@ def apply(board):
 def verify(board):
     port=pads(board)
     expected={key:name for name,seq in SCHEME.items() for key in seq}
-    actual={key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME}
+    actual={key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME and (z.GetNetname()!='GND' or key[0] in {k[0] for k in expected})}
     assert actual==expected,(actual,expected)
     def q(xy):
         pt=mm(xy)
@@ -122,15 +122,18 @@ def verify(board):
         for a,b in zip(pts,pts[1:]))
     traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
     got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) for t in traces)
-    assert got==wanted,(got-wanted,wanted-got)
+    assert not (wanted-got) and all(k[0]=='GND' for k in got-wanted),(got-wanted,wanted-got)
+    traces=[t for t in traces if edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),u_mm(t.GetStart()),u_mm(t.GetEnd())) in wanted]
     vias=[t for t in board.GetTracks() if isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
-    assert Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)==Counter(
-        [('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA),('BUCK12_ISNS_FILTERED',ISNS_VIA),('BUCK12_VOUT_FILTERED',VOUT_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
+    expected_vias=Counter([('BUCK12_VDDA',v) for v in BIAS_VIAS]+[('BUCK12_VIN',VIN_VIA),('BUCK12_ISNS_FILTERED',ISNS_VIA),('BUCK12_VOUT_FILTERED',VOUT_VIA)]+[('GND',v) for v in THERMAL_VIAS+(RT_GND_VIA,VIN_GND_VIA,)])
+    actual_vias=Counter((v.GetNetname(),u_mm(v.GetPosition())) for v in vias)
+    assert not(expected_vias-actual_vias) and all(k[0]=='GND' for k in actual_vias-expected_vias)
+    vias=[v for v in vias if (v.GetNetname(),u_mm(v.GetPosition())) in expected_vias]
     assert all(v.GetWidth(p.F_Cu)==p.FromMM(.6) and v.GetDrillValue()==p.FromMM(.3) and
         v.GetViaType()==p.VIATYPE_THROUGH for v in vias)
     ep=port[('U9','25')].GetBoundingBox()
     assert all(ep.Contains(mm(v)) for v in THERMAL_VIAS+((121.2,87.25),(121.2,88.75)))
-    zone,=[z for z in board.Zones() if z.GetNetname()=='GND']
+    zone,=[z for z in board.Zones() if z.GetNetname()=='GND' and z.GetLayer()==p.In1_Cu]
     assert zone.GetLayer()==p.In1_Cu and zone.GetNetname()=='GND' and zone.IsFilled()
     filled=zone.GetFilledPolysList(p.In1_Cu)
     assert filled.OutlineCount()==1

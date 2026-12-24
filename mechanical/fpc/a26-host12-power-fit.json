@@ -1,0 +1,475 @@
+{
+  "status": "partial_vertical_and_bends_only_not_harness_qualified",
+  "existing_A25_data_FPC_nominal_checks": [
+    {
+      "layer": 1,
+      "host_ref": "J1",
+      "disk_ref": "J10",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 17.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.443514,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    },
+    {
+      "layer": 2,
+      "host_ref": "J8",
+      "disk_ref": "J12",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 23.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.575,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    },
+    {
+      "layer": 3,
+      "host_ref": "J2",
+      "disk_ref": "J13",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 29.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.443514,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    }
+  ],
+  "power_vertical_segments": [
+    {
+      "layer": 1,
+      "vertical_envelope_mm": [
+        12.0,
+        -61.45,
+        28.0,
+        16.0,
+        -61.25,
+        33.0
+      ],
+      "partial_route_with_two_bends_mm": [
+        12.0,
+        -61.45,
+        26.4,
+        16.0,
+        -59.85,
+        34.6
+      ],
+      "bend_neutral_radius_mm": 1.5,
+      "R_over_total_FPC_t": 7.5,
+      "copper_candidate_width_each_mm": 1.65,
+      "copper_each_mm": 0.07,
+      "minimum_shell_gap_mm": 0.55,
+      "VC_gap_mm": [
+        0.25,
+        1.4,
+        7.4
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PCB_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_gap_mm": [
+        27.120149,
+        1.819028,
+        1.819028
+      ],
+      "shell_overlap_mm3": 0.0
+    },
+    {
+      "layer": 2,
+      "vertical_envelope_mm": [
+        -18.5,
+        -61.45,
+        28.0,
+        -14.5,
+        -61.25,
+        39.0
+      ],
+      "partial_route_with_two_bends_mm": [
+        -18.5,
+        -61.45,
+        26.4,
+        -14.5,
+        -59.85,
+        40.6
+      ],
+      "bend_neutral_radius_mm": 1.5,
+      "R_over_total_FPC_t": 7.5,
+      "copper_candidate_width_each_mm": 1.65,
+      "copper_each_mm": 0.07,
+      "minimum_shell_gap_mm": 0.55,
+      "VC_gap_mm": [
+        0.25,
+        0.25,
+        1.4
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PCB_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_gap_mm": [
+        0.303171,
+        2.956565,
+        29.65725
+      ],
+      "shell_overlap_mm3": 0.0
+    },
+    {
+      "layer": 3,
+      "vertical_envelope_mm": [
+        -13.5,
+        -61.45,
+        28.0,
+        -9.5,
+        -61.25,
+        45.0
+      ],
+      "partial_route_with_two_bends_mm": [
+        -13.5,
+        -61.45,
+        26.4,
+        -9.5,
+        -59.85,
+        46.6
+      ],
+      "bend_neutral_radius_mm": 1.5,
+      "R_over_total_FPC_t": 7.5,
+      "copper_candidate_width_each_mm": 1.65,
+      "copper_each_mm": 0.07,
+      "minimum_shell_gap_mm": 0.55,
+      "VC_gap_mm": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PCB_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_gap_mm": [
+        3.334885,
+        0.303171,
+        24.632347
+      ],
+      "shell_overlap_mm3": 0.0
+    }
+  ],
+  "host_power_envelopes": [
+    {
+      "ref": "J5",
+      "center_mm": [
+        -48,
+        -37.65,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        -52.2,
+        -42.25,
+        25.1,
+        -43.8,
+        -33.05,
+        27.7
+      ],
+      "top_clearance_mm": 2.299999999999997,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J6",
+      "center_mm": [
+        48,
+        -32,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        43.8,
+        -36.6,
+        25.1,
+        52.2,
+        -27.4,
+        27.7
+      ],
+      "top_clearance_mm": 2.299999999999997,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J9",
+      "center_mm": [
+        38,
+        -41,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        33.8,
+        -45.6,
+        25.1,
+        42.2,
+        -36.4,
+        27.7
+      ],
+      "top_clearance_mm": 2.299999999999997,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "U27",
+      "center_mm": [
+        -39,
+        -37.7,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        -40.05,
+        -38.75,
+        25.1,
+        -37.95,
+        -36.65,
+        26.1
+      ],
+      "top_clearance_mm": 3.8999999999999986,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "U28",
+      "center_mm": [
+        39,
+        -32,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        37.95,
+        -33.05,
+        25.1,
+        40.05,
+        -30.95,
+        26.1
+      ],
+      "top_clearance_mm": 3.8999999999999986,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "U56",
+      "center_mm": [
+        38,
+        -48.75,
+        25.1
+      ],
+      "nominal_ABB_mm": [
+        36.95,
+        -49.8,
+        25.1,
+        39.05,
+        -47.7,
+        26.1
+      ],
+      "top_clearance_mm": 3.8999999999999986,
+      "shell_overlap_mm3": 0.0,
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_FPC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_vertical_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "pairwise_power_vertical_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "AWG22_1p2_to_1p5mm_round_wire_cannot_pass_0p8_to_1mm_VC_gap": true,
+  "annular_upper_lower_bends_modelled": true,
+  "horizontal_end_transition_connector_mating_and_strain_relief_modelled": false,
+  "flex_vendor_current_and_insulation_qualified": false,
+  "reopened_valid_solids": 53
+}
