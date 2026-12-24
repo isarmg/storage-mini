@@ -19,6 +19,8 @@ if not path.is_dir():
 vendor=here/'SM128_TI.pretty'; save_ti_lands(vendor); save_q5a(vendor); save_rpa0010a(vendor); save_rrv0036a(vendor)
 from supervision_lands import save as save_supervision
 save_supervision(vendor)
+from ce_lands import save as save_ce_lands
+save_ce_lands(here/"SM128_Onsemi.pretty")
 import p2_parts, p2_lands, p3_parts, p4_parts, p5_parts, p7_ports
 p3_parts.save(here)
 p4_parts.save(here)
@@ -216,6 +218,7 @@ def add(ref,val,x,y,w,d,h,kind='ic',lib=None,side='F',rot=0,group=''):
         if ref in ('J3','J4'):
             flags|=p.FP_DNP
         f.SetAttributes(f.GetAttributes()|flags)
+    if ref=="R455":f.SetAttributes(f.GetAttributes()|p.FP_DNP)
     f.SetReference(ref);f.SetValue(val);f.SetPosition(xy(x,y))
     B.Add(f)
     if side=='B':f.Flip(f.GetPosition(),True)
@@ -429,6 +432,8 @@ from aon_control import apply as apply_aon_control
 apply_aon_control(B)
 from interlock_latch import apply as apply_interlock_latch
 apply_interlock_latch(B)
+from ce_control import apply as apply_ce_control
+apply_ce_control(B)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[[-38, p7_ports.DATUM+7.5],[38,p7_ports.DATUM+7.5]],pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

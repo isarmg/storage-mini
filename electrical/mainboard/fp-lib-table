@@ -8,4 +8,5 @@
   (lib (name "SM128_P6")(type "KiCad")(uri "${KIPRJMOD}/SM128_P6.pretty")(options "")(descr "P6 vertical side-entry USB-C trials"))
   (lib (name "SM128_P7")(type "KiCad")(uri "${KIPRJMOD}/SM128_P7.pretty")(options "")(descr "JAE mid-mount USB-C SJ122944"))
   (lib (name "SM128_Coilcraft")(type "KiCad")(uri "${KIPRJMOD}/SM128_Coilcraft.pretty")(options "")(descr "Coilcraft manufacturer land patterns"))
+  (lib (name "SM128_Onsemi")(type "KiCad")(uri "${KIPRJMOD}/SM128_Onsemi.pretty")(options "")(descr "Onsemi manufacturer copper lands"))
 )

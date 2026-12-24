@@ -9,7 +9,7 @@ J5,已放置候选焊盘，未接网,Molex 205338-0002,Connector_Molex/Molex_Pic
 J6,已放置候选焊盘，未接网,Molex 205338-0002,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,2,F,48,-32,90,12V harness / outward cable exit
 J7,保留机械占位,Protected battery - current-rated BTB and heavy-copper FPC,envelope_only,0,F,-17,46,0,JAE WP12 缺 SJ131128 推荐焊盘及导电加强脚核验
 Q41,已放置候选焊盘，未接网,CSD19538Q3A,SM128_TI/TI_DNH0008A,5,F,-34,45.5,0,reverse block / common drain 5
-Q42,已放置候选焊盘，未接网,PMF250XNE,Package_TO_SOT_SMD/SOT-323_SC-70,3,B,-40.5,22.65,0,logic MOSFET / drive TBD
+Q42,CE局部实际连接，许可未接,NTS4172NT1G,SM128_Onsemi/NTS4172N_CASE419,3,B,-40.5,22.65,0,CE sink candidate / permission unconnected
 Q43,已放置候选焊盘，未接网,PMF250XNE,Package_TO_SOT_SMD/SOT-323_SC-70,3,B,-38.05,-5.3,0,logic MOSFET / drive TBD
 QB1,已放置候选焊盘，未接网,NVMFS6H858NLT1G,Package_SO/ONSemi_SO-8FL_488AA,5,F,48.95,19.45,270,"12V high side, Vgs pending"
 QB2,已放置候选焊盘，未接网,NVMFS6H848NLT1G,Package_SO/ONSemi_SO-8FL_488AA,5,F,48.6,26.65,270,"12V low side, Vgs pending"

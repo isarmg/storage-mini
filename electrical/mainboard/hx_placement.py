@@ -156,16 +156,17 @@ def peripherals(add):
                               (-13,37.5),(-31,27),(-16,39),(-10,41.6),(-37,-8.6),(-33,-8.6)]):
         passive(f'C{400+i}',('Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass' if i in (0,2) else 'Local AON / monitoring bypass TBD'),x,y,'INTERLOCK',
                 '0603' if i>6 else '0402','B')
-    for i,role in enumerate(('CE AON pull-up 10k trial','CE gate default low','ARM default low','AON reset pull',
+    for i,role in enumerate(('CE AON pull-up 10k 1%','CE gate default low 10k 1%','ARM default low','AON reset pull',
                              'WDO fault pull','PD valid default low','BMS permit default low','temperature default low',
                              'isolation default off','DRV default off','DRV upper divider','DRV lower divider',
                              'eFuse ILIM','eFuse UVLO','eFuse OVP','DRV discharge pull')):
         x,y = [(-46.2,22.8),(-43.6,22.8)][i] if i<2 else (-30.5+3*((i-2)%7),40.7+2*((i-2)//7))
         if i==2: x,y=-18.2,23.8
         if i==3: x,y=-27.5,30.5
-        passive(f'R{310+i}',role+(' / 10k 1%' if i in (2,3) else ' / unqualified'),x,y,'INTERLOCK','0402','B')
+        passive(f'R{310+i}',role+(' / 10k 1%' if i in (2,3) else ' / RC0402FR-0710KL candidate' if i in (0,1) else ' / unqualified'),x,y,'INTERLOCK','0402','B')
     passive('C453','Murata GRM155R71C104KA88D / 100nF X7R 16V Schmitt bypass',-12.8,23.8,'INTERLOCK','0402','B')
     passive('R454','10k 1% / armed output fail-low',-9.1,28.3,'INTERLOCK','0402','B')
+    passive('R455','0 ohm reference test link / DEFAULT DNP',-38,20.5,'INTERLOCK','0402','B')
     # Input and converter-side bulk ceramic reserves. No capacity/voltage claim.
     for i,(x,y) in enumerate([(-43,1.6),(-38.25,1.6),(-32.5,24.5),(-27.6,24.2),
                               (48.5,24.65),(53.1,24.65),(48.5,27),(53.1,27)]):

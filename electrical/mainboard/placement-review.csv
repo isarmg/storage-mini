@@ -102,10 +102,10 @@ C408,B,-10,41.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capac
 C409,B,-38.1,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C410,B,-34.7,-8.6,0,1.6,0.8,0.95,INTERLOCK,Local AON / monitoring bypass TBD,Capacitor_SMD/C_0603_1608Metric,2,land present
 C453,B,-12.8,23.8,0,1,0.5,0.55,INTERLOCK,Murata GRM155R71C104KA88D / 100nF X7R 16V Schmitt bypass,Capacitor_SMD/C_0402_1005Metric,2,land present
-Q42,B,-40.5,22.65,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
+Q42,B,-40.5,22.65,0,2.4,2.2,1.0,INTERLOCK,CE sink candidate / permission unconnected / NTS4172NT1G / P2 trial,SM128_Onsemi/NTS4172N_CASE419,3,land present
 Q43,B,-38.05,-5.3,0,2.4,2.15,1.1,INTERLOCK,logic MOSFET / drive TBD / PMF250XNE / P2 trial,Package_TO_SOT_SMD/SOT-323_SC-70,3,land present
-R310,B,-46.2,22.8,0,1,0.5,0.5,INTERLOCK,CE AON pull-up 10k trial / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
-R311,B,-43.6,22.8,0,1,0.5,0.5,INTERLOCK,CE gate default low / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
+R310,B,-46.2,22.8,0,1,0.5,0.5,INTERLOCK,CE AON pull-up 10k 1% / RC0402FR-0710KL candidate,Resistor_SMD/R_0402_1005Metric,2,land present
+R311,B,-43.6,22.8,0,1,0.5,0.5,INTERLOCK,CE gate default low 10k 1% / RC0402FR-0710KL candidate,Resistor_SMD/R_0402_1005Metric,2,land present
 R312,B,-18.2,23.8,0,1,0.5,0.5,INTERLOCK,ARM default low / 10k 1%,Resistor_SMD/R_0402_1005Metric,2,land present
 R313,B,-27.5,30.5,0,1,0.5,0.5,INTERLOCK,AON reset pull / 10k 1%,Resistor_SMD/R_0402_1005Metric,2,land present
 R314,B,-24.5,40.7,0,1,0.5,0.5,INTERLOCK,WDO fault pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -121,6 +121,7 @@ R323,B,-18.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse UVLO / unqualified,Resistor_SMD/R_
 R324,B,-15.5,42.7,0,1,0.5,0.5,INTERLOCK,eFuse OVP / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R325,B,-12.5,42.7,0,1,0.5,0.5,INTERLOCK,DRV discharge pull / unqualified,Resistor_SMD/R_0402_1005Metric,2,land present
 R454,B,-9.1,28.3,0,1,0.5,0.5,INTERLOCK,10k 1% / armed output fail-low,Resistor_SMD/R_0402_1005Metric,2,land present
+R455,B,-38,20.5,0,1,0.5,0.5,INTERLOCK,0 ohm reference test link / DEFAULT DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 U41,B,-24,29,0,2.2,2.2,0.8,INTERLOCK,TPS3808G33DRVR supervisor / 3.07V,SM128_TI/TI_DRV0006A,9,land present
 U42,B,-18.5,29,0,3,3,1,INTERLOCK,TPS3430 window watchdog,SM128_TI/TI_DRC0010R,21,land present
 U43,B,-13,29,0,3.4,2.4,0.9,INTERLOCK,SN74LVC1G74DCUR arm latch / VSSOP,SM128_TI/TI_DCU0008A,8,land present

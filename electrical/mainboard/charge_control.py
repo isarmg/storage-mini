@@ -49,7 +49,7 @@ KELVIN={
 }
 CM_GROUND_VIAS=((26.65,83.4),(32.35,95.2))
 TS_GROUND_VIA=(25.05,87.55)
-TS_VIA=(25.7,89.9)
+TS_VIA=(25,90.5)
 REGN_TS_VIA=(25.7,88.5)
 INPUT_VIAS={
  'CHG_VAC':((28.1,84.4),(25.35,83.3)),
@@ -96,8 +96,8 @@ def paths(port):
  ('FB lower','CHG_FB',p.B_Cu,.20,[FB_VIA,pad('R223',2)]),
  ('FB upper','CHG_FB',p.B_Cu,.20,[pad('R224',2),(24.25,95.425),(25.8,95.425),pad('R223',2)]),
  ('FB battery','CHG_SRN',p.B_Cu,.20,[KELVIN['CHG_SRN'][0],(20.655,96.2),(21.955,94.9),pad('R224',1)]),
- ('TS escape','CHG_TS',p.F_Cu,.20,[pad('U5',8),(26.0,90.8),(26.0,90.2),TS_VIA]),
- ('TS back','CHG_TS',p.B_Cu,.20,[TS_VIA,pad('R226',1)]),
+ ('TS escape','CHG_TS',p.F_Cu,.20,[pad('U5',8),(26,90.8),(25.8,90.6),TS_VIA]),
+ ('TS back','CHG_TS',p.B_Cu,.20,[TS_VIA,(25.6,90.2),(25.8,90),pad('R226',1)]),
  ('TS divider','CHG_TS',p.B_Cu,.20,[pad('R225',2),(27.11,88.8),pad('R226',1)]),
  ('TS ground','CHG_PGND',p.B_Cu,.20,[pad('R226',2),(28.2,89.7),(28.5,90.0),GROUND_VIAS[1]]),
  ('TS REGN back','CHG_REGN',p.B_Cu,.20,[REGN_TS_VIA,pad('R225',1)]),
@@ -126,7 +126,7 @@ def via_specs(port):
          ('CHG_FBG',(FBG_VIA,)),('CHG_FSW',(FSW_VIA,)),('CHG_ICHG',(ICHG_VIA,)),
          ('CHG_ILIM',(ILIM_VIA,)),('CHG_PGND',GROUND_VIAS+CM_GROUND_VIAS+(TS_GROUND_VIA,))]
  groups+=list(KELVIN.items())+list(INPUT_VIAS.items())+list(power.VIAS.items())
- return [(net,xy,.6,.3) for net,positions in groups for xy in positions]+gate.geometry(port,um)[1]+caps.via_specs(port,um)
+ return [(net,xy,.55 if net=="CHG_TS" else .6,.3) for net,positions in groups for xy in positions]+gate.geometry(port,um)[1]+caps.via_specs(port,um)
 def apply(board):
  port=pads(board);nets={}
  for name,keys in SCHEME.items():
@@ -147,6 +147,8 @@ def apply(board):
  board.Add(z);board.BuildConnectivity();p.ZONE_FILLER(board).Fill(board.Zones())
 def verify(board):
  port=pads(board);expected={key:name for name,keys in SCHEME.items() for key in keys}
+ from ce_control import SCHEME as CE_SCHEME,routes as ce_routes
+ expected.update({k:net for net,keys in CE_SCHEME.items() if net in SCHEME for k in keys})
  actual={key:z.GetNetname() for key,z in port.items() if z.GetNetname() in SCHEME}
  assert actual==expected,(actual,expected)
  def q(xy):pt=mm(xy);return (pt.x,pt.y)
@@ -154,9 +156,10 @@ def verify(board):
  wanted=Counter(edge(net,layer,width,a,b) for _,net,layer,width,pts in paths(port) for a,b in zip(pts,pts[1:]) if a!=b)
  traces=[t for t in board.GetTracks() if not isinstance(t,p.PCB_VIA) and t.GetNetname() in SCHEME]
  got=Counter(edge(t.GetNetname(),t.GetLayer(),p.ToMM(t.GetWidth()),um(t.GetStart()),um(t.GetEnd())) for t in traces)
- assert got==wanted,(got-wanted,wanted-got)
+ extra=Counter(edge(net,layer,width,a,b) for net,layer,width,pts in ce_routes()['routes'] if net in SCHEME for a,b in zip(pts,pts[1:]) if a!=b)
+ assert got==wanted+extra,(got-wanted-extra,wanted+extra-got)
  vias=[v for v in board.GetTracks() if isinstance(v,p.PCB_VIA) and v.GetNetname() in SCHEME]
- assert Counter((v.GetNetname(),q(um(v.GetPosition())),v.GetWidth(p.F_Cu),v.GetDrillValue()) for v in vias)==Counter((net,q(xy),p.FromMM(w),p.FromMM(d)) for net,xy,w,d in via_specs(port))
+ assert Counter((v.GetNetname(),q(um(v.GetPosition())),v.GetWidth(p.F_Cu),v.GetDrillValue()) for v in vias)==Counter((net,q(xy),p.FromMM(w),p.FromMM(d)) for net,xy,w,d in via_specs(port))+Counter((net,q(xy),550000,300000) for net,xy in ce_routes()['vias'] if net in SCHEME)
  z,=[z for z in board.Zones() if z.GetNetname()=='CHG_PGND']
  assert z.GetLayer()==p.In1_Cu and z.IsFilled()
  fill=z.GetFilledPolysList(p.In1_Cu)
@@ -165,4 +168,4 @@ def verify(board):
  for net,ref,n in [('CHG_ACP','R215','1'),('CHG_ACN','R215','2'),('CHG_SRN','R216','1'),('CHG_SRP','R216','2')]:
   assert um(port[(ref,n)].GetPosition())==KELVIN[net][0]
  assert all(port[('U5','37')].GetBoundingBox().Contains(mm(xy)) for xy in GROUND_VIAS)
- return {'traces':len(traces),'vias':len(vias),'In1_ground_mm2':round(z.GetFilledArea()/p.FromMM(1)**2,4),**{n:round(sum(math.dist(a,b) for a,b in zip(pts,pts[1:])),4) for n,_,_,_,pts in paths(port)}}
+ return {'traces':sum(wanted.values()),'vias':len(via_specs(port)),'In1_ground_mm2':round(z.GetFilledArea()/p.FromMM(1)**2,4),**{n:round(sum(math.dist(a,b) for a,b in zip(pts,pts[1:])),4) for n,_,_,_,pts in paths(port)}}

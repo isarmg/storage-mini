@@ -50,7 +50,8 @@ add('RS1','Vishay WSLP2512 5mOhm 1%','SM128_Vishay/WSLP2512_R005',(6.35,3.18,.89
 add('F1','Littelfuse 0451005.MRL','Fuse/Fuse_Littelfuse-NANO2-451_453',(6.35,2.8,2.8),2,'charge fuse / interrupt and rating TBD')
 add('D3','Vishay SMAJ54A-E3/61','Diode_SMD/D_SMA',(5.3,2.8,2.4),2,'EPR TVS / clamp unqualified')
 add('Q41','CSD19538Q3A',ti+'DNH0008A',(3.4,3.4,.9),5,'reverse block / common drain 5')
-add('Q42 Q43','PMF250XNE',sot+'SOT-323_SC-70',(2.4,2.15,1.1),3,'logic MOSFET / drive TBD')
+add('Q42','NTS4172NT1G','SM128_Onsemi/NTS4172N_CASE419',(2.4,2.2,1.0),3,'CE sink candidate / permission unconnected')
+add('Q43','PMF250XNE',sot+'SOT-323_SC-70',(2.4,2.15,1.1),3,'logic MOSFET / drive TBD')
 
 # Preserve the P1 routed island. Move only unassigned parts.
 moves={
@@ -117,6 +118,6 @@ def review(root,items):
         for ref in sorted(set(trials)|set(pending),key=order):
             a=by_ref[ref]
             t=trials.get(ref)
-            out.writerow([ref,'已放置候选焊盘，未接网' if t else '保留机械占位',
+            out.writerow([ref,'CE局部实际连接，许可未接' if ref=='Q42' else '已放置候选焊盘，未接网' if t else '保留机械占位',
                           t.mpn if t else a['value'],a['pattern'],t.pins if t else 0,
                           a['side'],a['x'],a['y'],a['rot'],t.role if t else pending[ref]])

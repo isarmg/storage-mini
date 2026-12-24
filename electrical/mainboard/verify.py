@@ -5,6 +5,7 @@ from buck12_control import verify as verify_buck12_control, SCHEME as BUCK_SCHEM
 from charge_control import verify as verify_charge_control, SCHEME as CHG_SCHEME
 import aon_control as aon
 import interlock_latch as latch
+import ce_control as ce
 d=Path(__file__).resolve().parent
 meta=json.loads((d/'placement.json').read_text())
 shell=json.loads((d/'../../mechanical/geometry.json').read_text())
@@ -13,7 +14,7 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==433
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==434
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
 assert sum(a['side']=='F' for a in p)==214
@@ -48,11 +49,12 @@ front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4
 assert z==25.10 and round(back,4)>=.25 and round(front,4)>=.90
 assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
-assert len([t for t in board.GetTracks() if t.GetNetname() not in (set(aon.SCHEME)|set(latch.SCHEME))])==427
+assert len(list(board.GetTracks()))==666
 aon.verify(board)
 latch.verify(board)
-assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)
-assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)
+ce.verify(board)
+assert {t.GetNetname() for t in board.GetTracks()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)
+assert {z.GetNetname() for f in refs.values() for z in f.Pads() if z.GetNetCode()}==set(BUCK_SCHEME)|set(CHG_SCHEME)|set(aon.SCHEME)|set(latch.SCHEME)|set(ce.SCHEME)
 assert len([x for x in p if x['group']=='MEM' and x['ref'].startswith('U')])==4
 assert len(o) >= 32
 assert max(a*x+b*y+c for x,y in o for a,b,c in shell['inner_planes']) <= -.9999
@@ -129,7 +131,10 @@ for ref,t in trials.items():
         numbers.add('MP')
         assert sum(z.GetNumber()=='MP' for z in copper)==2
     assert {z.GetNumber() for z in copper}==numbers,ref
-    assert all(z.GetNetCode()==0 for z in copper),ref
+    if ref=='Q42':
+        assert {z.GetNumber():z.GetNetname() for z in copper}=={'1':'CHG_CE_REQ','2':'CHG_PGND','3':'CHG_CE_N'}
+        assert all(tuple(pcbnew.ToMM(v) for v in z.GetSize())==(.9,.7) for z in copper)
+    else:assert all(z.GetNetCode()==0 for z in copper),ref
     assert f.GetOrientationDegrees()%360==t.rotation,ref
 for i in range(1,7):
     ref=f'QP{i}'
@@ -309,7 +314,7 @@ for i in range(8):
     assert dims(u5[str(29+i)])==(round(1.75-i*.5,4),-2.9,.25,.6)
 assert dims(u5['37'])==(0,0,3.6,4.6)
 assert not u5['37'].IsOnLayer(pcbnew.F_Paste)
-assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for ref,n in keys if ref=='U5'}
+assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for ref,n in keys if ref=='U5'}|{'7':'CHG_CE_N'}
 paste=[z for z in f.Pads() if not z.IsOnLayer(pcbnew.F_Cu)]
 assert len(paste)==12
 assert {dims(z) for z in paste}=={
@@ -378,13 +383,13 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==219
+assert len([x for x in p if x['side']=='B'])==220
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()
 print('BUCK12 local routed lengths (mm):',verify_buck12_control(board))
 charge=verify_charge_control(board)
-assert charge['traces']==277 and charge['vias']==87
+assert charge['traces']==279 and charge['vias']==87
 # Table 4-1: SW2 = 18, HIDRV2 = 19, BTST2 = 20.
 for ref, pins in [('C211',('26','28')),('C214',('20','18'))]:
     assert 'GRM155R71E104KE14D' in refs[ref].GetValue()
@@ -577,7 +582,7 @@ for ref,pin,points in [('QC2','5',qp.SW1_BANK),('QC4','5',qp.SW2_BANK),('L4','1'
         shape=pcbnew.SHAPE_POLY_SET();shape.NewOutline()
         for i in range(64):shape.Append(pcbnew.FromMM(x+.3*cos(i*tau/64)),pcbnew.FromMM(y+.3*sin(i*tau/64)))
         shape.BooleanSubtract(land);assert shape.Area()==0,(ref,pin,x,y,shape.Area())
-assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for r,n in keys if r=='U5'}
+assert {n:z.GetNetname() for n,z in u5.items() if z.GetNetCode()}=={n:net for net,keys in CHG_SCHEME.items() for r,n in keys if r=='U5'}|{'7':'CHG_CE_N'}
 print('SiR606DP: published copper geometry, independent 8-aperture stencil, four connected gate nets, topology and 35 independently checked filled/capped land vias verified.')
 
 # Verify projected gate/source-return geometry. Stackup and loop inductance remain unknown.
@@ -604,7 +609,7 @@ for path,ret,net,expected_layer,expected_return,maxgap in [
             gaps.append(min(near_segment(v,q,r) for q,r in zip(returns,returns[1:])))
     assert max(gaps)<maxgap,(path,max(gaps))
     print(path,'projected reference distance median/max mm',round(sorted(gaps)[len(gaps)//2],3),round(max(gaps),3))
-assert not u5['7'].GetNetCode() # no enable release or unverified AON connection
+assert u5['7'].GetNetname()=='CHG_CE_N' # local sink only; no permission input
 
 # Actual local converter-side capacitors. These are not the bulk bank.
 CAPS = {'C35':('CHG_PGND','CHG_ACN'),'C36':('CHG_ACN','CHG_PGND'),
@@ -625,7 +630,7 @@ for ref, nets in CAPS.items():
     power=pads[str(2-nets.index('CHG_PGND'))]
     assert any(not isinstance(t,pcbnew.PCB_VIA) and t.GetLayer()==pcbnew.F_Cu and t.GetNetname()==power.GetNetname() and power.GetPosition() in (t.GetStart(),t.GetEnd()) for t in board.GetTracks())
 assert 228 < charge['In1_ground_mm2'] < 230
-assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks() if t.GetNetname() not in (set(aon.SCHEME)|set(latch.SCHEME)))==100
+assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==141
 print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')
 
 # Coilcraft document 587-2: actual F.Cu land outlines after rotation,

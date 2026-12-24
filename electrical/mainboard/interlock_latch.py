@@ -45,8 +45,10 @@ def verify(board):
  expected={key:net for net,keys in SCHEME.items() for key in keys}
  assert all(port[k].GetNetname()==n for k,n in expected.items())
  assert not port['U41','3'].GetNetCode() and not port['U43','3'].GetNetCode()
- assert not port['U5','7'].GetNetCode()
- assert not any(port['Q42',str(i)].GetNetCode() for i in (1,2,3))
+ # CE uses a separate, unconnected permission net: the ARM output still cannot release a charger.
+ assert port['U5','7'].GetNetname()=='CHG_CE_N'
+ assert port['Q42','1'].GetNetname()=='CHG_CE_REQ'
+ assert not any(port[k].GetNetname()=='CHG_CE_REQ' for k in expected)
  # Original AON has its own verified copper. Separately compare every added route signature.
  def tr(net,layer,w,a,b):
   return net,layer,round(w*1e6),*sorted((tuple(a),tuple(b)))

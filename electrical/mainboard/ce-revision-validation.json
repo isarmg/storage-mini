@@ -1,0 +1,40 @@
+{
+  "AON_GND_filled_mm2_after": 203.5889955341145,
+  "AON_GND_filled_mm2_before": 203.5889955341145,
+  "CHG_PGND_filled_mm2_after": 229.7866675909155,
+  "CHG_PGND_filled_mm2_before": 228.875164603339,
+  "base": "2426a20fecc03c4fea747f53b6c90c01eef7ee1f",
+  "ce_permit_connected": false,
+  "changed_refs": [
+    "Q42",
+    "R310",
+    "R311",
+    "U5"
+  ],
+  "edge_objects_exact": 129,
+  "external_source_return_connected": false,
+  "new_refs": [
+    "R455"
+  ],
+  "new_tracks": 43,
+  "new_via_nearest": [
+    "R310",
+    "2",
+    [
+      29.95,
+      97.9
+    ]
+  ],
+  "new_via_to_face_pad_bbox_min_gap_mm": 0.095,
+  "new_vias": 6,
+  "old_all_tracks_exact": 617,
+  "prior_zone_geometry_exact": [
+    "GND"
+  ],
+  "reference_jumper_default_dnp": true,
+  "removed_TS_tracks": 3,
+  "removed_TS_via": 1,
+  "total_copper": 666,
+  "total_footprints": 434,
+  "total_pads": 5213
+}
