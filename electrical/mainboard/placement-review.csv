@@ -252,10 +252,10 @@ C204,F,41.8,13,90,0.8,1.6,0.95,12V,"4.7uF 10V X7R - Murata GRM188Z71A475ME15D, V
 C205,F,50,14,90,0.5,1,0.55,12V,100nF 50V X7R - TDK CGA2B3X7R1H104K050BB,Capacitor_SMD/C_0402_1005Metric,2,land present
 C206,F,39.9,12.85,0,1,0.5,0.5,12V,U9 compensation capacitor; value pending,Capacitor_SMD/C_0402_1005Metric,2,land present
 C207,F,43.7,12.05,90,0.5,1,0.5,12V,"100nF 50V X7R - TDK CGA2B3X7R1H104K050BB, VDDA bypass",Capacitor_SMD/C_0402_1005Metric,2,land present
-C89,F,55,36.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C90,F,53.3,12.9,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C91,F,50,37.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C92,F,42.0,31.5,0,3.2,1.6,1.5,12V,12V MLCC land / value TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C89,F,55,36.5,0,3.2,1.6,2.0,12V,Murata GRM31CC71E226ME15L 22uF 25V X7S / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C90,F,53.3,12.9,0,3.2,1.6,1.8,12V,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C91,F,50,37.5,0,3.2,1.6,2.0,12V,Murata GRM31CC71E226ME15L 22uF 25V X7S / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C92,F,42.0,31.5,0,3.2,1.6,2.0,12V,Murata GRM31CC71E226ME15L 22uF 25V X7S / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
 L5,F,37.8,23.0,0,14,14,3.5,12V,Bourns SRP1238A-6R8M / 6.8uH / DNP,SM128_Bourns/SRP1238A,2,land present
 QB1,F,48.95,19.45,270,5.3,6.3,1.1,12V,"12V high side, Vgs pending / NVMFS6H858NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
 QB2,F,48.6,26.65,270,5.3,6.3,1.1,12V,"12V low side, Vgs pending / NVMFS6H848NLT1G / P2 trial",Package_SO/ONSemi_SO-8FL_488AA,5,land present
@@ -298,10 +298,10 @@ C420,F,-43,1.6,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_120
 C421,F,-29.55,15.0,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
 C422,F,-32.5,24.5,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
 C423,F,-27.6,24.2,0,3.2,1.6,1.8,BULK,Charger bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C424,F,53.65,16.6,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C425,F,53.65,21.28,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C426,F,53.65,25.96,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
-C427,F,53.65,30.64,90,1.6,3.2,1.8,BULK,12V buck bulk ceramic / TBD,Capacitor_SMD/C_1206_3216Metric,2,land present
+C424,F,53.65,16.6,90,1.6,3.2,1.8,BULK,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C425,F,53.65,21.28,90,1.6,3.2,1.8,BULK,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C426,F,53.65,25.96,90,1.6,3.2,1.8,BULK,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
+C427,F,53.65,30.64,90,1.6,3.2,1.8,BULK,TDK C3216X7R2A105K160AA 1uF 100V X7R / DNP,Capacitor_SMD/C_1206_3216Metric,2,land present
 C211,F,-42.15,10.8,90,0.5,1,0.55,CHARGE,Murata GRM155R71E104KE14D - 100nF 25V X7R BTST1-SW1,Capacitor_SMD/C_0402_1005Metric,2,land present
 C212,F,-41.2,13.35,90,0.8,1.6,1.0,CHARGE,Murata GRM188Z71C475ME21 - 4.7uF 16V X7R REGN,Capacitor_SMD/C_0603_1608Metric,2,land present
 C213,F,-41.2,16.46,90,0.8,1.6,1.0,CHARGE,Murata GRM188Z71C475ME21 - 4.7uF 16V X7R DRV_SUP,Capacitor_SMD/C_0603_1608Metric,2,land present

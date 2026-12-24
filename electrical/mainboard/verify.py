@@ -49,11 +49,13 @@ front=30-z-max(a['h'] for a in p if a['side']=='F' and a['ref'] not in ('J3','J4
 assert z==25.10 and round(back,4)>=.25 and round(front,4)>=.90
 assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
-assert len(list(board.GetTracks()))==1027
+assert len(list(board.GetTracks()))==1162
 from verify_host12_a26 import verify as verify_host12_a26
 verify_host12_a26(board, pitch=json.loads((d/'../../design.json').read_text())['shared_mainboard']['storage_data_btb_center_pitch_mm'],allow_master_a27=True)
 from verify_master_a27 import verify as verify_master_a27
 verify_master_a27(board)
+from verify_bulk12_a28 import verify as verify_bulk12_a28
+verify_bulk12_a28(board)
 aon.verify(board)
 latch.verify(board)
 ce.verify(board)
@@ -638,7 +640,7 @@ for ref, nets in CAPS.items():
     power=pads[str(2-nets.index('CHG_PGND'))]
     assert any(not isinstance(t,pcbnew.PCB_VIA) and t.GetLayer()==pcbnew.F_Cu and t.GetNetname()==power.GetNetname() and power.GetPosition() in (t.GetStart(),t.GetEnd()) for t in board.GetTracks())
 assert 228 < charge['In1_ground_mm2'] < 230
-assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==202
+assert sum(isinstance(t,pcbnew.PCB_VIA) for t in board.GetTracks())==242
 print('Six local converter-side capacitors: exact assigned rail/return, six fitted and capped via-in-pad returns, copper and In1 ground area verified; bulk bank remains unqualified.')
 
 # Coilcraft document 587-2: actual F.Cu land outlines after rotation,

@@ -1,0 +1,33 @@
+{
+  "parent": "4910cf48f4877c4cdd610438079c7b4ba6953599",
+  "old_pcb_sha256": "1c70d708f23b10245287becda7b6cc3bddea16ba1b3e53ce2f7c019cbd930951",
+  "new_pcb_sha256": "e45c2132373a3d9d63524b86c1bbd0fa648f9f2f2776f18c75c227270afd0d4d",
+  "original_footprints_exact_geometry": 454,
+  "original_assigned_pads_exact": 293,
+  "original_copper_exact": 1051,
+  "new_copper_total": 1162,
+  "new_copper_added": 111,
+  "new_vias": 16,
+  "original_zone_outlines_exact": true,
+  "original_edges_exact": true,
+  "changed_existing_empty_land_refs": [
+    "C424",
+    "C425",
+    "C426",
+    "C427",
+    "C89",
+    "C90",
+    "C91",
+    "C92"
+  ],
+  "input_capacitance_nominal_uF": 5,
+  "output_capacitance_nominal_uF": 66,
+  "PCB_top_z_mm": 25.1,
+  "upper_VC_z_mm": 30,
+  "input_max_height_mm": 1.8,
+  "output_conservative_height_mm": 2.0,
+  "min_nominal_vertical_gap_mm": 2.9,
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "qualified_for_powerup": false
+}
