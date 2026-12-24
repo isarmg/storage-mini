@@ -32,7 +32,7 @@ def check(code):
     b = p.LoadBoard(str(HERE/f'SM128-{code}.kicad_pcb'))
     poly = p.SHAPE_POLY_SET()
     assert b.GetBoardPolygonOutlines(poly,False) and poly.OutlineCount()==1
-    assert poly.HoleCount(0)==(5 if m else 0)
+    assert poly.HoleCount(0)==(6 if m else 0)
     outline = points(poly.COutline(0))
     windows = [points(poly.CHole(0,i)) for i in range(poly.HoleCount(0))]
     assert clearance(outline)>0
@@ -116,7 +116,7 @@ def check(code):
     vias = sum(t.Type()==p.PCB_VIA_T for t in tracks)
     report = dict(thickness_mm=thickness,substrate_clearance_mm=clearance(outline),
                   footprints=len(fp),pads_including_holes=sum(f.GetPadCount() for f in fp.values()),
-                  segments=len(tracks)-vias,vias=vias,windows=len(windows),slots=slots)
+                  segments=len(tracks)-vias,vias=vias,windows=5 if m else 0,bridge_through_holes=1 if m else 0,slots=slots)
     if not m:
         report['nominal_connector_excess_mm']=9-SYS['stack_bottom_to_top_mm']['lower_drive_bay']
         report['nominal_drive_left_mm']=[round(a['body'][0]-111.49/2,3) for a in slots]

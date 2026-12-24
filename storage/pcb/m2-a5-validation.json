@@ -1,0 +1,42 @@
+{
+  "all_footprints_preserved": 39,
+  "all_pad_objects_preserved": 488,
+  "assigned_unconnected": 0,
+  "base": "75228695c121584b675645941da45f932403373f",
+  "board_nominal_mm": [
+    122,
+    122,
+    0.8
+  ],
+  "bridge_opening_mm": [
+    17,
+    10.5,
+    1.5
+  ],
+  "existing_drc": 10,
+  "ground_zones_before_after": [
+    [
+      [
+        "GND",
+        4,
+        4620.114139900624
+      ]
+    ],
+    [
+      [
+        "GND",
+        4,
+        4871.275058352077
+      ]
+    ]
+  ],
+  "min_inner_wall_clearance_mm": 0.9995,
+  "native_cubic_bezier_count": 121,
+  "native_g4_source_fit_span_limit_mm": 0.0005,
+  "new_drc": 0,
+  "outer_area_change_mm2": 456.75582,
+  "shell_profile_normal_offset_from_outer_mm": 3,
+  "substrate_area_change_mm2": 280.19339,
+  "tracks_vias_preserved": 255,
+  "windows_preserved": 5
+}

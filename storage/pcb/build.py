@@ -6,6 +6,7 @@ import pcbnew as p
 import lands as L
 import e1s_layout as E
 import power_input as P
+import m2_outline
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -120,7 +121,7 @@ def service(m):
         for i,x in enumerate([-25,-16,-7,2,11],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A4    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        label('REV A5    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -152,23 +153,9 @@ def drive(t, start, end, width, text, angle):
 
 
 def m2():
-    # Reserve Y±58.8 mm straight edges for the two copper bridge corridors;
-    # keep X sides and socket/window geometry unchanged. Top-facing flex escape TBD.
-    right = [(42,-58.8),(49,-58),(55,-54.5),(58.5,-49),(60.5,-42),
-             (60.5,42),(58.5,49),(55,54.5),(49,58),(46.6,58.8)]
-    # A4: one continuous rear edge at Y=58.8; USB-C is on the lower mainboard.
-    # Meet the existing corner chamfers at X=±46.6 without changing the rail corridor.
-    left = [(-46.6,58.8),(-49,58),(-55,54.5),
-            (-58.5,49),(-60.5,42),(-60.5,-42),(-58.5,-49),(-55,-54.5),
-            (-51,-56.833333)]
-    # A2 front-left FPC exit, original A1 rail span x=-35..35 unchanged.
-    # Interior corners R0.5; existing five sockets/copper unchanged.
-    path(right+left)
-    line(left[-1],(-51,-55.7))
-    line((-51,-55.7),(-50.5,-55.2),mid=(-50.5-.5*sqrt(.5),-55.7+.5*sqrt(.5)))
-    line((-50.5,-55.2),(-37,-55.2))
-    line((-37,-55.2),(-36.5,-55.7),mid=(-37+.5*sqrt(.5),-55.7+.5*sqrt(.5)))
-    path([(-36.5,-55.7),(-36.5,-58.8),right[0]])
+    # A5: true native Bézier corner profile, 122x122 mm. Existing FPC relief retained.
+    m2_outline.draw(sys.modules[__name__])
+    m2_outline.hole(sys.modules[__name__])
     for i,g in enumerate(G['m2'],1):
         x,y = g['center']
         rot = 90 if g['size'][0]>g['size'][1] else 0
@@ -306,7 +293,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A4' if code == 'M2' else 'A1'
+        rev = 'A5' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)

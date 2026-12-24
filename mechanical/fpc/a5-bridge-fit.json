@@ -1,0 +1,116 @@
+{
+  "VC_contact_and_insulation_not_qualified": true,
+  "board_to_other_A4_parts_and_P7_solids_overlap_mm3": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "board_volumes_mm3": [
+    4708.921714,
+    4708.921714
+  ],
+  "board_z_mm": [
+    33,
+    42
+  ],
+  "bridge_nominal_P7_part_distances_mm": [
+    4.035967,
+    7.9,
+    66.537776,
+    5.409482
+  ],
+  "copper_cross_section_mm2": 151.141593,
+  "drive_envelope_checks": [
+    {
+      "gap_mm": 70.543693,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 45.567156,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 20.644861,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 1.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 70.543693,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 45.567156,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 20.644861,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 1.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 1.0,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "hole_to_outer_ligament_mm": 2.535966,
+  "ideal_copper_only_conductance_W_K": 3.929681,
+  "ideal_copper_only_delta_T_at_30W_K": 7.634207,
+  "native_bezier_edges_each_board": 121,
+  "native_edge_loops": 7,
+  "new_bridge_dims_mm": [
+    16,
+    9.5,
+    15,
+    1
+  ],
+  "new_bridge_nominal_board_gap_mm": [
+    0.5,
+    0.5
+  ],
+  "new_bridge_to_board_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "old_rails_overlap_removed_from_A5_assembly_mm3": [
+    [
+      87.151546,
+      87.151553
+    ],
+    [
+      87.151546,
+      87.151553
+    ]
+  ],
+  "reopened_solids": 9
+}
