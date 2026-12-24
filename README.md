@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A30：** [U10/U11原厂49针真实局部时钟供电、地铜和去耦](electrical/mainboard/A30-REFCLK.md)。[当前正面](electrical/mainboard/renders/A30-refclk-populated.png) · [背面](electrical/mainboard/renders/A30-refclk-populated-back.png) · [实际局部铜层](electrical/mainboard/renders/A30-refclk-copper.png)。仍DNP，不可上电。
+**最新主板A31：** [真实独立5V和两路低噪声3.3V时钟供电候选](electrical/mainboard/A31-CLOCK-POWER.md)。[正面](electrical/mainboard/renders/A31-clock-power-populated.png) · [背面](electrical/mainboard/renders/A31-clock-power-populated-back.png) · [真实局部铜](electrical/mainboard/renders/A31-clock-power-copper.png)。维持DNP默认禁用，未接保护上游/EC许可，不可上电。
+
+**历史主板A30：** [U10/U11原厂49针真实局部时钟供电、地铜和去耦](electrical/mainboard/A30-REFCLK.md)。[当前正面](electrical/mainboard/renders/A30-refclk-populated.png) · [背面](electrical/mainboard/renders/A30-refclk-populated-back.png) · [实际局部铜层](electrical/mainboard/renders/A30-refclk-copper.png)。仍DNP，不可上电。
 
 **现行层间铜桥：** [每层一个最大连通面积一体式铜框，真实STEP及热仿真](mechanical/fpc/unified-bridge/README.md)，替代原三独立纵向窄铜桥；三片122mm均热板及硬盘、BTB坐标不变。
 

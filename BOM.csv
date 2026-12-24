@@ -83,3 +83,9 @@ A30每针去耦×18,Murata GRM155R71A104KA01D,100nF 10V X7R；DNP,https://www.mu
 A30本地储能×8,Murata GRM188R71A105KA61D,1uF 10V X7R；DNP；DC bias未放行,https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-2608e.ashx
 A30滤波磁珠×6,Murata BLM15AG601SN1D,600ohm@100MHz 300mA 0.52ohm max DC；DNP,https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-fb-s-2602e.ashx
 A30默认禁用与控制×6,0402 1% 4.7k/10k/1k,电阻具体料号待采购确认；DNP；R9-R12 R520-R521,Renesas datasheet Table 1
+
+A31 clock branch fuse F2,Littelfuse 0470001DRSNP,1A 125VDC 50A interrupt; DNP; upstream protection unresolved,https://www.littelfuse.com/assetdocs/littelfuse-fuse-470-datasheet?assetguid=a59253e9-8e02-42b7-aee0-a18872a38843
+A31 clock 5V U59,TI LMR38010FDDAR,Actual DDA0008B 400kHz local buck; DNP,https://www.ti.com/lit/ds/symlink/lmr38010.pdf
+A31 clock L17,Bourns SRP1038AA-330M,33uH 75V 4mm; DNP,https://www.bourns.com/docs/product-datasheets/SRP1038AA.pdf
+A31 dual LDO U57/U58,TI TPS7A2133PQWDSGRQ1,Fixed 3.3V 500mA DSG0008B rear 0.8mm; DNP,https://www.ti.com/lit/ds/symlink/tps7a21-q1.pdf
+A31 input MLCC C556/C557,TDK CGA5L1X7R2A475K160AC,Actual 4.7uF 100V nominal; effective capacitance measurement pending,https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/cga5l1x7r2a475k160ac.pdf

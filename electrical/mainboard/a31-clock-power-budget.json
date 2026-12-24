@@ -1,0 +1,132 @@
+{
+  "sources": {
+    "buck": "https://www.ti.com/lit/ds/symlink/lmr38010.pdf",
+    "ldo": "https://www.ti.com/lit/ds/symlink/tps7a21-q1.pdf",
+    "magnetics": "https://www.bourns.com/docs/product-datasheets/SRP1038AA.pdf",
+    "input_MLCC_typical_bias": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/cga5l1x7r2a475k160ac.pdf",
+    "fuse": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-470-datasheet?assetguid=a59253e9-8e02-42b7-aee0-a18872a38843"
+  },
+  "approved_source": false,
+  "hardware_powerup_qualified": false,
+  "system_12V_current_limit_unchanged_A": 5.5,
+  "actual_current_per_clock_max_A": 0.087,
+  "two_clock_current_max_A": 0.174,
+  "assumed_5V_current_A": 0.182,
+  "output_FB_0p1pct_and_reference_1p5pct_V": [
+    4.932919550329189,
+    5.099465992096513
+  ],
+  "LDO_static_minus2p25_plus1p5pct_V": [
+    3.22575,
+    3.3494999999999995
+  ],
+  "LDO_max_drop_at_500mA_V": 0.265,
+  "lowest_PG_falling_threshold_screen_V": 4.439627595296271,
+  "PG_upper_limit_screen_V": 5.813391230990024,
+  "LDO_headroom_if_PG_low_bound_and_70mV_drop_V": 0.7551275952962709,
+  "LDO_min_clock_after_25mV_route_and_23p4mV_bead_V": 3.17735,
+  "actual_long_5V_route_R_ohm": 0.3617629224039771,
+  "conditional_5V_route_drop_at_182mA_V": 0.06584085187752384,
+  "actual_max_LDO_output_route_drop_at_87mA_V": 0.018298753244913327,
+  "LDO_PSRR_typical_dB_at_100k_1M": [
+    44,
+    50
+  ],
+  "PSRR_400k_not_guaranteed": true,
+  "LDO_loss_W_each": 0.18086142228473437,
+  "LDO_JEDEC_thetaJA_C_per_W": 77.7,
+  "LDO_TJ_estimate_at_85C": 99.05293251152386,
+  "buckle_efficiency_assumed": 0.7,
+  "buck_loss_W": 0.397758347383528,
+  "buck_JEDEC_thetaJA": 42.9,
+  "inductance_screen_uH": 18.48,
+  "oscillator_frequency_screen_kHz": 320,
+  "magnetic_typ_30pct_drop_A": 5.5,
+  "hot_magnetic_typical_derate_sensitivity_A": 3.8499999999999996,
+  "internal_HS_limit_max_A": 1.9,
+  "inductor_ripple_screen": [
+    {
+      "VIN_V": 8,
+      "bias_fraction_typical_graph_rounded_down": 0.9,
+      "CIN_screen_F": 6.471900000000001e-06,
+      "inductor_ripple_pp_A": 0.31265165322779753,
+      "peak_A": 0.33832582661389876,
+      "valley_A": 0.02567417338610123,
+      "inductor_RMS_A": 0.2031499971831313,
+      "inductor_copper_W_at_100C": 0.004862514991428797,
+      "input_ripple_pp_V_ideal": 0.020310111103390135,
+      "input_average_A_if_eta70pct": 0.16573264474313668,
+      "minimum_on_time_ns": 1593.5831225301604
+    },
+    {
+      "VIN_V": 15,
+      "bias_fraction_typical_graph_rounded_down": 0.75,
+      "CIN_screen_F": 5.39325e-06,
+      "inductor_ripple_pp_A": 0.5691675288250678,
+      "peak_A": 0.4665837644125339,
+      "valley_A": -0.10258376441253392,
+      "inductor_RMS_A": 0.24519374581964673,
+      "inductor_copper_W_at_100C": 0.007083470487511397,
+      "input_ripple_pp_V_ideal": 0.023663101095493813,
+      "input_average_A_if_eta70pct": 0.08839074386300622,
+      "minimum_on_time_ns": 849.9109986827522
+    },
+    {
+      "VIN_V": 25,
+      "bias_fraction_typical_graph_rounded_down": 0.52,
+      "CIN_screen_F": 3.7393200000000005e-06,
+      "inductor_ripple_pp_A": 0.6864319290981056,
+      "peak_A": 0.5252159645490528,
+      "valley_A": -0.1612159645490528,
+      "inductor_RMS_A": 0.26905340134214784,
+      "inductor_copper_W_at_100C": 0.008529121192305368,
+      "input_ripple_pp_V_ideal": 0.024696658141602268,
+      "input_average_A_if_eta70pct": 0.053034446317803734,
+      "minimum_on_time_ns": 509.94659920965125
+    },
+    {
+      "VIN_V": 48,
+      "bias_fraction_typical_graph_rounded_down": 0.23,
+      "CIN_screen_F": 1.6539300000000001e-06,
+      "inductor_ripple_pp_A": 0.7707157167943516,
+      "peak_A": 0.5673578583971758,
+      "valley_A": -0.2033578583971758,
+      "inductor_RMS_A": 0.28744430128777865,
+      "inductor_copper_W_at_100C": 0.009734972252220237,
+      "input_ripple_pp_V_ideal": 0.032651956416402284,
+      "input_average_A_if_eta70pct": 0.02762210745718945,
+      "minimum_on_time_ns": 265.59718708836004
+    },
+    {
+      "VIN_V": 60,
+      "bias_fraction_typical_graph_rounded_down": 0.19,
+      "CIN_screen_F": 1.36629e-06,
+      "inductor_ripple_pp_A": 0.7890382793370136,
+      "peak_A": 0.5765191396685068,
+      "valley_A": -0.21251913966850683,
+      "inductor_RMS_A": 0.29155751380289663,
+      "inductor_copper_W_at_100C": 0.010015572716801086,
+      "input_ripple_pp_V_ideal": 0.03237257813971824,
+      "input_average_A_if_eta70pct": 0.022097685965751554,
+      "minimum_on_time_ns": 212.47774967068804
+    }
+  ],
+  "output_cap_nominal_uF": 66,
+  "output_cap_nominal_plus_LDO_input_uF": 75.4,
+  "output_effective_C_and_dynamic_loop_unqualified": true,
+  "fuse_rating_VDC": 125,
+  "fuse_rating_A": 1,
+  "fuse_max_interruption_A": 50,
+  "fuse_nominal_I2t_A2s": 0.14785,
+  "input_cap_60V_energy_J": 0.01692,
+  "input_inrush_hypothetical_R_1p2ohm_peak_A": 50.0,
+  "input_inrush_hypothetical_I2t_A2s": 0.014100000000000001,
+  "PG_100k_default_pulldown_and_47k_pullup_true": true,
+  "guardrails": [
+    "Actual BUCK12_VIN input is not yet connected to authorized protected upstream source; branch fuse cannot replace current limited precharge or fault isolation.",
+    "EN remains isolated permit through 10k with 100k pulldown; internal UVLO only, no verified EC. External permission must confirm >=8V and <48V continuous, 60V transient screen.",
+    "PG inhibits the two LDO EN; PG does not protect LDO VIN against a failed-short buck high side. Independent overvoltage cutoff and transient measurement required before power-up.",
+    "Actual DC bias, high-side current-limit delay, thermal derating, long trace input LC damping, internal loop stability and low-noise clock SI all unqualified.",
+    "A30 CKPWRGD# remains low and both clock inputs/outputs remain disconnected. No fake CPU balls or firmware."
+  ]
+}

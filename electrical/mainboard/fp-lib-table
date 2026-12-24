@@ -10,4 +10,5 @@
   (lib (name "SM128_Coilcraft")(type "KiCad")(uri "${KIPRJMOD}/SM128_Coilcraft.pretty")(options "")(descr "Coilcraft manufacturer land patterns"))
   (lib (name "SM128_Onsemi")(type "KiCad")(uri "${KIPRJMOD}/SM128_Onsemi.pretty")(options "")(descr "Onsemi manufacturer copper lands"))
   (lib (name "SM128_Renesas")(type "KiCad")(uri "${KIPRJMOD}/SM128_Renesas.pretty")(options "")(descr "Renesas NDG48P1 vendor lands"))
+  (lib (name "SM128_Littelfuse")(type "KiCad")(uri "${KIPRJMOD}/SM128_Littelfuse.pretty")(options "")(descr "Littelfuse vendor lands"))
 )

@@ -117,6 +117,10 @@ def verify(board):
     # A27 grounds U9 PFM/SYNC and unused VCCX; old pins remain exact.
     if actual.get(('U9','16'))=='GND' and actual.get(('U9','18'))=='GND':
         expected.update({('U9','16'):'GND',('U9','18'):'GND'})
+    # A31 is the only additional authorized load on the existing VIN branch.
+    if ('F2','1') in port:
+        assert port[('F2','2')].GetNetname()=='CLK5V_FUSED_IN'
+        expected[('F2','1')]='BUCK12_VIN'
     assert actual==expected,(actual,expected)
     def q(xy):
         pt=mm(xy)
