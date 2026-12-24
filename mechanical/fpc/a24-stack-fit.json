@@ -1,0 +1,461 @@
+{
+  "status": "nominal_mechanical_model_not_qualified",
+  "carrier_z_mm": [
+    32.2,
+    38.2,
+    44.2
+  ],
+  "carrier_insulation_thickness_mm": 0.2,
+  "SSD_card_bottom_z_mm": [
+    33.4,
+    39.4,
+    45.4
+  ],
+  "nominal_SSD_upper_clearance_mm": 0.3,
+  "plate_z_spans_mm": [
+    [
+      30,
+      32
+    ],
+    [
+      36,
+      38
+    ],
+    [
+      42,
+      44
+    ]
+  ],
+  "bridge_z_span_mm": [
+    30,
+    48
+  ],
+  "three_bridge_mean_total_section_area_mm2": 1348.705826,
+  "thin_spine_section_area_mm2": 89.659762,
+  "bay_wing_section_area_mm2": 1978.228858,
+  "three_bridge_mass_kg_if_solid_copper": 0.217519,
+  "bridge_to_all_PCB_gap_mm": [
+    [
+      0.499999,
+      0.499999,
+      0.499999
+    ],
+    [
+      0.499999,
+      0.499999,
+      0.499999
+    ],
+    [
+      78.5,
+      78.5,
+      78.5
+    ]
+  ],
+  "bridge_to_shell_gap_mm": [
+    0.274046,
+    0.274046,
+    0.282466
+  ],
+  "VC_copper_common_solid_area_mm2": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "three_bridge_pairwise_gap_mm": [
+    103.0,
+    24.578152,
+    24.578152
+  ],
+  "per_bridge_section_area_mm2": [
+    29.886587,
+    29.886587,
+    29.886587
+  ],
+  "per_bridge_bay_area_mm2": [
+    757.979465,
+    757.979465,
+    462.269929
+  ],
+  "per_bridge_mass_kg": [
+    0.083105,
+    0.083105,
+    0.05131
+  ],
+  "VC_front_pass_slots_required": false,
+  "VC_backside_component_recesses_required": false,
+  "VC_factory_solid_tail_surface_mount_required": true,
+  "VC_interfaces_no_overlap": true,
+  "three_bridge_ideal_series_vertical_conductance_W_per_K": 5.343514,
+  "drive_checks": [
+    {
+      "layer": 1,
+      "slot": 1,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 1,
+      "slot": 2,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 1,
+      "slot": 3,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 1,
+      "slot": 4,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 2,
+      "slot": 1,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 2,
+      "slot": 2,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 2,
+      "slot": 3,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 2,
+      "slot": 4,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 3,
+      "slot": 1,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 3,
+      "slot": 2,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 3,
+      "slot": 3,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 4.5,
+      "nominal_envelope_shell_gap_mm": 7.2,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    },
+    {
+      "layer": 3,
+      "slot": 4,
+      "nominal_24x88_envelope_bridge_gap_mm": 0.5,
+      "conservative_24x88_overlap_mm3": 0.0,
+      "actual_card_bridge_gap_mm": 3.75,
+      "nominal_envelope_shell_gap_mm": 4.320882,
+      "reserved_package_mm": 4,
+      "illustrative_body_mm": 3.7
+    }
+  ],
+  "sleeve_checks": [
+    {
+      "layer": 1,
+      "slot": 1,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 1,
+      "slot": 2,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 1,
+      "slot": 3,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 1,
+      "slot": 4,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 2,
+      "slot": 1,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 2,
+      "slot": 2,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 2,
+      "slot": 3,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 2,
+      "slot": 4,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 3,
+      "slot": 1,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 3,
+      "slot": 2,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 3,
+      "slot": 3,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    },
+    {
+      "layer": 3,
+      "slot": 4,
+      "VC_surface_mount_OD_mm": 4,
+      "PCB_drill_removed": true,
+      "factory_solid_island_required": true,
+      "nominal_screw_bottom_gap_from_VC_mm": 0.2,
+      "sleeve_to_VC_overlap_mm3": 0.0,
+      "sleeve_card_overlap_mm3": 0.0,
+      "thread_engagement_mm": 1.2,
+      "notch_seat_contact_half_annulus_mm2": 1.472622
+    }
+  ],
+  "FPC_nominal_checks": [
+    {
+      "layer": 1,
+      "host_ref": "J1",
+      "disk_ref": "J10",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 17.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.443514,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    },
+    {
+      "layer": 2,
+      "host_ref": "J8",
+      "disk_ref": "J12",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 23.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.575,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    },
+    {
+      "layer": 3,
+      "host_ref": "J2",
+      "disk_ref": "J13",
+      "column_y_mm": -61.35,
+      "flex_neck_width_mm": 18.0,
+      "flex_end_width_mm": 26,
+      "stiffener_thickness_mm": 0.5,
+      "bend_radius_mm": 1.5,
+      "R_over_T": 10.0,
+      "nominal_length_centerline_mm": 29.212389,
+      "board_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "VC_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shell_overlap_mm3": 0.0,
+      "shell_gap_mm": 0.443514,
+      "host_component_overlap_mm3": [],
+      "carrier_component_overlap_mm3": []
+    }
+  ],
+  "FPC_pairwise_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "full_SSD_four_mm_vendor_fit_qualified": false,
+  "VC_supplier_contact_construction_qualified": false,
+  "flex_signal_impedance_stack_and_assembly_qualified": false,
+  "STEP_reopened_valid_solids_count": 209
+}

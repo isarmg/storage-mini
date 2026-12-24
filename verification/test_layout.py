@@ -23,10 +23,11 @@ class Layout(unittest.TestCase):
         self.assertFalse(ports['through_opening_mm']['recess'])
         self.assertAlmostEqual(D['shared_mainboard']['pcb_top_z_candidate_mm']-.1,25)
         self.assertEqual(D['shared_mainboard']['pcb_nominal_size_mm'],[122,122])
-        self.assertTrue(D['shared_mainboard']['pcb_port_tabs'])
+        self.assertFalse(D['shared_mainboard']['pcb_port_tabs'])
+        self.assertEqual(D['shared_mainboard']['pcb_flush_lower_edge_y_mm'],61.9)
         self.assertEqual(D['shared_mainboard']['pcb_local_max_y_mm'],61.9)
         self.assertEqual(ports['through_opening_mm'],{'width':10.0,'height':4.2,'radius':1.2,'recess':False})
-        self.assertEqual(ports['trial_mouth_y_mm'],63.0)
+        self.assertEqual(ports['trial_mouth_y_mm'],62.8)
         self.assertGreater(ports['internal_relief_mm']['end_y'],61.9)
     def test_m2(self):
         p=G['m2'];self.assertEqual(len(p),4)

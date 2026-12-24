@@ -1,6 +1,6 @@
 # 机械约束
 
-> [P7 主板与侧壁](../electrical/mainboard/P7.md)使用 122 × 122 mm 居中主体板框和局部母座固定脚耳。开孔试配件在 [enclosure/P7](enclosure/P7/)，下文旧E1.S基线保留供参考；现行M.2为A22三层四纵方案。
+> [A24 主板及P7侧壁](../electrical/mainboard/A24-LAYOUT.md)使用 122 × 122 mm 居中主体板框，底部Y61.9齐平、母座内移0.2mm，原外孔不动。开孔试配件在 [enclosure/P7](enclosure/P7/)，下文旧E1.S基线保留供参考；现行M.2为A22三层四纵方案。
 
 [E1.S A1 端板与盘体投影](../storage/pcb/E1S-fit.png) 更新了端板位置和金手指偏置。A1 使用 32 mm 盘距，以下 34 mm 及 geometry.json 的盘位为最初空间预算。内壁轮廓及实体外壳未改。
 

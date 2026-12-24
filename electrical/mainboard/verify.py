@@ -17,7 +17,7 @@ refs={f.GetReference():f for f in board.GetFootprints()}
 assert len(refs)==len(p)==len(list(board.GetFootprints()))==435
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
-assert sum(a['side']=='F' for a in p)==215
+assert sum(a['side']=='F' for a in p)==203
 pending=set()
 assert {a['ref'] for a in p if not a['pads']}==pending
 assert pcbnew.ToMM(board.GetDesignSettings().GetBoardThickness())==meta['pcb_thickness_mm']==1.6
@@ -74,14 +74,14 @@ for u in p:
         model,=list(f.Models())
         assert (d/model.m_Filename.replace('${KIPRJMOD}/','')).is_file(),u['ref']
     if u['ref'] in {'J3','J4'}:
-        assert u['pattern'].startswith('SM128_P7/') and abs(u['y']-u['d']/2-52.65)<1e-6
+        assert u['pattern'].startswith('SM128_P7/') and abs(u['y']-u['d']/2-52.45)<1e-6
         assert f.GetAttributes()&pcbnew.FP_DNP
-        assert abs(u['y']+u['d']/2-63.0)<1e-6
+        assert abs(u['y']+u['d']/2-62.8)<1e-6
         assert (u['w'],u['d'],u['h'])==(12.75,10.35,2.55)
         continue
     for cx in (-38,38):
         # Keep other packages behind the entire cut, including the two end reliefs.
-        assert abs(u['x']-cx)>u['w']/2+7.50 or u['y']+u['d']/2<55.45,u['ref']
+        assert abs(u['x']-cx)>u['w']/2+7.50 or u['y']+u['d']/2<55.25,u['ref']
     for x,y in itertools.product([u['x']-u['w']/2,u['x']+u['w']/2],[u['y']-u['d']/2,u['y']+u['d']/2]):
         assert all((q[0]-r[0])*(y-r[1])-(q[1]-r[1])*(x-r[0])>=0 for r,q in zip(o,o[1:]+o[:1])),u['ref']
 for a,b in itertools.combinations(p,2):
@@ -383,7 +383,7 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==220
+assert len([x for x in p if x['side']=='B'])==232
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()

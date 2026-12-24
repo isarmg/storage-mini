@@ -1,0 +1,54 @@
+{
+  "native_board_outline_flush_span_mm": 61,
+  "flush_edge_y_mm": 61.9,
+  "original_JAE_X_spacing_and_outer_openings_exact": true,
+  "JAE_inward_Y_mm": 0.2,
+  "JAE_mouth_y_mm": 62.8,
+  "JAE_vendor_current_STEP_requalified": false,
+  "housing_board_overlap_mm3": 0.0,
+  "housing_board_min_nominal_gap_mm": 0.09612267730199875,
+  "board_volume_mm3": 22976.39346313128,
+  "added_volume_from_A23_mm3": 83.08267199998954,
+  "added_strip_bounds_mm": [
+    -30.5,
+    60.975,
+    23.5,
+    30.5,
+    61.9,
+    25.1
+  ],
+  "added_strip_to_original_JAE_envelope_gap_mm": [
+    1.1599759868204182,
+    1.16210184149239
+  ],
+  "plug_gauges": [
+    {
+      "x_mm": -38,
+      "plug_overmold_wall_gap_mm": 0.15919456451365693,
+      "plug_overmold_PCB_gap_mm": 2.250000000000007,
+      "pin_gauge_min_shell_clearance_mm": 0.6499999999999986
+    },
+    {
+      "x_mm": 38,
+      "plug_overmold_wall_gap_mm": 0.1591945645136214,
+      "plug_overmold_PCB_gap_mm": 2.250000000000007,
+      "pin_gauge_min_shell_clearance_mm": 0.6499999999999986
+    }
+  ],
+  "STEP_reopened_valid_solids": 4,
+  "manufacturing_tolerance_qualified": false,
+  "original_outer_shell_unmodified": true,
+  "note": "PCB shape and JAE Y position changed; original simplified P7 model was translated 0.2mm, not claimed as current manufacturer STEP. Outer USB opening unchanged. 0.096mm is nominal, not production tolerance clearance.",
+  "translated_legacy_JAE_shell_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "translated_legacy_JAE_board_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "translated_legacy_JAE_shell_gap_mm": [
+    0.53,
+    0.53
+  ]
+}

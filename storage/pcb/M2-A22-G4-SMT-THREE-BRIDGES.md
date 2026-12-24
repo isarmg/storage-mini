@@ -4,7 +4,7 @@
 
 ## 真实PCB及器件
 
-[正面](renders/A22-top.png) · [背面](renders/A22-bottom.png) · [真实同层叠加](../../mechanical/fpc/A23-same-layer-overlay.png)。
+[正面](renders/A22-top.png) · [背面](renders/A22-bottom.png) · [真实同层叠加](../../mechanical/fpc/A24-same-layer-overlay.png)。
 
 102×36×0.8mm短板，Y−59.2～−23.2，四角沿原G4连续曲率函数的角段独立相似缩放，切线退距36×20/104=6.923mm，不拟合外壳形状。128段原生三次Bezier和四直段，源数学G4；KiCad三次Bezier为切向拟合近似，最大采样偏差0.0000032mm、最大切向差约0.0000012°、曲率跳0.000167/mm，不称原生三次数学精确G4。[原函数拟合验证](m2-a21-g4-fit.json)。实际壳净0.8843mm，无M.2开边窗口、BTB穿板槽或尾部接地孔。
 
@@ -40,8 +40,8 @@
 
 ## 三独立铜桥、散热与装配边界
 
-三片2mm均热板均为122×122原G4内偏置轮廓，无凹、无槽。左右铜桥各75×10.15mm、后部73×6.35mm，独立普通圆角矩形，R1.952/R1.221；翼在各4mm盘湾，0.65×46mm薄脊从Z30到48连接各自三翼，三桥互不连接，不侵占PCB前方。经独立几何积分总实铜约217.5g；各桥纵向脊29.887mm²，三桥理论并联轴向热阻约0.188K/W，不包含接触热阻、VC内部结构、真实TIM或散热实测。三片VC名义几何接触分别2109/3944/3944mm²。桥到壳最小净空0.274mm、桥到PCB名义最小0.500mm（CAD数值0.499999），不是制造公差放行。[几何积分](../../mechanical/fpc/a21-bridge-fit.json) · [CAD名义检查](../../mechanical/fpc/a23-stack-fit.json) · [STEP](../../mechanical/fpc/A23-122-VC-three-bridge-stack.step) · [完整俯视](../../mechanical/fpc/A23-assembled-top.png) · [完整3D](../../mechanical/fpc/A23-assembled-3d.png)。
+三片2mm均热板均为122×122原G4内偏置轮廓，无凹、无槽。左右铜桥各75×10.15mm、后部73×6.35mm，独立普通圆角矩形，R1.952/R1.221；翼在各4mm盘湾，0.65×46mm薄脊从Z30到48连接各自三翼，三桥互不连接，不侵占PCB前方。经独立几何积分总实铜约217.5g；各桥纵向脊29.887mm²，三桥理论并联轴向热阻约0.188K/W，不包含接触热阻、VC内部结构、真实TIM或散热实测。三片VC名义几何接触分别2109/3944/3944mm²。桥到壳最小净空0.274mm、桥到PCB名义最小0.500mm（CAD数值0.499999），不是制造公差放行。[几何积分](../../mechanical/fpc/a21-bridge-fit.json) · [CAD名义检查](../../mechanical/fpc/a24-stack-fit.json) · [STEP](../../mechanical/fpc/A24-122-VC-three-bridge-stack.step) · [完整俯视](../../mechanical/fpc/A24-assembled-top.png) · [完整3D](../../mechanical/fpc/A24-assembled-3d.png)。
 
 ## 重建/回归
 
-从正式432ec03200f673492ccdb71be74d59d69f644e02（A21）取原M2板、项目及原规则DRC；运行 `/usr/bin/python3 storage/pcb/build.py --only M2`、`/usr/bin/python3 storage/pcb/verify.py`、KiCad CLI `pcb drc --format json`，以A21正式PCB、A21 DRC、A22 DRC作为 `verify_a22.py` 参数；A16旧源回归只作历史参考；法线几何JSON由该脚本读回。运行 `/usr/bin/python3 storage/pcb/measure_a21_g4.py`；再用含CadQuery、OCP、NumPy、matplotlib、Pillow的Python运行 `mechanical/fpc/verify_a23_stack.py`、`mechanical/fpc/measure_a21_bridge.py`、`mechanical/fpc/render_a23_stack.py`、`mechanical/draw.py`。未完成部分不能据本候选宣称量产。
+从正式432ec03200f673492ccdb71be74d59d69f644e02（A21）取原M2板、项目及原规则DRC；运行 `/usr/bin/python3 storage/pcb/build.py --only M2`、`/usr/bin/python3 storage/pcb/verify.py`、KiCad CLI `pcb drc --format json`，以A21正式PCB、A21 DRC、A22 DRC作为 `verify_a22.py` 参数；A16旧源回归只作历史参考；法线几何JSON由该脚本读回。运行 `/usr/bin/python3 storage/pcb/measure_a21_g4.py`；再用含CadQuery、OCP、NumPy、matplotlib、Pillow的Python运行 `mechanical/fpc/verify_a24_stack.py`、`mechanical/fpc/measure_a21_bridge.py`、`mechanical/fpc/render_a24_stack.py`、`mechanical/draw.py`。未完成部分不能据本候选宣称量产。

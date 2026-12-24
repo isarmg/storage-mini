@@ -1,10 +1,10 @@
 # SM128-L50 共用主板 · HX470 P7
 
-[A23三组BTB及CPU/内存组整体前移](A23-LAYOUT.md)：BTB Y−55，CPU/LPDDR及相关器件前移8mm；[BTB120原三位置](BTB120-HOST.md)为历史。
+[A24正反面优化及USB齐平内移](A24-LAYOUT.md) · [A23三组BTB及CPU/内存组整体前移](A23-LAYOUT.md)：BTB Y−55，CPU/LPDDR及相关器件前移8mm；[BTB120原三位置](BTB120-HOST.md)为历史。
 
-[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/A23-top.png) · [背面](renders/A23-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
+[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/A24-final-top.png) · [背面](renders/A24-final-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-**仅供双面布局评审，禁止制板或上电。** 全板435个位置，正面215、背面220。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,333 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
+**仅供双面布局评审，禁止制板或上电。** 全板435个位置，正面203、背面232。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,333 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
 [P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 

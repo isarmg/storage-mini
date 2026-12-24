@@ -52,13 +52,18 @@ def route(base):
                 out.append((cx+7.5,top_y(cx+7.5)))
                 for dx,dy in [(7.50,7.5),(4.7,7.5),(4.7,2.05),(4.7,1.05),
                               (-4.7,1.05),(-4.7,2.05),(-4.7,7.5),(-7.50,7.5)]:
-                    pt=(round(cx+dx,4),round(DATUM+dy,4))
+                    pt=(round(cx+dx,4),round(61.9 if dy==7.5 else DATUM+dy,4))
                     if (dx,dy) in [(4.7,1.05),(-4.7,2.05)]:
                         arcs.append((out[-1],(round(cx+dx*5.2/4.7,4),round(DATUM+1.55,4)),pt))
                     out.append(pt)
                 out.append((cx-7.5,top_y(cx-7.5)))
                 if cx>0:out.append((29.55,60.975))
     assert len(arcs)==4
+    # A24: fill the old central recess between the two mounting-ear ends.
+    # Preserve both connector cutouts and their four native arcs exactly.
+    i=out.index((30.5,61.9));j=out.index((-30.5,61.9))
+    assert i<j and all(abs(x)<=30.5 for x,y in out[i:j+1])
+    out=out[:i+1]+out[j:]
     return out,arcs
 
 def review(root,items):
