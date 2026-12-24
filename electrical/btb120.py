@@ -4,11 +4,15 @@ Manufacturer catalog DF40, DF40C 120DS page 8 and 120DP page 14. No logical pin 
 Carrier uses 120DS; its FPC end uses 120DP. Host retained 120DS, opposite FPC end 120DP. Nominal generic envelope.
 """
 from pathlib import Path
+import json
 NAME='Hirose_DF40C_120DS_P0p4_DNP'
 PLUG='Hirose_DF40C_120DP_P0p4_DNP'
 LIB='SM128_BTB'
-HOST120=(('J1',-28,-55,0),('J2',28,-55,0),('J8',0,-55,0))
-DRIVES=(('J10',-28,-55.5,0),('J12',0,-55.5,0),('J13',28,-55.5,0))
+_design=json.loads((Path(__file__).resolve().parent.parent/'design.json').read_text())
+PITCH=_design['shared_mainboard']['storage_data_btb_center_pitch_mm']
+HOST120=(('J1',-PITCH,-55,0),('J2',PITCH,-55,0),('J8',0,-55,0))
+DRIVES=(('J10',-PITCH,-55.5,0),('J12',0,-55.5,0),('J13',PITCH,-55.5,0))
+assert _design['alternative_drive_boards']['m2']['three_data_btb_alternative_population']['center_pitch_mm']==PITCH
 def make(root,lib=LIB):
     root=Path(root)
     folder=root/(lib+'.pretty')

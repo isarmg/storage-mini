@@ -1,10 +1,12 @@
 # SM128-L50 共用主板 · HX470 P7
 
+**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](../../mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
+
 [A26三路独立12V保护实际PCB与原理图](A26-HOST12.md)（第三母座、三路局部功率铜已完成；主级及线束未放行）。
 
 [A24正反面优化及USB齐平内移](A24-LAYOUT.md) · [A23三组BTB及CPU/内存组整体前移](A23-LAYOUT.md)：BTB Y−55，CPU/LPDDR及相关器件前移8mm；[BTB120原三位置](BTB120-HOST.md)为历史。
 
-[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/A26-host12-top.png) · [背面](renders/A26-host12-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
+[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面三座装配预览](renders/BTB30-populated.png) · [背面](renders/A26-host12-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
 **仅供双面布局评审，禁止制板或上电。** 全板452个位置，正面205、背面247。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,397 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 

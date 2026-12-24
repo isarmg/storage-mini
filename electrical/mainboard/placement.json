@@ -2017,7 +2017,7 @@
     {
       "ref": "J1",
       "value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
-      "x": -28,
+      "x": -30,
       "y": -55,
       "w": 27.0,
       "d": 3.9,
@@ -2031,7 +2031,7 @@
     {
       "ref": "J2",
       "value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
-      "x": 28,
+      "x": 30,
       "y": -55,
       "w": 27.0,
       "d": 3.9,

@@ -1,5 +1,7 @@
 # SM128-L50 / M.2 柔板及局部装配验证
 
+**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
+
 **当前A24主板与A22盘板：** [G4前短板、顶贴抬0.2、三独立铜桥及无凹槽VC](../../storage/pcb/M2-A22-G4-SMT-THREE-BRIDGES.md)，主板BTB Y−55；三层FPC/12V电气端接和供应商制造未资格确认。下方均为历史。
 
 **历史 A6：** [97×122三层四盘、2mm均热板外铜桥](../../storage/pcb/M2-A6-THREE-LAYER.md) · [A6真实局部STEP](A6-three-layer-stack.step)。A6不再使用贯穿板孔，三个4mm硬盘层、第三根FPC仍待设计。

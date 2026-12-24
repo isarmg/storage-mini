@@ -110,7 +110,7 @@ def check(code):
     else:
         assert not fp['J11'].GetPadCount()
     if m:
-        for ref,cx in [('J10',-28),('J12',0),('J13',28)]:
+        for ref,cx in [('J10',-SYS['shared_mainboard']['storage_data_btb_center_pitch_mm']),('J12',0),('J13',SYS['shared_mainboard']['storage_data_btb_center_pitch_mm'])]:
             datum=fp[ref]; assert datum.GetPadCount()==120 and datum.GetAttributes() & p.FP_DNP
             assert pos(datum.GetPosition())==(cx,-55.5)
             assert all(not a.GetNetname() and not a.IsOnLayer(p.F_Paste) for a in datum.Pads())

@@ -398,8 +398,8 @@ L7,F,9.8,17.7,0,4,4,2.1,MEM_PWR,Coilcraft XAL4020 memory supply,Inductor_SMD/L_C
 U15,F,5,17.7,0,1.6,2.6,1,MEM_PWR,LPDDR auxiliary / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
 U36,F,-13,17.7,0,1.6,2.6,1,MEM_PWR,VDD2 / low voltage buck / TPS62867RQYR / P2 trial,SM128_TI/TI_RQY0009A,9,land present
 U37,F,-4.15,17.7,0,2.65,3.65,1.05,MEM_PWR,VDDQ / settings and startup TBD / TPS62870Z0WRXSR / P2 trial,SM128_TI/TI_RXS0016A,33,land present
-J1,F,-28,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
-J2,F,28,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
+J1,F,-30,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
+J2,F,30,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
 J8,F,0,-55,0,27.0,3.9,1.5,PCIE,PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial,Connector_Hirose_DF40/Hirose_DF40C-120DS-0.4V_2x60_P0.4mm,120,land present
 R10,F,-30,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 R11,F,26,-46,0,1,0.5,0.42,PCIE,Reference clock bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present

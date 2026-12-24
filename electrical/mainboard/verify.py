@@ -51,7 +51,7 @@ assert meta['usb_axis_z_mm']==z-.10==25 and meta['pcb_thickness_mm']==1.60
 print('Nominal core clearance, front / back mm:',round(front,3),round(back,3))
 assert len(list(board.GetTracks()))==965
 from verify_host12_a26 import verify as verify_host12_a26
-verify_host12_a26(board)
+verify_host12_a26(board, json.loads((d/'../../design.json').read_text())['shared_mainboard']['storage_data_btb_center_pitch_mm'])
 aon.verify(board)
 latch.verify(board)
 ce.verify(board)

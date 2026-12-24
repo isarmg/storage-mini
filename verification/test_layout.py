@@ -41,6 +41,9 @@ class Layout(unittest.TestCase):
         self.assertEqual(D['alternative_drive_boards']['m2']['carrier_bottom_z_mm'],[32.2,38.2,44.2])
         self.assertEqual(D['alternative_drive_boards']['m2']['independent_copper_bridges']['count'],3)
         self.assertEqual(D['shared_mainboard']['required_external_root_ports'],13)
+        pitch=D['shared_mainboard']['storage_data_btb_center_pitch_mm']
+        a=D['alternative_drive_boards']['m2']['three_data_btb_alternative_population']
+        self.assertEqual((pitch,a['center_pitch_mm'],a['left_J10'],a['middle_J12'],a['right_J13']),(30,30,-30,0,30))
     def test_e1s_planar_and_z_gate(self):
         p=G['e1s'];self.assertEqual(len(p),3)
         self.assertGreaterEqual(min(gap(a,b) for a,b in combinations(p,2)),1)

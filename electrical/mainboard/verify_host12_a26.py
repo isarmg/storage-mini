@@ -9,7 +9,7 @@ def trs(t):
  if isinstance(t,p.PCB_VIA):return ('via',pp(t.GetPosition()),t.GetWidth(p.F_Cu),t.GetDrillValue(),t.TopLayer(),t.BottomLayer(),t.GetNetname())
  s=tuple(sorted((pp(t.GetStart()),pp(t.GetEnd()))));return('track',s,t.GetWidth(),t.GetLayer(),t.GetNetname())
 def net(f,n):return {q.GetNetname() for q in f.Pads() if q.GetNumber()==str(n) and (q.IsOnLayer(p.F_Cu) or q.IsOnLayer(p.B_Cu))}
-def verify(b):
+def verify(b, pitch=28.):
  f={z.GetReference():z for z in b.GetFootprints()}
  for i,(j,u) in enumerate([('J5','U27'),('J6','U28'),('J9','U56')],1):
   P=f'TRAY{i}_';o=P+'12V';base=460+10*i;er=f'R{302+3*(i-1)}' if i<=2 else 'R491'
@@ -23,7 +23,7 @@ def verify(b):
   assert all(q.GetNetname()!=P+'EN' for r,z in f.items() if r not in (u,er) for q in z.Pads())
  assert net(f['RS1'],2)=={BUS} and net(f['RS1'],1)=={''} and f['RS1'].GetAttributes()&p.FP_DNP
  assert net(f['U9'],3)=={''} # no new master power EN
- assert [pp(f[z].GetPosition()) for z in ('J1','J8','J2')]==[(-28.,-55.),(0.,-55.),(28.,-55.)]
+ assert [pp(f[z].GetPosition()) for z in ('J1','J8','J2')]==[(-pitch,-55.),(0.,-55.),(pitch,-55.)]
  assert pp(f['J9'].GetPosition())==(38.,-41.) and pp(f['U56'].GetPosition())==(38.,-48.75)
  return f
 if __name__=='__main__':

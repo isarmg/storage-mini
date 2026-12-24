@@ -442,6 +442,8 @@ from move_layout_a24 import apply as apply_a24
 apply_a24(B,items)
 from host12_a26 import apply as apply_host12_a26
 apply_host12_a26(B,items)
+from move_btb_pitch import apply as apply_btb_pitch
+apply_btb_pitch(B,items)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[],usb_flush_lower_edge_y_mm=61.9,pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

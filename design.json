@@ -132,7 +132,8 @@
       "power_flex_partial_corridors_only": true,
       "host_12V_powerup_qualified": false,
       "complete_harness_qualified": false
-    }
+    },
+    "storage_data_btb_center_pitch_mm": 30
   },
   "alternative_drive_boards": {
     "m2": {
@@ -155,16 +156,17 @@
       "mother_datum_y_mm": -27.45,
       "mother_pitch_mm": 24.5,
       "three_data_btb_alternative_population": {
-        "left_J10": -28,
+        "left_J10": -30,
         "middle_J12": 0,
-        "right_J13": 28,
+        "right_J13": 30,
         "y_mm": -55.5,
         "one_fitted_per_layer": true,
         "pinmap_qualified": false,
         "connector": "Hirose DF40C-120DS-0.4V(51)",
         "matching_flex_plug": "DF40C-120DP-0.4V(51)",
         "pins": 120,
-        "manufacturer_max_data_rate_Gbps": 20
+        "manufacturer_max_data_rate_Gbps": 20,
+        "center_pitch_mm": 30
       },
       "carrier_outline": {
         "type": "independent short rectangle with four original-law G4 corners, no through slots or reliefs",

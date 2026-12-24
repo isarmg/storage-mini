@@ -1,0 +1,99 @@
+{
+  "updated_data_vs_original_power": [
+    [
+      {
+        "power": 1,
+        "data": 1,
+        "overlap_mm3": 0.0,
+        "gap_mm": 29.111896
+      },
+      {
+        "power": 1,
+        "data": 2,
+        "overlap_mm3": 0.0,
+        "gap_mm": 1.819028
+      },
+      {
+        "power": 1,
+        "data": 3,
+        "overlap_mm3": 0.0,
+        "gap_mm": 3.031713
+      }
+    ],
+    [
+      {
+        "power": 2,
+        "data": 1,
+        "overlap_mm3": 0.0,
+        "gap_mm": 1.515857
+      },
+      {
+        "power": 2,
+        "data": 2,
+        "overlap_mm3": 0.0,
+        "gap_mm": 2.956565
+      },
+      {
+        "power": 2,
+        "data": 3,
+        "overlap_mm3": 0.0,
+        "gap_mm": 31.647314
+      }
+    ],
+    [
+      {
+        "power": 3,
+        "data": 1,
+        "overlap_mm3": 0.0,
+        "gap_mm": 4.642467
+      },
+      {
+        "power": 3,
+        "data": 2,
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.303171
+      },
+      {
+        "power": 3,
+        "data": 3,
+        "overlap_mm3": 0.0,
+        "gap_mm": 26.622406
+      }
+    ]
+  ],
+  "host_BTB_shell_and_power": [
+    {
+      "ref": "J1",
+      "shell_gap_mm": 4.420641,
+      "shell_overlap_mm3": 0.0,
+      "power_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J8",
+      "shell_gap_mm": 5.31,
+      "shell_overlap_mm3": 0.0,
+      "power_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "J2",
+      "shell_gap_mm": 4.420641,
+      "shell_overlap_mm3": 0.0,
+      "power_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "reopened_SOLIDs": 53,
+  "power_flex_end_transition_qualified": false,
+  "manufacturing_tolerance_qualified": false
+}
