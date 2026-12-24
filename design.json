@@ -1,6 +1,6 @@
 {
   "platform": "SM128-L50",
-  "status": "hx470_p7_provisional_placement_not_for_fabrication",
+  "status": "hx470_p7_a6_three_layer_nominal_layout_not_for_fabrication",
   "outer_mm": [
     128,
     128,
@@ -19,10 +19,12 @@
     "battery_pack": 19,
     "separator_including_mylar": 1,
     "mainboard_including_pcb": 8,
-    "lower_vapor_chamber": 3,
-    "lower_drive_bay": 6,
-    "upper_vapor_chamber": 3,
-    "upper_drive_bay": 6
+    "lower_vapor_chamber": 2,
+    "lower_drive_bay": 4,
+    "middle_vapor_chamber": 2,
+    "middle_drive_bay": 4,
+    "upper_vapor_chamber": 2,
+    "upper_drive_bay": 4
   },
   "usb_c": {
     "count": 2,
@@ -96,20 +98,39 @@
     "pcb_baseline_commit": "4aacbb77c3205fe273490513cfade49651e9f44b",
     "pcie_gen": 4,
     "pcie_native_lanes": 16,
-    "required_external_root_ports": 11,
+    "required_external_root_ports": 13,
     "root_ports_validated": false,
-    "pcb_local_max_y_mm": 61.9
+    "pcb_local_max_y_mm": 61.9,
+    "storage_data_btb_target": 3,
+    "storage_data_btb_existing_candidate": 2
   },
   "alternative_drive_boards": {
     "m2": {
       "type": "M.2 2280",
-      "layers": 2,
-      "slots_each": 5,
+      "layers": 3,
+      "slots_each": 4,
       "horizontal_each": 4,
-      "rotated_90deg_each": 1,
+      "rotated_90deg_each": 0,
       "carrier_pcb_mm": 0.8,
       "drive_voltage": 3.3,
-      "module_selection_validated": false
+      "module_selection_validated": false,
+      "nominal_drive_bay_mm": 4,
+      "vapor_chamber_mm": 2,
+      "carrier_bottom_z_mm": [
+        32,
+        38,
+        44
+      ],
+      "assembly_qualified": false,
+      "carrier_nominal_size_mm": [
+        97,
+        122
+      ],
+      "copper_bridge_external_nominal_mm": [
+        16,
+        9.5,
+        16
+      ]
     },
     "e1s": {
       "type": "E1.S 5.9 mm",
@@ -117,7 +138,10 @@
       "slots_each_planar": 3,
       "native_drive_voltage": 12,
       "planar_only": true,
-      "full_stack_validated": false
+      "full_stack_validated": false,
+      "nominal_drive_bay_mm": 6,
+      "vapor_chamber_mm": 3,
+      "stack_is_separate_unqualified_alternative": true
     }
   }
 }

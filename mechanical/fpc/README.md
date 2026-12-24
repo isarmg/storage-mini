@@ -1,6 +1,8 @@
 # SM128-L50 / M.2 A2：左前角两层柔板出口机械验证
 
-**当前 A5：** [122×122真实曲线及独立铜桥](../../storage/pcb/M2-A5-CURVE-BRIDGE.md) · [A5局部STEP](A5-local-bridge.step)。原两侧铜桥由于A5变宽发生干涉，已经从A5局部总装中替换为右下穿板铜桥。
+**当前 A6：** [97×122三层四盘、2mm均热板外铜桥](../../storage/pcb/M2-A6-THREE-LAYER.md) · [A6真实局部STEP](A6-three-layer-stack.step)。A6不再使用贯穿板孔，三个4mm硬盘层、第三根FPC仍待设计。
+
+**历史 A5：** [122×122真实曲线及独立铜桥](../../storage/pcb/M2-A5-CURVE-BRIDGE.md) · [A5局部STEP](A5-local-bridge.step)。原两侧铜桥由于A5变宽发生干涉，已经从A5局部总装中替换为右下穿板铜桥。
 
 **历史 A4 后缘更新：** [实际新盘板与局部STEP](../../storage/pcb/M2-A4-REAR-EDGE.md)，下文为 A2 左前柔板出口的历史验证。
 

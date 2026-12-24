@@ -1,0 +1,46 @@
+{
+  "assigned_unconnected": 0,
+  "base": "7ff957fa48d8ac3c4751c8d2d04d917f12989a6c",
+  "board_nominal_mm": [
+    97,
+    122,
+    0.8
+  ],
+  "bridge_through_hole_removed": true,
+  "existing_drc": 8,
+  "ground_zones_before_after": [
+    [
+      [
+        "GND",
+        4,
+        4871.275058352077
+      ]
+    ],
+    [
+      [
+        "GND",
+        4,
+        4075.240151925305
+      ]
+    ]
+  ],
+  "left_shell_profile_normal_offset_from_outer_mm": 3,
+  "min_inner_wall_clearance_mm": 0.9995,
+  "native_cubic_bezier_count": 69,
+  "native_g4_source_fit_span_limit_mm": 0.0005,
+  "new_drc": 0,
+  "outer_area_change_mm2": -2828.14502,
+  "remaining_footprints_preserved": 35,
+  "remaining_pad_objects_preserved": 415,
+  "removed_J5_DRC": 2,
+  "removed_copper_objects": 39,
+  "removed_footprints": [
+    "H5",
+    "J5",
+    "TP5",
+    "U15"
+  ],
+  "substrate_area_change_mm2": -990.85437,
+  "tracks_vias_preserved": 216,
+  "windows_preserved": 4
+}

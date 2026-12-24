@@ -13,8 +13,8 @@ class Layout(unittest.TestCase):
     def test_height(self):
         self.assertEqual(50-2*D['shell_wall_mm'],46)
         self.assertAlmostEqual(sum(D['stack_bottom_to_top_mm'].values()),46)
-        self.assertEqual(D['stack_bottom_to_top_mm']['lower_vapor_chamber'],3)
-        self.assertEqual(D['stack_bottom_to_top_mm']['upper_vapor_chamber'],3)
+        self.assertEqual(D['stack_bottom_to_top_mm']['lower_vapor_chamber'],2)
+        self.assertEqual(D['stack_bottom_to_top_mm']['upper_vapor_chamber'],2)
     def test_connector_locations(self):
         a,b=D['usb_c']['x_mm']
         self.assertEqual((a+b,b-a,D['usb_c']['orientation']),(0,76,'horizontal'))
@@ -29,15 +29,18 @@ class Layout(unittest.TestCase):
         self.assertEqual(ports['trial_mouth_y_mm'],63.0)
         self.assertGreater(ports['internal_relief_mm']['end_y'],61.9)
     def test_m2(self):
-        p=G['m2'];self.assertEqual(len(p),5)
+        p=G['m2'];self.assertEqual(len(p),4)
         self.assertEqual(sum(x['size'][0]>x['size'][1] for x in p),4)
         self.assertGreaterEqual(min(gap(a,b) for a,b in combinations(p,2)),.5)
-        self.assertGreater(min(map(enclosure,p)),3.47)
+        self.assertGreater(min(map(enclosure,p)),3.7)
+        self.assertEqual(D['alternative_drive_boards']['m2']['layers'],3)
+        self.assertEqual(D['alternative_drive_boards']['m2']['carrier_nominal_size_mm'],[97,122])
+        self.assertEqual(D['shared_mainboard']['required_external_root_ports'],13)
     def test_e1s_planar_and_z_gate(self):
         p=G['e1s'];self.assertEqual(len(p),3)
         self.assertGreaterEqual(min(gap(a,b) for a,b in combinations(p,2)),1)
         self.assertGreater(min(map(enclosure,p)),.45)
-        self.assertGreater(5.9+.8,D['stack_bottom_to_top_mm']['lower_drive_bay'])
+        self.assertGreater(5.9+.8,D['alternative_drive_boards']['e1s']['nominal_drive_bay_mm'])
         self.assertFalse(D['alternative_drive_boards']['e1s']['full_stack_validated'])
     def test_battery_plan_only(self):
         p=G['battery'];self.assertEqual(len(p),8)
@@ -45,7 +48,7 @@ class Layout(unittest.TestCase):
         self.assertGreater(min(map(enclosure,p)),3.68)
         self.assertFalse(D['battery']['qualified'])
     def test_power_and_routes(self):
-        self.assertAlmostEqual(5*7/(12*.92),3.17029,places=4)
+        self.assertAlmostEqual(4*7/(12*.92),2.53623,places=4)
         self.assertEqual(D['alternative_drive_boards']['e1s']['native_drive_voltage'],12)
         self.assertFalse(D['shared_mainboard']['pcie_switch'])
     def test_release_files(self):

@@ -3,7 +3,8 @@
 200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
 
 - **[露点安全联锁参考逻辑及瞬态筛查](DEWPOINT-GUARD.md)** · [合成瞬态图](figures/dewpoint-guard-scenarios.png)
-- **[M.2 A5 右下贯通铜桥](../storage/pcb/M2-A5-CURVE-BRIDGE.md)** · [新局部STEP](../mechanical/fpc/A5-local-bridge.step)。旧两侧铜桥已被替代。
+- **[M.2 A6 板外铜桥及三层堆叠](../storage/pcb/M2-A6-THREE-LAYER.md)** · [A6 STEP](../mechanical/fpc/A6-three-layer-stack.step)；旧热网络为双层历史计算，需重建三层模型，不能继承旧热结论。
+- **历史 [M.2 A5 右下贯通铜桥](../storage/pcb/M2-A5-CURVE-BRIDGE.md)** · [新局部STEP](../mechanical/fpc/A5-local-bridge.step)。旧两侧铜桥已被替代。
 - **历史 [M.2 A2 双柔板局部出口与热桥几何](../mechanical/fpc/README.md)** · [实际STEP](../mechanical/fpc/A2-local-flex.step)
 - **[M.2 A1 实际前后热桥走廊预留](../storage/pcb/M2-A1-THERMAL-CORRIDOR.md)** · [改版净空图](figures/sm128-bridge-clearance-a1.png)
 - **[现行十盘 SM128-L50 热模型与侧边热桥净空校核](SM128-CURRENT-THERMAL.md)** · [实板净空图](figures/sm128-bridge-clearance.png)

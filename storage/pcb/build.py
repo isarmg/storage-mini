@@ -6,7 +6,7 @@ import pcbnew as p
 import lands as L
 import e1s_layout as E
 import power_input as P
-import m2_outline
+import m2_outline_a6
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -118,10 +118,10 @@ def service(m):
     if m:
         block('U1','BUCK',7,y,'TPS546B24A candidate')
         block('L1','IND',16,y,'Buck inductor')
-        for i,x in enumerate([-25,-16,-7,2,11],1):
+        for i,x in enumerate([-25,-16,-7,2],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
-        label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A5    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        label('SM128   /   M.2   4X',-16,57.9,.9,layer=p.B_SilkS)
+        label('REV A6    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -153,9 +153,8 @@ def drive(t, start, end, width, text, angle):
 
 
 def m2():
-    # A5: true native Bézier corner profile, 122x122 mm. Existing FPC relief retained.
-    m2_outline.draw(sys.modules[__name__])
-    m2_outline.hole(sys.modules[__name__])
+    # A6: 97x122 mm, four horizontal sockets, external copper bridge.
+    m2_outline_a6.draw(sys.modules[__name__])
     for i,g in enumerate(G['m2'],1):
         x,y = g['center']
         rot = 90 if g['size'][0]>g['size'][1] else 0
@@ -293,7 +292,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A5' if code == 'M2' else 'A1'
+        rev = 'A6' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)
@@ -317,7 +316,7 @@ def generate(only=None):
         z.AddPolygon(poly)
         if code == 'M2':
             # Give the plane extra clearance at the R0.5 reliefs and the thermal windows.
-            for i in range(1,6):
+            for i in range(1,len(G['m2'])+1):
                 f = b.FindFootprintByReference(f'J{i}')
                 pos = f.GetPosition()
                 t = local(p.ToMM(pos.x)-75,p.ToMM(pos.y)-75,f.GetOrientationDegrees())

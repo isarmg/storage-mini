@@ -42,8 +42,8 @@ def panel(cx,code):
     def tag(x,y,s,color='white',size=16):
         u,v = px(x,y)
         text(u/S,v/S,s,size,color,True,'mm')
-    title = 'M.2  2280   ·   A5' if m else 'E1.S  1C   ·   A1'
-    info = '5 槽   /   板厚 0.80 mm' if m else '3 槽   /   板厚 1.93 mm'
+    title = 'M.2  2280   ·   A6' if m else 'E1.S  1C   ·   A1'
+    info = '4 槽   /   板厚 0.80 mm' if m else '3 槽   /   板厚 1.93 mm'
     text(cx-334,138,title,31,ink,True)
     text(cx+334,140,info,21,sub,False,'rm')
     poly(G['inner'],'#dce5e8','#96aab2')
@@ -98,7 +98,7 @@ def panel(cx,code):
         if item['ref'] in ('J3','J4'):
             rect(item['x'],item['y'],item['w'],item['d'],'#8596a0','#617886')
     if m:
-        notes = ['5 个下沉开窗，尾孔中心距定位孔基线 84.50 mm。',
+        notes = ['4 个下沉开窗，尾孔中心距定位孔基线 84.50 mm。',
                  '固定脚距槽边最窄 0.135 mm，低于默认 0.50 mm。']
     else:
         notes = ['中槽净空 1.97 mm，上下两槽左端仍与内壁干涉。',

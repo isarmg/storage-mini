@@ -1,0 +1,190 @@
+{
+  "P7_shell_board_and_USB_overlap_mm3": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "VC_board_overlap_mm3": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "VC_bridge_gap_mm": [
+    0.0,
+    0.1,
+    0.1
+  ],
+  "VC_bridge_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "board_bridge_gap_mm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "board_bridge_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "carrier_nominal_mm": [
+    97,
+    122,
+    0.8
+  ],
+  "carrier_nominal_native_bezier": 69,
+  "carrier_z_mm": [
+    32,
+    38,
+    44
+  ],
+  "drive_envelope_checks": [
+    {
+      "gap_mm": 70.674612,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 45.768045,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 21.07374,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 4.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 70.674612,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 45.768045,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 21.07374,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 4.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 70.674612,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 45.768045,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 21.07374,
+      "overlap_mm3": 0.0
+    },
+    {
+      "gap_mm": 4.0,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "drive_z_span_mm": [
+    [
+      32,
+      36
+    ],
+    [
+      38,
+      42
+    ],
+    [
+      44,
+      48
+    ]
+  ],
+  "external_bridge_mm": [
+    16,
+    9.5,
+    16,
+    1
+  ],
+  "four_mm_full_bay_fit_not_qualified": true,
+  "ideal_copper_only_conductance_W_K": 3.684076,
+  "ideal_copper_only_delta_30W_K": 8.143154,
+  "nominal_platform_mm": [
+    128,
+    128,
+    50
+  ],
+  "step_reopened_solids": 7,
+  "three_data_FPC_not_designed": true,
+  "vc_front_service_edge_y_mm": -49.25,
+  "vc_geometries_are_custom_envelope_not_manufacturer_parts": true,
+  "vc_z_span_mm": [
+    [
+      30,
+      32
+    ],
+    [
+      36,
+      38
+    ],
+    [
+      42,
+      44
+    ]
+  ]
+}
