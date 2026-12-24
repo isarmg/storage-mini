@@ -120,7 +120,7 @@ def service(m):
         for i,x in enumerate([-25,-16,-7,2,11],1):
             block(f'U{10+i}','SW',x,55.4,f'S{i} TPS25947 family candidate')
         label('SM128   /   M.2   5X',-16,57.9,.9,layer=p.B_SilkS)
-        label('REV A3    NO FAB',20,57.9,.85,layer=p.B_SilkS)
+        label('REV A4    NO FAB',20,57.9,.85,layer=p.B_SilkS)
     else:
         block('U1','AUX',7,y,'3V3aux source')
         for i,x in enumerate([13,17,21],1):
@@ -155,10 +155,10 @@ def m2():
     # Reserve Y±58.8 mm straight edges for the two copper bridge corridors;
     # keep X sides and socket/window geometry unchanged. Top-facing flex escape TBD.
     right = [(42,-58.8),(49,-58),(55,-54.5),(58.5,-49),(60.5,-42),
-             (60.5,42),(58.5,49),(55,54.5),(49,58),(43,60),(43,48.5),
-             (33,48.5),(33,58.8)]
-    # Left USB-C relief is above the bottom rib. Keep the window and tab clear.
-    left = [(-33,58.8),(-33,49),(-43,49),(-43,60),(-49,58),(-55,54.5),
+             (60.5,42),(58.5,49),(55,54.5),(49,58),(46.6,58.8)]
+    # A4: one continuous rear edge at Y=58.8; USB-C is on the lower mainboard.
+    # Meet the existing corner chamfers at X=±46.6 without changing the rail corridor.
+    left = [(-46.6,58.8),(-49,58),(-55,54.5),
             (-58.5,49),(-60.5,42),(-60.5,-42),(-58.5,-49),(-55,-54.5),
             (-51,-56.833333)]
     # A2 front-left FPC exit, original A1 rail span x=-35..35 unchanged.
@@ -306,7 +306,7 @@ def generate(only=None):
     for code,thick,layout in [('M2',.8,m2),('E1S',1.93,e1s)]:
         if only and only!=code:
             continue
-        rev = 'A3' if code == 'M2' else 'A1'
+        rev = 'A4' if code == 'M2' else 'A1'
         b = p.BOARD()
         nets = {}
         b.SetCopperLayerCount(6)

@@ -1,0 +1,22 @@
+{
+  "assigned_unconnected": 0,
+  "base": "2ee24122601aa569dda3cd2612523d08e4c711e2",
+  "board_area_change_mm2": 196.68,
+  "continuous_edge_probes": 93,
+  "drc_existing": 10,
+  "drc_new": 0,
+  "drive_windows_preserved": 5,
+  "footprints_preserved": 39,
+  "front_and_other_edges_preserved": true,
+  "ground_plane_area_after_mm2": 4620.114139900624,
+  "ground_plane_area_before_mm2": 4405.971947540096,
+  "pad_objects_preserved": 488,
+  "rear_straight_span_mm": [
+    -46.6,
+    46.6,
+    58.8
+  ],
+  "removed_slot_probes": 60,
+  "substrate_clearance_mm": 0.709,
+  "tracks_vias_preserved": 255
+}

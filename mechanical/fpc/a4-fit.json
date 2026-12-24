@@ -1,0 +1,77 @@
+{
+  "P7_USB_models_are_nominal_envelopes": true,
+  "USB_C_clearances_mm": [
+    [
+      5.35,
+      5.35
+    ],
+    [
+      14.35,
+      14.35
+    ]
+  ],
+  "board_volumes_mm3": [
+    4484.490959,
+    4484.490959
+  ],
+  "board_z_mm": [
+    33,
+    42
+  ],
+  "bridge_clearances_mm": [
+    [
+      0.64052,
+      0.64052
+    ],
+    [
+      0.64052,
+      0.64052
+    ]
+  ],
+  "intersections_with_A2_nonboard_parts_and_P7_solids_mm3": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "other_part_order": [
+    "front_bridge",
+    "rear_bridge",
+    "lower_flex",
+    "lower_stiffener",
+    "upper_flex",
+    "upper_stiffener",
+    "lower_mate",
+    "upper_mate",
+    "P7_housing",
+    "P7_mainboard",
+    "P7_USB_C_left_nominal",
+    "P7_USB_C_right_nominal"
+  ],
+  "status": "nominal_local_fit_only",
+  "step_reopened_solids": 10
+}
