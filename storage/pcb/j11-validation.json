@@ -1,0 +1,64 @@
+{
+  "J11_RAW_GND_physically_routed": true,
+  "assigned_unconnected": 0,
+  "base_A6_pcb_sha256": "a733235dd6c0417f09021f8e9a125b95e1989a07c606395215b0dd3b64da33d1",
+  "buck_unconnected": true,
+  "changed_ref": "J11",
+  "drc_new": 0,
+  "drc_old_exact": 8,
+  "enable_pull_down_only": true,
+  "external_bridge_no_cutout_preserved": true,
+  "front_FPC_preserved": true,
+  "ground_zone_after": [
+    [
+      "GND",
+      4,
+      4072.736976034837
+    ]
+  ],
+  "ground_zone_before": [
+    [
+      "GND",
+      4,
+      4075.240151925305
+    ]
+  ],
+  "harness_fit_qualified": false,
+  "header_bbox_mm": [
+    -10.725,
+    -59.675,
+    -2.425,
+    -50.825
+  ],
+  "mated_bbox_screen_mm": [
+    -10.075,
+    -59.625,
+    1.275,
+    -50.875
+  ],
+  "native_bezier_count": 69,
+  "new_counts_by_net_layer": {
+    "GND|F.Cu": 2,
+    "GND|via": 2,
+    "M2_12V_RAW|F.Cu": 3,
+    "M2_12V_RAW|In2.Cu": 8,
+    "M2_12V_RAW|via": 3
+  },
+  "new_trace_lengths_mm": {
+    "GND|F.Cu|0.9": 2.1,
+    "M2_12V_RAW|F.Cu|0.5": 1.32382,
+    "M2_12V_RAW|F.Cu|0.9": 2.1,
+    "M2_12V_RAW|In2.Cu|0.8": 1.463728,
+    "M2_12V_RAW|In2.Cu|1.0": 9.794049
+  },
+  "new_tracks_vias": 18,
+  "new_via_face_pad_bbox_clearance_mm": 0.15,
+  "nominal_header_min_board_or_drive_gap_mm": 1.325,
+  "old_footprints_unchanged": 34,
+  "old_pads_unchanged": 415,
+  "old_tracks_vias_unchanged": 216,
+  "outer_and_four_thermal_windows_exact": true,
+  "total_footprints": 35,
+  "total_pad_objects": 419,
+  "total_tracks_vias": 234
+}

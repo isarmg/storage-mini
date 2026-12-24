@@ -7,6 +7,7 @@ import lands as L
 import e1s_layout as E
 import power_input as P
 import m2_outline_a6
+import input_connector as IC
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -112,7 +113,7 @@ def service(m):
         f.SetAttributes(f.GetAttributes() | p.FP_DNP)
     else:
         block('J10','BTB',-23,y,'PCIe / sideband flex')
-    block('J11','12V',-3,y,'Dedicated protected input')
+    if not m: block('J11','12V',-3,y,'Dedicated protected input')
     block('U2','CLK',26,y,'Local clock fanout')
     block('R1','ID',32,y,'Passive board ID')
     if m:
@@ -129,7 +130,7 @@ def service(m):
         label('SM128    /    E1.S   3X',-21,-51.8,.82)
         label('A1    NO FAB',7,-51.8,.82)
     label('J10 DATA',-44 if m else -23,-52.55 if m else -59.7,.8,layer=p.B_SilkS if m else p.F_SilkS)
-    label('12V IN',-3,-57.9 if m else -59.3,.8,layer=p.B_SilkS if m else p.F_SilkS)
+    label('12V IN',0 if m else -3,-60.1 if m else -59.3,.8,layer=p.F_SilkS)
 
 
 def m2_window(t):
@@ -188,6 +189,7 @@ def m2():
         label('1',*t(10,-3.75),.8,angle=rot-90)
     service(True)
     P.make(sys.modules[__name__])
+    IC.make(sys.modules[__name__])
 
 
 def e1s_outline():

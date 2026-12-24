@@ -97,7 +97,15 @@ def check(code):
         x,y,w,h = a['body']
         u,v,s,t = d['body']
         assert abs(x-u)>(w+s)/2 or abs(y-v)>(h+t)/2
-    assert not fp['J11'].GetPadCount()
+    if m:
+        j11=fp['J11'];assert j11.GetLayer()==p.F_Cu and j11.GetPadCount()==4
+        assert {j11.FindPadByNumber(i).GetNetname() for i in ('MP1','MP2')}=={''}
+        assert pos(j11.FindPadByNumber('1').GetPosition())==(-10,-54.25)
+        assert pos(j11.FindPadByNumber('2').GetPosition())==(-10,-56.25)
+        assert j11.FindPadByNumber('1').GetNetname()=='M2_12V_RAW'
+        assert j11.FindPadByNumber('2').GetNetname()=='GND'
+    else:
+        assert not fp['J11'].GetPadCount()
     if m:
         datum=fp['J10']; assert datum.GetPadCount()==80 and datum.GetAttributes() & p.FP_DNP
         assert pos(datum.GetPosition())==(-44,-52.55)

@@ -54,3 +54,4 @@ U5 高侧自举 C211/C214,Murata GRM155R71E104KE14D,100nF 25V X7R 0402；两组�
 
 U5输入/输出陶瓷C35–38,TDK C3216X7S2A225K160AB,4×2.2uF 100V X7S实际接网；偏压降容及储能不足待核,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7S2A225K160AB
 U5输入/输出局部旁路C223–224,Murata GRM188D72A105KE01D,2×1uF 100V X7T实际接网；每侧标称5.4uF局部组合不含完整储能,https://www.murata.com/en-us/news/capacitor/ceramiccapacitor/2023/1121
+M.2盘板J11独立12V输入,Molex 2053380002 Pico-Lock 2.0mm 2P,原厂实焊盘与RAW/GND铜线已实现；三层名义余量0.55mm；线束/载流/上游许可待验,https://www.molex.com/zh-cn/products/part-detail/2053380002

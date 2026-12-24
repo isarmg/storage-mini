@@ -1,0 +1,547 @@
+{
+  "J11_header_projected_gap_from_prior_FPC_mm": 23.525,
+  "J11_mated_projected_gap_from_prior_FPC_mm": 24.175,
+  "assembly_sha256": "9172459c68ffca9b9b2265360a22914f8209e759ab7693503f0716e7f79cf868",
+  "board_z_mm": [
+    32,
+    38,
+    44
+  ],
+  "checks": [
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.325,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 7.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 105.972479,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 109.481922,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 2.55,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 8.55,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.725,
+        -59.675,
+        32.8,
+        -2.425,
+        -50.825,
+        35.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.325,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "header",
+      "layer": 1,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 1.766529,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 1.66827,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 6.7367,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 103.925027,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.375,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 7.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 106.159155,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 108.392464,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 2.55,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 8.55,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.075,
+        -59.625,
+        32.8,
+        1.275,
+        -50.875,
+        35.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.375,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "mated",
+      "layer": 1,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 1.81125,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 1.715554,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 6.748565,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 102.602564,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.325,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 13.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 106.458284,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 109.952223,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 2.55,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.725,
+        -59.675,
+        38.8,
+        -2.425,
+        -50.825,
+        41.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.325,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "header",
+      "layer": 2,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 6.980016,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 1.766529,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 1.66827,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 103.925027,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.375,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 13.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 106.64411,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 108.867471,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 2.55,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.075,
+        -59.625,
+        38.8,
+        1.275,
+        -50.875,
+        41.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.375,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "mated",
+      "layer": 2,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 6.991468,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 1.81125,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 1.715554,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 102.602564,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.325,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 19.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 107.277986,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 110.746067,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 12.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.725,
+        -59.675,
+        44.8,
+        -2.425,
+        -50.825,
+        47.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.325,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.325,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "header",
+      "layer": 3,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 12.896535,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 6.980016,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 1.766529,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 103.925027,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    {
+      "P7_solids_historical_reference": {
+        "0": {
+          "gap_mm": 2.375,
+          "overlap_mm3": 0.0
+        },
+        "1": {
+          "gap_mm": 19.7,
+          "overlap_mm3": 0.0
+        },
+        "2": {
+          "gap_mm": 107.462395,
+          "overlap_mm3": 0.0
+        },
+        "3": {
+          "gap_mm": 109.669167,
+          "overlap_mm3": 0.0
+        }
+      },
+      "all_three_carriers": {
+        "carrier_1": {
+          "gap_mm": 12.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_2": {
+          "gap_mm": 6.0,
+          "overlap_mm3": 0.0
+        },
+        "carrier_3": {
+          "gap_mm": 0.0,
+          "overlap_mm3": 0.0
+        }
+      },
+      "envelope_mm": [
+        -10.075,
+        -59.625,
+        44.8,
+        1.275,
+        -50.875,
+        47.45
+      ],
+      "four_planar_drive_envelopes": [
+        {
+          "gap_mm": 1.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 26.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 51.375,
+          "overlap_mm3": 0.0
+        },
+        {
+          "gap_mm": 76.375,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "kind": "mated",
+      "layer": 3,
+      "other_local_parts": {
+        "local_part_4": {
+          "gap_mm": 12.902737,
+          "overlap_mm3": 0.0
+        },
+        "local_part_5": {
+          "gap_mm": 6.991468,
+          "overlap_mm3": 0.0
+        },
+        "local_part_6": {
+          "gap_mm": 1.81125,
+          "overlap_mm3": 0.0
+        },
+        "local_part_7": {
+          "gap_mm": 102.602564,
+          "overlap_mm3": 0.0
+        }
+      }
+    }
+  ],
+  "connector_height_mm": 2.65,
+  "current_three_FPC_layout_present": false,
+  "drive_bay_limit_z_mm": [
+    36,
+    42,
+    48
+  ],
+  "harness_installed_and_bend_verified": false,
+  "local_step_noncarrier_bounds_mm": {
+    "local_part_4": [
+      -61.000003,
+      -49.25,
+      30.0,
+      61.000003,
+      61.000003,
+      32.0
+    ],
+    "local_part_5": [
+      -61.000003,
+      -49.25,
+      36.0,
+      61.000003,
+      61.000003,
+      38.0
+    ],
+    "local_part_6": [
+      -61.000003,
+      -49.25,
+      42.0,
+      61.000003,
+      61.000003,
+      44.0
+    ],
+    "local_part_7": [
+      37.0,
+      45.0,
+      32.0,
+      53.0,
+      54.5,
+      48.0
+    ]
+  },
+  "local_step_solid_count": 7,
+  "mated_exit_to_U1_gap_mm": 2.175,
+  "mated_housing_height_mm": 2.65,
+  "next_buck_U1_planar_keepout_begins_x_mm": 3.45,
+  "nominal_above_mounting_surface_body_margin_mm": [
+    0.55,
+    0.55,
+    0.55
+  ],
+  "prior_A5_FPC_max_X_mm": -34.25,
+  "status": "nominal_geometry_only",
+  "three_layer_power_flex_or_harness_routing_unresolved": true,
+  "tolerance_shock_thermal_and_assembly_sequence_qualified": false
+}
