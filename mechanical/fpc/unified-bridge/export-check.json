@@ -1,0 +1,28 @@
+{
+  "preserved_named_objects": 332,
+  "preserved_partial_power_objects": 3,
+  "new_actual_one_piece_frames": 3,
+  "film_parts": 6,
+  "source_124mm_lid_preserved": true,
+  "reopened_solids": 375,
+  "actual_area_mm2": [
+    2854.423688645213,
+    2854.423688645213,
+    2854.4236886452118
+  ],
+  "film_area_mm2": [
+    2854.4236886452527,
+    2854.4236886452527,
+    2854.423688645252,
+    2854.423688645254,
+    2854.4236886452522,
+    2854.4236886452522
+  ],
+  "step_sha256": {
+    "unified-copper-frames-full-stack.step": "e82a2a69ce2dbd0f5a9ac98a8a118a49e6b3a26554d11d430ed1ed4ea231fa90",
+    "copper-frame-bay-1.step": "44b0f926c8ab10a44ae63852d3962374275a021f175f39164f8ea95db3050f09",
+    "copper-frame-bay-2.step": "28b5a2370796525d6a5363c83c70fc2e522e75d61cd0c0c76658efee07a65ede",
+    "copper-frame-bay-3.step": "1edd53a4d0933f05849ac2eac90b145a78ef3aa5a35622cecfb301657834dac2"
+  },
+  "archive_crc_and_hash_ok": true
+}

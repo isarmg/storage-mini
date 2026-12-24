@@ -1,5 +1,7 @@
 # Storage Mini 128×128×50 mm · 10°C顶盖、三层12盘热仿真
 
+**现行层间散热：** [一体式铜框热仿真](unified-bridge/README.md)，原窄纵向铜桥模型保留作对照。
+
 **现行新增真实PCB散热铜面：** [三电源保护区实际填铜、双层内铜和1mm凝胶复算](tray-heatspread/README.md)。
 
 **现行A27热接口新增1mm凝胶目标：** [器件实际间距、改进冷路径及温度图](gel1mm/README.md)。

@@ -1,5 +1,7 @@
 # Storage Mini · SM128-L50
 
+**现行层间铜桥：** [每层一个最大连通面积一体式铜框，真实STEP及热仿真](mechanical/fpc/unified-bridge/README.md)，替代原三独立纵向窄铜桥；三片122mm均热板及硬盘、BTB坐标不变。
+
 **最新主板散热铜面：** [U27/U28/U56真实填铜、24过孔、复算温度](thermal/tray-heatspread/README.md)。
 
 **现行设计功率：CPU30W、每盘8W共12盘、顶盖10°C。** [最新热仿真](thermal/TARGET30-8.md) · [新电气预算及未放行条件](electrical/mainboard/A27-8W-30W-BUDGET.md)。CPU铜板+相变片、铜桥/VC相变片。
@@ -22,7 +24,7 @@
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
 
-PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A25硬盘板与A26主板三层102mm G4正面SMT短盘板、三独立铜桥与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
+PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A25硬盘板与A26主板三层102mm G4正面SMT短盘板、一体式铜框与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（CadQuery、matplotlib、Pillow + Noto Sans CJK 字体）。
 

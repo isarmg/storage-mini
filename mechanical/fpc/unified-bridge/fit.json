@@ -1,0 +1,196 @@
+{
+  "source_sha256": {
+    "BTB30-122-VC-three-bridge-stack.step": "613825ff9ac1298b75ab2fd5a7d28b4c145220838403a78afe337369eba488e6",
+    "BTB30-front-power-corridors-partial.step": "8f19fde5ebb8e6c061f2bcbf3d501f8a2ec8e940791ec2e19aeb61fe67ae7e06"
+  },
+  "top_lid_source_sha256": "f118452e4b228a82e763e94dfec66eadbf76e7ae6e22659e61aeefef4af42418",
+  "original_3_rail_mass_g": 217.519276,
+  "old_bay_section_mm2": 1978.228858,
+  "new_frames": [
+    {
+      "layer": 1,
+      "z_span_mm": [
+        32.1,
+        35.9
+      ],
+      "pcm_layer_mm": 0.1,
+      "actual_connected_area_mm2": 2854.423689,
+      "gross_allowable_area_including_discarded_islands_mm2": 2916.236062,
+      "discarded_islands": [
+        32.070634,
+        28.774889,
+        0.54417,
+        0.42268
+      ],
+      "mass_g": 97.187418,
+      "min_clearance_mm": 0.49999999999999994,
+      "nearest_projected_items": [
+        [
+          "SSD1_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD2_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD3_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD4_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "L1_SSD1_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L1_SSD4_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L1_M2_socket_1151",
+          1.7221765256518298
+        ],
+        [
+          "L1_M2_socket_4154",
+          1.7221765256518298
+        ]
+      ],
+      "all_projected_parts_checked": 116,
+      "actual_nearest_exact_checks": 3,
+      "mesh_area_mm2": 2854.031168,
+      "shell_gap_mm": 1.0,
+      "lower_face_gap_mm": 0.1,
+      "upper_face_gap_mm": 0.1,
+      "no_overlap": true,
+      "keepout_count": 101
+    },
+    {
+      "layer": 2,
+      "z_span_mm": [
+        38.1,
+        41.9
+      ],
+      "pcm_layer_mm": 0.1,
+      "actual_connected_area_mm2": 2854.423689,
+      "gross_allowable_area_including_discarded_islands_mm2": 2920.847976,
+      "discarded_islands": [
+        35.245776,
+        29.058221,
+        2.12029
+      ],
+      "mass_g": 97.187418,
+      "min_clearance_mm": 0.49999999999999994,
+      "nearest_projected_items": [
+        [
+          "SSD1_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD2_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD3_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD4_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "L2_SSD1_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L2_SSD4_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L2_M2_socket_1236",
+          1.7221765256518298
+        ],
+        [
+          "L2_M2_socket_4239",
+          1.7221765256518298
+        ]
+      ],
+      "all_projected_parts_checked": 114,
+      "actual_nearest_exact_checks": 3,
+      "mesh_area_mm2": 2854.031168,
+      "shell_gap_mm": 1.0,
+      "lower_face_gap_mm": 0.1,
+      "upper_face_gap_mm": 0.1,
+      "no_overlap": true,
+      "keepout_count": 99
+    },
+    {
+      "layer": 3,
+      "z_span_mm": [
+        44.1,
+        47.9
+      ],
+      "pcm_layer_mm": 0.1,
+      "actual_connected_area_mm2": 2854.423689,
+      "gross_allowable_area_including_discarded_islands_mm2": 2926.406686,
+      "discarded_islands": [
+        35.51126,
+        35.505383,
+        0.54417,
+        0.422185
+      ],
+      "mass_g": 97.187418,
+      "min_clearance_mm": 0.49999999999999994,
+      "nearest_projected_items": [
+        [
+          "SSD1_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD2_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD3_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "SSD4_reserved_24x88",
+          0.49999999999999994
+        ],
+        [
+          "L3_SSD1_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L3_SSD4_module_PCB",
+          1.4999999999999998
+        ],
+        [
+          "L3_M2_socket_1321",
+          1.7221765256518298
+        ],
+        [
+          "L3_M2_socket_4324",
+          1.7221765256518298
+        ]
+      ],
+      "all_projected_parts_checked": 112,
+      "actual_nearest_exact_checks": 3,
+      "mesh_area_mm2": 2854.031168,
+      "shell_gap_mm": 1.0,
+      "lower_face_gap_mm": 0.1,
+      "upper_face_gap_mm": 0.1,
+      "no_overlap": true,
+      "keepout_count": 97
+    }
+  ],
+  "new_total_mass_g": 291.562253,
+  "shape": "largest connected available planar footprint constrained by conservative 0.5mm clearance and full bay projection",
+  "solid_count": 375,
+  "assembly_clearances_nominal_only": true,
+  "temperature_model_qualified": false,
+  "pcm_compression_qualified": false
+}

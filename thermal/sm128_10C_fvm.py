@@ -45,7 +45,7 @@ class Network:
   bal=float(h.sum()-sum(flux.values()));assert abs(bal)<1e-5
   return t,flux,float(h.sum()),bal,res,len(K.data)
 
-def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None,gel_mm=None,gel_k=3.5,placement_override=None,extra_wire_loss_W=0.,pcb_patch=False,pcb_spread=None,pcb_copper_contact=None):
+def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_pcm_areal=None,gel_mm=None,gel_k=3.5,placement_override=None,extra_wire_loss_W=0.,pcb_patch=False,pcb_spread=None,pcb_copper_contact=None,unified_frame_fractions=None):
  cfg=dict(PROFILES[profile]);M=globals()['M'] if placement_override is None else placement_override;F={a['ref']:a for a in M['components']};n=Network();x=np.arange(-64+dx/2,64,dx);X,Y=np.meshgrid(x,x,indexing='xy');xy=np.stack([X.ravel(),Y.ravel()],axis=1);A=(dx/1000)**2
  # Actual inner G4 chord approximation; each unit normal offset by 1 mm gives VC 122 envelope.
  inward=np.ones(X.size,dtype=bool)
@@ -96,22 +96,40 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  zmid=[31,34,37,40,43,46];length=[2,4,2,4,2,4]
  seam_len=46-2*(.65*20/104);seam_area=seam_len*2*1e-6
  bridge=[]
- for b in range(3):
-  ids=n.nodes(6);bridge.append(ids);areas=[C['per_bridge_section_area_mm2'][b] if i%2==0 else C['per_bridge_bay_area_mm2'][b] for i in range(6)]
-  for i in range(5):Rth=(length[i]/2*1e-3)/(390*areas[i]*1e-6)+(length[i+1]/2*1e-3)/(390*areas[i+1]*1e-6);n.link(ids[i],ids[i+1],1/Rth)
-  n.fixed(ids[-1],1/((length[-1]/2*1e-3)/(390*areas[-1]*1e-6)+1e-4/(areas[-1]*1e-6)),10.,'lid10')
-  # PCM area based on 2mm vertical seam of each 0.65mm rounded spine. Equal edge-face width cells.
-  for i,s in enumerate(vc):
-   if b==0:edge=(X<-61+dx+.01)&(abs(Y)<=23)
-   elif b==1:edge=(X>61-dx-.01)&(abs(Y)<=23)
-   else:edge=(Y>61-dx-.01)&(abs(X)<=23)
-   ix=s[edge&(s>=0)];assert len(ix)>0
-   # Temperature at VC midplane in-plane first half cell to edge + PCM measured/assumed areal R.
-   link=seam_area/(cfg['pcm']+dx/2e3/cfg['kvc']);n.link(ix,ids[2*i],link/len(ix))
-  # copper external face sees small enclosed air gap to wall, not direct bond.
-  for i,q in enumerate(ids):
-   width=46 if i%2==0 else (75 if b<2 else 73);gap=C['bridge_to_shell_gap_mm'][b]*1e-3;g=(.026/gap+4)*width*length[i]*1e-6
-   n.link(q,sz[np.argmin(abs(zc-zmid[i]))],g)
+ frame_nodes=[]
+ if unified_frame_fractions is None:
+  for b in range(3):
+   ids=n.nodes(6);bridge.append(ids);areas=[C['per_bridge_section_area_mm2'][b] if i%2==0 else C['per_bridge_bay_area_mm2'][b] for i in range(6)]
+   for i in range(5):Rth=(length[i]/2*1e-3)/(390*areas[i]*1e-6)+(length[i+1]/2*1e-3)/(390*areas[i+1]*1e-6);n.link(ids[i],ids[i+1],1/Rth)
+   n.fixed(ids[-1],1/((length[-1]/2*1e-3)/(390*areas[-1]*1e-6)+1e-4/(areas[-1]*1e-6)),10.,'lid10')
+   # PCM area based on 2mm vertical seam of each 0.65mm rounded spine. Equal edge-face width cells.
+   for i,s in enumerate(vc):
+    if b==0:edge=(X<-61+dx+.01)&(abs(Y)<=23)
+    elif b==1:edge=(X>61-dx-.01)&(abs(Y)<=23)
+    else:edge=(Y>61-dx-.01)&(abs(X)<=23)
+    ix=s[edge&(s>=0)];assert len(ix)>0
+    # Temperature at VC midplane in-plane first half cell to edge + PCM measured/assumed areal R.
+    link=seam_area/(cfg['pcm']+dx/2e3/cfg['kvc']);n.link(ix,ids[2*i],link/len(ix))
+   # copper external face sees small enclosed air gap to wall, not direct bond.
+   for i,q in enumerate(ids):
+    width=46 if i%2==0 else (75 if b<2 else 73);gap=C['bridge_to_shell_gap_mm'][b]*1e-3;g=(.026/gap+4)*width*length[i]*1e-6
+    n.link(q,sz[np.argmin(abs(zc-zmid[i]))],g)
+ else:
+  # Each bay has one planar copper frame with PCM on both broad faces.
+  # Separate sheet nodes retain lateral heat spreading; only actual projected
+  # fractional area couples VC to copper and top copper to the 10 C lid.
+  assert len(unified_frame_fractions)==3
+  for i,frac in enumerate(unified_frame_fractions):
+   assert frac.shape==X.shape and np.all((frac>=0)&(frac<=1))
+   mask=(frac>.05)&vc_mask
+   fr=sheet(mask,390,3.8);frame_nodes.append(fr)
+   # Half VC thickness + PCM + half Cu thickness.
+   rpp=.001/cfg['kvcz']+cfg['pcm']+.0019/390
+   join_area(vc[i],fr,frac*A,rpp)
+   if i<2:join_area(fr,vc[i+1],frac*A,rpp)
+   else:
+    ok=(fr>=0)&(frac>0)
+    n.fixed(fr[ok],frac[ok]*A/(cfg['pcm']+.0019/390),10.,'lid10')
  # 3 SSD composite finite-volume sheets, 4 independent drives per layer.
  drives=[];controllers=[]
  for lev in range(3):
@@ -223,6 +241,7 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  def stat(a):a=np.asarray(a);return {'min_C':float(a.min()),'mean_C':float(a.mean()),'max_C':float(a.max())}
  ds=[[{'whole':stat(vals(s)),'controller':stat(T[controllers[i][j]])} for j,s in enumerate(row)] for i,row in enumerate(drives)]
  q=dict(profile=profile,grid_mm=dx,ambient_C=amb,lid_C=10.,CPU_W=cpu,SSD_W_each=ssd,inputs=cfg,cpu_gap_mm=cpu_gap,assumed_cpu_gap_pad_r_areal=cpu_r,layer_power_loss_W=layer_loss,host_wire_and_protection_heat_W=wire_loss,assumed_conversion_loss_W=12.,total_heat_W=total,lid_heat_W=flux.get('lid10',0),room_heat_W=flux.get('room',0),energy_balance_W=balance,linear_residual_W=res,nodes=n.n,matrix_nnz=nnz,cpu_case_C=float(T[cpu_node]),cpu_estimated_junction_C=float(T[cpu_node]+.25*cpu),chip_package_C={k:float(T[j]) for k,j in parts.items()},vc=[stat(vals(a)) for a in vc],ssd=ds,carrier=[stat(vals(a)) for a in car],mainboard=stat(vals(pcb)),battery=stat(T[battery]),battery_cells_C=T[battery].tolist(),shell_C=T[sz].tolist(),bridge_C=[T[a].tolist() for a in bridge],pcm_seam_mm2=seam_area*1e6,vc_area_grid_mm2=float(vc_mask.sum()*dx**2),model_not_qualified=True)
+ if unified_frame_fractions is not None:q.update(unified_frame_actual_grid_areas_mm2=[float((f*vc_mask*(f>.05)).sum()*dx**2) for f in unified_frame_fractions],unified_frame_temperatures_C=[stat(vals(f)) for f in frame_nodes],unified_frame_pcm_areal_R_m2K_W=cfg['pcm'])
  if gel_mm is not None:q.update(gel_target_mm=gel_mm,gel_k_W_mK=gel_k,active_contact_geometry=gelstack,passive_contact_geometry=passive,extra_wire_loss_W=extra_wire_loss_W)
  if pcb_spread is not None:q.update(copper_spread_sheet_max_W_K=float(pcb_spread.max()),copper_spread_assumption='35um per actual new filled zone; homogenized added sheet conductance, upper bound ignoring existing overlap and vertical resistance')
  if pcb_copper_contact is not None:q.update(copper_contact_candidate_area_mm2=float(pcb_copper_contact.sum()*dx**2),copper_contact_qualified=False)
@@ -231,6 +250,7 @@ def run(dx,profile,cpu,ssd=7.,amb=25.,pad_override=None,cpu_pcm_count=None,cpu_p
  def arr(s):out=np.full(s.shape,np.nan);out[s>=0]=T[s[s>=0]];return out
  for i,s in enumerate(vc):arrays[f'VC{i+1}']=arr(s)
  arrays['主板']=arr(pcb)
+ for i,s in enumerate(frame_nodes):arrays[f'铜框{i+1}']=arr(s)
  for i,row in enumerate(drives):
   z=np.full(X.shape,np.nan)
   for s in row:z[s>=0]=T[s[s>=0]]

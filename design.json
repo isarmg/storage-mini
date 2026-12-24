@@ -288,7 +288,8 @@
             44,
             48
           ]
-        ]
+        ],
+        "status": "historical_BTB30_replaced_by_unified_frames"
       },
       "local_power_a25": {
         "stage": "TPS56C215RNNR",
@@ -299,6 +300,34 @@
         "all_new_DNP": true,
         "complete_system_enable_validated": false,
         "electrical_powerup_qualified": false
+      },
+      "unified_copper_frames": {
+        "status": "current_nominal_CAD",
+        "count": 3,
+        "one_piece_each_bay": true,
+        "identical_planform": true,
+        "planform": "maximum connected U frame within actual 122mm G4 VC face and conservative 0.5mm SSD/component/flex keepout",
+        "face_area_mm2": 2854.423689,
+        "copper_thickness_mm": 3.8,
+        "pcm_thickness_mm_each_face": 0.1,
+        "copper_z_spans_mm": [
+          [
+            32.1,
+            35.9
+          ],
+          [
+            38.1,
+            41.9
+          ],
+          [
+            44.1,
+            47.9
+          ]
+        ],
+        "outer_shell_clearance_mm": 1.0,
+        "nominal_ssd_keepout_mm": 0.5,
+        "total_mass_g": 291.562254,
+        "fit_and_pcm_qualification_complete": false
       }
     },
     "e1s": {

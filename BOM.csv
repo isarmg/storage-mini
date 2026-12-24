@@ -59,7 +59,8 @@ A22盘板120针BTB（每层仅1只）,Hirose DF40C-120DS-0.4V(51) ×3,三位置D
 A22柔板双端插头,Hirose DF40C-120DP-0.4V(51) ×6,与120DS候选配套；两端相同；SI未验证,https://www.hirose.com/en/product/p/CL0684-4107-9-51
 A22三根同端独立柔板,120DP至120DP定制FPC ×3,厚0.15mm端宽26颈18名义R1.5补强0.5；无实际针表或供应商叠层,
 A22均热板,完整122×122mm G4轮廓2mm定制VC ×3,前边外绕FPC，无浅凹或贯穿槽；尾柱实心区厂制；禁止切蒸汽腔,
-A22三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,4mm盘湾内独立翼；热接缝/TIM/制造公差未验证,
+A22三独立铜桥,左右75×10.15mm和后73×6.35mm各一；每件0.65×46mm连续脊 Z30–48,历史方案由一体铜框替代,
+现行层间一体铜框,3.8mm整块铜U形框×3；单面2854.424mm²；双面各0.1mm相变片,三隔层同形；97.19g每件；公差和热接口仍待实测,mechanical/fpc/unified-bridge/README.md
 A22 VC尾部小固定座,M2×0.4定制表面安装Ø4 ×12,VC工厂实心区；绝缘/扭矩待验；无PCB地焊盘,
 A25低矮电感,Coilcraft XAL7020-122MEC 1.2µH H2.0mm max,DNP真实厂家焊盘与SW/输出实布；热态未放行,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal7020/xal7020-122/
 A25每盘独立eFuse U11-U14,TI TPS259474LRPWR ×4/层,True RCB锁断和过温；实网铜；EN独立下拉；PG和ITIMER暂留空,https://www.ti.com/product/TPS25947
