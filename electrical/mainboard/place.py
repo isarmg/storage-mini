@@ -436,6 +436,8 @@ from interlock_latch import apply as apply_interlock_latch
 apply_interlock_latch(B)
 from ce_control import apply as apply_ce_control
 apply_ce_control(B)
+from move_layout_a23 import apply as apply_a23
+apply_a23(B,items)
 p.SaveBoard(str(here/'SM128-mainboard.kicad_pcb'),B)
 (here/'placement.json').write_text(json.dumps(dict(outline=outline,base_outline=base_outline,base_setback_mm=p7_ports.SETBACK,usb_tabs=[[-38, p7_ports.DATUM+7.5],[38,p7_ports.DATUM+7.5]],pcb_thickness_mm=1.6,board_top_z_candidate_mm=p7_ports.TOP,usb_axis_z_mm=p7_ports.CENTER,usb_arcs=usb_arcs,revision="HX470-P7",cpu_ballout_verified=False,cpu_geometry="FP8 stencil inference; TMP labels; no paste; DNP",port_mouth_y_mm=PORT_MOUTH_Y,components=items),indent=2)+'\n')
 

@@ -102,7 +102,10 @@
     "root_ports_validated": false,
     "pcb_local_max_y_mm": 61.9,
     "storage_data_btb_target": 3,
-    "storage_data_btb_existing_candidate": 3
+    "storage_data_btb_existing_candidate": 3,
+    "storage_data_btb_center_y_mm": -55,
+    "CPU_center_y_mm": -19,
+    "LPDDR_center_y_mm": 5
   },
   "alternative_drive_boards": {
     "m2": {

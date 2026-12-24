@@ -29,7 +29,7 @@ for row,item in zip(rows,sorted(p,key=lambda a:(a['side'],a['group'],a['ref'])))
     assert row['placement']==('land present' if item['pads'] else 'envelope only')
 pos={a['ref']:a for a in p}
 assert 'HX 470' in refs['U1'].GetValue()
-assert tuple(pos['U1'][k] for k in ('x','y','w','d','pads'))==(-1.55,-11,40,25,1270)
+assert tuple(pos['U1'][k] for k in ('x','y','w','d','pads'))==(-1.55,-19,40,25,1270)
 for i in range(1,7):
     q,l=pos[f'QP{i}'],pos[f'LP{i}']
     assert q['y']==l['y'] and q['side']==l['side']=='F'
@@ -242,7 +242,7 @@ for bank in ('P','B'):
 for z in p:
     if z['side']=='F':
         dx=min(24,z['x']+z['w']/2)-max(-24,z['x']-z['w']/2)
-        dy=min(-27,z['y']+z['d']/2)-max(-45,z['y']-z['d']/2)
+        dy=min(-35,z['y']+z['d']/2)-max(-51,z['y']-z['d']/2)
         if dx>0 and dy>0:
             assert z['ref'] in {'J1','J2','J8'},z['ref'] # three original-side endpoints
 # Reserved U8-to-port envelope edges and EEPROM-to-PD controller distance.

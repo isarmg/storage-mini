@@ -47,7 +47,7 @@ def check_p5(refs,meta,base):
         x,y=xy[name]
         assert (x,y)==(float(row['local_x_mm']),float(row['local_y_mm']))
         assert (x,y)==(float(obs['x_mm']),float(obs['y_mm']))
-        assert (round(x-1.55,2),round(y-11,2))==(float(row['enclosure_x_mm']),float(row['enclosure_y_mm']))
+        assert (round(x-1.55,2),round(y-19,2))==(float(row['enclosure_x_mm']),float(row['enclosure_y_mm']))
         assert row['status']=='INFERRED_XY_ONLY_NO_PINOUT_DNP'
         for s in ('NBZip','XZZ'):
             err=math.hypot(x-float(obs[s+'_fit_x_mm']),y-float(obs[s+'_fit_y_mm']))

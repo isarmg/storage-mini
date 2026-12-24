@@ -1,8 +1,8 @@
 # SM128-L50 共用主板 · HX470 P7
 
-[三组同侧BTB最新局部更新](BTB120-HOST.md)，旧J1/J2原位不变，只增加J8。
+[A23三组BTB及CPU/内存组整体前移](A23-LAYOUT.md)：BTB Y−55，CPU/LPDDR及相关器件前移8mm；[BTB120原三位置](BTB120-HOST.md)为历史。
 
-[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/front.png) · [背面](renders/back.png) · [正面铜层](renders/top-copper.png) · [斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
+[P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [正面](renders/A23-top.png) · [背面](renders/A23-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
 **仅供双面布局评审，禁止制板或上电。** 全板435个位置，正面215、背面220。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,333 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 

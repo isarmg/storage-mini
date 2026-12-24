@@ -7,14 +7,14 @@
 | M.2 | 2280，每层4纵，共12块；每层 12 V→3.3 V | 母座插合、TIM、4 mm层高、实板高速验证 |
 | E1.S | 5.9 mm 薄型，保留旧双层、6mm层高独立待验证方案，平面每层3块；各槽原生 12 V | **尚未验证能装进 6 mm 层高**，硬盘板需要端部连接器布局、料号与公差复核 |
 
-- [A22 G4正面SMT前短盘板与三独立铜桥](storage/pcb/M2-A22-G4-SMT-THREE-BRIDGES.md) · [真实局部STEP](mechanical/fpc/A22-122-VC-three-bridge-stack.step)
+- [A22 G4正面SMT前短盘板与三独立铜桥](storage/pcb/M2-A22-G4-SMT-THREE-BRIDGES.md) · [真实局部STEP](mechanical/fpc/A23-122-VC-three-bridge-stack.step)
 - [128 mm 外壳 CAD](mechanical/enclosure/README.md) · [双方案与机械剖面图](mechanical/layout.png) · [机械尺寸](mechanical/README.md)
 - [硬盘板与 CPU 直连](storage/DRIVE-BOARDS.md)
 - [M.2 与 E1.S 盘板 KiCad 初稿](storage/pcb/README.md) · [装配投影与干涉位置](storage/pcb/fit.png)
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
 
-PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A22三层102mm G4正面SMT短盘板、三独立铜桥与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
+PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A22硬盘板与A23主板三层102mm G4正面SMT短盘板、三独立铜桥与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（CadQuery、matplotlib、Pillow + Noto Sans CJK 字体）。
 
@@ -25,6 +25,6 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ## 96 GB 主板
 
-[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、12 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的新目标（13个独立根端口、第三组BTB已试排DNP，未赋网）。[选型和资料核验](electrical/mainboard/HX470.md)。HX470 P5 已为原 53 个机械占位全部试排候选封装。[U1 的 1,270 个焊盘](electrical/mainboard/P5.md)按同封装钢网反推，未取得 HX 470 正式电气球表，禁装。J7 试用 Molex 电池座，U8 为禁装的线性重驱动器备选，原 PS8835 仍缺球图。[P7 双横口](electrical/mainboard/P7.md)采用居中 122 × 122 mm 主体板框、两个沉板缺口和局部固定脚支撑耳，接口禁装。[侧壁双横向通孔](mechanical/enclosure/P7/SM128-P7-enclosure.step)采用 10.00 × 4.20 mm / R1.20 紧凑开孔，保留外壁原曲面。[坐标与封装清单](electrical/mainboard/placement-review.csv)可供核对。原有通用电源局部布线保留，整板尚未完成接网，禁止投板。
+[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md) · [A23 CPU/内存及BTB整体前移](electrical/mainboard/A23-LAYOUT.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、12 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的新目标（13个独立根端口、第三组BTB已试排DNP，未赋网）。[选型和资料核验](electrical/mainboard/HX470.md)。HX470 P5 已为原 53 个机械占位全部试排候选封装。[U1 的 1,270 个焊盘](electrical/mainboard/P5.md)按同封装钢网反推，未取得 HX 470 正式电气球表，禁装。J7 试用 Molex 电池座，U8 为禁装的线性重驱动器备选，原 PS8835 仍缺球图。[P7 双横口](electrical/mainboard/P7.md)采用居中 122 × 122 mm 主体板框、两个沉板缺口和局部固定脚支撑耳，接口禁装。[侧壁双横向通孔](mechanical/enclosure/P7/SM128-P7-enclosure.step)采用 10.00 × 4.20 mm / R1.20 紧凑开孔，保留外壁原曲面。[坐标与封装清单](electrical/mainboard/placement-review.csv)可供核对。原有通用电源局部布线保留，整板尚未完成接网，禁止投板。
 
 [系统接口、DP/USB-C 与供电功能原理图](electrical/interfaces/DESIGN.md) · [接口放行检查](electrical/interfaces/acceptance.csv)

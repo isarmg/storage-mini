@@ -7,7 +7,7 @@ from pathlib import Path
 NAME='Hirose_DF40C_120DS_P0p4_DNP'
 PLUG='Hirose_DF40C_120DP_P0p4_DNP'
 LIB='SM128_BTB'
-HOST120=(('J1',-28,-46,0),('J2',28,-46,0),('J8',0,-46,0))
+HOST120=(('J1',-28,-55,0),('J2',28,-55,0),('J8',0,-55,0))
 DRIVES=(('J10',-28,-55.5,0),('J12',0,-55.5,0),('J13',28,-55.5,0))
 def make(root,lib=LIB):
     root=Path(root)
