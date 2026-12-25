@@ -47,7 +47,7 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 ## 独立轮廓与制冷底座
 
 - [Mac Enclosure Profiles](mac-enclosure-profiles/README.md) 是 Mac mini / Studio 的基准轮廓：原始输入、G4/七次 Bézier 源码和[发布版 CAD](mac-enclosure-profiles/releases/v2.0.0-beta.2/CONTENTS.md)。
-- [Mac Studio 尺寸制冷底座](cooling-dock/README.md)：200 × 200 × 100 mm，包含 QX19 与 Aspen H28 试装 STEP、风道和计算记录。底座是独立项目，现行 128 mm 主机与冷板尚未联合验证。
+- [Mac Studio G4 制冷底座](cooling-dock/README.md)：现行200 × 200 × 92 mm，无脚垫、左进右出，左右40排Ø1.5 mm孔阵，横置QX19/竖置电源和精确原生XBF；历史100 mm及Aspen H28试装另见记录。底座是独立项目，现行128 mm主机与冷板尚未联合验证。
 
 ## 96 GB 主板
 
