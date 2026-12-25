@@ -1,0 +1,2352 @@
+[
+  {
+    "ref": "H1",
+    "value": "M2 mounting hole pending support",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 3,
+    "y": 3,
+    "w": 2.2,
+    "d": 2.2,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {},
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "H2",
+    "value": "M2 mounting hole pending support",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 72,
+    "y": 3,
+    "w": 2.2,
+    "d": 2.2,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {},
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "H3",
+    "value": "M2 mounting hole pending support",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 3,
+    "y": 52,
+    "w": 2.2,
+    "d": 2.2,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {},
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "H4",
+    "value": "M2 mounting hole pending support",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 72,
+    "y": 52,
+    "w": 2.2,
+    "d": 2.2,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {},
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "U1",
+    "value": "BQ25756RRVR Rev A pin17 PGND (lot verify)",
+    "footprint": "DOCK_PD:TI_RRV0036A",
+    "x": 37.5,
+    "y": 12,
+    "w": 5.1,
+    "d": 6.1,
+    "h": 1,
+    "height": 1,
+    "angle": 0,
+    "pins": {
+      "1": "SCL",
+      "2": "SDA",
+      "3": "INT_N",
+      "4": "STAT1",
+      "5": "STAT2",
+      "6": "PG_N",
+      "7": "CE_DISABLE",
+      "8": "TS",
+      "9": "ICHG",
+      "10": "ILIM_HIZ",
+      "11": "FBG",
+      "12": "FB",
+      "13": "SRN",
+      "14": "SRP",
+      "17": "PGND",
+      "18": "SW2",
+      "19": "HIDRV2",
+      "20": "BTST2",
+      "21": "LODRV2",
+      "22": "PGND",
+      "23": "DRV_SUP",
+      "24": "REGN",
+      "25": "LODRV1",
+      "26": "BTST1",
+      "27": "HIDRV1",
+      "28": "SW1",
+      "29": "ACN",
+      "30": "ACP",
+      "32": "PPHV_ISOLATED",
+      "33": "PPHV_ISOLATED",
+      "34": "ACUV",
+      "35": "ACOV",
+      "36": "FSW_SYNC",
+      "37": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/ds/symlink/bq25756.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "L1",
+    "value": "CMLB135T-100MS 10uH",
+    "footprint": "DOCK_PD:Cyntec_CMLB135T",
+    "x": 37.5,
+    "y": 27.5,
+    "w": 13.8,
+    "d": 12.8,
+    "h": 5,
+    "height": 5,
+    "angle": 0,
+    "pins": {
+      "1": "SW1",
+      "2": "SW2"
+    },
+    "dnp": true,
+    "source": "https://www.cyntec.com/upfile/products/download/CMLB135T-000%20%28A7%29.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "Q1",
+    "value": "SiR880BDP-T1-RE3 80V",
+    "footprint": "DOCK_PD:Vishay_SiR606DP_PowerPAK_SO8",
+    "x": 24,
+    "y": 21,
+    "w": 6.15,
+    "d": 5.15,
+    "h": 1.2,
+    "height": 1.2,
+    "angle": 0,
+    "pins": {
+      "1": "SW1",
+      "2": "SW1",
+      "3": "SW1",
+      "4": "GATE_Q1",
+      "5": "VSYS"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/63031/sir880bdp.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "Q2",
+    "value": "SiR880BDP-T1-RE3 80V",
+    "footprint": "DOCK_PD:Vishay_SiR606DP_PowerPAK_SO8",
+    "x": 24,
+    "y": 34,
+    "w": 6.15,
+    "d": 5.15,
+    "h": 1.2,
+    "height": 1.2,
+    "angle": 0,
+    "pins": {
+      "1": "PGND",
+      "2": "PGND",
+      "3": "PGND",
+      "4": "GATE_Q2",
+      "5": "SW1"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/63031/sir880bdp.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "Q3",
+    "value": "SiR880BDP-T1-RE3 80V",
+    "footprint": "DOCK_PD:Vishay_SiR606DP_PowerPAK_SO8",
+    "x": 51,
+    "y": 21,
+    "w": 6.15,
+    "d": 5.15,
+    "h": 1.2,
+    "height": 1.2,
+    "angle": 0,
+    "pins": {
+      "1": "SW2",
+      "2": "SW2",
+      "3": "SW2",
+      "4": "GATE_Q3",
+      "5": "P_OUT"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/63031/sir880bdp.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "Q4",
+    "value": "SiR880BDP-T1-RE3 80V",
+    "footprint": "DOCK_PD:Vishay_SiR606DP_PowerPAK_SO8",
+    "x": 51,
+    "y": 34,
+    "w": 6.15,
+    "d": 5.15,
+    "h": 1.2,
+    "height": 1.2,
+    "angle": 0,
+    "pins": {
+      "1": "PGND",
+      "2": "PGND",
+      "3": "PGND",
+      "4": "GATE_Q4",
+      "5": "SW2"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/63031/sir880bdp.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C1",
+    "value": "PCR1J101MCL1GS 100uF 63V DNP policy",
+    "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+    "x": 10,
+    "y": 10,
+    "w": 10.3,
+    "d": 10.3,
+    "h": 12.6,
+    "height": 12.6,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C2",
+    "value": "PCR1J101MCL1GS 100uF 63V DNP policy",
+    "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+    "x": 24,
+    "y": 8,
+    "w": 10.3,
+    "d": 10.3,
+    "h": 12.6,
+    "height": 12.6,
+    "angle": 0,
+    "pins": {
+      "1": "VSYS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C3",
+    "value": "PCR1J101MCL1GS 100uF 63V DNP policy",
+    "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+    "x": 46,
+    "y": 47,
+    "w": 10.3,
+    "d": 10.3,
+    "h": 12.6,
+    "height": 12.6,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C4",
+    "value": "PCR1J101MCL1GS 100uF 63V DNP policy",
+    "footprint": "Capacitor_SMD:CP_Elec_10x12.6",
+    "x": 66.5,
+    "y": 35,
+    "w": 10.3,
+    "d": 10.3,
+    "h": 12.6,
+    "height": 12.6,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C5",
+    "value": "EEHZC1J560P 56uF 63V",
+    "footprint": "Capacitor_SMD:CP_Elec_10x10.5",
+    "x": 8,
+    "y": 27.5,
+    "w": 10,
+    "d": 10,
+    "h": 10.5,
+    "height": 10.5,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://industrial.panasonic.com/ww/products/pt/hybrid-aluminum/models/EEHZC1J560P",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C6",
+    "value": "EEHZC1J560P 56uF 63V",
+    "footprint": "Capacitor_SMD:CP_Elec_10x10.5",
+    "x": 63,
+    "y": 10,
+    "w": 10,
+    "d": 10,
+    "h": 10.5,
+    "height": 10.5,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://industrial.panasonic.com/ww/products/pt/hybrid-aluminum/models/EEHZC1J560P",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C7",
+    "value": "C3225X7R2A106K250AC 10uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 17.25,
+    "y": 21.0,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "VSYS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C8",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 12.25,
+    "y": 20.0,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "VSYS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C9",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 17.0,
+    "y": 38.5,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C10",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 17,
+    "y": 35,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C11",
+    "value": "C3225X7R2A106K250AC 10uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 58,
+    "y": 21,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C12",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 58,
+    "y": 25,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C13",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 57.0,
+    "y": 29.0,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C14",
+    "value": "GCJ32DC72A475KE01L 4.7uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 57.0,
+    "y": 39.0,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C15",
+    "value": "06033C104KAT2A 100nF 25V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 41.5,
+    "y": 7.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "BTST1",
+      "2": "SW1"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C16",
+    "value": "06033C104KAT2A 100nF 25V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 43.5,
+    "y": 15.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "BTST2",
+      "2": "SW2"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C17",
+    "value": "CGA4J1X7R1E475K125AE 4.7uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 43.5,
+    "y": 10.45,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "REGN",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C18",
+    "value": "CGA4J1X7R1E475K125AE 4.7uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 43.5,
+    "y": 12.85,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "DRV_SUP",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C19",
+    "value": "C0603C474K4RACTU 470nF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 38.25,
+    "y": 7.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "ACP",
+      "2": "ACN"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C20",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 38,
+    "y": 5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "ACP",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C21",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 34.75,
+    "y": 4.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "ACN",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C22",
+    "value": "C0603C474K4RACTU 470nF 16V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 37.5,
+    "y": 17,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "SRP",
+      "2": "SRN"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C23",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 34,
+    "y": 17,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "SRP",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C24",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 41,
+    "y": 17,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "SRN",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C25",
+    "value": "08051C105K4Z2A 1uF 100V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 34,
+    "y": 6,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C26",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 38.75,
+    "y": 3.25,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C27",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 30.75,
+    "y": 16.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "ACUV",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C28",
+    "value": "HMK107B7104KAHT 100nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 32.5,
+    "y": 18.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "ACOV",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C29",
+    "value": "100pF 100V C0G reference",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 42.25,
+    "y": 18.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "FB_FEED",
+      "2": "FB"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C30",
+    "value": "08051C105K4Z2A 1uF 100V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 19,
+    "y": 16,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "VSYS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C31",
+    "value": "08051C105K4Z2A 1uF 100V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 54.25,
+    "y": 16.0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C32",
+    "value": "08051C105K4Z2A 1uF 100V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 21.5,
+    "y": 39.5,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C33",
+    "value": "08051C105K4Z2A 1uF 100V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 52.5,
+    "y": 39.5,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C34",
+    "value": "10uF 25V X7R",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "x": 27,
+    "y": 40,
+    "w": 3.2,
+    "d": 1.6,
+    "h": 1.6,
+    "height": 1.6,
+    "angle": 0,
+    "pins": {
+      "1": "AUX_12V",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C35",
+    "value": "10uF 25V X7R",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "x": 32.0,
+    "y": 41.75,
+    "w": 3.2,
+    "d": 1.6,
+    "h": 1.6,
+    "height": 1.6,
+    "angle": 0,
+    "pins": {
+      "1": "DRV7_RAW",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C36",
+    "value": "10nF 25V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 31.25,
+    "y": 39.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "LDO_NR",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C37",
+    "value": "1uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 36.5,
+    "y": 42.0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.3,
+    "height": 1.3,
+    "angle": 0,
+    "pins": {
+      "1": "DRV7_RAW",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C38",
+    "value": "100nF 25V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 47.0,
+    "y": 40.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "PD_HOLD_3V3",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "C39",
+    "value": "100nF 25V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 47.0,
+    "y": 38.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "angle": 0,
+    "pins": {
+      "1": "PD_HOLD_3V3",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R1",
+    "value": "WSL25125L000FEA 5mOhm 1W",
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "x": 18.5,
+    "y": 28,
+    "w": 6.3,
+    "d": 3.2,
+    "h": 0.7,
+    "height": 0.7,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "VSYS"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R2",
+    "value": "WSL25125L000FEA 5mOhm 1W",
+    "footprint": "Resistor_SMD:R_2512_6332Metric",
+    "x": 67,
+    "y": 26.5,
+    "w": 6.3,
+    "d": 3.2,
+    "h": 0.7,
+    "height": 0.7,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "BAT_48V_GUARDED"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R3",
+    "value": "CRCW06030000Z0EA 0R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 24.25,
+    "y": 17.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "HIDRV1",
+      "2": "GATE_Q1"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R4",
+    "value": "CRCW06030000Z0EA 0R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 30.0,
+    "y": 36.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "LODRV1",
+      "2": "GATE_Q2"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R5",
+    "value": "CRCW06030000Z0EA 0R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 45.5,
+    "y": 19.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "HIDRV2",
+      "2": "GATE_Q3"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R6",
+    "value": "CRCW06030000Z0EA 0R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 38.5,
+    "y": 35.25,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "LODRV2",
+      "2": "GATE_Q4"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R7",
+    "value": "CRCW060310R0FKEB 10R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 41.25,
+    "y": 5.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "ACP"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R8",
+    "value": "CRCW060310R0FKEB 10R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 42.0,
+    "y": 3.25,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "VSYS",
+      "2": "ACN"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R9",
+    "value": "CRCW060310R0FKEB 10R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 35.75,
+    "y": 18.95,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "P_OUT",
+      "2": "SRP"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R10",
+    "value": "CRCW060310R0FKEB 10R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 39.0,
+    "y": 18.95,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "SRN"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R11",
+    "value": "CRCW08051M00FKEAC 1M 1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "x": 31.5,
+    "y": 14.75,
+    "w": 2,
+    "d": 1.25,
+    "h": 0.8,
+    "height": 0.8,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "ACUV"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R12",
+    "value": "RT0603BRD07383KL 383k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 32.75,
+    "y": 12.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "ACUV",
+      "2": "ACOV"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R13",
+    "value": "RT0603BRD0731K2L 31.2k 0.1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 38.5,
+    "y": 1.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "ACOV",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R14",
+    "value": "RC0603FR-075K23L 5.23k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 34,
+    "y": 37,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "REGN",
+      "2": "TS"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R15",
+    "value": "RC0603FR-0730K1L 30.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 38,
+    "y": 37,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "TS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R16",
+    "value": "ERJ-PB6B2493V 249k 0.1%",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "x": 42.0,
+    "y": 36.5,
+    "w": 2,
+    "d": 1.25,
+    "h": 0.8,
+    "height": 0.8,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "FB"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R17",
+    "value": "7.87k 0.1% target FB50.1V",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 38.0,
+    "y": 40.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "FB",
+      "2": "FBG"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R18",
+    "value": "CRCW06031R10JNEA 1.1R",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 45.5,
+    "y": 36.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "FB_FEED"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R19",
+    "value": "RC0603FR-07100KL 100k reference fSW",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 29.75,
+    "y": 18.5,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "FSW_SYNC",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R20",
+    "value": "RG1608P-822-B-T5 8.2k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 33.25,
+    "y": 11.25,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "ICHG",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R21",
+    "value": "RC0603FR-073K6L 3.6k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 43.75,
+    "y": 17.0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "ILIM_HIZ",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R24",
+    "value": "10k status pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 35.5,
+    "y": 7.75,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "PD_I2C_3V3_PENDING",
+      "2": "INT_N"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R25",
+    "value": "10k status pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 44.0,
+    "y": 6.0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "PD_I2C_3V3_PENDING",
+      "2": "STAT1"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R26",
+    "value": "10k status pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 44.0,
+    "y": 4.75,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "PD_I2C_3V3_PENDING",
+      "2": "STAT2"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R27",
+    "value": "10k status pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 46.0,
+    "y": 17.0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "pins": {
+      "1": "PD_I2C_3V3_PENDING",
+      "2": "PG_N"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R28",
+    "value": "22k CE disable pullup",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 27.5,
+    "y": 17.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "CE_OR",
+      "2": "CE_DISABLE"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R29",
+    "value": "100k CE defined low only when both supplies absent",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 28.0,
+    "y": 15.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "CE_DISABLE",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R30",
+    "value": "CRCW06030000Z0EA 0R bootstrap1",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 47,
+    "y": 11,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "BOOT1_D",
+      "2": "BTST1"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R31",
+    "value": "CRCW06030000Z0EA 0R bootstrap2",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 50.25,
+    "y": 11.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "BOOT2_D",
+      "2": "BTST2"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R32",
+    "value": "487k 0.1% LDO top",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 29.5,
+    "y": 37.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "DRV7_RAW",
+      "2": "LDO_FB"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R33",
+    "value": "100k 0.1% LDO bottom",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 12.75,
+    "y": 39.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "LDO_FB",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R34",
+    "value": "1k DRV_SUP fallback discharge",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 37.0,
+    "y": 46.75,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "DRV_SUP",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R35",
+    "value": "22k DRV_PERMIT fail-low",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 37.0,
+    "y": 44.0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "DRV_PERMIT",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R36",
+    "value": "22k source allowed fail-low",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 34.75,
+    "y": 39.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "SOURCE_ALLOWED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "R37",
+    "value": "22k reverse arm fail-low",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 41.0,
+    "y": 53.5,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "angle": 0,
+    "pins": {
+      "1": "REVERSE_ARM_PENDING",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/pdf/TIDMDE0",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "D1",
+    "value": "V1FM10-M3/H 100V 1A",
+    "footprint": "Diode_SMD:D_SMF",
+    "x": 45.75,
+    "y": 8.0,
+    "w": 3.7,
+    "d": 1.8,
+    "h": 1.1,
+    "height": 1.1,
+    "angle": 0,
+    "pins": {
+      "1": "BOOT1_D",
+      "2": "DRV_SUP"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/88942/v1fmx.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "D2",
+    "value": "V1FM10-M3/H 100V 1A",
+    "footprint": "Diode_SMD:D_SMF",
+    "x": 49,
+    "y": 14,
+    "w": 3.7,
+    "d": 1.8,
+    "h": 1.1,
+    "height": 1.1,
+    "angle": 0,
+    "pins": {
+      "1": "BOOT2_D",
+      "2": "DRV_SUP"
+    },
+    "dnp": true,
+    "source": "https://www.vishay.com/docs/88942/v1fmx.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "D3",
+    "value": "BAT54WS Schottky 30V",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "x": 28.0,
+    "y": 25.25,
+    "w": 2.5,
+    "d": 1.25,
+    "h": 1,
+    "height": 1,
+    "angle": 0,
+    "pins": {
+      "1": "CE_OR",
+      "2": "PD_HOLD_3V3"
+    },
+    "dnp": true,
+    "source": "https://www.diodes.com/part/view/BAT54WS",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "D4",
+    "value": "BAT54WS Schottky 30V",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "x": 28.0,
+    "y": 27.5,
+    "w": 2.5,
+    "d": 1.25,
+    "h": 1,
+    "height": 1,
+    "angle": 0,
+    "pins": {
+      "1": "CE_OR",
+      "2": "REGN"
+    },
+    "dnp": true,
+    "source": "https://www.diodes.com/part/view/BAT54WS",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "U2",
+    "value": "TPS7A4901DRBR 7.0V 150mA LDO",
+    "footprint": "DOCK_PD:TI_DRB0008A",
+    "x": 27,
+    "y": 45,
+    "w": 3.1,
+    "d": 3.1,
+    "h": 1,
+    "height": 1,
+    "angle": 0,
+    "pins": {
+      "1": "DRV7_RAW",
+      "2": "LDO_FB",
+      "4": "PGND",
+      "5": "AUX_12V",
+      "6": "LDO_NR",
+      "8": "AUX_12V",
+      "9": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/ds/symlink/tps7a49.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "U3",
+    "value": "TPS22810DBVR 18V load switch with QOD",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "x": 33,
+    "y": 45,
+    "w": 2.9,
+    "d": 2.8,
+    "h": 1.1,
+    "height": 1.1,
+    "angle": 0,
+    "pins": {
+      "1": "DRV7_RAW",
+      "2": "PGND",
+      "3": "DRV_PERMIT",
+      "5": "DRV_SUP",
+      "6": "DRV_SUP"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/ds/symlink/tps22810.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "U4",
+    "value": "SN74LVC1G08DBVR hardware gate",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "x": 43.0,
+    "y": 39.5,
+    "w": 2.9,
+    "d": 2.8,
+    "h": 1.1,
+    "height": 1.1,
+    "angle": 0,
+    "pins": {
+      "1": "SOURCE_ALLOWED",
+      "2": "REVERSE_ARM_PENDING",
+      "3": "PGND",
+      "4": "DRV_PERMIT",
+      "5": "PD_HOLD_3V3"
+    },
+    "dnp": true,
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "J1",
+    "value": "JST GH 8pin control interface candidate",
+    "footprint": "Connector_JST:JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal",
+    "x": 32,
+    "y": 51,
+    "w": 12.1,
+    "d": 4.5,
+    "h": 4.25,
+    "height": 4.25,
+    "angle": 0,
+    "pins": {
+      "1": "PGND",
+      "2": "PD_HOLD_3V3",
+      "3": "PD_I2C_3V3_PENDING",
+      "4": "SCL",
+      "5": "SDA",
+      "6": "INT_N",
+      "7": "SOURCE_ALLOWED",
+      "8": "REVERSE_ARM_PENDING"
+    },
+    "dnp": true,
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "J2",
+    "value": "JST GH 2pin external Semitec 103AT-2 NTC",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 7.5,
+    "y": 37.5,
+    "w": 4.6,
+    "d": 4.5,
+    "h": 4.25,
+    "height": 4.25,
+    "angle": 0,
+    "pins": {
+      "1": "TS",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.semitec-global.com/products/thermistor_at/",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "J3",
+    "value": "Molex Micro-Fit 43650-0212 port power candidate",
+    "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0212_1x02-1MP_P3.00mm_Horizontal",
+    "x": 16.5,
+    "y": 48,
+    "w": 9.65,
+    "d": 9.9,
+    "h": 7.5,
+    "height": 7.5,
+    "angle": 180,
+    "pins": {
+      "1": "PPHV_ISOLATED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.molex.com/en-us/products/part-detail/0436500212",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "J4",
+    "value": "Molex Micro-Fit 43650-0212 protected 48V candidate",
+    "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0212_1x02-1MP_P3.00mm_Horizontal",
+    "x": 61.5,
+    "y": 48,
+    "w": 9.65,
+    "d": 9.9,
+    "h": 7.5,
+    "height": 7.5,
+    "angle": 180,
+    "pins": {
+      "1": "BAT_48V_GUARDED",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.molex.com/en-us/products/part-detail/0436500212",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "J5",
+    "value": "JST GH 2pin independent AUX12",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 52,
+    "y": 5.5,
+    "w": 4.6,
+    "d": 4.5,
+    "h": 4.25,
+    "height": 4.25,
+    "angle": 0,
+    "pins": {
+      "1": "AUX_12V",
+      "2": "PGND"
+    },
+    "dnp": true,
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP1",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 12.25,
+    "y": 37.55,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "PPHV_ISOLATED"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP2",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 67,
+    "y": 19,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "BAT_48V_GUARDED"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP3",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 13.25,
+    "y": 35.25,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "PGND"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP4",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 47.25,
+    "y": 5.5,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "PGND"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP5",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 46.5,
+    "y": 29.75,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "DRV_SUP"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP6",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 49.0,
+    "y": 29.75,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "PG_N"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP7",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 56.0,
+    "y": 36.0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "STAT1"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP8",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 56.0,
+    "y": 33.5,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "STAT2"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "ref": "TP9",
+    "value": "Test only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 51.5,
+    "y": 29.75,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "pins": {
+      "1": "CE_DISABLE"
+    },
+    "dnp": true,
+    "source": "",
+    "origin_offset": [
+      0,
+      0
+    ]
+  }
+]
