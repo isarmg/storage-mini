@@ -1,6 +1,8 @@
 # 验证状态
 
-A35继续仅摆件。 [现行主板验证](../electrical/mainboard/A35-SIDEBAND-PLACEMENT.md)：636件（旧592件及所有旧原生块保持），5925焊盘/原98网519赋网焊盘，0段/孔/区；`electrical/mainboard/verify.py` 当前校验0物理违规，415未连是清线后既有预期。A34之前的连铜及热结果仅历史。
+A36现行仅摆件。[完整EPR审计及验证](../electrical/mainboard/A36-EPR-PLACEMENT.md)：649封装/5951焊盘、原636件完整保留，0段/布线孔/区，DRC 0违规/415预期未连，STEP新候选零相交。禁止上电、投板。
+
+A35历史仅摆件。 [历史主板验证](../electrical/mainboard/A35-SIDEBAND-PLACEMENT.md)：636件（旧592件及所有旧原生块保持），5925焊盘/原98网519赋网焊盘，0段/孔/区；`electrical/mainboard/verify.py` 当前校验0物理违规，415未连是清线后既有预期。A34之前的连铜及热结果仅历史。
 
 A34主板按用户要求全清线、只布局。 [当前布局验收](../electrical/mainboard/A34-UNROUTED-LAYOUT.md)：当前 `electrical/mainboard/verify.py` 核验实际板0线段/0布线孔/0填铜区、保留旧物理焊盘与网络、几何/DRC。历史电路连通验证仅追溯；A34的415未连是预期，不能用过去连通通过结果证明当前电气。
 

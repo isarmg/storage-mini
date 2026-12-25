@@ -1,0 +1,179 @@
+{
+  "placement_only": true,
+  "powerup_qualified": false,
+  "sources": {
+    "tpd4s480": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+    "tps26750a": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+    "reference_evm": "https://www.ti.com/tool/TPS26750AEVM",
+    "reference_design": "https://www.ti.com/tool/PMP41115",
+    "D3": "https://www.vishay.com/docs/88390/smaj50a.pdf#page=2",
+    "J3_oem_brochure": "https://www.ttieurope.com/content/dam/tti-europe/manufacturers/jae/resources/MB-0362-5E_DX07_USB4_RECEPTACLE.pdf",
+    "J3_distributor_conflict": "https://www.digikey.ca/en/products/detail/jae-electronics/DX07BD24JJ4R1100/17141433"
+  },
+  "parts": [
+    {
+      "reference": "C850",
+      "manufacturer_reference": "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/cga4j2x7r2a104k125aa.pdf",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "TDK CGA4J2X7R2A104K125AA 100nF 100V X7R / U7 VBIAS effective 40-140nF required / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C852",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Murata GCJ188R72A104KA01D 100nF 100V X7R / U7 raw VBUS bypass / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C851",
+      "manufacturer_reference": "https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM188R71C105KA12%22%5D",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Murata GRM188R71C105KA12D 1uF 16V X7R / U7 VPWR effective >=0.3uF required / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C853",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Murata GRM155R71H104KE14D 100nF 50V X7R / U7 scaled VBUS_LV / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "R850",
+      "manufacturer_reference": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Panasonic ERJ-2GE0R00X 0R / dead-battery RPD_G1 to connector CC1 / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "R851",
+      "manufacturer_reference": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2GE0R00X",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Panasonic ERJ-2GE0R00X 0R / dead-battery RPD_G2 to connector CC2 / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "R852",
+      "manufacturer_reference": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "Panasonic ERJ-2RKF1002X 10k / U7 FLT open-drain pullup / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C854",
+      "manufacturer_reference": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7S2A475K200AB",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+      "candidate": "TDK C3225X7S2A475K200AB 4.7uF 100V X7S / J3 raw VBUS reference bulk, input capacitance TBD / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C855",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+      "candidate": "Murata GRM21BR71A106KA73K 10uF 10V X7R / U6 VIN_3V3 effective >=5uF required / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C856",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+      "candidate": "Murata GRM21BR71A106KA73K 10uF 10V X7R / U6 LDO_3V3 effective 5-25uF required / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C857",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+      "candidate": "Murata GRM188Z71A106KA73D 10uF 10V X7R / U6 LDO_1V5 effective 4.5-12uF required / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C858",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+      "candidate": "Murata GRM1555C1H331FA01D 330pF 50V C0G 1% / U6 CC1 capacitance candidate, complete path needs 200-480pF / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    },
+    {
+      "reference": "C859",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "circuit_reference": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf#page=44",
+      "candidate": "Murata GRM1555C1H331FA01D 330pF 50V C0G 1% / U6 CC2 capacitance candidate, complete path needs 200-480pF / DNP",
+      "dnp": true,
+      "assigned_net_count": 0
+    }
+  ],
+  "C850_VBIAS": {
+    "required_effective_nF": [
+      40,
+      140
+    ],
+    "typical_50V_25C_nF": 63,
+    "typical_50V_125C_nF": 53,
+    "simple_10percent_screen_nF": 47.7,
+    "combined_min_qualified": false
+  },
+  "effective_capacitance_requirements_uF": {
+    "C851_min": 0.3,
+    "C855_min": 5,
+    "C856_min_max": [
+      5,
+      25
+    ],
+    "C857_min_max": [
+      4.5,
+      12
+    ]
+  },
+  "CC_external_total_pF": {
+    "required": [
+      200,
+      480
+    ],
+    "candidate_nominal_plus_typical_protector": 404,
+    "candidate_high_plus_protector_high": 453.3,
+    "simple_remaining_margin_before_board": 26.7,
+    "qualified": false
+  },
+  "U7": {
+    "recommended_VBUS_max_V": 51,
+    "powered_absolute_max_V": 63,
+    "unpowered_absolute_max_V": 24,
+    "typical_divide_ratio": 0.42,
+    "startup_fault_sequence_qualified": false
+  },
+  "D3": {
+    "retained_unmodified": true,
+    "VWM_V": 54,
+    "breakdown_V": [
+      60,
+      66.3
+    ],
+    "max_clamp_V": 87.1,
+    "specified_pulse_A": 4.6,
+    "clamp_coordination_qualified": false
+  },
+  "J3": {
+    "exact_part": "DX07BD24JJ4R1100",
+    "manufacturer_brochure_V": 48,
+    "manufacturer_brochure_A": 5,
+    "distributor_conflicting_V": 20,
+    "exact_JACS_signed_rating_qualified": false
+  },
+  "geometric_HV_courtyard_min_mm": 0.58,
+  "creepage_electrical_qualified": false,
+  "prohibition": "DO NOT ENERGIZE OR FABRICATE"
+}

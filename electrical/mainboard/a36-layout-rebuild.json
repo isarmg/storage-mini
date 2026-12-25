@@ -1,0 +1,12 @@
+{
+  "source": "A34 native zero copper template + deterministic A35 and A36 part generators and frozen placement rows; original A35 reconstructed independently",
+  "source_a35_sha256": "4394e728b84de5334e46fd8c0431c37ba45805290a3d03def14e408973708520",
+  "byte_identical_reconstruction": {
+    "SM128-mainboard.kicad_pcb": "e5cd8f7ad7ff752d04b089d335fa14b44be9a6616e4319ead4f5dd1530d1ecbf",
+    "placement.json": "1da7a5362996350f88130226be4bfbc4a0647f798d1cfd8221124ae6ba6e75a2",
+    "placement-review.csv": "8b0f6ff74a94e998f3972f1a65c521a6163becc45097e222d59e44f775cb6297"
+  },
+  "tracks": 0,
+  "routing_vias": 0,
+  "zones": 0
+}

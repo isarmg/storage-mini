@@ -1,0 +1,285 @@
+{
+  "status": "actual unchanged STEP plus nominal pack plane, not production tolerance qualification",
+  "unified_stack_sha256": "e82a2a69ce2dbd0f5a9ac98a8a118a49e6b3a26554d11d430ed1ed4ea231fa90",
+  "shell_sha256": "34c309b5cd0dacdd60dc4ef716f17e9652982f366cb75511cd9d1c4ea011c527",
+  "actual_solids_checked": 25,
+  "parts": [
+    {
+      "ref": "C850",
+      "side": "F",
+      "center": [
+        -42.0,
+        40.25
+      ],
+      "conservative_XYZ": [
+        2.4000000000000004,
+        1.65,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C852",
+      "side": "F",
+      "center": [
+        -46.25,
+        39.0
+      ],
+      "conservative_XYZ": [
+        1.95,
+        1.15,
+        1.0
+      ],
+      "z_span": [
+        25.1,
+        26.1
+      ],
+      "nominal_plane_clearance_mm": 3.9,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C851",
+      "side": "F",
+      "center": [
+        -39.75,
+        46.75
+      ],
+      "conservative_XYZ": [
+        1.95,
+        1.15,
+        1.0
+      ],
+      "z_span": [
+        25.1,
+        26.1
+      ],
+      "nominal_plane_clearance_mm": 3.9,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C853",
+      "side": "F",
+      "center": [
+        -39.0,
+        40.5
+      ],
+      "conservative_XYZ": [
+        0.8,
+        1.3,
+        0.55
+      ],
+      "z_span": [
+        25.1,
+        25.650000000000002
+      ],
+      "nominal_plane_clearance_mm": 4.35,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R850",
+      "side": "B",
+      "center": [
+        -43.0,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.3,
+        0.8,
+        0.42
+      ],
+      "z_span": [
+        23.08,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.08,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R851",
+      "side": "B",
+      "center": [
+        -40.75,
+        47.0
+      ],
+      "conservative_XYZ": [
+        1.3,
+        0.8,
+        0.42
+      ],
+      "z_span": [
+        23.08,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.08,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R852",
+      "side": "F",
+      "center": [
+        -38.0,
+        45.0
+      ],
+      "conservative_XYZ": [
+        1.3,
+        0.8,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C854",
+      "side": "F",
+      "center": [
+        -39.5,
+        49.75
+      ],
+      "conservative_XYZ": [
+        3.8000000000000003,
+        3.0,
+        2.2
+      ],
+      "z_span": [
+        25.1,
+        27.3
+      ],
+      "nominal_plane_clearance_mm": 2.7,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C855",
+      "side": "F",
+      "center": [
+        -43.0,
+        33.75
+      ],
+      "conservative_XYZ": [
+        2.4000000000000004,
+        1.65,
+        1.4
+      ],
+      "z_span": [
+        25.1,
+        26.5
+      ],
+      "nominal_plane_clearance_mm": 3.5,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C856",
+      "side": "F",
+      "center": [
+        -43.75,
+        36.25
+      ],
+      "conservative_XYZ": [
+        2.4000000000000004,
+        1.65,
+        1.4
+      ],
+      "z_span": [
+        25.1,
+        26.5
+      ],
+      "nominal_plane_clearance_mm": 3.5,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C857",
+      "side": "B",
+      "center": [
+        -41.75,
+        38.0
+      ],
+      "conservative_XYZ": [
+        1.95,
+        1.15,
+        1.0
+      ],
+      "z_span": [
+        22.5,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.5,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C858",
+      "side": "F",
+      "center": [
+        -36.25,
+        33.75
+      ],
+      "conservative_XYZ": [
+        1.3,
+        0.8,
+        0.55
+      ],
+      "z_span": [
+        25.1,
+        25.650000000000002
+      ],
+      "nominal_plane_clearance_mm": 4.35,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C859",
+      "side": "F",
+      "center": [
+        -36.5,
+        39.75
+      ],
+      "conservative_XYZ": [
+        1.3,
+        0.8,
+        0.55
+      ],
+      "z_span": [
+        25.1,
+        25.650000000000002
+      ],
+      "nominal_plane_clearance_mm": 4.35,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    }
+  ],
+  "minimum_front_to_VC_nominal_mm": 2.7,
+  "minimum_rear_to_battery_nominal_mm": 0.5,
+  "all_actual_SOLID_intersections_zero": true,
+  "manufacturing_qualified": false
+}

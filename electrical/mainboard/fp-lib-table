@@ -12,4 +12,5 @@
   (lib (name "SM128_Renesas")(type "KiCad")(uri "${KIPRJMOD}/SM128_Renesas.pretty")(options "")(descr "Renesas NDG48P1 vendor lands"))
   (lib (name "SM128_Littelfuse")(type "KiCad")(uri "${KIPRJMOD}/SM128_Littelfuse.pretty")(options "")(descr "Littelfuse vendor lands"))
   (lib (name "SM128_A35")(type "KiCad")(uri "${KIPRJMOD}/SM128_A35.pretty")(options "")(descr "A35 native standard package geometry with project-local dimensioned models"))
+  (lib (name "SM128_A36")(type "KiCad")(uri "${KIPRJMOD}/SM128_A36.pretty")(options "")(descr "A36 candidate EPR 0805 and 1210 ceramic package geometries"))
 )

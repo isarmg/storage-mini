@@ -1,6 +1,10 @@
-# A35 现行无布线主板 · 三层复位/边带和USB保护候选
+# A36 现行无布线主板 · 左48V EPR审计与13候选
 
-[完整说明和原厂出处](A35-SIDEBAND-PLACEMENT.md) · [正面](renders/A35-placement-front.png) · [背面](renders/A35-placement-back.png) · [斜视](renders/A35-placement-iso.png) · [完整BOM](a35-placement-bom.csv)。新增44件，全部DNP、未赋网且不进入生产输出；原592封装、所有旧网络/板框/接口位置和原生非封装块逐字不变。共636封装（183正/453背）、5925焊盘；0段/0布线孔/0铜区。真实DRC 0/415预期未连。现行复现 `place.py --output /tmp/a35-rebuild`，现行校验 `verify.py`。历史A34源可用 `place.py --a34-only --output /tmp/a34-rebuild` 重建，A34校验结果保留为历史。
+[审计、完整BOM、实际正反面斜视和验证](A36-EPR-PLACEMENT.md)。新增13 DNP无网，原636件逐字不变，649封装/5951焊盘、0走线/0布线孔/0铜区，DRC 0/415。当前复现 `place.py --output /tmp/a36-rebuild`，当前 `verify.py`；旧A35可用 `place.py --a35-only --output /tmp/a35-rebuild`，旧D3及EPR保护未放行，禁止投板/上电。
+
+# A35 历史无布线主板 · 三层复位/边带和USB保护候选
+
+[完整说明和原厂出处](A35-SIDEBAND-PLACEMENT.md) · [正面](renders/A35-placement-front.png) · [背面](renders/A35-placement-back.png) · [斜视](renders/A35-placement-iso.png) · [完整BOM](a35-placement-bom.csv)。新增44件，全部DNP、未赋网且不进入生产输出；原592封装、所有旧网络/板框/接口位置和原生非封装块逐字不变。共636封装（183正/453背）、5925焊盘；0段/0布线孔/0铜区。真实DRC 0/415预期未连。历史复现 `place.py --a35-only --output /tmp/a35-rebuild`，历史校验 `verify_a35_layout.py`。历史A34源可用 `place.py --a34-only --output /tmp/a34-rebuild` 重建，A34校验结果保留为历史。
 
 # A34 历史无布线主板元器件布局
 
