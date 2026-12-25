@@ -1,0 +1,1237 @@
+{
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_parts": 93,
+  "new_component_boxes": {
+    "central_U306": [
+      98.45,
+      86.95,
+      13.6,
+      100.55,
+      89.05,
+      14.7
+    ],
+    "central_C1306": [
+      98.7,
+      90.3,
+      13.6,
+      100.3,
+      91.10000000000001,
+      14.5
+    ],
+    "central_U307": [
+      98.95,
+      92.95,
+      13.6,
+      101.05,
+      95.05,
+      14.7
+    ],
+    "central_C1307": [
+      99.2,
+      96.3,
+      13.6,
+      100.8,
+      97.10000000000001,
+      14.5
+    ],
+    "central_U308": [
+      99.55,
+      98.6,
+      13.6,
+      102.45,
+      101.4,
+      14.7
+    ],
+    "central_C1308": [
+      99.2,
+      102.8,
+      13.6,
+      100.8,
+      103.60000000000001,
+      14.5
+    ],
+    "central_U309": [
+      102.55,
+      102.6,
+      13.6,
+      105.45,
+      105.4,
+      14.7
+    ],
+    "central_C1309": [
+      103.2,
+      106.8,
+      13.6,
+      104.8,
+      107.60000000000001,
+      14.5
+    ],
+    "central_U310": [
+      132.05,
+      110.1,
+      13.6,
+      134.95,
+      112.9,
+      14.7
+    ],
+    "central_C1310": [
+      133.2,
+      114.3,
+      13.6,
+      134.8,
+      115.10000000000001,
+      14.5
+    ],
+    "central_U311": [
+      124.55,
+      117.1,
+      13.6,
+      127.45,
+      119.9,
+      14.7
+    ],
+    "central_C311": [
+      121.2,
+      117.6,
+      13.6,
+      122.8,
+      118.4,
+      14.5
+    ],
+    "central_U312": [
+      132.55,
+      104.6,
+      13.6,
+      135.45,
+      107.4,
+      14.7
+    ],
+    "central_C1312": [
+      136.7,
+      108.8,
+      13.6,
+      138.3,
+      109.60000000000001,
+      14.5
+    ],
+    "central_U313": [
+      132.05,
+      98.6,
+      13.6,
+      134.95,
+      101.4,
+      14.7
+    ],
+    "central_C1313": [
+      133.2,
+      102.8,
+      13.6,
+      134.8,
+      103.60000000000001,
+      14.5
+    ],
+    "central_U314": [
+      132.05,
+      86.6,
+      13.6,
+      134.95,
+      89.4,
+      14.7
+    ],
+    "central_C1314": [
+      133.2,
+      96.8,
+      13.6,
+      134.8,
+      97.60000000000001,
+      14.5
+    ],
+    "central_U315": [
+      132.95,
+      92.95,
+      13.6,
+      135.05,
+      95.05,
+      14.7
+    ],
+    "central_C1315": [
+      133.2,
+      91.3,
+      13.6,
+      134.8,
+      92.10000000000001,
+      14.5
+    ],
+    "central_U316": [
+      127.55,
+      84.6,
+      13.6,
+      130.45,
+      87.4,
+      14.7
+    ],
+    "central_C1316": [
+      124.2,
+      83.8,
+      13.6,
+      125.8,
+      84.60000000000001,
+      14.5
+    ],
+    "central_U317": [
+      119.55,
+      81.6,
+      13.6,
+      122.45,
+      84.4,
+      14.7
+    ],
+    "central_C1317": [
+      125.2,
+      81.8,
+      13.6,
+      126.8,
+      82.60000000000001,
+      14.5
+    ],
+    "central_U318": [
+      108.55,
+      85.1,
+      13.6,
+      111.45,
+      87.9,
+      14.7
+    ],
+    "central_C1318": [
+      116.2,
+      83.8,
+      13.6,
+      117.8,
+      84.60000000000001,
+      14.5
+    ],
+    "central_U319": [
+      104.05,
+      86.1,
+      13.6,
+      106.95,
+      88.9,
+      14.7
+    ],
+    "central_C1319": [
+      106.2,
+      90.3,
+      13.6,
+      107.8,
+      91.10000000000001,
+      14.5
+    ],
+    "central_U322": [
+      87.55,
+      106.6,
+      13.6,
+      90.45,
+      109.4,
+      14.7
+    ],
+    "central_C1322": [
+      89.2,
+      110.8,
+      13.6,
+      90.8,
+      111.60000000000001,
+      14.5
+    ],
+    "central_U323": [
+      88.95,
+      113.95,
+      13.6,
+      91.05,
+      116.05,
+      14.7
+    ],
+    "central_C1323": [
+      89.2,
+      116.8,
+      13.6,
+      90.8,
+      117.60000000000001,
+      14.5
+    ],
+    "central_R370": [
+      89.2,
+      120.1,
+      13.6,
+      90.8,
+      120.9,
+      14.25
+    ],
+    "central_R371": [
+      85.7,
+      111.6,
+      13.6,
+      87.3,
+      112.4,
+      14.25
+    ],
+    "central_R372": [
+      85.7,
+      116.1,
+      13.6,
+      87.3,
+      116.9,
+      14.25
+    ],
+    "central_R330": [
+      95.2,
+      83.1,
+      13.6,
+      96.8,
+      83.9,
+      14.25
+    ],
+    "central_R331": [
+      91.2,
+      83.1,
+      13.6,
+      92.8,
+      83.9,
+      14.25
+    ],
+    "central_R332": [
+      134.2,
+      83.6,
+      13.6,
+      135.8,
+      84.4,
+      14.25
+    ],
+    "central_R333": [
+      128.7,
+      80.89999999999999,
+      13.6,
+      130.3,
+      81.7,
+      14.25
+    ],
+    "central_R334": [
+      105.7,
+      132.6,
+      13.6,
+      107.3,
+      133.4,
+      14.25
+    ],
+    "central_R335": [
+      136.7,
+      88.1,
+      13.6,
+      138.3,
+      88.9,
+      14.25
+    ],
+    "central_R336": [
+      89.2,
+      92.1,
+      13.6,
+      90.8,
+      92.9,
+      14.25
+    ],
+    "central_R337": [
+      106.2,
+      92.1,
+      13.6,
+      107.8,
+      92.9,
+      14.25
+    ],
+    "central_R340": [
+      99.4,
+      108.7,
+      13.6,
+      102.6,
+      110.3,
+      14.35
+    ],
+    "central_R341": [
+      99.7,
+      106.6,
+      13.6,
+      101.3,
+      107.4,
+      14.25
+    ],
+    "central_R342": [
+      99.4,
+      111.7,
+      13.6,
+      102.6,
+      113.3,
+      14.35
+    ],
+    "central_R343": [
+      103.4,
+      118.2,
+      13.6,
+      106.6,
+      119.8,
+      14.35
+    ],
+    "central_R344": [
+      103.2,
+      116.1,
+      13.6,
+      104.8,
+      116.9,
+      14.25
+    ],
+    "central_R345": [
+      104.7,
+      108.6,
+      13.6,
+      106.3,
+      109.4,
+      14.25
+    ],
+    "central_R346": [
+      133.4,
+      116.2,
+      13.6,
+      136.6,
+      117.8,
+      14.35
+    ],
+    "central_R347": [
+      134.2,
+      119.1,
+      13.6,
+      135.8,
+      119.9,
+      14.25
+    ],
+    "central_R348": [
+      136.7,
+      112.6,
+      13.6,
+      138.3,
+      113.4,
+      14.25
+    ],
+    "central_R349": [
+      126.4,
+      110.7,
+      13.6,
+      129.6,
+      112.3,
+      14.35
+    ],
+    "central_R350": [
+      117.7,
+      118.1,
+      13.6,
+      119.3,
+      118.9,
+      14.25
+    ],
+    "central_R351": [
+      113.9,
+      101.2,
+      13.6,
+      117.1,
+      102.8,
+      14.35
+    ],
+    "central_R352": [
+      129.2,
+      117.6,
+      13.6,
+      130.8,
+      118.4,
+      14.25
+    ],
+    "central_R353": [
+      129.2,
+      119.6,
+      13.6,
+      130.8,
+      120.4,
+      14.25
+    ],
+    "central_R354": [
+      135.4,
+      121.2,
+      13.6,
+      138.6,
+      122.8,
+      14.35
+    ],
+    "central_R355": [
+      136.7,
+      110.6,
+      13.6,
+      138.3,
+      111.4,
+      14.25
+    ],
+    "central_R360": [
+      137.2,
+      104.1,
+      13.6,
+      138.8,
+      104.9,
+      14.25
+    ],
+    "central_C360": [
+      137.2,
+      105.89999999999999,
+      13.6,
+      138.8,
+      106.7,
+      14.5
+    ],
+    "central_R362": [
+      138.7,
+      114.6,
+      13.6,
+      140.3,
+      115.4,
+      14.25
+    ],
+    "central_D360": [
+      136.65,
+      85.575,
+      13.6,
+      138.35,
+      86.825,
+      14.5
+    ],
+    "central_R361": [
+      116.2,
+      81.6,
+      13.6,
+      117.8,
+      82.4,
+      14.25
+    ],
+    "central_C361": [
+      109.7,
+      97.39999999999999,
+      13.6,
+      111.3,
+      98.2,
+      14.5
+    ],
+    "central_R363": [
+      106.2,
+      94.1,
+      13.6,
+      107.8,
+      94.9,
+      14.25
+    ],
+    "central_D361": [
+      102.65,
+      90.075,
+      13.6,
+      104.35,
+      91.325,
+      14.5
+    ],
+    "central_U320": [
+      105.05,
+      96.1,
+      13.6,
+      107.95,
+      98.9,
+      14.7
+    ],
+    "central_C1320": [
+      109.7,
+      99.3,
+      13.6,
+      111.3,
+      100.10000000000001,
+      14.5
+    ],
+    "central_U321": [
+      113.05,
+      118.1,
+      13.6,
+      115.95,
+      120.9,
+      14.7
+    ],
+    "central_C1321": [
+      110.2,
+      101.3,
+      13.6,
+      111.8,
+      102.10000000000001,
+      14.5
+    ],
+    "central_U324": [
+      96.55,
+      123.1,
+      13.6,
+      99.45,
+      125.9,
+      14.7
+    ],
+    "central_C1324": [
+      86.2,
+      124.3,
+      13.6,
+      87.8,
+      125.10000000000001,
+      14.5
+    ],
+    "central_R373": [
+      86.2,
+      126.1,
+      13.6,
+      87.8,
+      126.9,
+      14.25
+    ],
+    "central_U325": [
+      97.55,
+      127.55,
+      13.6,
+      101.45,
+      132.45,
+      15.35
+    ],
+    "central_C1325": [
+      91.2,
+      135.6,
+      13.6,
+      92.8,
+      136.4,
+      14.5
+    ],
+    "central_R374": [
+      85.2,
+      129.6,
+      13.6,
+      86.8,
+      130.4,
+      14.25
+    ],
+    "central_R375": [
+      85.2,
+      131.6,
+      13.6,
+      86.8,
+      132.4,
+      14.25
+    ],
+    "central_R376": [
+      96.2,
+      133.6,
+      13.6,
+      97.8,
+      134.4,
+      14.25
+    ],
+    "central_R377": [
+      95.2,
+      135.6,
+      13.6,
+      96.8,
+      136.4,
+      14.25
+    ],
+    "auxiliary_C835": [
+      42.25,
+      155.75,
+      13.6,
+      48.75,
+      162.25,
+      19.5
+    ],
+    "auxiliary_U813": [
+      93.55,
+      176.6,
+      13.6,
+      96.45,
+      179.4,
+      14.7
+    ],
+    "auxiliary_C1813": [
+      94.7,
+      183.29999999999998,
+      13.6,
+      96.3,
+      184.1,
+      14.5
+    ],
+    "auxiliary_R830": [
+      88.4,
+      178.2,
+      13.6,
+      91.6,
+      179.8,
+      14.35
+    ],
+    "auxiliary_R831": [
+      94.7,
+      174.6,
+      13.6,
+      96.3,
+      175.4,
+      14.25
+    ],
+    "auxiliary_R832": [
+      88.4,
+      175.2,
+      13.6,
+      91.6,
+      176.8,
+      14.35
+    ],
+    "auxiliary_R833": [
+      84.7,
+      177.1,
+      13.6,
+      86.3,
+      177.9,
+      14.25
+    ],
+    "auxiliary_R834": [
+      81.7,
+      189.6,
+      13.6,
+      83.3,
+      190.4,
+      14.25
+    ],
+    "panel_J1": [
+      2.9000000000000004,
+      120.53,
+      16.67,
+      10.25,
+      129.47,
+      19.93
+    ],
+    "panel_U1": [
+      6.6,
+      113.2,
+      16.67,
+      10.6,
+      117.2,
+      17.57
+    ],
+    "panel_U2": [
+      7.1,
+      133.1,
+      16.67,
+      10.1,
+      136.1,
+      17.470000000000002
+    ],
+    "panel_C4": [
+      5.0,
+      116.25,
+      16.67,
+      5.5,
+      117.25,
+      17.220000000000002
+    ],
+    "panel_C5": [
+      12.1,
+      131.2,
+      16.67,
+      12.9,
+      132.8,
+      17.57
+    ],
+    "panel_C6": [
+      11.875,
+      134.5,
+      16.67,
+      13.125,
+      136.5,
+      18.020000000000003
+    ],
+    "panel_C7": [
+      5.0,
+      132.75,
+      16.67,
+      5.5,
+      133.75,
+      17.220000000000002
+    ],
+    "panel_C9": [
+      12.75,
+      119.5,
+      16.67,
+      13.25,
+      120.5,
+      17.220000000000002
+    ],
+    "panel_C12": [
+      12.75,
+      128.5,
+      16.67,
+      13.25,
+      129.5,
+      17.220000000000002
+    ],
+    "panel_Q1": [
+      4.875,
+      123.25,
+      14.17,
+      8.125,
+      126.75,
+      15.07
+    ],
+    "panel_C13": [
+      11.475,
+      120.9,
+      13.620000000000001,
+      12.924999999999999,
+      123.1,
+      15.07
+    ],
+    "panel_C14": [
+      11.475,
+      125.9,
+      13.620000000000001,
+      12.924999999999999,
+      128.1,
+      15.07
+    ],
+    "panel_C15": [
+      6.875,
+      129.0,
+      13.72,
+      8.125,
+      131.0,
+      15.07
+    ],
+    "panel_R1": [
+      11.6,
+      132.45,
+      14.47,
+      12.4,
+      134.05,
+      15.07
+    ],
+    "panel_U3": [
+      7.1,
+      132.25,
+      14.52,
+      10.1,
+      134.25,
+      15.07
+    ],
+    "panel_C1": [
+      12.4,
+      113.10000000000001,
+      16.67,
+      13.200000000000001,
+      114.7,
+      17.57
+    ],
+    "panel_C2": [
+      12.35,
+      116.45,
+      16.67,
+      13.15,
+      118.05,
+      17.57
+    ],
+    "panel_C3": [
+      4.799999999999999,
+      113.2,
+      16.67,
+      5.6,
+      114.8,
+      17.57
+    ],
+    "panel_C8": [
+      4.799999999999999,
+      135.2,
+      16.67,
+      5.6,
+      136.8,
+      17.57
+    ],
+    "panel_C16": [
+      6.2,
+      112.95,
+      13.17,
+      10.8,
+      120.55,
+      15.07
+    ],
+    "panel_R2": [
+      12.75,
+      121.75,
+      16.67,
+      13.25,
+      122.75,
+      17.220000000000002
+    ],
+    "panel_R3": [
+      12.0,
+      124.0,
+      16.67,
+      12.5,
+      125.0,
+      17.220000000000002
+    ],
+    "panel_R4": [
+      12.0,
+      126.25,
+      16.67,
+      12.5,
+      127.25,
+      17.220000000000002
+    ],
+    "panel_solder_TP1": [
+      11.85,
+      113.0,
+      14.07,
+      13.15,
+      116.0,
+      15.07
+    ],
+    "panel_solder_TP2": [
+      11.85,
+      116.75,
+      14.07,
+      13.15,
+      119.75,
+      15.07
+    ],
+    "panel_solder_TP3": [
+      8.0,
+      135.35,
+      14.07,
+      11.0,
+      136.65,
+      15.07
+    ],
+    "panel_solder_TP4": [
+      9.85,
+      122.95,
+      14.07,
+      10.65,
+      124.05,
+      15.07
+    ],
+    "panel_solder_TP5": [
+      9.85,
+      124.7,
+      14.07,
+      10.65,
+      125.8,
+      15.07
+    ],
+    "panel_solder_TP6": [
+      11.1,
+      129.2,
+      14.07,
+      11.9,
+      130.3,
+      15.07
+    ],
+    "panel_solder_TP7": [
+      9.6,
+      128.7,
+      14.07,
+      10.4,
+      129.8,
+      15.07
+    ],
+    "panel_solder_TP8": [
+      12.6,
+      135.2,
+      14.07,
+      13.4,
+      136.3,
+      15.07
+    ],
+    "panel_solder_TP9": [
+      6.35,
+      135.2,
+      14.07,
+      7.15,
+      136.3,
+      15.07
+    ],
+    "panel_solder_TP10": [
+      12.6,
+      130.2,
+      14.07,
+      13.4,
+      131.3,
+      15.07
+    ],
+    "panel_solder_TP11": [
+      4.6,
+      127.7,
+      14.07,
+      5.4,
+      128.8,
+      15.07
+    ],
+    "panel_solder_TP12": [
+      4.6,
+      129.7,
+      14.07,
+      5.4,
+      130.8,
+      15.07
+    ],
+    "panel_solder_TP13": [
+      4.6,
+      131.7,
+      14.07,
+      5.4,
+      132.8,
+      15.07
+    ],
+    "panel_solder_TP14": [
+      4.6,
+      115.45,
+      14.07,
+      5.4,
+      116.55,
+      15.07
+    ]
+  },
+  "covered_by_previous_actual_zero_collision_envelope": {
+    "central_U306": "CTRL",
+    "central_C1306": "CTRL",
+    "central_U307": "CTRL",
+    "central_C1307": "CTRL",
+    "central_U308": "CTRL",
+    "central_C1308": "CTRL",
+    "central_C1309": "CTRL",
+    "central_U316": "SPR",
+    "central_C1316": "SPR",
+    "central_U317": "SPR",
+    "central_C1317": "SPR",
+    "central_U318": "SPR",
+    "central_C1318": "SPR",
+    "central_C1319": "SPR",
+    "central_U322": "CTRL",
+    "central_C1322": "CTRL",
+    "central_U323": "CTRL",
+    "central_C1323": "CTRL",
+    "central_R370": "CTRL",
+    "central_R371": "CTRL",
+    "central_R372": "CTRL",
+    "central_R330": "CTRL",
+    "central_R331": "CTRL",
+    "central_R333": "SPR",
+    "central_R334": "GATE",
+    "central_R336": "CTRL",
+    "central_R337": "SPR",
+    "central_R340": "CTRL",
+    "central_R341": "CTRL",
+    "central_R342": "CTRL",
+    "central_R344": "CTRL",
+    "central_R349": "SPR",
+    "central_R351": "SPR",
+    "central_R354": "GATE",
+    "central_R361": "SPR",
+    "central_C361": "SPR",
+    "central_R363": "SPR",
+    "central_D361": "CTRL",
+    "central_C1320": "SPR",
+    "central_C1321": "SPR",
+    "central_U324": "CTRL",
+    "central_C1324": "CTRL",
+    "central_R373": "CTRL",
+    "central_U325": "CTRL",
+    "central_C1325": "CTRL",
+    "central_R374": "CTRL",
+    "central_R375": "CTRL",
+    "central_R376": "CTRL",
+    "central_R377": "CTRL",
+    "auxiliary_R830": "EFUSE",
+    "auxiliary_R834": "EFUSE",
+    "panel_U1": "PD_panel_A2",
+    "panel_U2": "PD_panel_A2",
+    "panel_C4": "PD_panel_A2",
+    "panel_C5": "PD_panel_A2",
+    "panel_C6": "PD_panel_A2",
+    "panel_C7": "PD_panel_A2",
+    "panel_C9": "PD_panel_A2",
+    "panel_C12": "PD_panel_A2",
+    "panel_Q1": "PD_panel_A2",
+    "panel_C13": "PD_panel_A2",
+    "panel_C14": "PD_panel_A2",
+    "panel_C15": "PD_panel_A2",
+    "panel_R1": "PD_panel_A2",
+    "panel_U3": "PD_panel_A2",
+    "panel_C1": "PD_panel_A2",
+    "panel_C2": "PD_panel_A2",
+    "panel_C3": "PD_panel_A2",
+    "panel_C8": "PD_panel_A2",
+    "panel_R2": "PD_panel_A2",
+    "panel_R3": "PD_panel_A2",
+    "panel_R4": "PD_panel_A2",
+    "panel_solder_TP1": "nominal below panel",
+    "panel_solder_TP2": "nominal below panel",
+    "panel_solder_TP3": "nominal below panel",
+    "panel_solder_TP4": "nominal below panel",
+    "panel_solder_TP5": "nominal below panel",
+    "panel_solder_TP6": "nominal below panel",
+    "panel_solder_TP7": "nominal below panel",
+    "panel_solder_TP8": "nominal below panel",
+    "panel_solder_TP9": "nominal below panel",
+    "panel_solder_TP10": "nominal below panel",
+    "panel_solder_TP11": "nominal below panel",
+    "panel_solder_TP12": "nominal below panel",
+    "panel_solder_TP13": "nominal below panel",
+    "panel_solder_TP14": "nominal below panel",
+    "central_U309": "actual broad box central",
+    "central_U310": "actual broad box central",
+    "central_C1310": "actual broad box central",
+    "central_U311": "actual broad box central",
+    "central_C311": "actual broad box central",
+    "central_U312": "actual broad box central",
+    "central_C1312": "actual broad box central",
+    "central_U313": "actual broad box central",
+    "central_C1313": "actual broad box central",
+    "central_U314": "actual broad box central",
+    "central_C1314": "actual broad box central",
+    "central_U315": "actual broad box central",
+    "central_C1315": "actual broad box central",
+    "central_U319": "actual broad box central",
+    "central_R332": "actual broad box central",
+    "central_R335": "actual broad box central",
+    "central_R343": "actual broad box central",
+    "central_R345": "actual broad box central",
+    "central_R346": "actual broad box central",
+    "central_R347": "actual broad box central",
+    "central_R348": "actual broad box central",
+    "central_R350": "actual broad box central",
+    "central_R352": "actual broad box central",
+    "central_R353": "actual broad box central",
+    "central_R355": "actual broad box central",
+    "central_R360": "actual broad box central",
+    "central_C360": "actual broad box central",
+    "central_R362": "actual broad box central",
+    "central_D360": "actual broad box central",
+    "central_U320": "actual broad box central",
+    "central_U321": "actual broad box central",
+    "auxiliary_C835": "actual broad box auxiliary_bulk",
+    "auxiliary_U813": "actual broad box auxiliary",
+    "auxiliary_C1813": "actual broad box auxiliary",
+    "auxiliary_R831": "actual broad box auxiliary",
+    "auxiliary_R832": "actual broad box auxiliary",
+    "auxiliary_R833": "actual broad box auxiliary"
+  },
+  "actual_conservative_group_checks": {
+    "central": {
+      "box": [
+        102.55,
+        83.6,
+        13.6,
+        140.3,
+        120.9,
+        14.7
+      ],
+      "contains": [
+        "central_U309",
+        "central_U310",
+        "central_C1310",
+        "central_U311",
+        "central_C311",
+        "central_U312",
+        "central_C1312",
+        "central_U313",
+        "central_C1313",
+        "central_U314",
+        "central_C1314",
+        "central_U315",
+        "central_C1315",
+        "central_U319",
+        "central_R332",
+        "central_R335",
+        "central_R343",
+        "central_R345",
+        "central_R346",
+        "central_R347",
+        "central_R348",
+        "central_R350",
+        "central_R352",
+        "central_R353",
+        "central_R355",
+        "central_R360",
+        "central_C360",
+        "central_R362",
+        "central_D360",
+        "central_U320",
+        "central_U321"
+      ],
+      "native_collisions": {},
+      "other_board_collisions": {}
+    },
+    "auxiliary_bulk": {
+      "box": [
+        42.25,
+        155.75,
+        13.6,
+        48.75,
+        162.25,
+        19.5
+      ],
+      "contains": [
+        "auxiliary_C835"
+      ],
+      "native_collisions": {},
+      "other_board_collisions": {}
+    },
+    "auxiliary": {
+      "box": [
+        84.7,
+        174.6,
+        13.6,
+        96.45,
+        184.1,
+        14.7
+      ],
+      "contains": [
+        "auxiliary_U813",
+        "auxiliary_C1813",
+        "auxiliary_R831",
+        "auxiliary_R832",
+        "auxiliary_R833"
+      ],
+      "native_collisions": {},
+      "other_board_collisions": {}
+    },
+    "panel": {
+      "box": [
+        2.9000000000000004,
+        112.95,
+        13.17,
+        10.8,
+        129.47,
+        19.93
+      ],
+      "contains": [
+        "panel_J1",
+        "panel_C16"
+      ],
+      "native_collisions": {
+        "CASE_G4": 6.128498
+      },
+      "other_board_collisions": {}
+    }
+  },
+  "individually_checked": [
+    "panel_J1",
+    "panel_C16"
+  ],
+  "native_collisions": {},
+  "panel_solder_or_other_board_collisions": {},
+  "note": "All inherited original PCB footprints/outline from A2; actual new nominal component bodies or prior verified containing envelopes. Direct-wire lands only, no qualified cable path, insulation, assembly or thermal."
+}

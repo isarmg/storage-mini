@@ -1,0 +1,28 @@
+{
+ "state":"Candidate interfaces only. Not physically installed; wire current, isolation, mechanical routing and strain relief not qualified. Ground domains must be reviewed before wiring. No voltage enable.",
+ "cross_board_candidates":[
+ ["central TP330 TPD_FAULT_OK_PENDING","panel TP7 FAULT_N"],
+ ["central TP331 PD_SOURCE_ROLE_VALID_PENDING","panel TP8 PD_SOURCE_ROLE_VALID_PENDING"],
+ ["central TP342 PD_HOST_SCL","panel TP9 PD_HOST_SCL"],
+ ["central TP343 PD_HOST_SDA","panel TP10 PD_HOST_SDA"],
+ ["central TP336 PD_HOLD_3V3","panel TP4 PD_3V3_IN_PENDING","aux TP603 PD_HOLD_3V3","BQ A2 J1.2 PD_HOLD_3V3"],
+ ["central TP305 GATE_PD_LDO_3V3_PENDING","panel TP5 PD_LDO_3V3"],
+ ["central TP304 GATE_PD_GATE_ENABLE_PENDING","panel TP6 POWER_PATH_EN_PENDING"],
+ ["central TP302 GATE_PORT_VBUS_ISOLATED","panel TP3 PORT_VBUS_ISOLATED"],
+ ["central TP301 GATE_CONVERTER_VBUS_ISOLATED","BQ A2 J3.1 PPHV_ISOLATED"],
+ ["aux TP702 REV_DCDC_BATT_ISOLATED","BQ A2 J4.1 BAT_48V_GUARDED"],
+ ["aux TP601 AUX_12V","BQ A2 J5.1 AUX_12V"],
+ ["aux TP803 PP5V_PROTECTED","panel TP1 PP5V_PENDING"],
+ ["aux TP831 PD_PP5V_ENABLE","central TP338 PD_PP5V_ENABLE"],
+ ["aux TP830 PP5V_READY","central TP339 PP5V_READY"],
+ ["aux TP610 HOLD_READY","central TP310 HOLD_READY"],
+ ["aux TP604 HOLD_12V","central TP307 HOLD_12V"],
+ ["central TP203 5V_RAW","aux TP801 5V_RAW"],
+ ["central TP309 SOURCE_ALLOWED","BQ A2 J1.7 SOURCE_ALLOWED"],
+ ["central TP335 REVERSE_ARM","BQ A2 J1.8 REVERSE_ARM_PENDING"],
+ ["panel TP11 CFG_SCL","BQ A2 J1.4 SCL"],
+ ["panel TP12 CFG_SDA","BQ A2 J1.5 SDA"],
+ ["panel TP13 BQ_I2CC_IRQ_PENDING","BQ A2 J1.6 INT_N"]
+ ],
+ "unresolved":["JP301 open; central TP333 independent SPR_PATH_OFF_FEEDBACK_PENDING has no physical source","central TP334 SPR_ENABLE lacks actual independent actuator","central host HV_REQUEST_PENDING and SPR_PP1_OFF_READBACK lack qualified firmware","BQ A2 J1.3 has no asserted interface function in this candidate","ground return pins require current/safety review; no harness built","OEM ACRC-DC3010-01 drive exact wiring/control manual unavailable"]
+}

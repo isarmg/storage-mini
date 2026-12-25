@@ -1,0 +1,72 @@
+{
+  "central": {
+    "old": 149,
+    "new": 242,
+    "added": 93,
+    "old_positions_and_outline_exact": true,
+    "explicit_old_pad_net_changes": {
+      "Q305": {
+        "1": [
+          "SOURCE_ALLOWED",
+          "ACTIVE_PATH"
+        ]
+      },
+      "U302": {
+        "1": [
+          "SOURCE_ENABLE",
+          "SOURCE_ENABLE_READY"
+        ]
+      },
+      "U101": {
+        "43": [
+          "",
+          "HV_REQUEST_PENDING"
+        ],
+        "44": [
+          "",
+          "SPR_PP1_OFF_READBACK"
+        ],
+        "45": [
+          "",
+          "CTRL_PD_SCL"
+        ],
+        "46": [
+          "",
+          "CTRL_PD_SDA"
+        ]
+      },
+      "U303": {
+        "1": [
+          "SOURCE_ALLOWED",
+          "HV_POWER_READY"
+        ]
+      }
+    }
+  },
+  "auxiliary": {
+    "old": 87,
+    "new": 98,
+    "added": 11,
+    "old_positions_and_outline_exact": true,
+    "explicit_old_pad_net_changes": {
+      "TP807": {
+        "1": [
+          "SOURCE_ALLOWED",
+          "PD_PP5V_ENABLE"
+        ]
+      },
+      "R804": {
+        "1": [
+          "SOURCE_ALLOWED",
+          "PD_PP5V_ENABLE"
+        ]
+      },
+      "U801": {
+        "12": [
+          "SOURCE_ALLOWED",
+          "PD_PP5V_ENABLE"
+        ]
+      }
+    }
+  }
+}
