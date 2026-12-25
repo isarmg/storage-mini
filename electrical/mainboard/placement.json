@@ -1043,7 +1043,7 @@
       ]
     ]
   ],
-  "revision": "HX470-P7-A36-UNROUTED",
+  "revision": "HX470-P7-A37-UNROUTED",
   "cpu_ballout_verified": false,
   "cpu_geometry": "FP8 stencil inference; TMP labels; no paste; DNP",
   "port_mouth_y_mm": 62.8,
@@ -10132,6 +10132,62 @@
       "rot": 0,
       "group": "A36_PD_LOCAL",
       "pattern": "SM128_A35/C0402_1005Metric_A35",
+      "pads": 2
+    },
+    {
+      "ref": "C860",
+      "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U16 VDDD nominal 4.7uF / DNP",
+      "x": 30.75,
+      "y": 31.75,
+      "w": 1.75,
+      "d": 0.95,
+      "h": 1.0,
+      "side": "F",
+      "rot": 0,
+      "group": "A37_CCG8",
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "pads": 2
+    },
+    {
+      "ref": "C861",
+      "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U12 VDD/VDDA local bulk / DNP",
+      "x": -7.0,
+      "y": 33.5,
+      "w": 0.95,
+      "d": 1.75,
+      "h": 1.0,
+      "side": "B",
+      "rot": 90,
+      "group": "A37_EC",
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "pads": 2
+    },
+    {
+      "ref": "C862",
+      "value": "TDK C1608X7R1H224K080AB 220nF 50V X7R / U17 IN effective >=100nF pending / DNP",
+      "x": 46.25,
+      "y": 50.5,
+      "w": 1.75,
+      "d": 0.95,
+      "h": 0.95,
+      "side": "F",
+      "rot": 0,
+      "group": "A37_USB_5V",
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "pads": 2
+    },
+    {
+      "ref": "C863",
+      "value": "Murata GRM188Z71C475KE21D 4.7uF 16V X7R / U17 OUT effective >=1uF pending / DNP",
+      "x": 49.0,
+      "y": 48.0,
+      "w": 0.95,
+      "d": 1.75,
+      "h": 1.0,
+      "side": "F",
+      "rot": 90,
+      "group": "A37_USB_5V",
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
       "pads": 2
     }
   ],

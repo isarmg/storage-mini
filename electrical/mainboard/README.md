@@ -1,6 +1,10 @@
-# A36 现行无布线主板 · 左48V EPR审计与13候选
+# A37 现行无布线主板 · USB/EC去耦和高速覆盖
 
-[审计、完整BOM、实际正反面斜视和验证](A36-EPR-PLACEMENT.md)。新增13 DNP无网，原636件逐字不变，649封装/5951焊盘、0走线/0布线孔/0铜区，DRC 0/415。当前复现 `place.py --output /tmp/a36-rebuild`，当前 `verify.py`；旧A35可用 `place.py --a35-only --output /tmp/a35-rebuild`，旧D3及EPR保护未放行，禁止投板/上电。
+[原厂审计、BOM、真实渲染和验证](A37-USB-EC-PLACEMENT.md)。4件DNP无网，旧649件逐字保留，653封装/5959焊盘、0段/孔/区，DRC 0/415；历史A36可用 `place.py --a36-only --output /tmp/a36-rebuild`；现行 `place.py --output /tmp/a37-rebuild` 和 `verify.py`。原ESD及EPR未放行，禁止上电投板。
+
+# A36 历史无布线主板 · 左48V EPR审计与13候选
+
+[审计、完整BOM、实际正反面斜视和验证](A36-EPR-PLACEMENT.md)。新增13 DNP无网，原636件逐字不变，649封装/5951焊盘、0走线/0布线孔/0铜区，DRC 0/415。历史复现 `place.py --a36-only --output /tmp/a36-rebuild`，历史 `verify_a36_layout.py`；旧A35可用 `place.py --a35-only --output /tmp/a35-rebuild`，旧D3及EPR保护未放行，禁止投板/上电。
 
 # A35 历史无布线主板 · 三层复位/边带和USB保护候选
 

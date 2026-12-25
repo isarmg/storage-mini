@@ -1,6 +1,6 @@
 {
   "platform": "SM128-L50",
-  "status": "hx470_p7_a36_mainboard_placement_only_unrouted",
+  "status": "hx470_p7_a37_mainboard_placement_only_unrouted",
   "outer_mm": [
     128,
     128,
@@ -28,6 +28,8 @@
   },
   "usb_c": {
     "left_epr_powerup_qualified": false,
+    "right_usb4_performance_qualified": false,
+    "right_usb4_audit": "electrical/mainboard/A37-USB-EC-PLACEMENT.md",
     "left_epr_audit": "electrical/mainboard/A36-EPR-PLACEMENT.md",
     "count": 2,
     "orientation": "horizontal",
@@ -89,7 +91,7 @@
       "dnp": true,
       "paste": false
     },
-    "pcb_placement_revision": "HX470-P7-A36-UNROUTED",
+    "pcb_placement_revision": "HX470-P7-A37-UNROUTED",
     "mainboard_routing": {"segments": 0, "vias": 0, "zones": 0, "net_names_retained": 98, "assigned_pad_objects_retained": 519, "unconnected_expected": 415, "routing_complete": false},
     "pcb_nominal_size_mm": [
       122,

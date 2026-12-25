@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A36：** [左48V EPR安全审计与13个DNP候选](electrical/mainboard/A36-EPR-PLACEMENT.md) · [正面](electrical/mainboard/renders/A36-placement-front.png) · [背面](electrical/mainboard/renders/A36-placement-back.png) · [斜视](electrical/mainboard/renders/A36-placement-iso.png)。649封装/5951焊盘，原636件完整不变、0线/孔/区，实板DRC 0/415预期未连。旧D3钳位、EPR上电时序与母座确切额定尚未通过，严禁上电和投板。
+**最新主板A37：** [右USB-C/DP与EC四个本地去耦候选及覆盖审计](electrical/mainboard/A37-USB-EC-PLACEMENT.md) · [正面](electrical/mainboard/renders/A37-placement-front.png) · [背面](electrical/mainboard/renders/A37-placement-back.png) · [斜视](electrical/mainboard/renders/A37-placement-iso.png)。653封装/5959焊盘，原649件完整不变、0线/孔/区，实板DRC 0/415预期未连；原高速ESD仅10Gbps，USB4及EPR安全未验证，禁止上电投板。
+
+**历史主板A36：** [左48V EPR安全审计与13个DNP候选](electrical/mainboard/A36-EPR-PLACEMENT.md) · [正面](electrical/mainboard/renders/A36-placement-front.png) · [背面](electrical/mainboard/renders/A36-placement-back.png) · [斜视](electrical/mainboard/renders/A36-placement-iso.png)。649封装/5951焊盘，原636件完整不变、0线/孔/区，实板DRC 0/415预期未连。旧D3钳位、EPR上电时序与母座确切额定尚未通过，严禁上电和投板。
 
 **历史主板A35：** [补齐三层盘板复位/管理边带、右USB-C端口保护候选布局](electrical/mainboard/A35-SIDEBAND-PLACEMENT.md) · [正面](electrical/mainboard/renders/A35-placement-front.png) · [背面](electrical/mainboard/renders/A35-placement-back.png) · [斜视](electrical/mainboard/renders/A35-placement-iso.png) · [完整器件清单](electrical/mainboard/a35-placement-bom.csv)。新增44个物理候选（8芯片/9电容/27电阻；正4背40），共636封装/5925焊盘、原592件及98网/519赋网焊盘不变，0走线/0布线孔/0铜区；实板DRC 0违规/415预期未连，装配名义无干涉。仅摆件，不可投板/通电。
 

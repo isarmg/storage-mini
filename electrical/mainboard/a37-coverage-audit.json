@@ -1,0 +1,135 @@
+{
+  "placement_only": true,
+  "powerup_qualified": false,
+  "usb4_performance_qualified": false,
+  "sources": {
+    "CCG8": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-ez-pd-tm-ccg8-usb-type-c-port-controller-datasheet-en.pdf#page=26",
+    "STM32": "https://www.st.com/resource/en/datasheet/stm32g0b1ce.pdf#page=39",
+    "AN5096": "https://www.st.com/resource/en/application_note/an5096-getting-started-with-stm32g0-mcus-hardware-development-stmicroelectronics.pdf#page=3",
+    "eFuse": "https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=62",
+    "old_ESD": "https://www.ti.com/product/TPD4E02B04",
+    "possible_ESD": "https://www.ti.com/product/TPD1E0B04/part-details/TPD1E0B04DPLT",
+    "redriver": "https://www.diodes.com/part/view/PI2DPX2020?BackID=237",
+    "clock": "https://www.renesas.com/en/products/9dbl0853?partno=9DBL0853ANDGI"
+  },
+  "new_candidates": [
+    {
+      "ref": "C860",
+      "x": 30.75,
+      "y": 31.75,
+      "side": "F",
+      "rot": 0,
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "w": 1.75,
+      "d": 0.95,
+      "h": 1.0,
+      "group": "A37_CCG8",
+      "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U16 VDDD nominal 4.7uF / DNP",
+      "manufacturer_reference": "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM188Z71A475KE15D%22%5D&partnumbers=%5B%22GRM188Z71A475KE15%22%5D",
+      "dnp": true,
+      "assigned_pads": 0,
+      "effective_capacitance_qualified": false
+    },
+    {
+      "ref": "C861",
+      "x": -7.0,
+      "y": 33.5,
+      "side": "B",
+      "rot": 90,
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "w": 0.95,
+      "d": 1.75,
+      "h": 1.0,
+      "group": "A37_EC",
+      "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U12 VDD/VDDA local bulk / DNP",
+      "manufacturer_reference": "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM188Z71A475KE15D%22%5D&partnumbers=%5B%22GRM188Z71A475KE15%22%5D",
+      "dnp": true,
+      "assigned_pads": 0,
+      "effective_capacitance_qualified": false
+    },
+    {
+      "ref": "C862",
+      "x": 46.25,
+      "y": 50.5,
+      "side": "F",
+      "rot": 0,
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "w": 1.75,
+      "d": 0.95,
+      "h": 0.95,
+      "group": "A37_USB_5V",
+      "value": "TDK C1608X7R1H224K080AB 220nF 50V X7R / U17 IN effective >=100nF pending / DNP",
+      "manufacturer_reference": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H224K080AB",
+      "dnp": true,
+      "assigned_pads": 0,
+      "effective_capacitance_qualified": false
+    },
+    {
+      "ref": "C863",
+      "x": 49.0,
+      "y": 48.0,
+      "side": "F",
+      "rot": 90,
+      "pattern": "SM128_A35/C0603_1608Metric_A35",
+      "w": 0.95,
+      "d": 1.75,
+      "h": 1.0,
+      "group": "A37_USB_5V",
+      "value": "Murata GRM188Z71C475KE21D 4.7uF 16V X7R / U17 OUT effective >=1uF pending / DNP",
+      "manufacturer_reference": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us#page=191",
+      "dnp": true,
+      "assigned_pads": 0,
+      "effective_capacitance_qualified": false
+    }
+  ],
+  "existing_candidate_mapping": {
+    "U16": {
+      "C210": "VDDA5 1uF",
+      "C433": "VDDIO23 1uF",
+      "C434": "V5V29 1uF",
+      "C431": "VSYS36 1uF",
+      "C432": "VDDIO42 1uF, placement improvement needed approx 8mm",
+      "C430": "VCCD41 100nF, 80-120nF effective required"
+    },
+    "U12_GP": {
+      "C440": "VDD high frequency 100nF",
+      "C441": "VREF+ high frequency 100nF",
+      "C437": "VREF+ 1uF"
+    }
+  },
+  "U16_VCCD_effective_nF": [
+    80,
+    120
+  ],
+  "U16_VCCD_reserve_tolerance_screen_nF": [
+    76.5,
+    126.5
+  ],
+  "U17_capacitor_minima_uF": {
+    "IN": 0.1,
+    "OUT": 1
+  },
+  "U17_config_and_protection_qualified": false,
+  "old_ESD_max_lane_Gbps": 10,
+  "USB4_target_lane_Gbps": 20,
+  "alternative_ESD_not_placed": {
+    "part": "TPD1E0B04DPLT",
+    "per_wire": 1,
+    "total_wires": 8,
+    "body_mm": [
+      0.6,
+      0.3
+    ],
+    "body_area_mm2": 1.44,
+    "old_2_bodies_area_mm2": 5,
+    "cap_typ_pF": 0.13,
+    "working_V": 3.6,
+    "contact_ESD_kV": 8,
+    "vendor_max_Gbps": 60,
+    "not_parallel_with_existing": true,
+    "layout_qualified": false
+  },
+  "redriver_supply_V_required": 1.8,
+  "old_U49_rail_V": 0.9,
+  "EPR_D3_retained_blocker": true
+}

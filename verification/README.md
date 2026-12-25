@@ -1,6 +1,8 @@
 # 验证状态
 
-A36现行仅摆件。[完整EPR审计及验证](../electrical/mainboard/A36-EPR-PLACEMENT.md)：649封装/5951焊盘、原636件完整保留，0段/布线孔/区，DRC 0违规/415预期未连，STEP新候选零相交。禁止上电、投板。
+A37只摆件。[覆盖审计与验证](../electrical/mainboard/A37-USB-EC-PLACEMENT.md)：653封装/5959焊盘，旧649件完整保留，0段/布线孔/区、DRC 0违规/415预期未连，4新候选STEP零相交。未验证USB4性能、EPR电气安全，禁止上电投板。
+
+A36历史仅摆件。[完整EPR审计及验证](../electrical/mainboard/A36-EPR-PLACEMENT.md)：649封装/5951焊盘、原636件完整保留，0段/布线孔/区，DRC 0违规/415预期未连，STEP新候选零相交。禁止上电、投板。
 
 A35历史仅摆件。 [历史主板验证](../electrical/mainboard/A35-SIDEBAND-PLACEMENT.md)：636件（旧592件及所有旧原生块保持），5925焊盘/原98网519赋网焊盘，0段/孔/区；`electrical/mainboard/verify.py` 当前校验0物理违规，415未连是清线后既有预期。A34之前的连铜及热结果仅历史。
 

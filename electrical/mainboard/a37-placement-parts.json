@@ -1,0 +1,54 @@
+[
+  {
+    "ref": "C860",
+    "x": 30.75,
+    "y": 31.75,
+    "side": "F",
+    "rot": 0,
+    "pattern": "SM128_A35/C0603_1608Metric_A35",
+    "w": 1.75,
+    "d": 0.95,
+    "h": 1.0,
+    "group": "A37_CCG8",
+    "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U16 VDDD nominal 4.7uF / DNP"
+  },
+  {
+    "ref": "C861",
+    "x": -7.0,
+    "y": 33.5,
+    "side": "B",
+    "rot": 90,
+    "pattern": "SM128_A35/C0603_1608Metric_A35",
+    "w": 0.95,
+    "d": 1.75,
+    "h": 1.0,
+    "group": "A37_EC",
+    "value": "Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U12 VDD/VDDA local bulk / DNP"
+  },
+  {
+    "ref": "C862",
+    "x": 46.25,
+    "y": 50.5,
+    "side": "F",
+    "rot": 0,
+    "pattern": "SM128_A35/C0603_1608Metric_A35",
+    "w": 1.75,
+    "d": 0.95,
+    "h": 0.95,
+    "group": "A37_USB_5V",
+    "value": "TDK C1608X7R1H224K080AB 220nF 50V X7R / U17 IN effective >=100nF pending / DNP"
+  },
+  {
+    "ref": "C863",
+    "x": 49.0,
+    "y": 48.0,
+    "side": "F",
+    "rot": 90,
+    "pattern": "SM128_A35/C0603_1608Metric_A35",
+    "w": 0.95,
+    "d": 1.75,
+    "h": 1.0,
+    "group": "A37_USB_5V",
+    "value": "Murata GRM188Z71C475KE21D 4.7uF 16V X7R / U17 OUT effective >=1uF pending / DNP"
+  }
+]
