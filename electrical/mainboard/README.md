@@ -1,4 +1,8 @@
-# A33 现行主板元器件布局（不新增布线）
+# A34 现行无布线主板元器件布局
+
+[完整说明](A34-UNROUTED-LAYOUT.md) · [完整正面](renders/A34-placement-front.png) · [完整背面](renders/A34-placement-back.png) · [完整斜视](renders/A34-placement-iso.png) · [全板BOM](a34-placement-bom.csv) · [变更坐标](a34-placement-delta.csv) · [实际验证](a34-layout-validation.json)。共592封装（179正/413背），5751焊盘，原98网、519赋网焊盘及UUID全部保留。删除1560线段、363布线过孔、33填铜区。现主板为0线段/0布线孔/0填铜区，物理DRC 0、415未连是预期。仅主板摆件，不投板不通电。历史所有布线说明不是当前状态。
+
+# A33 历史主板元器件布局（铜已被A34清除）
 
 [布局说明](A33-PLACEMENT.md) · [完整正面](renders/A33-placement-front.png) · [完整背面](renders/A33-placement-back.png) · [完整斜视](renders/A33-placement-iso.png) · [候选BOM](a33-placement-bom.csv)。592封装（248正/344背），5751焊盘对象。原A32铜、过孔、铺铜、原器件与机械边界保持；新增79件都未接网、DNP。
 
@@ -7,9 +11,9 @@
 
 # SM128-L50 共用主板 · HX470 P7
 
-**现行热面优化：** [三路保护器实际铜面、过孔与热仿真](../../thermal/tray-heatspread/README.md)。
+**历史热面优化（A34已清除主板铜）：** [三路保护器实际铜面、过孔与热仿真](../../thermal/tray-heatspread/README.md)。
 
-**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](../../mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
+**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](../../mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部网络定义保留，现主板连铜已清除。
 
 [A27 主12V局部实际PCB、磁件及安全准入](A27-MASTER12.md)。
 
@@ -34,9 +38,9 @@
 
 `placement.json` 与 CSV 坐标以机壳中心为原点，X 向右，Y 向接口侧，单位 mm。两面统一沿正面坐标，KiCad 原点偏移 (+75,+75) mm。CSV 供评审，不能直接下发贴装。3D 模型表达占用空间，未纳入公差。
 
-用含 pcbnew 的 KiCad 10 Python 运行 `verify.py` 读回实际 PCB。重建前请保存手工改动，`place.py` 会覆盖板文件、清单和生成的封装。需要时设置 `KICAD10_FOOTPRINT_DIR`。运行 `kicad-cli pcb drc --refill-zones SM128-mainboard.kicad_pcb` 检查当前规则，`render.sh` 可重建预览。
+A34复现入口：用含 pcbnew 的 KiCad 10 Python 运行 `place.py --output /tmp/a34-rebuild`（原生无铜模板、固定位置清单、原元件元数据）。生成板与提交板逐字节一致。使用 `verify.py` 验证当前实际板；运行 `kicad-cli pcb drc --format json SM128-mainboard.kicad_pcb`，不要求未连为0、不执行覆铜。实际评审渲染入口 `render_placement_a34.py`。此前布线和生成脚本仅历史，不能作为当前复现入口。
 
-本版沿用 [充电](CHARGE-CONTROL.md)和 [12 V 控制](BUCK12-CONTROL.md)两处原局部铜线与 [AON 常供候选电路](AON-CONVERTER.md)，392 段、122 孔、3 处覆铜。按现有工程设置检查为 0 违规、已赋网 0 未连。未建立的网络不在检查范围内。尚缺处理器与内存球图、PCIe 拆分验证、接口定型、完整原理图和整板布线。
+历史阶段曾沿用 [充电](CHARGE-CONTROL.md)和 [12 V 控制](BUCK12-CONTROL.md)两处原局部铜线与 [AON 常供候选电路](AON-CONVERTER.md)，392 段、122 孔、3 处覆铜。按现有工程设置检查为 0 违规、已赋网 0 未连。未建立的网络不在检查范围内。尚缺处理器与内存球图、PCIe 拆分验证、接口定型、完整原理图和整板布线。
 
 ## 历史阶段（供溯源，当前状态以上方及最新章节为准）
 

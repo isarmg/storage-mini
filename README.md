@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A33：** [仅器件布局，正反面新增79件](electrical/mainboard/A33-PLACEMENT.md) · [完整正面](electrical/mainboard/renders/A33-placement-front.png) · [完整背面](electrical/mainboard/renders/A33-placement-back.png) · [完整斜视](electrical/mainboard/renders/A33-placement-iso.png)。592封装；原1923铜对象、33区及513旧封装保持原样。DNP摆件视图不是实装或电气完成。
+**最新主板A34：** [清除所有主板布线、全面优化摆件](electrical/mainboard/A34-UNROUTED-LAYOUT.md) · [完整正面](electrical/mainboard/renders/A34-placement-front.png) · [完整背面](electrical/mainboard/renders/A34-placement-back.png) · [完整斜视](electrical/mainboard/renders/A34-placement-iso.png) · [全板器件清单](electrical/mainboard/a34-placement-bom.csv)。删除1560线段、363布线过孔及33填铜区，现均为0；393个元件位置/角度/板面调整，69个低器件转背面。592封装/5751焊盘与既有98网519赋网焊盘原样保留。物理DRC为0违规，415未连为预期。主板仅布局，不可上电、不投板；盘板及机械不变。
+
+**历史主板A33：** [仅器件布局，正反面新增79件](electrical/mainboard/A33-PLACEMENT.md) · [完整正面](electrical/mainboard/renders/A33-placement-front.png) · [完整背面](electrical/mainboard/renders/A33-placement-back.png) · [完整斜视](electrical/mainboard/renders/A33-placement-iso.png)。592封装；原1923铜对象、33区及513旧封装保持原样。DNP摆件视图不是实装或电气完成。
 
 **历史主板A32：** [实际LM5149主12V配置、外补偿及PG健康读回](electrical/mainboard/A32-MASTER-CONTROL.md)。[正面](electrical/mainboard/renders/A32-master-control-populated.png) · [背面](electrical/mainboard/renders/A32-master-control-populated-back.png) · [局部F/In1/B真实铜](electrical/mainboard/renders/A32-master-control-copper.png)。原5.5A策略、DNP和默认禁用保持，不可上电。
 
@@ -10,11 +12,11 @@
 
 **现行层间铜桥：** [每层一个最大连通面积一体式铜框，真实STEP及热仿真](mechanical/fpc/unified-bridge/README.md)，替代原三独立纵向窄铜桥；三片122mm均热板及硬盘、BTB坐标不变。
 
-**最新主板散热铜面：** [U27/U28/U56真实填铜、24过孔、复算温度](thermal/tray-heatspread/README.md)。
+**历史已删除主板散热铜面（旧热仿真不适用于现行A34）：** [U27/U28/U56真实填铜、24过孔、复算温度](thermal/tray-heatspread/README.md)。
 
-**现行设计功率：CPU30W、每盘8W共12盘、顶盖10°C。** [最新热仿真](thermal/TARGET30-8.md) · [新电气预算及未放行条件](electrical/mainboard/A27-8W-30W-BUDGET.md)。CPU铜板+相变片、铜桥/VC相变片。
+**现行设计功率：CPU30W、每盘8W共12盘、顶盖10°C。** [历史热仿真（A34无主板铜，需重验证）](thermal/TARGET30-8.md) · [新电气预算及未放行条件](electrical/mainboard/A27-8W-30W-BUDGET.md)。CPU铜板+相变片、铜桥/VC相变片。
 
-**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气成果保留。
+**现行 BTB30：** 三母座中心距 30 mm，主板与盘板/三条FPC同步，详见[真实布局、CAD、验证](mechanical/fpc/BTB30.md)。旧 A25/A26 的 28mm 数据位置为历史；局部电气网络定义保留，A34所有主板连铜已删除。
 
 **main 唯一主机平台：128 × 128 × 50 mm，2 mm 外壁，电池底置，平放主板，三层可更换 M.2 硬盘板（每层4块、4 mm盘层、2 mm均热板）。** 硬盘板是同一主机的两种选项，不是两套主机架构。旧的 [104 mm 主机](https://github.com/isarmg/storage-mini/tree/archive/104-main-before-128) 与 [E1.S 旧支系](https://github.com/isarmg/storage-mini/tree/archive/e1s-main-before-104) 仍在归档分支。
 
@@ -32,7 +34,7 @@
 - [电池、12 V 和两类盘板](electrical/POWER.md) · [工程选型](BOM.csv)
 - [验证方法](verification/README.md) · [配置](design.json)
 
-PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。此提交为可复算布局及真实局部电路布线，非完整已布线 PCB 或量产放行；已有A25硬盘板与A26主板三层102mm G4正面SMT短盘板、一体式铜框与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
+PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线，不让高速信号线束承载整机供电。外壳两只 USB-C 横装沉板，中心距 76 mm，均在 Z 25.00 mm。A34为可复算的无布线主板布局，非完整电气或量产放行；已有A25硬盘板与A26主板三层102mm G4正面SMT短盘板、一体式铜框与三路FPC名义检查；整机装配、完整Gerber及实测数据仍未验证。
 
 本地复核：`python -m unittest discover -s verification -v`。重画图：`python mechanical/draw.py`（CadQuery、matplotlib、Pillow + Noto Sans CJK 字体）。
 
@@ -43,7 +45,7 @@ PCIE 不用交换芯片，走高速排线，两端 BTB；12 V 经独立电源线
 
 ## 96 GB 主板
 
-[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md) · [A24 正反面优化及USB齐平](electrical/mainboard/A24-LAYOUT.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、12 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的新目标（13个独立根端口、第三组BTB已试排DNP，未赋网）。[选型和资料核验](electrical/mainboard/HX470.md)。HX470 P5 已为原 53 个机械占位全部试排候选封装。[U1 的 1,270 个焊盘](electrical/mainboard/P5.md)按同封装钢网反推，未取得 HX 470 正式电气球表，禁装。J7 试用 Molex 电池座，U8 为禁装的线性重驱动器备选，原 PS8835 仍缺球图。[P7 双横口](electrical/mainboard/P7.md)采用居中 122 × 122 mm 主体板框、两个沉板缺口；A24底边齐平、母座内移0.2mm，接口禁装。[侧壁双横向通孔](mechanical/enclosure/P7/SM128-P7-enclosure.step)采用 10.00 × 4.20 mm / R1.20 紧凑开孔，保留外壁原曲面。[坐标与封装清单](electrical/mainboard/placement-review.csv)可供核对。原有通用电源局部布线保留，整板尚未完成接网，禁止投板。
+[KiCad 摆件板、正反面及斜视图](electrical/mainboard/README.md) · [A24 正反面优化及USB齐平](electrical/mainboard/A24-LAYOUT.md)。**现选 AMD Ryzen AI 9 HX 470（FP8）**，96 GB LPDDR5X、12 个可换 NVMe＋1 个板载系统 NVMe、无 PCIe switch 的新目标（13个独立根端口、第三组BTB已试排DNP，未赋网）。[选型和资料核验](electrical/mainboard/HX470.md)。HX470 P5 已为原 53 个机械占位全部试排候选封装。[U1 的 1,270 个焊盘](electrical/mainboard/P5.md)按同封装钢网反推，未取得 HX 470 正式电气球表，禁装。J7 试用 Molex 电池座，U8 为禁装的线性重驱动器备选，原 PS8835 仍缺球图。[P7 双横口](electrical/mainboard/P7.md)采用居中 122 × 122 mm 主体板框、两个沉板缺口；A24底边齐平、母座内移0.2mm，接口禁装。[侧壁双横向通孔](mechanical/enclosure/P7/SM128-P7-enclosure.step)采用 10.00 × 4.20 mm / R1.20 紧凑开孔，保留外壁原曲面。[坐标与封装清单](electrical/mainboard/placement-review.csv)可供核对。历史主板局部布线已按要求全部清除，只保留焊盘与网络定义，禁止投板。
 
 [系统接口、DP/USB-C 与供电功能原理图](electrical/interfaces/DESIGN.md) · [接口放行检查](electrical/interfaces/acceptance.csv)
 

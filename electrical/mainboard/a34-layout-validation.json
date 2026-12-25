@@ -1,0 +1,92 @@
+{
+  "parent": "be15ea5f6a7123d0a76aa970320e1149fc392731",
+  "new_sha256": "35cdad9229b288c2e945521464905d60c7e093b170c7174a351faa46c522ea8c",
+  "native_template_sha256": "b43c4908399062a515b5e425f278a274b150a2c6628066d3ab9914a904bf7f12",
+  "source_prior_board_sha256": "2f6e0c85fbf7bf3d8fa8ec1f32c7ae59c4e6a982320ce82214122f39f63c242c",
+  "deleted_segments": 1560,
+  "deleted_routing_vias": 363,
+  "deleted_zones": 33,
+  "mainboard_segments_now": 0,
+  "mainboard_vias_now": 0,
+  "mainboard_zones_now": 0,
+  "old_native_noncopper_template_blocks_exact": true,
+  "total_footprints": 592,
+  "pad_objects": 5751,
+  "all_footprint_and_pad_UUIDs_and_net_assignments_preserved": true,
+  "assigned_pad_objects": 519,
+  "distinct_assigned_nets": 98,
+  "fixed_mechanical_and_thermal_refs": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "U1",
+    "U21",
+    "U22",
+    "U23",
+    "U24",
+    "U26",
+    "U27",
+    "U28",
+    "U56"
+  ],
+  "fixed_geometry_exact": true,
+  "board_edges_exact": true,
+  "moved_refs": 393,
+  "front_to_back": 69,
+  "back_to_front": 0,
+  "rotations_changed": 18,
+  "front_footprints": 179,
+  "back_footprints": 413,
+  "minimum_same_side_body_gap_mm": 0.325,
+  "unchanged_irregular_courtyard_bbox_cases_exact_polygon_overlap_zero": [
+    {
+      "refs": [
+        "R216",
+        "L4"
+      ],
+      "rectangular_bbox_gap_mm": -0.31,
+      "actual_courtyard_polygon_overlap_mm2": 0
+    },
+    {
+      "refs": [
+        "U59",
+        "U13"
+      ],
+      "rectangular_bbox_gap_mm": -0.04,
+      "actual_courtyard_polygon_overlap_mm2": 0
+    },
+    {
+      "refs": [
+        "R545",
+        "R546"
+      ],
+      "rectangular_bbox_gap_mm": -0.05,
+      "actual_courtyard_polygon_overlap_mm2": 0
+    },
+    {
+      "refs": [
+        "U55",
+        "R312"
+      ],
+      "rectangular_bbox_gap_mm": -0.02,
+      "actual_courtyard_polygon_overlap_mm2": 0
+    }
+  ],
+  "minimum_moved_courtyard_gap_mm": 0.18,
+  "front_nominal_plane_clearance_mm": 0.9,
+  "back_nominal_plane_clearance_mm": 0.25,
+  "drc_violations": 0,
+  "drc_unconnected_expected": 415,
+  "routing_completed": false,
+  "powerup_qualified": false
+}

@@ -1,0 +1,11 @@
+{
+  "source": "native zero-routing template + explicit moves + label + metadata",
+  "byte_identical_reconstruction": {
+    "SM128-mainboard.kicad_pcb": "35cdad9229b288c2e945521464905d60c7e093b170c7174a351faa46c522ea8c",
+    "placement.json": "009c67bdf324054b0f00af03b5571dd631f917f872866db7cd3eee3edb868c67",
+    "placement-review.csv": "4ff41107def919253abdade0c97f0d1ace93d184afd397c0de2cd0ad23db41a2"
+  },
+  "tracks": 0,
+  "vias": 0,
+  "zones": 0
+}
