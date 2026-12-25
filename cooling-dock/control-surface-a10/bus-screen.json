@@ -1,0 +1,116 @@
+{
+  "TI_TMP117_input_cap_typ_per_pin_pF": 4,
+  "assumed_high_supply_V": 3.6,
+  "assumed_pullup_tolerance": 0.05,
+  "cases": [
+    {
+      "cap_pF": 50,
+      "fast_400k_pass": true,
+      "rise_ns": 209.0707470505425,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 70,
+      "fast_400k_pass": true,
+      "rise_ns": 292.6990458707595,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 100,
+      "fast_400k_pass": false,
+      "rise_ns": 418.141494101085,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 112,
+      "fast_400k_pass": false,
+      "rise_ns": 468.31847339321524,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 150,
+      "fast_400k_pass": false,
+      "rise_ns": 627.2122411516275,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 200,
+      "fast_400k_pass": false,
+      "rise_ns": 836.28298820217,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 225,
+      "fast_400k_pass": false,
+      "rise_ns": 940.8183617274414,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 239,
+      "fast_400k_pass": false,
+      "rise_ns": 999.3581709015932,
+      "standard_100k_pass": true
+    },
+    {
+      "cap_pF": 240,
+      "fast_400k_pass": false,
+      "rise_ns": 1003.5395858426041,
+      "standard_100k_pass": false
+    },
+    {
+      "cap_pF": 250,
+      "fast_400k_pass": false,
+      "rise_ns": 1045.3537352527126,
+      "standard_100k_pass": false
+    },
+    {
+      "cap_pF": 300,
+      "fast_400k_pass": false,
+      "rise_ns": 1254.424482303255,
+      "standard_100k_pass": false
+    },
+    {
+      "cap_pF": 400,
+      "fast_400k_pass": false,
+      "rise_ns": 1672.56597640434,
+      "standard_100k_pass": false
+    }
+  ],
+  "conditional_fast_max_C_pF": 71.7460487017525,
+  "conditional_standard_max_C_pF": 239.1534956725083,
+  "connector_assignment": {
+    "J109": {
+      "ADD0": "GND",
+      "address_7bit": 72,
+      "role": "coldplate"
+    },
+    "J110": {
+      "ADD0": "V+",
+      "address_7bit": 73,
+      "role": "lid"
+    },
+    "J111": {
+      "ADD0": "SDA",
+      "address_7bit": 74,
+      "role": "coldest edge"
+    }
+  },
+  "example_assumed_board_and_master_pF": 40,
+  "example_assumed_three_wires_each_m": 0.2,
+  "example_assumed_wire_pF_per_m": 100,
+  "example_total_C_pF": 112.0,
+  "external_each_local_bypass_nF": 100,
+  "external_modules_and_straps_not_built_or_tested": true,
+  "fast_mode_max_rise_ns": 300,
+  "max_dc_pullup_sink_mA": 0.8062709966405376,
+  "pullup_max_ohm": 4935.0,
+  "pullup_min_ohm": 4465.0,
+  "pullup_ohm_nom": 4700,
+  "scope": "Standard 100k conditional on measured capacitance/rise time, exact pullup tolerance and VOL; no fast-mode assertion.",
+  "sda_scl_modes": "I2C2 AF6 open-drain, no internal active pulling, no actual firmware/flashing. Shared 3.3V bus, no live attachment.",
+  "source_V_nom": 3.3,
+  "standard_mode_max_rise_ns": 1000,
+  "status": "conditional, NO_RELEASE, no measured bus or sensor",
+  "three_TMP117_active_max_mA": 0.66,
+  "total_two_lines_low_plus_three_active_mA": 2.272541993281075
+}
