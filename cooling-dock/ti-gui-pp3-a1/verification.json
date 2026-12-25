@@ -1,0 +1,149 @@
+{
+  "tool_version": "2.0.2",
+  "device": "TPS26750A",
+  "base_firmware_screen": "TPS2X7XXXA_FB09.17.03_RC2.bin",
+  "profiles": {
+    "full_capability_240W_research": {
+      "private_artifacts": {
+        "JSON": {
+          "bytes": 7691,
+          "sha256": "37b46284d497d30dd9d0ffd4ebf7d786350d60b2ef4fdfa97ae38881b972cd02"
+        },
+        "FullFlash_BIN_not_parsed_not_executed": {
+          "bytes": 23616,
+          "sha256": "26bc50cb5bf81fb815ca928d208f0ba3d740109b785193442e916ceb0a0ea46f"
+        },
+        "VIF": {
+          "bytes": 11827,
+          "sha256": "533945a6bd1c7e02686797c2ab6e84e1dccf1079857dc70aa33ce3ad43f6c74b"
+        }
+      },
+      "decoded_register_fields": {
+        "VCONN_0x27_bit0": 1,
+        "PP1_0x27_10_8": 0,
+        "PP3_0x27_18_16": 1,
+        "EPR_src": 1,
+        "EPR_snk": 0,
+        "TypeC_role_0x28_1_0": 1,
+        "USB_comm_capable_0x28_bit11": 0,
+        "TypeC_current_0x29_1_0": 2,
+        "PR_swap_0x29_7_4": 0,
+        "DR_swap_0x29_15_12": 0,
+        "SPR_src_count_0x32_2_0": 5,
+        "EPR_src_count_0x32_5_3": 4,
+        "PDO1_path_0x32_9_8": 2,
+        "PDO1_current_A": 3.0,
+        "PDO1_voltage_V": 5.0,
+        "SPR_snk_count": 0,
+        "EPR_snk_count": 0,
+        "Source_PDP_W_0x77": 100,
+        "Source_EPR_PDP_W_0x77": 240,
+        "Source_Max_PDP_W_0x78": 240,
+        "Source_Max_PDP_0p5W_units_0x78": 0
+      },
+      "VIF_verified_role": "Provider Only / SRC",
+      "VIF_VCONN": true,
+      "VIF_max_W": 240.0,
+      "VIF_fixed_PDOs_V_A": [
+        [
+          5.0,
+          3.0
+        ],
+        [
+          9.0,
+          3.0
+        ],
+        [
+          15.0,
+          3.0
+        ],
+        [
+          20.0,
+          5.0
+        ],
+        [
+          28.0,
+          5.0
+        ],
+        [
+          36.0,
+          5.0
+        ],
+        [
+          48.0,
+          5.0
+        ]
+      ],
+      "VIF_SPR_AVS_present": true,
+      "VIF_EPR_AVS_present": true,
+      "VIF_vendor_placeholder": "TI 0x0451 / PID 0: not our certification",
+      "questionnaire_answers_still_default_not_release": true,
+      "hardware_flash_or_power_on": false
+    },
+    "low_5V_1A_research": {
+      "private_artifacts": {
+        "JSON": {
+          "bytes": 7685,
+          "sha256": "1f68e59082cf086e17dbe9ddb3979f2f9fff875595e6f1529411dc55546a1fa7"
+        },
+        "FullFlash_BIN_not_parsed_not_executed": {
+          "bytes": 23616,
+          "sha256": "83959896d239c709dcf1fda0d8aeb5619bafaf41fedb7b6c9b12ddaa0fbd40a1"
+        },
+        "VIF": {
+          "bytes": 7469,
+          "sha256": "b457424fa32ea66ba18f38e60226a0075383f52e3b0f4735c101f561eaab82bc"
+        }
+      },
+      "decoded_register_fields": {
+        "VCONN_0x27_bit0": 1,
+        "PP1_0x27_10_8": 0,
+        "PP3_0x27_18_16": 1,
+        "EPR_src": 0,
+        "EPR_snk": 0,
+        "TypeC_role_0x28_1_0": 1,
+        "USB_comm_capable_0x28_bit11": 0,
+        "TypeC_current_0x29_1_0": 0,
+        "PR_swap_0x29_7_4": 0,
+        "DR_swap_0x29_15_12": 0,
+        "SPR_src_count_0x32_2_0": 1,
+        "EPR_src_count_0x32_5_3": 0,
+        "PDO1_path_0x32_9_8": 2,
+        "PDO1_current_A": 1.0,
+        "PDO1_voltage_V": 5.0,
+        "SPR_snk_count": 0,
+        "EPR_snk_count": 0,
+        "Source_PDP_W_0x77": 5,
+        "Source_EPR_PDP_W_0x77": 0,
+        "Source_Max_PDP_W_0x78": 5,
+        "Source_Max_PDP_0p5W_units_0x78": 10
+      },
+      "VIF_verified_role": "Provider Only / SRC",
+      "VIF_VCONN": true,
+      "VIF_max_W": 5.0,
+      "VIF_fixed_PDOs_V_A": [
+        [
+          5.0,
+          1.0
+        ]
+      ],
+      "VIF_SPR_AVS_present": false,
+      "VIF_EPR_AVS_present": false,
+      "VIF_vendor_placeholder": "TI 0x0451 / PID 0: not our certification",
+      "questionnaire_answers_still_default_not_release": true,
+      "hardware_flash_or_power_on": false
+    }
+  },
+  "screen_only_power_budget_W": {
+    "PD240_compressor196p8_other55_90pct": 518.4666666666667,
+    "PD5_compressor196p8_other55_90pct": 257.35555555555555,
+    "compressor360_other55": 415,
+    "PSU_unqualified_airflow_limit": 400
+  },
+  "converter_to_port_drop_budget_mOhm_at_3A": 50,
+  "converter_to_port_drop_budget_mOhm_at_1A": 150,
+  "actual_GUI_verify_button_invoked_no_hardware": true,
+  "GUI_export_success_seen": true,
+  "license": "User explicitly accepted both tool and separate firmware license; private originals only. No TI code or configuration exports redistributed.",
+  "release": false
+}
