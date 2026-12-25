@@ -3,6 +3,8 @@
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 
+**[接口 A5 封装修正及 PP3 单源候选](spr-isolation-a4/README.md)** · [接口A5正面](spr-isolation-a4/panel/DOCK-PD-PANEL-A5-front.png) · [背面](spr-isolation-a4/panel/DOCK-PD-PANEL-A5-back.png)。实际EEPROM原厂焊盘修正使物理DRC从7降至4，37件名义装配零碰撞；PP3备选仅删除Q1，不增加板数，未完成中央互锁、实际TI配置/固件与固定48V输入验证。两者均未布线、全部DNP，JP301仍物理开路，不允许制造或上电。
+
 **[四板互锁 A3 / 接口 A4 研究](interlock-a3/README.md)** · [中央板](interlock-a3/central/DOCK-CENTRAL-A3-iso.png) · [辅助板](interlock-a3/auxiliary/DOCK-AUX-INTEGRATED-A3-iso.png) · [接口A4背面](interlock-a3/panel/DOCK-PD-PANEL-A4-back.png)。真实中央/辅助候选、PP5V持续供VCONN及断开反馈默认禁止高压；接口A4有7条制造限制，未生产放行，原A2可作历史参考。BQ立板A2保留，四板不重复装配。未完成独立SPR物理反馈/控制、线束及PD固件，JP301物理开路，禁止高压、制造或上电。
 
 **[当前四板集成候选 A2](integrated-power-study/README.md)** · [中央控制板](integrated-power-study/central/DOCK-CENTRAL-A2-iso.png) · [辅助电源板](integrated-power-study/auxiliary/DOCK-AUX-INTEGRATED-A2-iso.png) · [整机占位图](integrated-power-study/integrated-dock-iso.png) · [R1基板 STEP](integrated-power-study/integrated-substrate-envelopes.step)。将前八个功能模块合成两块236件的PCB，另保留PD竖功率板位置与USB-C面板A2，四板名义装配零碰撞。6mF保持方案在限定模型下有裕量；真实保护、接口、布线、生产与上电仍未放行。下列独立模块保留作为历史和参考，不能重复装配。

@@ -1,0 +1,28 @@
+{
+ "status":"Documented requested GUI configuration fields, not a TI export, not flashable and not hardware released",
+ "device":"TPS26750ASRSMR",
+ "official_gui_version_observed":"2.0.2 (2026-12-09)",
+ "gui_url":"https://dev.ti.com/gallery/info/USBPD/USBCPD_Application_Customization_Tool/",
+ "official_tool_guide":"https://www.ti.com/lit/ug/sluudh4/sluudh4.pdf",
+ "official_trm":"https://www.ti.com/lit/pdf/SPMU378",
+ "base_questionnaire":"TPS26750A Index 1 DRP + BQ25756. SLUUDH4 Table 4-1 assigns PDO1 to PP3, proving an external path for the first 5V PDO is supported. Source-only is absent from this device's basic list: advanced configuration mandatory.",
+ "required_advanced_fields":[
+ {"register":"0x27","bits":"10:8","value":0,"meaning":"PP1 hardware configuration disabled"},
+ {"register":"0x27","bits":"18:16","value":1,"meaning":"PP3 source only"},
+ {"register":"0x27","bits":"0","value":1,"meaning":"VCONN switch remains independently configured"},
+ {"register":"0x28","bits":"1:0","value":1,"meaning":"Type-C source-only state machine"},
+ {"register":"0x28","bits":"9:8","value":0,"meaning":"no DRP Try state"},
+ {"register":"0x29","bits":"4","value":0,"meaning":"reject role swap to sink"},
+ {"register":"0x29","bits":"5","value":0,"meaning":"do not initiate role swap to sink"},
+ {"register":"0x32","bits":"9:8","value":2,"meaning":"PDO1 uses external PP3, not internal PP1"}
+ ],
+ "not_a_binary":"No complete binary, EEPROM image, settings JSON import file, register-write script or VIF generated. All unlisted fields remain manufacturer defaults or require explicit review; reserved bits must not be changed.",
+ "checks_before_any_hardware_release":[
+ "TI tool actual export JSON + full binary + VIF; read back all fields after safe laboratory programming (not performed here); verify source-only state and no sink capabilities or power role swaps",
+ "Need source initial 5V attach, no request yet, with PP3 and BQ reverse from fixed48V supply; EPR_EN transitions and low-voltage divider sensing behavior",
+ "Confirm 0x26 PP1=0 continuously, PP3 state follows attach, VCONN on appropriate CC when required; do not disconnect PP5V",
+ "Confirm EPR cable behavior, 5-48 output stability/settling, fixed48V source and worst-case load/thermal. BQ example uses battery, not proof of exact fixed supply",
+ "Rework A3 readiness window (existing 7.16V lower excludes 5V), startup reverse arm, source path current limit, disconnect/discharge and PD transition gating; keep existing protections. JP301 stays open until implementation and validation",
+ "No current PDO advertised: PSU temperature, cables, eFuse and converter not validated. No production release"
+ ]
+}

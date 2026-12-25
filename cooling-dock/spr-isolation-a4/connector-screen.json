@@ -1,0 +1,72 @@
+{
+  "source": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+  "parts": [
+    "SM05B-SRSS-TB",
+    "SM06B-SRSS-TB"
+  ],
+  "same_side_fixed_A5_footprints_excluding_11_signal_lands": true,
+  "board_edge_margin_mm": 0.28,
+  "courtyard_margin_mm": 0.16,
+  "grid_mm": 0.25,
+  "individual_locations": {
+    "5-F-0": 0,
+    "5-F-90": 0,
+    "5-F-180": 0,
+    "5-F-270": 0,
+    "5-B-0": 0,
+    "5-B-90": 0,
+    "5-B-180": 0,
+    "5-B-270": 0,
+    "6-F-0": 0,
+    "6-F-90": 0,
+    "6-F-180": 0,
+    "6-F-270": 0,
+    "6-B-0": 0,
+    "6-B-90": 0,
+    "6-B-180": 0,
+    "6-B-270": 0
+  },
+  "two_connector_pairs_ignoring_mating_envelope": 0,
+  "HV_TP3_nearest_different_net_copper_bbox_lower_bounds_mm": [
+    [
+      0.8000000000000007,
+      "TP6",
+      "1",
+      "POWER_PATH_EN_PENDING"
+    ],
+    [
+      0.9000000000000004,
+      "C14",
+      "1",
+      "PP5V_PENDING"
+    ],
+    [
+      1.0228514066080174,
+      "U3",
+      "8",
+      "PD_LDO_3V3"
+    ],
+    [
+      1.3222045983886157,
+      "U3",
+      "7",
+      "PORT_GND"
+    ],
+    [
+      1.5500000000000007,
+      "TP10",
+      "1",
+      "PD_HOST_SDA"
+    ],
+    [
+      1.5999999999999996,
+      "TP5",
+      "1",
+      "PD_LDO_3V3"
+    ]
+  ],
+  "wire_under_board_available_mm": 4.07,
+  "gap_under_polymer_mm": 2.17,
+  "gap_under_TSSOP_mm": 2.870000000000001,
+  "note": "JST SH 1A AWG28, 50V; signal only, not 5A VBUS or PP5V. Grid screen fixed A5 placement, not global optimum or connector compatibility. Side-entry mating body 2.9mm height and full housing plus conductor insertion/bend must be independently checked. A5 direct-wire solder-land screening is not a verified wiring harness. Copper bbox gaps are conservative geometrical lower bounds, not creepage/clearance approval."
+}
