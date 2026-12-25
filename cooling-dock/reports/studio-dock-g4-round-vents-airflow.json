@@ -1,0 +1,54 @@
+{
+  "status": "assumed loss coefficient P-Q screening only",
+  "actual_normal_bore_area_mm2": {
+    "LEFT_PSU": 1325.7520998148927,
+    "LEFT_COND": 3282.964323001334,
+    "RIGHT_PSU": 1140.398133253095,
+    "RIGHT_COND": 2375.0440461138837
+  },
+  "prior_unchanged_device_and_duct_cross_section_assumption_mm2": {
+    "PSU": 2121.977,
+    "COND": 8043.336
+  },
+  "case_by_Cd": {
+    "0.55": {
+      "CFM": {
+        "PSU": 16.87172188873801,
+        "COND": 37.684979981002854,
+        "total": 54.55670186974086
+      },
+      "change_from_prior_slot_pct": {
+        "PSU": -16.75163786853847,
+        "COND": -19.449526943893957,
+        "total": -18.63406763052624
+      }
+    },
+    "0.65": {
+      "CFM": {
+        "PSU": 17.733998829031925,
+        "COND": 39.685774395736715,
+        "total": 57.41977322476864
+      },
+      "change_from_prior_slot_pct": {
+        "PSU": -13.190358077706488,
+        "COND": -15.804215758253083,
+        "total": -15.013888182412005
+      }
+    },
+    "0.75": {
+      "CFM": {
+        "PSU": 18.354353467187543,
+        "COND": 41.256479344990865,
+        "total": 59.61083281217841
+      },
+      "change_from_prior_slot_pct": {
+        "PSU": -10.607490996954427,
+        "COND": -12.886528796090102,
+        "total": -12.197285987591622
+      }
+    }
+  },
+  "assumptions": "Same 48V 100%PWM fan graph and fin bank as prior slot study, Cd .55/.65/.75 on BOTH perforated sides, previous fin/duct K retained, added right aperture pressure drop conservative, 90Pa PSU loss at23CFM. New service block positions and local bypass not calibrated, prior sampled upstream cross section retained solely as pressure screening assumption; no measured airflow/CFD, actual fan loading and safety not qualified.",
+  "PSU_23_CFM_qualified": false,
+  "thermal_qualified": false
+}
