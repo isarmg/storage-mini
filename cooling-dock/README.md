@@ -3,7 +3,9 @@
 200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
 
 
-**[现行 200mm Studio G4环孔底进风试排](DOCK-G4-RING-INTAKE.md)** · [STEP](cad/studies/studio-dock-g4-ring-intake-study.step) · [底部](figures/dock-g4-ring-bottom.png) · [底部斜视](figures/dock-g4-ring-underside.png)。真实412进风孔 / 115实体试排，电源气路估算不足23CFM，完整吸气侧仍有碰撞，尚未放行。
+**[现行 200mm Studio G4左进右出 / 电源竖置压缩机横置试排](DOCK-G4-CROSSFLOW.md)** · [STEP](cad/studies/studio-dock-g4-crossflow-study.step) · [带风向俯视](figures/dock-g4-crossflow-top-labeled.png) · [开盖](figures/dock-g4-crossflow-internal.png)。110实体初步占位零相交，但最大PSU公差/23CFM、完整厂商压缩机与安规未放行。
+
+**[前版 200mm Studio G4环孔底进风试排](DOCK-G4-RING-INTAKE.md)** · [STEP](cad/studies/studio-dock-g4-ring-intake-study.step) · [底部](figures/dock-g4-ring-bottom.png) · [底部斜视](figures/dock-g4-ring-underside.png)。真实412进风孔 / 115实体试排，电源气路估算不足23CFM，完整吸气侧仍有碰撞，尚未放行。
 
 **[前版 200mm Studio G4真轮廓整机](DOCK-G4-200MM.md)** · [STEP](cad/studies/studio-dock-g4-200x200x100-study.step) · [外观](figures/dock-g4-closed.png) · [真实内部](figures/dock-g4-fan-intake.png)。实际112实体回读零交叠，3个完整风扇框；完整压缩机吸气侧另有真实碰撞见证，当前不得制造、通电或宣称热性能通过。
 

@@ -1,0 +1,90 @@
+{
+  "psu_tolerance_witness": {
+    "nominal_box_mm": [
+      127,
+      37.5,
+      76.2
+    ],
+    "max_box_mm": [
+      128,
+      38.5,
+      77.2
+    ],
+    "center_expansion_collisions_mm3": {
+      "CASE_G4": 18.81560179
+    },
+    "x_anchored_collisions_mm3": {},
+    "nominal_positive_assembly_clearance_qualified": false,
+    "max_x_is_fan_face_mm": 133.0
+  },
+  "step_sha256": "02648f6fc1154b306fbfabce7f534005c5809a61005fec78d86c2f4b885122ce",
+  "readback_solids": 110,
+  "readback_bounds_mm": [
+    -1e-07,
+    -1e-07,
+    0.0,
+    200.0000001,
+    200.0000001,
+    100.0000001
+  ],
+  "step_readback_pairwise_collision_mm3": {},
+  "actual_closed_floor_mm3": 117353.4983375549,
+  "readback_intake_projected_area_mm2": {
+    "PSU": 2730,
+    "COND": 7098
+  },
+  "readback_envelope_dimensions_mm": {
+    "LOP60048_UPRIGHT_FULL_ENVELOPE": [
+      127.0,
+      37.5,
+      76.2
+    ],
+    "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": [
+      79.7,
+      56.7,
+      56.7
+    ],
+    "QX19_SUCTION_TANK_DIMENSION_ENVELOPE": [
+      67.0,
+      30.0,
+      30.0
+    ],
+    "FAN_9GA_FRAME_1": [
+      38.0,
+      60.0,
+      60.0
+    ],
+    "FAN_9GA_FRAME_2": [
+      38.0,
+      60.0,
+      60.0
+    ],
+    "FAN_9GA_FRAME_3": [
+      38.0,
+      60.0,
+      60.0
+    ],
+    "QX19_GROMMET_1_OUTER_ENVELOPE": [
+      15.0,
+      14.7,
+      14.7
+    ],
+    "QX19_GROMMET_2_OUTER_ENVELOPE": [
+      15.0,
+      14.7,
+      14.7
+    ],
+    "QX19_GROMMET_3_OUTER_ENVELOPE": [
+      15.0,
+      14.7,
+      14.7
+    ]
+  },
+  "actual_partition_solid_count": 1,
+  "actual_partition_z": [
+    11,
+    97
+  ],
+  "unchanged_93_envelopes": true,
+  "psu_and_complete_compressor_qualified": false
+}

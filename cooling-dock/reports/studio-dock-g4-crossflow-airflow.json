@@ -1,0 +1,59 @@
+{
+  "status": "illustrative pressure screening only",
+  "assumptions": "Same 48V 100% PWM fans, old fin geometry/duct losses. Side slot Cd 0.55..0.75. 1K based on minimum sampled free section, PSU hypothetical 90Pa@23CFM; actual upright flow through PSU components not known. No filter or leak. Real PSU airflow requirement includes characterized 50mm clearance and fan normal to board, not satisfied by this study.",
+  "inlet": {
+    "PSU": 2730,
+    "COND": 7098
+  },
+  "minimum_sampled_section_mm2": {
+    "PSU": 2121.977,
+    "COND": 8043.336
+  },
+  "case_by_slot_Cd": {
+    "0.55": {
+      "CFM": {
+        "PSU": 20.266731328713774,
+        "COND": 46.78430622592872,
+        "total": 67.05103755464249
+      },
+      "relative_ring_pct": {
+        "PSU": 2.9103948364849863,
+        "COND": 6.168798511367735,
+        "total": 5.162367053594541
+      }
+    },
+    "0.65": {
+      "CFM": {
+        "PSU": 20.428604975592776,
+        "COND": 47.13510866742335,
+        "total": 67.56371364301613
+      },
+      "relative_ring_pct": {
+        "PSU": 3.438231243836598,
+        "COND": 4.93756685517992,
+        "total": 4.4796625467271145
+      }
+    },
+    "0.75": {
+      "CFM": {
+        "PSU": 20.53231716156688,
+        "COND": 47.35947124460259,
+        "total": 67.89178840616947
+      },
+      "relative_ring_pct": {
+        "PSU": 3.7773427209091937,
+        "COND": 4.1336354853598545,
+        "total": 4.025625102364128
+      }
+    }
+  },
+  "psu_CFM_by_assumed_drop_Pa_at23CFM": {
+    "0": 22.48506415621972,
+    "40": 21.491783621631313,
+    "90": 20.428604975592776,
+    "160": 19.260598995705323,
+    "250": 18.07111627814217
+  },
+  "meanwell_23CFM_actual_qualified": false,
+  "thermal_qualified": false
+}
