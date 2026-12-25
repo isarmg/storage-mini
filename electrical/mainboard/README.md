@@ -1,4 +1,8 @@
-# A30 当前主板状态
+# A33 现行主板元器件布局（不新增布线）
+
+[布局说明](A33-PLACEMENT.md) · [完整正面](renders/A33-placement-front.png) · [完整背面](renders/A33-placement-back.png) · [完整斜视](renders/A33-placement-iso.png) · [候选BOM](a33-placement-bom.csv)。592封装（248正/344背），5751焊盘对象。原A32铜、过孔、铺铜、原器件与机械边界保持；新增79件都未接网、DNP。
+
+# A30 历史主板状态
 [原厂49针REFCLK实际局部电路](A30-REFCLK.md) · [完整正面候选](renders/A30-refclk-populated.png) · [完整背面候选](renders/A30-refclk-populated-back.png) · [U10/U11实际铜层](renders/A30-refclk-copper.png)。485封装、5,463焊盘对象、1,678铜对象；U10/U11仍默认禁用DNP，未接真实时钟输入输出或EC。
 
 # SM128-L50 共用主板 · HX470 P7
@@ -15,7 +19,7 @@
 
 [P7 接口及板框](P7.md) · [两口试装预览](renders/ports-fitted.png) · [KiCad 10 主板](SM128-mainboard.kicad_pcb) · [候选装配正面](renders/A27-master12-populated.png) · [DNP正面](renders/A27-master12-top.png) · [背面](renders/A27-master12-bottom.png) · [P7历史正面铜层](renders/top-copper.png) · [P7历史斜视](renders/iso.png) · [接口侧](renders/io-face.png) · [坐标清单](placement-review.csv) · [FP8 依据与偏差](P5.md) · [试排坐标](FP8-study.csv)
 
-**仅供双面布局评审，禁止制板或上电。** 全板454个位置，正面205、背面249。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,401 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
+**以下为历史A26布局统计，仅供溯源，禁止制板或上电。** 全板454个位置，正面205、背面249。所有位置均带焊盘或孔，含 4 个安装孔和 8 个测试点。5,401 个焊盘对象含锡膏开窗等辅助图形。请保留同目录模型、封装库和 `fp-lib-table`。在 F.Fab / B.Fab 层查看位号。
 
 [P2](P2.md) 完成 42 项，[P3](P3.md) 增加 8 项，[P4](P4.md) 增加 2 项，[P5](P5.md) 为最后一项 U1 增加 1,270 个候选焊盘，原 53 项均有试排图形。**U1 依据两份钢网图推算，无正式球号、无网络、无锡膏、禁装。** TMP 编号仅供位置核对，CPU 仍未通过封装验证。J7 改用 Molex 2166560109 候选。U8 试排 PI2DPX2020 线性重驱动器，无法直接替代 PS8835。两项均未接网并排除出 BOM 和贴片坐标。J3、J4 和 U8 均标为 DNP。
 

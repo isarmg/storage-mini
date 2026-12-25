@@ -96,3 +96,8 @@ A32 CHF C561,TDK C1005C0G1H101J050BA,100pF 50V C0G 0402; DNP,https://product.tdk
 A32 CNFG R547,Panasonic ERJ2RKF3012X,30.1k 1% 0402; single phase DRSS disabled DNP,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3012X
 A32 PG R548,Panasonic ERJ2RKF1003X,100k 1% 0402 local 5V pullup DNP,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1003X
 A32 PG R549,Panasonic ERJ2RKF1004X,1M 1% 0402 default low DNP,https://industrial.panasonic.com/kr/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1004X
+A33 SSD和APU低压降压候选 U60/U61/U63,TI TPS62867RQYR ×3,1.8V/1.1V系统盘、独立3.3V APU试排；现有U31 3.3V系统盘补齐旁路；DNP无网,https://www.ti.com/lit/ds/symlink/tps62867.pdf
+A33 三个新降压磁件,Coilcraft XAL4020-221MEC ×3,0.22uH，形体4.3×4.3×2.1最大包络；现有L8为同系列试排未定值，DNP无网,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal40xx/
+A33 四组局部储能,Murata GRM188Z71A106KA73 ×8 / GRM21BZ70J226ME44 ×8,每组2×10uF输入、2×22uF输出；DC偏压/负载/热态未验证，DNP无网,https://www.ti.com/lit/ds/symlink/tps62867.pdf#page=12
+A33 三个窗口监测器 U64–U66,TI TPS3700DDCR ×3,独立PD/电池包/选路后端窗口位置；分压只是通用候选，未分配阈值/未实现保护,https://www.ti.com/lit/ds/symlink/tps3700.pdf
+A33 许可信号逻辑 U67–U69,TI SN74LVC1G11DCKR ×3,低矮背面候选；需独立监测供电、夹压和上电顺序；DNP无网,https://www.ti.com/product/SN74LVC1G11/part-details/SN74LVC1G11DCKR

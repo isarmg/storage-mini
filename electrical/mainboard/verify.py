@@ -14,10 +14,10 @@ p=meta['components']
 o=meta['base_outline']
 board=pcbnew.LoadBoard(str(d/'SM128-mainboard.kicad_pcb'))
 refs={f.GetReference():f for f in board.GetFootprints()}
-assert len(refs)==len(p)==len(list(board.GetFootprints()))==513
+assert len(refs)==len(p)==len(list(board.GetFootprints()))==592
 assert meta['revision']=='HX470-P7' and meta['cpu_ballout_verified'] is False
 assert len({a['ref'] for a in p})==len(p) and all(a['group'] for a in p)
-assert sum(a['side']=='F' for a in p)==214
+assert sum(a['side']=='F' for a in p)==248
 pending=set()
 assert {a['ref'] for a in p if not a['pads']}==pending
 assert pcbnew.ToMM(board.GetDesignSettings().GetBoardThickness())==meta['pcb_thickness_mm']==1.6
@@ -398,7 +398,7 @@ assert all(lands[r]['y']>lands['U9']['y'] for r in ('QB1','QB2','C205'))
 p15=next(z for z in refs['U9'].Pads() if z.GetNumber()=='15' and z.IsOnLayer(pcbnew.F_Cu))
 assert pcbnew.ToMM((refs['C205'].GetPosition()-p15.GetPosition()).EuclideanNorm())<2.1
 assert all(lands[r]['x']==7 for r in ('U20','U25'))
-assert len([x for x in p if x['side']=='B'])==299
+assert len([x for x in p if x['side']=='B'])==344
 assert 'R204' not in refs
 assert 'GRM188Z71A475ME15D' in refs['C204'].GetValue()
 assert '49.9k' in refs['R203'].GetValue()

@@ -1,0 +1,26 @@
+{
+  "status": "source reconstruction physical exact, predecessor known corner/point order variation only",
+  "candidate_sha256": "2f6e0c85fbf7bf3d8fa8ec1f32c7ae59c4e6a982320ce82214122f39f63c242c",
+  "rebuilt_sha256": "f12d2f073a86ba081a5a247bc462c13457b1dc5f2252f540e4580e7d2980c8ff",
+  "physical_exact": {
+    "footprints": 592,
+    "pad_objects": 5751,
+    "tracks": 1923,
+    "via_flags_exact": true,
+    "zone_outlines": 33,
+    "native_edges_exact": true
+  },
+  "zone_filled_xor_per_zone": [
+    {
+      "net": "TRAY2_12V",
+      "layer": "F.Cu",
+      "old_area_mm2": 90.873213812695,
+      "new_area_mm2": 90.86173282534,
+      "xor_mm2": 0.011481516018,
+      "relative_xor_pct": 0.01263465
+    }
+  ],
+  "all_other_zone_xor_zero": true,
+  "drc_violations": 0,
+  "drc_unconnected": 0
+}

@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A32：** [实际LM5149主12V配置、外补偿及PG健康读回](electrical/mainboard/A32-MASTER-CONTROL.md)。[正面](electrical/mainboard/renders/A32-master-control-populated.png) · [背面](electrical/mainboard/renders/A32-master-control-populated-back.png) · [局部F/In1/B真实铜](electrical/mainboard/renders/A32-master-control-copper.png)。原5.5A策略、DNP和默认禁用保持，不可上电。
+**最新主板A33：** [仅器件布局，正反面新增79件](electrical/mainboard/A33-PLACEMENT.md) · [完整正面](electrical/mainboard/renders/A33-placement-front.png) · [完整背面](electrical/mainboard/renders/A33-placement-back.png) · [完整斜视](electrical/mainboard/renders/A33-placement-iso.png)。592封装；原1923铜对象、33区及513旧封装保持原样。DNP摆件视图不是实装或电气完成。
+
+**历史主板A32：** [实际LM5149主12V配置、外补偿及PG健康读回](electrical/mainboard/A32-MASTER-CONTROL.md)。[正面](electrical/mainboard/renders/A32-master-control-populated.png) · [背面](electrical/mainboard/renders/A32-master-control-populated-back.png) · [局部F/In1/B真实铜](electrical/mainboard/renders/A32-master-control-copper.png)。原5.5A策略、DNP和默认禁用保持，不可上电。
 
 **历史主板A31：** [真实独立5V和两路低噪声3.3V时钟供电候选](electrical/mainboard/A31-CLOCK-POWER.md)。[正面](electrical/mainboard/renders/A31-clock-power-populated.png) · [背面](electrical/mainboard/renders/A31-clock-power-populated-back.png) · [真实局部铜](electrical/mainboard/renders/A31-clock-power-copper.png)。维持DNP默认禁用，未接保护上游/EC许可，不可上电。
 

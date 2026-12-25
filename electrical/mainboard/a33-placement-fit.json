@@ -1,0 +1,1671 @@
+{
+  "status": "actual unchanged STEP plus nominal pack plane, not production tolerance qualification",
+  "unified_stack_sha256": "e82a2a69ce2dbd0f5a9ac98a8a118a49e6b3a26554d11d430ed1ed4ea231fa90",
+  "shell_sha256": "34c309b5cd0dacdd60dc4ef716f17e9652982f366cb75511cd9d1c4ea011c527",
+  "actual_solids_checked": 25,
+  "parts": [
+    {
+      "ref": "C620",
+      "side": "F",
+      "center": [
+        -56.3,
+        -15.4
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C621",
+      "side": "F",
+      "center": [
+        -56.3,
+        -13.45
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C622",
+      "side": "F",
+      "center": [
+        -48.95,
+        -10.05
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C623",
+      "side": "F",
+      "center": [
+        -52.95,
+        -4.95
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R620",
+      "side": "F",
+      "center": [
+        -57.15,
+        -11.3
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R621",
+      "side": "F",
+      "center": [
+        -57.0,
+        -8.2
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R622",
+      "side": "F",
+      "center": [
+        -49.75,
+        -8.2
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U60",
+      "side": "F",
+      "center": [
+        -55.1,
+        -20.5
+      ],
+      "conservative_XYZ": [
+        1.8,
+        2.8000000000000003,
+        1
+      ],
+      "z_span": [
+        25.1,
+        26.1
+      ],
+      "nominal_plane_clearance_mm": 3.9,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "L60",
+      "side": "F",
+      "center": [
+        -58.0,
+        -24.95
+      ],
+      "conservative_XYZ": [
+        4.5,
+        4.5,
+        2.1
+      ],
+      "z_span": [
+        25.1,
+        27.200000000000003
+      ],
+      "nominal_plane_clearance_mm": 2.8,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C600",
+      "side": "F",
+      "center": [
+        -58.15,
+        -21.45
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C601",
+      "side": "F",
+      "center": [
+        -58.15,
+        -19.5
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C602",
+      "side": "F",
+      "center": [
+        -55.8,
+        -28.75
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C603",
+      "side": "F",
+      "center": [
+        -53.55,
+        -23.65
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R600",
+      "side": "F",
+      "center": [
+        -57.0,
+        -17.85
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R601",
+      "side": "F",
+      "center": [
+        -54.85,
+        -18.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R602",
+      "side": "F",
+      "center": [
+        -52.6,
+        -18.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U61",
+      "side": "F",
+      "center": [
+        -54.4,
+        -31.8
+      ],
+      "conservative_XYZ": [
+        1.8,
+        2.8000000000000003,
+        1
+      ],
+      "z_span": [
+        25.1,
+        26.1
+      ],
+      "nominal_plane_clearance_mm": 3.9,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "L61",
+      "side": "F",
+      "center": [
+        -57.8,
+        -36.3
+      ],
+      "conservative_XYZ": [
+        4.5,
+        4.5,
+        2.1
+      ],
+      "z_span": [
+        25.1,
+        27.200000000000003
+      ],
+      "nominal_plane_clearance_mm": 2.8,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C610",
+      "side": "F",
+      "center": [
+        -57.45,
+        -32.75
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C611",
+      "side": "F",
+      "center": [
+        -57.45,
+        -30.8
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C612",
+      "side": "F",
+      "center": [
+        -55.6,
+        -40.1
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C613",
+      "side": "F",
+      "center": [
+        -55.6,
+        -42.5
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R610",
+      "side": "F",
+      "center": [
+        -58.8,
+        -29.15
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R611",
+      "side": "F",
+      "center": [
+        -52.9,
+        -29.3
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R612",
+      "side": "F",
+      "center": [
+        -52.4,
+        -28.05
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U63",
+      "side": "F",
+      "center": [
+        36.0,
+        -2.5
+      ],
+      "conservative_XYZ": [
+        1.8,
+        2.8000000000000003,
+        1
+      ],
+      "z_span": [
+        25.1,
+        26.1
+      ],
+      "nominal_plane_clearance_mm": 3.9,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "L63",
+      "side": "F",
+      "center": [
+        38.65,
+        -7.0
+      ],
+      "conservative_XYZ": [
+        4.5,
+        4.5,
+        2.1
+      ],
+      "z_span": [
+        25.1,
+        27.200000000000003
+      ],
+      "nominal_plane_clearance_mm": 2.8,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C630",
+      "side": "F",
+      "center": [
+        32.95,
+        -4.2
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C631",
+      "side": "F",
+      "center": [
+        32.95,
+        -2.25
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.95
+      ],
+      "z_span": [
+        25.1,
+        26.05
+      ],
+      "nominal_plane_clearance_mm": 3.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C632",
+      "side": "F",
+      "center": [
+        39.6,
+        -10.8
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C633",
+      "side": "F",
+      "center": [
+        39.6,
+        -3.2
+      ],
+      "conservative_XYZ": [
+        2.2,
+        1.45,
+        1.45
+      ],
+      "z_span": [
+        25.1,
+        26.55
+      ],
+      "nominal_plane_clearance_mm": 3.45,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R630",
+      "side": "F",
+      "center": [
+        34.1,
+        0.15
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R631",
+      "side": "F",
+      "center": [
+        36.25,
+        0.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R632",
+      "side": "F",
+      "center": [
+        38.5,
+        0.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.42
+      ],
+      "z_span": [
+        25.1,
+        25.520000000000003
+      ],
+      "nominal_plane_clearance_mm": 4.48,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U64",
+      "side": "B",
+      "center": [
+        -32.0,
+        49.0
+      ],
+      "conservative_XYZ": [
+        3.3000000000000003,
+        3.3000000000000003,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R700",
+      "side": "B",
+      "center": [
+        -36.2,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R701",
+      "side": "B",
+      "center": [
+        -32.9,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R702",
+      "side": "B",
+      "center": [
+        -29.6,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R703",
+      "side": "B",
+      "center": [
+        -26.3,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R704",
+      "side": "B",
+      "center": [
+        -36.45,
+        52.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R705",
+      "side": "B",
+      "center": [
+        -30.65,
+        52.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R706",
+      "side": "B",
+      "center": [
+        -29.1,
+        53.75
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R707",
+      "side": "B",
+      "center": [
+        -27.3,
+        52.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R708",
+      "side": "B",
+      "center": [
+        -35.3,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R709",
+      "side": "B",
+      "center": [
+        -28.7,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C700",
+      "side": "B",
+      "center": [
+        -32.0,
+        44.45
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U67",
+      "side": "B",
+      "center": [
+        -23.7,
+        50.25
+      ],
+      "conservative_XYZ": [
+        2.6,
+        2.35,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R710",
+      "side": "B",
+      "center": [
+        -21.9,
+        52.25
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C701",
+      "side": "B",
+      "center": [
+        -24.2,
+        52.3
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U65",
+      "side": "B",
+      "center": [
+        14.0,
+        46.0
+      ],
+      "conservative_XYZ": [
+        3.3000000000000003,
+        3.3000000000000003,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R720",
+      "side": "B",
+      "center": [
+        9.8,
+        43.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R721",
+      "side": "B",
+      "center": [
+        13.1,
+        43.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R722",
+      "side": "B",
+      "center": [
+        16.4,
+        43.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R723",
+      "side": "B",
+      "center": [
+        19.7,
+        43.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R724",
+      "side": "B",
+      "center": [
+        9.8,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R725",
+      "side": "B",
+      "center": [
+        13.1,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R726",
+      "side": "B",
+      "center": [
+        16.4,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R727",
+      "side": "B",
+      "center": [
+        19.7,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R728",
+      "side": "B",
+      "center": [
+        10.7,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R729",
+      "side": "B",
+      "center": [
+        17.3,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C720",
+      "side": "B",
+      "center": [
+        14.0,
+        41.45
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U68",
+      "side": "B",
+      "center": [
+        20.3,
+        46.0
+      ],
+      "conservative_XYZ": [
+        2.6,
+        2.35,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R730",
+      "side": "B",
+      "center": [
+        22.35,
+        48.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C721",
+      "side": "B",
+      "center": [
+        22.55,
+        49.3
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U66",
+      "side": "B",
+      "center": [
+        -3.0,
+        46.0
+      ],
+      "conservative_XYZ": [
+        3.3000000000000003,
+        3.3000000000000003,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R740",
+      "side": "B",
+      "center": [
+        -7.2,
+        45.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R741",
+      "side": "B",
+      "center": [
+        -4.4,
+        41.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R742",
+      "side": "B",
+      "center": [
+        -1.1,
+        41.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R743",
+      "side": "B",
+      "center": [
+        2.2,
+        41.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R744",
+      "side": "B",
+      "center": [
+        -7.2,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R745",
+      "side": "B",
+      "center": [
+        -3.9,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R746",
+      "side": "B",
+      "center": [
+        -0.6,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R747",
+      "side": "B",
+      "center": [
+        2.7,
+        49.0
+      ],
+      "conservative_XYZ": [
+        1.8,
+        1.0,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R748",
+      "side": "B",
+      "center": [
+        -6.3,
+        46.5
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R749",
+      "side": "B",
+      "center": [
+        5.55,
+        46.0
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C740",
+      "side": "B",
+      "center": [
+        -3.0,
+        39.45
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "U69",
+      "side": "B",
+      "center": [
+        6.3,
+        48.0
+      ],
+      "conservative_XYZ": [
+        2.6,
+        2.35,
+        1.1
+      ],
+      "z_span": [
+        22.4,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.4,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "R750",
+      "side": "B",
+      "center": [
+        8.1,
+        52.75
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.5
+      ],
+      "z_span": [
+        23.0,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 1.0,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    },
+    {
+      "ref": "C741",
+      "side": "B",
+      "center": [
+        5.8,
+        52.8
+      ],
+      "conservative_XYZ": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span": [
+        22.95,
+        23.5
+      ],
+      "nominal_plane_clearance_mm": 0.95,
+      "potential_AABB_overlap_exact_test": {
+        "P7_shell_full": 0.0
+      }
+    }
+  ],
+  "minimum_front_to_VC_nominal_mm": 2.8,
+  "minimum_rear_to_battery_nominal_mm": 0.4,
+  "all_actual_SOLID_intersections_zero": true,
+  "manufacturing_qualified": false
+}
