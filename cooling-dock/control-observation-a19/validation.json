@@ -1,0 +1,196 @@
+{
+  "C1306_center_exact": [
+    64.5,
+    10.7
+  ],
+  "C1306_courtyard_polygon_exact": true,
+  "C1306_new_pads": {
+    "5dbc2f32-9ebb-415a-9f8e-d1255f7a220c": [
+      "1",
+      "PD_HOLD_3V3",
+      [
+        65.275,
+        10.7
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      180.0
+    ],
+    "672c691c-a28e-4e84-bdaf-516414215991": [
+      "2",
+      "GND",
+      [
+        63.725,
+        10.7
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      180.0
+    ]
+  },
+  "C1306_old_pads": {
+    "5dbc2f32-9ebb-415a-9f8e-d1255f7a220c": [
+      "1",
+      "PD_HOLD_3V3",
+      [
+        63.725,
+        10.7
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      0.0
+    ],
+    "672c691c-a28e-4e84-bdaf-516414215991": [
+      "2",
+      "GND",
+      [
+        65.275,
+        10.7
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      0.0
+    ]
+  },
+  "added_tracks": 8,
+  "added_vias": 0,
+  "all_DNP": true,
+  "all_footprint_pad_UUIDs_net_identity_exact": true,
+  "all_other_assigned_physical_clusters_exact": true,
+  "assigned_endpoints": 815,
+  "bypass_return_path": {
+    "center_to_center_route_mm": 3.8585155108391453,
+    "centreline_inside_source_pad_mm": 0.5125000000000456,
+    "centreline_inside_target_pad_mm": 0.5767766952966655,
+    "exposed_between_exact_pad_edges_mm": 2.769238815542434,
+    "straight_pad_center_distance_mm": 2.7007232827522327
+  },
+  "bypass_supply_path": {
+    "center_to_center_route_mm": 4.016358223313757,
+    "centreline_inside_source_pad_mm": 0.5125000000000384,
+    "centreline_inside_target_pad_mm": 0.47500000000002185,
+    "exposed_between_exact_pad_edges_mm": 3.028858223313697,
+    "straight_pad_center_distance_mm": 2.7007232827522327
+  },
+  "footprints": 290,
+  "global_unconnected": 499,
+  "high_other_courtyard_count": 56,
+  "high_pad_count": 150,
+  "new_min_high_pad_bbox_clearance_mm": [
+    16.72024449881748,
+    "R383",
+    "1",
+    "GATE_CONVERTER_VBUS_ISOLATED",
+    "PD_HOLD_3V3",
+    [
+      65.275,
+      10.175
+    ],
+    [
+      65.275,
+      10.7
+    ]
+  ],
+  "new_min_other_high_courtyard_bbox_clearance_mm": [
+    16.298951948219123,
+    "R383",
+    "PD_HOLD_3V3",
+    [
+      65.275,
+      10.175
+    ],
+    [
+      65.275,
+      10.7
+    ]
+  ],
+  "new_physical_groups": [
+    [
+      [
+        "C1306",
+        "1"
+      ],
+      [
+        "U306",
+        "5"
+      ]
+    ],
+    [
+      [
+        "C1306",
+        "2"
+      ],
+      [
+        "U306",
+        "2"
+      ]
+    ]
+  ],
+  "new_track_min_x_edge_mm": 63.5625,
+  "old_copper_UUID_geometry_net_exact": 812,
+  "other_289_footprint_positions_pads_exact": true,
+  "other_F_pad_bbox_clearance_min_mm": [
+    0.22500000000000284,
+    "U306",
+    "3",
+    "TPD_FAULT_OK_PENDING"
+  ],
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "schematic_endpoints": 839,
+  "total_copper_objects": 820,
+  "zones": 0
+}

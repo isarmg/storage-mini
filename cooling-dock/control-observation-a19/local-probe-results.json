@@ -1,0 +1,110 @@
+[
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "HGATE_LOW_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'HGATE_LOW_OBS', (34.224999999999994, 16.4), (37.75, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": false
+  },
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "HGATE_LOW_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'HGATE_LOW_OBS', (34.224999999999994, 16.4), (37.75, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": true
+  },
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "DGATE_LOW_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'DGATE_LOW_OBS', (35.175, 15.0), (40.25, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": false
+  },
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "DGATE_LOW_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'DGATE_LOW_OBS', (35.175, 15.0), (40.25, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": true
+  },
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "HGATE_ACTIVE_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'HGATE_ACTIVE_OBS', (38.425, 15.25), (42.75, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": false
+  },
+  {
+    "grid_mm": 0.05,
+    "high_courtyard_center_exclusion_mm": 1.15,
+    "high_via_center_exclusion_mm": 1.35,
+    "net": "HGATE_ACTIVE_OBS",
+    "other_pad_center_margin_mm": 0.315,
+    "probe_only": true,
+    "region": [
+      32,
+      12,
+      45,
+      20
+    ],
+    "result": "RuntimeError: ('no route', 'HGATE_ACTIVE_OBS', (38.425, 15.25), (42.75, 17.5))",
+    "returncode": 1,
+    "track_width_mm": 0.2,
+    "via_allowed": true
+  }
+]
