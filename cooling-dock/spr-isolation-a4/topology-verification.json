@@ -1,0 +1,56 @@
+{
+  "removed_from_alternative_only": "Q1",
+  "changed_physical_pin_assignments": {
+    "U2": {
+      "17": [
+        "SPR_BYPASS_GATE",
+        ""
+      ]
+    }
+  },
+  "all_surviving_panel_origins_angles_side_preserved": true,
+  "original_A3_JP301": "OPEN DNP, not jumpered",
+  "native_PP5V_preserved": true,
+  "remaining_TPD_sense_path": "VBUS_LV max20mA; cannot carry the 5V rated current",
+  "EEPROM_native_pads_mm": [
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ],
+    [
+      1.15,
+      0.42
+    ]
+  ],
+  "EEPROM_min_adjacent_pad_nominal_gap_mm": 0.23000000000000004,
+  "route_counts": [
+    0,
+    0,
+    0
+  ],
+  "release_state": "NOT RELEASED; PP3-only native panel alternative, central A3 remains inhibited; current A5 retains original Q1 and topology"
+}

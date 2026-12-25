@@ -1,0 +1,366 @@
+{
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_parts": 93,
+  "new_component_boxes": {
+    "panel_J1": [
+      2.9000000000000004,
+      120.53,
+      16.67,
+      10.25,
+      129.47,
+      19.93
+    ],
+    "panel_U1": [
+      6.6,
+      113.2,
+      16.67,
+      10.6,
+      117.2,
+      17.57
+    ],
+    "panel_U2": [
+      7.1,
+      133.1,
+      16.67,
+      10.1,
+      136.1,
+      17.470000000000002
+    ],
+    "panel_C4": [
+      5.0,
+      116.25,
+      16.67,
+      5.5,
+      117.25,
+      17.220000000000002
+    ],
+    "panel_C5": [
+      12.1,
+      131.2,
+      16.67,
+      12.9,
+      132.8,
+      17.57
+    ],
+    "panel_C6": [
+      11.875,
+      134.5,
+      16.67,
+      13.125,
+      136.5,
+      18.020000000000003
+    ],
+    "panel_C7": [
+      5.0,
+      132.75,
+      16.67,
+      5.5,
+      133.75,
+      17.220000000000002
+    ],
+    "panel_C9": [
+      12.75,
+      119.5,
+      16.67,
+      13.25,
+      120.5,
+      17.220000000000002
+    ],
+    "panel_C12": [
+      12.75,
+      128.5,
+      16.67,
+      13.25,
+      129.5,
+      17.220000000000002
+    ],
+    "panel_Q1": [
+      4.875,
+      123.25,
+      14.17,
+      8.125,
+      126.75,
+      15.07
+    ],
+    "panel_C13": [
+      11.475,
+      120.9,
+      13.620000000000001,
+      12.924999999999999,
+      123.1,
+      15.07
+    ],
+    "panel_C14": [
+      9.025,
+      124.15,
+      13.620000000000001,
+      10.475,
+      126.35,
+      15.07
+    ],
+    "panel_C15": [
+      4.875,
+      130.0,
+      13.72,
+      6.125,
+      132.0,
+      15.07
+    ],
+    "panel_R1": [
+      11.6,
+      132.7,
+      14.47,
+      12.4,
+      134.3,
+      15.07
+    ],
+    "panel_U3": [
+      7.05,
+      129.95,
+      13.870000000000001,
+      10.15,
+      136.55,
+      15.07
+    ],
+    "panel_C1": [
+      12.4,
+      113.10000000000001,
+      16.67,
+      13.200000000000001,
+      114.7,
+      17.57
+    ],
+    "panel_C2": [
+      12.35,
+      116.45,
+      16.67,
+      13.15,
+      118.05,
+      17.57
+    ],
+    "panel_C3": [
+      4.799999999999999,
+      113.2,
+      16.67,
+      5.6,
+      114.8,
+      17.57
+    ],
+    "panel_C8": [
+      4.799999999999999,
+      135.2,
+      16.67,
+      5.6,
+      136.8,
+      17.57
+    ],
+    "panel_C16": [
+      6.2,
+      112.95,
+      13.17,
+      10.8,
+      120.55,
+      15.07
+    ],
+    "panel_R2": [
+      12.75,
+      121.75,
+      16.67,
+      13.25,
+      122.75,
+      17.220000000000002
+    ],
+    "panel_R3": [
+      12.0,
+      124.0,
+      16.67,
+      12.5,
+      125.0,
+      17.220000000000002
+    ],
+    "panel_R4": [
+      12.0,
+      126.25,
+      16.67,
+      12.5,
+      127.25,
+      17.220000000000002
+    ],
+    "panel_solder_TP1": [
+      11.85,
+      113.0,
+      14.07,
+      13.15,
+      116.0,
+      15.07
+    ],
+    "panel_solder_TP2": [
+      11.85,
+      116.75,
+      14.07,
+      13.15,
+      119.75,
+      15.07
+    ],
+    "panel_solder_TP3": [
+      10.0,
+      127.6,
+      14.07,
+      13.0,
+      128.9,
+      15.07
+    ],
+    "panel_solder_TP4": [
+      12.6,
+      124.2,
+      14.07,
+      13.4,
+      125.3,
+      15.07
+    ],
+    "panel_solder_TP5": [
+      7.6,
+      127.7,
+      14.07,
+      8.4,
+      128.8,
+      15.07
+    ],
+    "panel_solder_TP6": [
+      11.1,
+      129.7,
+      14.07,
+      11.9,
+      130.8,
+      15.07
+    ],
+    "panel_solder_TP7": [
+      12.6,
+      135.45,
+      14.07,
+      13.4,
+      136.55,
+      15.07
+    ],
+    "panel_solder_TP8": [
+      11.1,
+      135.45,
+      14.07,
+      11.9,
+      136.55,
+      15.07
+    ],
+    "panel_solder_TP9": [
+      5.6,
+      135.2,
+      14.07,
+      6.4,
+      136.3,
+      15.07
+    ],
+    "panel_solder_TP10": [
+      12.6,
+      130.45,
+      14.07,
+      13.4,
+      131.55,
+      15.07
+    ],
+    "panel_solder_TP11": [
+      4.6,
+      127.7,
+      14.07,
+      5.4,
+      128.8,
+      15.07
+    ],
+    "panel_solder_TP12": [
+      6.1,
+      127.7,
+      14.07,
+      6.9,
+      128.8,
+      15.07
+    ],
+    "panel_solder_TP13": [
+      4.6,
+      133.2,
+      14.07,
+      5.4,
+      134.3,
+      15.07
+    ],
+    "panel_solder_TP14": [
+      4.6,
+      115.45,
+      14.07,
+      5.4,
+      116.55,
+      15.07
+    ]
+  },
+  "covered_by_previous_actual_zero_collision_envelope": {
+    "panel_U1": "PD_panel_A2",
+    "panel_U2": "PD_panel_A2",
+    "panel_C4": "PD_panel_A2",
+    "panel_C5": "PD_panel_A2",
+    "panel_C6": "PD_panel_A2",
+    "panel_C7": "PD_panel_A2",
+    "panel_C9": "PD_panel_A2",
+    "panel_C12": "PD_panel_A2",
+    "panel_Q1": "PD_panel_A2",
+    "panel_C13": "PD_panel_A2",
+    "panel_C14": "PD_panel_A2",
+    "panel_C15": "PD_panel_A2",
+    "panel_R1": "PD_panel_A2",
+    "panel_U3": "PD_panel_A2",
+    "panel_C1": "PD_panel_A2",
+    "panel_C2": "PD_panel_A2",
+    "panel_C3": "PD_panel_A2",
+    "panel_C8": "PD_panel_A2",
+    "panel_R2": "PD_panel_A2",
+    "panel_R3": "PD_panel_A2",
+    "panel_R4": "PD_panel_A2",
+    "panel_solder_TP1": "nominal below panel",
+    "panel_solder_TP2": "nominal below panel",
+    "panel_solder_TP3": "nominal below panel",
+    "panel_solder_TP4": "nominal below panel",
+    "panel_solder_TP5": "nominal below panel",
+    "panel_solder_TP6": "nominal below panel",
+    "panel_solder_TP7": "nominal below panel",
+    "panel_solder_TP8": "nominal below panel",
+    "panel_solder_TP9": "nominal below panel",
+    "panel_solder_TP10": "nominal below panel",
+    "panel_solder_TP11": "nominal below panel",
+    "panel_solder_TP12": "nominal below panel",
+    "panel_solder_TP13": "nominal below panel",
+    "panel_solder_TP14": "nominal below panel"
+  },
+  "actual_conservative_group_checks": {
+    "panel": {
+      "box": [
+        2.9000000000000004,
+        112.95,
+        13.17,
+        10.8,
+        129.47,
+        19.93
+      ],
+      "contains": [
+        "panel_J1",
+        "panel_C16"
+      ],
+      "native_collisions": {
+        "CASE_G4": 6.128498
+      },
+      "other_board_collisions": {}
+    }
+  },
+  "individually_checked": [
+    "panel_J1",
+    "panel_C16"
+  ],
+  "native_collisions": {},
+  "panel_solder_or_other_board_collisions": {},
+  "note": "All inherited original PCB footprints/outline from A2; actual new nominal component bodies or prior verified containing envelopes. Direct-wire lands only, no qualified cable path, insulation, assembly or thermal."
+}
