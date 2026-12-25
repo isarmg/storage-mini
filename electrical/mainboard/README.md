@@ -1,4 +1,8 @@
-# A37 现行无布线主板 · USB/EC去耦和高速覆盖
+# A38 现行无布线主板 · 右辅助稳压参考配套
+
+[详细原厂依据、真实三图与验证](A38-AUX-REGULATOR-PLACEMENT.md)。新增22件DNP无网，675封装/6003焊盘，0段/0孔/0区，实际DRC 0/415。历史A37 `place.py --a37-only`；现行`place.py`及`verify.py`。禁止制造/上电。
+
+# A37 历史无布线主板 · USB/EC去耦和高速覆盖
 
 [原厂审计、BOM、真实渲染和验证](A37-USB-EC-PLACEMENT.md)。4件DNP无网，旧649件逐字保留，653封装/5959焊盘、0段/孔/区，DRC 0/415；历史A36可用 `place.py --a36-only --output /tmp/a36-rebuild`；现行 `place.py --output /tmp/a37-rebuild` 和 `verify.py`。原ESD及EPR未放行，禁止上电投板。
 

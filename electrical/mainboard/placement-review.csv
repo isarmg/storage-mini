@@ -60,6 +60,12 @@ R850,B,-43.0,46.0,0,1.1,0.6,0.42,A36_EPR_PROTECT,Panasonic ERJ-2GE0R00X 0R / dea
 R851,B,-40.75,47.0,0,1.1,0.6,0.42,A36_EPR_PROTECT,Panasonic ERJ-2GE0R00X 0R / dead-battery RPD_G2 to connector CC2 / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
 C857,B,-41.75,38.0,0,1.75,0.95,1.0,A36_PD_LOCAL,Murata GRM188Z71A106KA73D 10uF 10V X7R / U6 LDO_1V5 effective 4.5-12uF required / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
 C861,B,-7.0,33.5,90,0.95,1.75,1.0,A37_EC,Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U12 VDD/VDDA local bulk / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+R870,B,39.8,-19.5,0,1.1,0.6,0.42,A38_U33,"Panasonic ERJ2RKF1003X 100k 1% / U33 EN default-low candidate, sequencing unqualified / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
+R871,B,45.9,-19.5,0,1.1,0.6,0.42,A38_U33,"Panasonic ERJ2RKF1003X 100k 1% / U33 PG open-drain pullup only if used, voltage pending / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
+R872,B,39.8,-10.5,0,1.1,0.6,0.42,A38_U34,"Panasonic ERJ2RKF1003X 100k 1% / U34 EN default-low candidate, sequencing unqualified / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
+R873,B,45.9,-10.5,0,1.1,0.6,0.42,A38_U34,"Panasonic ERJ2RKF1003X 100k 1% / U34 PG open-drain pullup only if used, voltage pending / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
+R874,B,39.8,-1.5,0,1.1,0.6,0.42,A38_U35,"Panasonic ERJ2RKF1003X 100k 1% / U35 EN default-low candidate, sequencing unqualified / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
+R875,B,45.9,-1.5,0,1.1,0.6,0.42,A38_U35,"Panasonic ERJ2RKF1003X 100k 1% / U35 PG open-drain pullup only if used, voltage pending / DNP",SM128_A35/R0402_1005Metric_A35,2,land present
 C452,B,-18.9,32.5,0,1,0.5,0.55,AON,33nF 10V X7R / AON soft-start,Capacitor_SMD/C_0402_1005Metric,2,land present
 R450,B,-9.0,38.0,0,1,0.5,0.5,AON,0.50 ohm 5% / AON COT ripple ESR,Resistor_SMD/R_0402_1005Metric,2,land present
 R451,B,-11.35,37.5,0,1,0.5,0.5,AON,121k 1% / AON COT frequency,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -486,6 +492,22 @@ C859,F,-36.5,39.75,0,1.1,0.6,0.55,A36_PD_LOCAL,"Murata GRM1555C1H331FA01D 330pF 
 C860,F,30.75,31.75,0,1.75,0.95,1.0,A37_CCG8,Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U16 VDDD nominal 4.7uF / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
 C862,F,46.25,50.5,0,1.75,0.95,0.95,A37_USB_5V,TDK C1608X7R1H224K080AB 220nF 50V X7R / U17 IN effective >=100nF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
 C863,F,49.0,48.0,90,0.95,1.75,1.0,A37_USB_5V,Murata GRM188Z71C475KE21D 4.7uF 16V X7R / U17 OUT effective >=1uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C870,F,40.5,-22.35,90,0.95,1.75,1.0,A38_U33,Murata GRM188Z71A106KA73D 10uF 10V X7R / U33 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C871,F,40.5,-18.85,90,0.95,1.75,1.0,A38_U33,Murata GRM188Z71A106KA73D 10uF 10V X7R / U33 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C872,F,53.5,-22.4,0,2.2,1.45,1.45,A38_U33,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U33 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+C873,F,53.5,-19.6,0,2.2,1.45,1.45,A38_U33,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U33 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+C874,F,40.5,-13.35,90,0.95,1.75,1.0,A38_U34,Murata GRM188Z71A106KA73D 10uF 10V X7R / U34 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C875,F,40.5,-9.85,90,0.95,1.75,1.0,A38_U34,Murata GRM188Z71A106KA73D 10uF 10V X7R / U34 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C876,F,53.5,-13.4,0,2.2,1.45,1.45,A38_U34,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U34 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+C877,F,53.5,-10.6,0,2.2,1.45,1.45,A38_U34,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U34 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+R876,F,44.7,-15.1,0,1.1,0.6,0.42,A38_U34,Panasonic ERJ2RKF4991X 4.99k 1% / U34 0.75V conditional adjustable FB top / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R877,F,42.45,-15.1,0,1.1,0.6,0.42,A38_U34,Panasonic ERJ2RKF2002X 20k 1% / U34 0.75V conditional adjustable FB bottom / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R878,F,44.0,-8.9,0,1.1,0.6,0.42,A38_U34,Panasonic ERJ2RKF1002X 10k 1% / U34 VSET 10k adjustable mode candidate / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+C878,F,40.5,-4.35,90,0.95,1.75,1.0,A38_U35,Murata GRM188Z71A106KA73D 10uF 10V X7R / U35 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C879,F,40.5,-0.8500000000000001,90,0.95,1.75,1.0,A38_U35,Murata GRM188Z71A106KA73D 10uF 10V X7R / U35 VIN local reference pair; effective >=8uF pending / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C880,F,53.5,-4.4,0,2.2,1.45,1.45,A38_U35,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U35 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+C881,F,53.5,-1.6,0,2.2,1.45,1.45,A38_U35,Murata GRM21BZ70J226ME44 22uF 6.3V X7R / U35 VOUT local reference pair; effective >=30uF pending / DNP,SM128_A36/C0805_2012Metric_A36,2,land present
+R879,F,44.0,0.1,0,1.1,0.6,0.42,A38_U35,Panasonic ERJ2RKF1333X 133k 1% / U35 1.8V fixed VSET nominal candidate / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
 C450,F,-10.3,33.3,90,1.6,3.2,1.8,AON,Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input,Capacitor_SMD/C_1206_3216Metric,2,land present
 C451,F,-9.8,39.25,0,2,1.25,1.35,AON,Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output,Capacitor_SMD/C_0805_2012Metric,2,land present
 D1,F,-19.4,28.8,180,5.3,2.8,2.4,AON,STPS1H100A / isolated AON OR candidate,Diode_SMD/D_SMA,2,land present

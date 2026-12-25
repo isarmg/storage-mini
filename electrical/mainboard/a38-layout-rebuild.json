@@ -1,0 +1,10 @@
+{
+  "A37_official_recreated_byte_exact": true,
+  "A38_two_independent_rebuilds_byte_exact": true,
+  "sha256": {
+    "SM128-mainboard.kicad_pcb": "8690ef3e178fc87ffe78978cabd840c2a883e4543be4539665ea45ee3187d6b0",
+    "placement.json": "3d89c0b1340cefe22bbc78233535a8831b9341bcec76d1c6ba205cc683f474b6",
+    "placement-review.csv": "8c5017c8ca21f090567ad70dc474fe790ba31e3d4cd3c8e5fcc40063fd0268cc"
+  },
+  "no_routing": true
+}
