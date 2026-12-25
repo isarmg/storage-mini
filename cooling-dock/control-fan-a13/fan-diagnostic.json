@@ -1,0 +1,38 @@
+{
+  "conditional_low_noise_margin_V": 0.21000000000000008,
+  "example_line_C_pf": 200,
+  "example_pullup_30_70_rise_us": 1.7793255068131277,
+  "gate_pulldown_nom_ohm": 100000,
+  "generic_tach_VOL_max_V": 0.6,
+  "generic_tach_sink_max_mA": 5,
+  "no_fan_power_on_signal_connector": true,
+  "nominal_48V_motor_supply_three_reference_rated_W": 34.56,
+  "pwm_MCU_pads_physical_open": true,
+  "pwm_reference_frequency_hz": 25000,
+  "pwm_reference_period_us": 40,
+  "rated_reference_tach_hz": 493.3333333333333,
+  "rated_reference_tach_period_ms": 2.027027027027027,
+  "rated_rpm": 14800,
+  "reference_fan": "9GA0648P1K03 independent reference only",
+  "stm32_assumed_min_VDD_V": 2.7,
+  "stm32_standard_input_VIL_max_min_VDD_V": 0.81,
+  "synthetic_all_invalid_actuator_states": 27,
+  "tach_MCU_pads_physical_open": true,
+  "tach_pullup_3ch_max_mA": 1.1368421052631579,
+  "tach_pullup_max_mA": 0.37894736842105264,
+  "tach_pullup_ohm": 10000,
+  "tach_pullup_tolerance_assumed": 0.05,
+  "tach_typical_pulses_per_rev": 2,
+  "test": {
+    "actual_fan_feedback_valid": false,
+    "compressor_enable": false,
+    "fan_pwm_emitted": false,
+    "host_enable": false,
+    "hv_enable": false,
+    "reference_rpm": [
+      14790.0,
+      null,
+      null
+    ]
+  }
+}
