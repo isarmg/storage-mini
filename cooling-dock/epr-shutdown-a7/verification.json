@@ -1,0 +1,334 @@
+{
+  "cases": [
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 2.2639122222055184,
+        "0.35": 1.7687936002509843
+      },
+      "ideal_RC_t0_s": 0.2524890578204176,
+      "ideal_RC_t24_s": 0.04274483397544737,
+      "ideal_RC_t5_s": 0.13360029863980813,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.1413997013601919,
+        "0.35": 0.1413997013601919
+      },
+      "meaning": "sink limit + nominal local port cap; excludes parasitics",
+      "resistor_energy_each_J": 0.028823671199999998,
+      "start_V": 48,
+      "total_uF": 100.11,
+      "transition_delay_margin_s": 0.1413997013601919
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 2.2308797696847966,
+        "0.35": 1.7429853599640324
+      },
+      "ideal_RC_t0_s": 0.2562276424486843,
+      "ideal_RC_t24_s": 0.04648341860371404,
+      "ideal_RC_t5_s": 0.1373388832680748,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.13766111673192521,
+        "0.35": 0.13766111673192521
+      },
+      "meaning": "sink limit + nominal local port cap; excludes parasitics",
+      "resistor_energy_each_J": 0.03254025495,
+      "start_V": 51,
+      "total_uF": 100.11,
+      "transition_delay_margin_s": 0.13766111673192521
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 2.0603659324090406,
+        "0.35": 1.6097629756466008
+      },
+      "ideal_RC_t0_s": 0.2774327875361695,
+      "ideal_RC_t24_s": 0.046967652954741895,
+      "ideal_RC_t5_s": 0.14679884976904298,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.12820115023095704,
+        "0.35": 0.12820115023095704
+      },
+      "meaning": "conditional measured total target incl sink and local parasitics",
+      "resistor_energy_each_J": 0.0316712,
+      "start_V": 48,
+      "total_uF": 110,
+      "transition_delay_margin_s": 0.12820115023095704
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 2.0303033976649543,
+        "0.35": 1.5862751307818117
+      },
+      "ideal_RC_t0_s": 0.2815407119104512,
+      "ideal_RC_t24_s": 0.05107557732902352,
+      "ideal_RC_t5_s": 0.15090677414332462,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.1240932258566754,
+        "0.35": 0.1240932258566754
+      },
+      "meaning": "conditional measured total target incl sink and local parasitics",
+      "resistor_energy_each_J": 0.03575495,
+      "start_V": 51,
+      "total_uF": 110,
+      "transition_delay_margin_s": 0.1240932258566754
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.888668771374954,
+        "0.35": 1.4756160610093838
+      },
+      "ideal_RC_t0_s": 0.30265395003945766,
+      "ideal_RC_t24_s": 0.05123743958699115,
+      "ideal_RC_t5_s": 0.1601441997480469,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.11485580025195313,
+        "0.35": 0.10334698596613812
+      },
+      "meaning": "sensitivity",
+      "resistor_energy_each_J": 0.0345504,
+      "start_V": 48,
+      "total_uF": 120,
+      "transition_delay_margin_s": 0.11485580025195313
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.8611114478595416,
+        "0.35": 1.4540855365499943
+      },
+      "ideal_RC_t0_s": 0.3071353220841286,
+      "ideal_RC_t24_s": 0.05571881163166202,
+      "ideal_RC_t5_s": 0.16462557179271775,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.11037442820728227,
+        "0.35": 0.0988656139214672
+      },
+      "meaning": "sensitivity",
+      "resistor_energy_each_J": 0.039005399999999996,
+      "start_V": 51,
+      "total_uF": 120,
+      "transition_delay_margin_s": 0.11037442820728227
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.3521881305709353,
+        "0.35": 1.0564639778123386
+      },
+      "ideal_RC_t0_s": 0.4227319047176125,
+      "ideal_RC_t24_s": 0.0715658937431299,
+      "ideal_RC_t5_s": 0.2236814109980845,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.05131858900191552,
+        "0.35": -0.016730968712016736
+      },
+      "meaning": "converter nominal bulk remains connected",
+      "resistor_energy_each_J": 0.0482582712,
+      "start_V": 48,
+      "total_uF": 167.61,
+      "transition_delay_margin_s": 0.05131858900191552
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.3324585271949465,
+        "0.35": 1.0410492475747228
+      },
+      "ideal_RC_t0_s": 0.4289912611210066,
+      "ideal_RC_t24_s": 0.07782525014652394,
+      "ideal_RC_t5_s": 0.22994076740147856,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.04505923259852146,
+        "0.35": -0.022990325115410826
+      },
+      "meaning": "converter nominal bulk remains connected",
+      "resistor_energy_each_J": 0.05448079245,
+      "start_V": 51,
+      "total_uF": 167.61,
+      "transition_delay_margin_s": 0.04505923259852146
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.2768464933239125,
+        "0.35": 0.9975995905415553
+      },
+      "ideal_RC_t0_s": 0.44767563443336444,
+      "ideal_RC_t24_s": 0.0757887127224244,
+      "ideal_RC_t5_s": 0.23687996212731932,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.0381200378726807,
+        "0.35": -0.041674698427768664
+      },
+      "meaning": "110uF target plus converter nominal bulk",
+      "resistor_energy_each_J": 0.05110580000000001,
+      "start_V": 48,
+      "total_uF": 177.5,
+      "transition_delay_margin_s": 0.0381200378726807
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.2582161901022255,
+        "0.35": 0.9830437430197145
+      },
+      "ideal_RC_t0_s": 0.4543043305827735,
+      "ideal_RC_t24_s": 0.08241740887183341,
+      "ideal_RC_t5_s": 0.24350865827672835,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": 0.03149134172327167,
+        "0.35": -0.048303394577177694
+      },
+      "meaning": "110uF target plus converter nominal bulk",
+      "resistor_energy_each_J": 0.0576954875,
+      "start_V": 51,
+      "total_uF": 177.5,
+      "transition_delay_margin_s": 0.03149134172327167
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.0301829662045203,
+        "0.35": 0.8048814878233004
+      },
+      "ideal_RC_t0_s": 0.554865575072339,
+      "ideal_RC_t24_s": 0.09393530590948379,
+      "ideal_RC_t5_s": 0.29359769953808595,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.03521733509706704,
+        "0.35": -0.14886463906674324
+      },
+      "meaning": "legacy sensitivity",
+      "resistor_energy_each_J": 0.0633424,
+      "start_V": 48,
+      "total_uF": 220,
+      "transition_delay_margin_s": -0.018597699538085932
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 1.0151516988324771,
+        "0.35": 0.7931375653909059
+      },
+      "ideal_RC_t0_s": 0.5630814238209024,
+      "ideal_RC_t24_s": 0.10215115465804704,
+      "ideal_RC_t5_s": 0.30181354828664925,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.04343318384563044,
+        "0.35": -0.15708048781530665
+      },
+      "meaning": "legacy sensitivity",
+      "resistor_energy_each_J": 0.0715099,
+      "start_V": 51,
+      "total_uF": 220,
+      "transition_delay_margin_s": -0.026813548286649225
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 0.8469050206083273,
+        "0.35": 0.6616865114200743
+      },
+      "ideal_RC_t0_s": 0.6749435297504939,
+      "ideal_RC_t24_s": 0.11426376006562253,
+      "ideal_RC_t5_s": 0.3571349107881236,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.1552952897752219,
+        "0.35": -0.2689425937448981
+      },
+      "meaning": "converter bulk plus optional 100uF remains connected",
+      "resistor_energy_each_J": 0.0770502712,
+      "start_V": 48,
+      "total_uF": 267.61,
+      "transition_delay_margin_s": -0.08213491078812357
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 0.8345479382053922,
+        "0.35": 0.6520319285004271
+      },
+      "ideal_RC_t0_s": 0.6849373628577804,
+      "ideal_RC_t24_s": 0.12425759317290896,
+      "ideal_RC_t5_s": 0.36712874389541,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.1652891228825084,
+        "0.35": -0.2789364268521846
+      },
+      "meaning": "converter bulk plus optional 100uF remains connected",
+      "resistor_energy_each_J": 0.08698529245,
+      "start_V": 51,
+      "total_uF": 267.61,
+      "transition_delay_margin_s": -0.09212874389540998
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 0.6867886441363469,
+        "0.35": 0.5365876585488669
+      },
+      "ideal_RC_t0_s": 0.8322983626085085,
+      "ideal_RC_t24_s": 0.14090295886422566,
+      "ideal_RC_t5_s": 0.4403965493071289,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.31265012263323655,
+        "0.35": -0.42629742660291275
+      },
+      "meaning": "legacy high sensitivity",
+      "resistor_energy_each_J": 0.0950136,
+      "start_V": 48,
+      "total_uF": 330,
+      "transition_delay_margin_s": -0.1822983626085085
+    },
+    {
+      "hold_ratio_no_delay": {
+        "0.27": 0.6767677992216516,
+        "0.35": 0.5287583769272707
+      },
+      "ideal_RC_t0_s": 0.8446221357313535,
+      "ideal_RC_t24_s": 0.15322673198707057,
+      "ideal_RC_t5_s": 0.45272032242997384,
+      "max_total_delay_with_10pct_reserve_s": {
+        "0.27": -0.3249738957560815,
+        "0.35": -0.4386211997257577
+      },
+      "meaning": "legacy high sensitivity",
+      "resistor_energy_each_J": 0.10726485000000001,
+      "start_V": 51,
+      "total_uF": 330,
+      "transition_delay_margin_s": -0.19462213573135345
+    }
+  ],
+  "central_direct_caps_uF": {},
+  "converter_intent_nominal_uF": 67.5,
+  "gate_4p5_rise_at_hold_5p2_s": 0.0027590481697338824,
+  "gate_RC_tau_s": 0.000909090909090909,
+  "gate_final_at_hold_5p2_V": 4.7272727272727275,
+  "hold_s": {
+    "0.27": 0.5716130639727992,
+    "0.35": 0.4466010296061554
+  },
+  "limits_from_transition_start_s": {
+    "safe0": 0.65,
+    "safe5": 0.275
+  },
+  "not_proven": [
+    "isolated 110uF total max over bias/tolerance/temperature",
+    "physical Q301/Q302 turnoff and no remaining energy feed",
+    "held rail sequencing including TPD VPWR",
+    "BSS123 on resistance at actual gate and temperature",
+    "discharge SOA and repeated pulses",
+    "source GPIO mapping and negative transition behavior",
+    "real waveform timing and firmware",
+    "single fault safety"
+  ],
+  "port_caps_nominal_uF": {
+    "C15": 0.1,
+    "C8": 0.01
+  },
+  "resistance_ohm_assumed": 616,
+  "sense_only_cap_uF": 0.1,
+  "sink_direct_negotiated_max_uF": 100,
+  "source_bulk_dedicated_min_uF": 10,
+  "source_bulk_shared_min_uF": 120,
+  "source_caps_nominal_uF": {
+    "C1": 100.0,
+    "C10": 4.7,
+    "C25": 1.0,
+    "C26": 0.1,
+    "C32": 1.0,
+    "C5": 56.0,
+    "C9": 4.7
+  },
+  "status": "CONDITIONAL NO_RELEASE NO_HARDWARE_TEST"
+}
