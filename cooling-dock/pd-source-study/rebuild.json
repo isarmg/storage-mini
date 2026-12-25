@@ -1,0 +1,17 @@
+{
+  "DOCK-PD-POWER-A1.kicad_pcb": {
+    "native_semantic_footprint_pad_geometry_and_net_rebuild_exact": true,
+    "footprints": 64,
+    "note": "KiCad creates new UUIDs; no raw-byte claim."
+  },
+  "DOCK-PD-PANEL-A1.kicad_pcb": {
+    "native_semantic_footprint_pad_geometry_and_net_rebuild_exact": true,
+    "footprints": 16,
+    "note": "KiCad creates new UUIDs; no raw-byte claim."
+  },
+  "DOCK-AUX-3V3-A1.kicad_pcb": {
+    "native_semantic_footprint_pad_geometry_and_net_rebuild_exact": true,
+    "footprints": 7,
+    "note": "KiCad creates new UUIDs; no raw-byte claim."
+  }
+}

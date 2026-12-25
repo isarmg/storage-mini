@@ -1,0 +1,25 @@
+{
+  "unqualified_current_dock": {
+    "allowed_pd_ceiling_w": 0,
+    "authorize_compressor": false,
+    "reason": "unqualified power path or budget"
+  },
+  "hypothetical_600w": {
+    "allowed_pd_ceiling_w": 166.5,
+    "authorize_compressor": true,
+    "concurrent_peak_pd_ceiling_w": 166.5,
+    "reason": "nominal verified-input arithmetic only"
+  },
+  "hypothetical_600w_with_240w_existing_contract": {
+    "allowed_pd_ceiling_w": 240,
+    "authorize_compressor": false,
+    "concurrent_peak_pd_ceiling_w": 166.5,
+    "reason": "nominal verified-input arithmetic only"
+  },
+  "hypothetical_400w": {
+    "allowed_pd_ceiling_w": 240,
+    "authorize_compressor": false,
+    "concurrent_peak_pd_ceiling_w": 0,
+    "reason": "nominal verified-input arithmetic only"
+  }
+}

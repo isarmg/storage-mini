@@ -1,0 +1,37 @@
+{
+  "DOCK-PD-POWER-A1": {
+    "footprints": 64,
+    "pads": 243,
+    "assigned_unique_endpoints": 81,
+    "nets": 19,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 62,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  },
+  "DOCK-PD-PANEL-A1": {
+    "footprints": 16,
+    "pads": 116,
+    "assigned_unique_endpoints": 48,
+    "nets": 13,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {
+      "hole_clearance": 4
+    },
+    "unconnected_items": 31,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  },
+  "DOCK-AUX-3V3-A1": {
+    "footprints": 7,
+    "pads": 27,
+    "assigned_unique_endpoints": 22,
+    "nets": 5,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 17,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
