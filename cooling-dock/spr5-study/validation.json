@@ -1,0 +1,13 @@
+{
+  "DOCK-SPR5-A1": {
+    "footprints": 34,
+    "pads": 103,
+    "assigned_unique_endpoints": 90,
+    "nets": 17,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 67,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}

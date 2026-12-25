@@ -1,0 +1,13 @@
+{
+  "DOCK-PP5V-GUARD-A1": {
+    "footprints": 22,
+    "pads": 68,
+    "assigned_unique_endpoints": 56,
+    "nets": 14,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 42,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}

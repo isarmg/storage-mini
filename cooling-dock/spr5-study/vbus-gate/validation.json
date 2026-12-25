@@ -1,0 +1,13 @@
+{
+  "DOCK-VBUS-GATE-A1": {
+    "footprints": 47,
+    "pads": 127,
+    "assigned_unique_endpoints": 110,
+    "nets": 28,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 82,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}

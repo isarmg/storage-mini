@@ -1,0 +1,410 @@
+[
+  {
+    "ref": "U1",
+    "value": "TPS26630RGET 60V eFuse",
+    "footprint": "Package_DFN_QFN:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
+    "x": 14,
+    "y": 8.2,
+    "angle": 0,
+    "w": 4.1,
+    "d": 4.1,
+    "h": 1,
+    "height": 1,
+    "dnp": true,
+    "pins": {
+      "1": "EFUSE_IN",
+      "2": "EFUSE_IN",
+      "3": "B_GATE",
+      "4": "DRV",
+      "5": "5V_RAW",
+      "6": "GND",
+      "7": "OVP",
+      "8": "GND",
+      "9": "DV_DT",
+      "10": "ILIM",
+      "12": "SOURCE_ALLOWED_PENDING",
+      "14": "FLT",
+      "15": "PGTH",
+      "16": "PGOOD",
+      "17": "PP5V_PROTECTED",
+      "18": "PP5V_PROTECTED",
+      "25": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "Q1",
+    "value": "FDMS86101 100V RCB candidate",
+    "footprint": "Package_SO:ONSemi_SO-8FL_488AA",
+    "x": 6.5,
+    "y": 6.5,
+    "angle": 0,
+    "w": 6.3,
+    "d": 5.2,
+    "h": 1.2,
+    "height": 1.2,
+    "dnp": true,
+    "pins": {
+      "1": "5V_RAW",
+      "2": "5V_RAW",
+      "3": "5V_RAW",
+      "4": "B_GATE",
+      "5": "EFUSE_IN"
+    },
+    "source": "https://www.onsemi.com/pdf/datasheet/fdms86101-d.pdf"
+  },
+  {
+    "ref": "Q2",
+    "value": "BSS138 50V gate discharge",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "x": 5.5,
+    "y": 12.2,
+    "angle": 0,
+    "w": 2.9,
+    "d": 2.8,
+    "h": 1.1,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "DRV",
+      "2": "5V_RAW",
+      "3": "B_GATE"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R1",
+    "value": "34k 0.1% OVP top",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 10.5,
+    "y": 2.5,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "5V_RAW",
+      "2": "OVP"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R2",
+    "value": "10k 0.1% OVP bottom",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 9.8,
+    "y": 11.6,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "OVP",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R3",
+    "value": "5.11k ILIM 3.52A nominal",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 17.8,
+    "y": 12,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "ILIM",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R4",
+    "value": "10k default shutdown",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 15.5,
+    "y": 14.8,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "SOURCE_ALLOWED_PENDING",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R5",
+    "value": "29.4k PG top candidate",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 21,
+    "y": 8,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "PP5V_PROTECTED",
+      "2": "PGTH"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R6",
+    "value": "10k PG bottom",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 21,
+    "y": 10,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "PGTH",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R7",
+    "value": "10k FLT pullup",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 21,
+    "y": 12,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "PD_HOLD_3V3_PENDING",
+      "2": "FLT"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "R8",
+    "value": "10k PGOOD pullup",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 21,
+    "y": 14,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.65,
+    "height": 0.65,
+    "dnp": true,
+    "pins": {
+      "1": "PD_HOLD_3V3_PENDING",
+      "2": "PGOOD"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "C1",
+    "value": "100nF 100V X7R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 3,
+    "y": 1.7,
+    "angle": 0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.35,
+    "height": 1.35,
+    "dnp": true,
+    "pins": {
+      "1": "EFUSE_IN",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "C2",
+    "value": "1uF 100V X7R",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 16,
+    "y": 2.5,
+    "angle": 0,
+    "w": 3.2,
+    "d": 2.5,
+    "h": 2.5,
+    "height": 2.5,
+    "dnp": true,
+    "pins": {
+      "1": "EFUSE_IN",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "C3",
+    "value": "22nF 50V dVdT",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 10.2,
+    "y": 14,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.85,
+    "height": 0.85,
+    "dnp": true,
+    "pins": {
+      "1": "DV_DT",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "C4",
+    "value": "10uF 10V X7R",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "x": 22.5,
+    "y": 4,
+    "angle": 0,
+    "w": 3.2,
+    "d": 1.6,
+    "h": 1.6,
+    "height": 1.6,
+    "dnp": true,
+    "pins": {
+      "1": "PP5V_PROTECTED",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps2663.pdf"
+  },
+  {
+    "ref": "TP1",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 1.3,
+    "y": 8,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "5V_RAW"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP2",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 1.5,
+    "y": 14,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP3",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 26.3,
+    "y": 3,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "PP5V_PROTECTED"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP4",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 26,
+    "y": 8,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "PGOOD"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP5",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 26,
+    "y": 11,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "FLT"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP6",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 26,
+    "y": 14,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "PD_HOLD_3V3_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP7",
+    "value": "Test/interface land only",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "x": 1.3,
+    "y": 4.5,
+    "angle": 0,
+    "w": 1,
+    "d": 1,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "SOURCE_ALLOWED_PENDING"
+    },
+    "source": ""
+  }
+]

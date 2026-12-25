@@ -1,0 +1,13 @@
+{
+  "DOCK-PD-HOLD-A1": {
+    "footprints": 15,
+    "pads": 32,
+    "assigned_unique_endpoints": 31,
+    "nets": 7,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 24,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
