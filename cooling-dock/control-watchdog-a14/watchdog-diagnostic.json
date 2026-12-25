@@ -1,0 +1,35 @@
+{
+  "VDD_operating_max_V": 6.5,
+  "VDD_operating_min_V": 1.6,
+  "WDO_undefined_below_VPOR": true,
+  "example_unimplemented_interval_ms": 1100,
+  "existing_bypass_nominal_nF": 100,
+  "guarded_window_strict_ms": [
+    920,
+    1360
+  ],
+  "local_wdo_pullup_nominal_ohm": 10000,
+  "lower_ms_min_typ_max": [
+    680,
+    800,
+    920
+  ],
+  "reference": "TPS3430DRCR Rev.A table6.6 SET0=SET1=1 CWD and CRST NC, DNP",
+  "reference_early_margin_ms": 180,
+  "reference_late_margin_ms": 260,
+  "reset_ms_min_typ_max": [
+    170,
+    200,
+    230
+  ],
+  "synthetic_all_outputs_false_cases": 72,
+  "upper_ms_min_typ_max": [
+    1360,
+    1600,
+    1840
+  ],
+  "vdd1_vdd2_joined_native": true,
+  "wd_reference_falling_edge_only": true,
+  "wdi_hardware_connected": false,
+  "wdo_actuator_connected": false
+}
