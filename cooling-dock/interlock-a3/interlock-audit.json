@@ -1,0 +1,128 @@
+{
+  "truth_table_cases": 262144,
+  "both_enable_cases": 0,
+  "HV_enabled_with_actual_release_open_cases": 0,
+  "fault_while_power_command_cases": 0,
+  "spr_command_cases": 64,
+  "hv_command_cases_only_hypothetically_released": 8,
+  "hardware_release_state": "OPEN; independent physical SPR feedback absent; HV prohibited",
+  "monitors": {
+    "BQ_UV": {
+      "rising": {
+        "nominal_V": 7.16,
+        "min_V": 7.070807796428572,
+        "max_V": 7.249498093868867
+      },
+      "falling": {
+        "nominal_V": 7.0615499999999995,
+        "min_V": 6.910011692532469,
+        "max_V": 7.177762758533532
+      }
+    },
+    "BQ_OV": {
+      "rising": {
+        "nominal_V": 49.64,
+        "min_V": 49.02775566280221,
+        "max_V": 50.25444782936436
+      },
+      "falling": {
+        "nominal_V": 48.95745,
+        "min_V": 47.91306924921579,
+        "max_V": 49.75706204357857
+      }
+    },
+    "PORT_LT5V": {
+      "rising": {
+        "nominal_V": 5.36,
+        "min_V": 5.294730870989012,
+        "max_V": 5.4254910892292285
+      },
+      "falling": {
+        "nominal_V": 5.286300000000001,
+        "min_V": 5.174353848011989,
+        "max_V": 5.3717917899299295
+      }
+    },
+    "PP5V_UV_SCREEN": {
+      "rising": {
+        "nominal_V": 4.800000000000001,
+        "min_V": 4.740549453296705,
+        "max_V": 4.859649646896897
+      },
+      "falling": {
+        "nominal_V": 4.734,
+        "min_V": 4.632747255494507,
+        "max_V": 4.811561558808809
+      }
+    },
+    "PP5V_OV_SCREEN": {
+      "rising": {
+        "nominal_V": 5.36,
+        "min_V": 5.294730870989012,
+        "max_V": 5.4254910892292285
+      },
+      "falling": {
+        "nominal_V": 5.286300000000001,
+        "min_V": 5.174353848011989,
+        "max_V": 5.3717917899299295
+      }
+    }
+  },
+  "gate_common_source_voltage_sweep": {
+    "0": {
+      "gate_minus_source_threshold_min_V": 0.17989153070026223,
+      "gate_minus_source_threshold_max_V": 0.4814002661607131
+    },
+    "24": {
+      "gate_minus_source_threshold_min_V": -0.004764311998819437,
+      "gate_minus_source_threshold_max_V": 0.6605062967056341
+    },
+    "48": {
+      "gate_minus_source_threshold_min_V": -0.18947851685929606,
+      "gate_minus_source_threshold_max_V": 0.839685402438775
+    },
+    "60": {
+      "gate_minus_source_threshold_min_V": -0.2818356192895308,
+      "gate_minus_source_threshold_max_V": 0.9292749553053454
+    }
+  },
+  "gate_assumptions": "TLV1701 held12V, input common-mode divided to ~3V at source60V. Initial 0.1% + assumed 10ppm/K over100K, \u00b15.5mV full-temperature offset and \u00b120nA bias. Common gate monitor before separate gate resistors; not independent per MOSFET or a certified off guarantee.",
+  "RC_charge_ms_at_3V_screen": [
+    3.968021938959888,
+    17.974021371553253
+  ],
+  "RC_assumptions": "100k\u00b11%, effective C assumed70\u2013110nF, 3.0V logic limits from vendor, \u00b15uA input. Higher VDD and exact effective capacitor, temperature, leakage, propagation, diode reset and transients still to measure.",
+  "capacitance": {
+    "local_part": "KEMET T520V227M010ATE025",
+    "nominal_uF": 220,
+    "initial_min_uF": 176,
+    "after_additional_20pct_life_uF": 140.8,
+    "remaining_temperature_bias_fraction_to_120": 0.8522727272727272,
+    "full_additional_20pct_temperature_uF": 112.64,
+    "nominal_PP5V_remote_bulk_uF": 220,
+    "TDK_local_MLCC_each_nominal_uF": 22,
+    "assumed_typical_5p5V_residual_fraction": 0.35,
+    "MLCC_each_screened_uF": 4.7124,
+    "combined_local_full_screen_uF": 122.0648,
+    "remote_bulk_not_counted_as_local": true,
+    "note": "Local use only if panel actual gate passes. Temperature/lifetime combined independent worst case not proven; local 2\u00d722uF 35V TDK MLCC bias curve typical; combined screen assumes 35% retained at 5.5V, \u00b120%, X5R \u221215%, 10% aging. Need measured biased effective capacitance or vendor evidence. Never claim 120uF full-life guarantee from typical bias plot."
+  },
+  "not_qualified": [
+    "No actual PD configuration image, independent SPR VBUS off signal or wiring; open release jumper intentionally blocks HV.",
+    "PP1 0x26[8:6]=0 readback software only; require APP mode and freshness/watchdog.",
+    "Discharge resistance pulse/continuous and eFuse current-limit/inrush/SOA with new local + remote bulk; cable VCONN remains powered during normal HV request.",
+    "No injection or manufacturing; physical and software interlock verification separate."
+  ],
+  "efuse_inrush_screen": {
+    "total_nominal_uF_assumed": 494,
+    "total_max_uF_assumed": 592.8,
+    "slew_max_V_per_s": 2921.717171717172,
+    "cap_charging_max_A": 1.7319939393939394,
+    "with_315mA_VCONN_A": 2.0469939393939396,
+    "assuming_existing_3p52A_limit_min_using_7pct_A": 3.2736,
+    "3A_plus_315mA_A": 3.315,
+    "3A_plus_VCONN_guaranteed": false,
+    "stored_energy_at_5p5V_J": 0.0089661,
+    "note": "Assumes 22nF dVdT cap -10%, total bulk +20%, 5.5V endpoint. No actual cable/panel supply droop, switch SOA, repetitive charging, or current-limit verification."
+  }
+}

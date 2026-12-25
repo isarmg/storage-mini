@@ -1,0 +1,750 @@
+[
+  {
+    "ref": "J1",
+    "value": "GCT USB4110-GF-A 48VDC 5A 240W",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4110",
+    "x": 13,
+    "y": 7.425,
+    "angle": 0,
+    "w": 8.94,
+    "d": 7.35,
+    "h": 3.26,
+    "source": "https://gct.co/connector/usb4110",
+    "side": "F",
+    "pins": {
+      "A1": "PORT_GND",
+      "A12": "PORT_GND",
+      "B1": "PORT_GND",
+      "B12": "PORT_GND",
+      "A4": "PORT_VBUS_ISOLATED",
+      "A9": "PORT_VBUS_ISOLATED",
+      "B4": "PORT_VBUS_ISOLATED",
+      "B9": "PORT_VBUS_ISOLATED",
+      "A5": "PORT_CC1",
+      "B5": "PORT_CC2"
+    },
+    "height": 3.26,
+    "dnp": true
+  },
+  {
+    "ref": "U1",
+    "value": "TPS26750ASRSMR EPR source controller",
+    "footprint": "DOCK_PD:TI_RSM0032B",
+    "x": 3.2,
+    "y": 5.4,
+    "angle": 0,
+    "w": 4,
+    "d": 4,
+    "h": 0.9,
+    "source": "https://www.ti.com/lit/ds/symlink/tps26750a.pdf",
+    "side": "F",
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "4": "LDO_1V5",
+      "11": "PORT_GND",
+      "12": "PORT_GND",
+      "14": "PORT_GND",
+      "19": "PORT_GND",
+      "24": "PD_CC1_PROTECTED",
+      "25": "PD_CC2_PROTECTED",
+      "26": "VBUS_DIVIDED",
+      "27": "VBUS_DIVIDED",
+      "32": "PD_3V3_IN_PENDING",
+      "33": "PORT_GND",
+      "15": "CFG_SDA",
+      "16": "CFG_SCL",
+      "28": "PP5V_PENDING",
+      "29": "PP5V_PENDING",
+      "20": "POWER_PATH_EN_PENDING",
+      "2": "PD_LDO_3V3",
+      "3": "PORT_GND",
+      "6": "FAULT_N",
+      "18": "EPR_EN",
+      "31": "PD_SOURCE_ROLE_VALID_PENDING",
+      "8": "PD_HOST_SDA",
+      "9": "PD_HOST_SCL",
+      "17": "BQ_I2CC_IRQ_PENDING"
+    },
+    "height": 0.9,
+    "dnp": true
+  },
+  {
+    "ref": "U2",
+    "value": "TPD4S480 RUK0020B EPR protector",
+    "footprint": "Package_DFN_QFN:Texas_RUK0020B_WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm",
+    "x": 22.6,
+    "y": 5.4,
+    "angle": 0,
+    "w": 3,
+    "d": 3,
+    "h": 0.8,
+    "source": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+    "side": "F",
+    "pins": {
+      "3": "VBIAS",
+      "4": "PORT_CC1",
+      "5": "PORT_CC2",
+      "6": "PORT_GND",
+      "7": "PORT_GND",
+      "8": "PORT_GND",
+      "10": "PD_LDO_3V3",
+      "11": "PD_CC2_PROTECTED",
+      "12": "PD_CC1_PROTECTED",
+      "13": "PORT_GND",
+      "18": "PORT_GND",
+      "19": "VBUS_DIVIDED",
+      "20": "PORT_VBUS_ISOLATED",
+      "21": "PORT_GND",
+      "9": "FAULT_N",
+      "17": "SPR_BYPASS_GATE",
+      "16": "EPR_EN"
+    },
+    "height": 0.8,
+    "dnp": true
+  },
+  {
+    "ref": "C4",
+    "value": "100nF 16V EEPROM",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 4.75,
+    "y": 8.75,
+    "angle": 0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6",
+    "side": "F",
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "PORT_GND"
+    },
+    "height": 0.55,
+    "dnp": true
+  },
+  {
+    "ref": "C5",
+    "value": "GRM188R71C105KA12D 1uF 16V VPWR",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 20.0,
+    "y": 1.5,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "source": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+    "side": "F",
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "PORT_GND"
+    },
+    "height": 0.9,
+    "dnp": true
+  },
+  {
+    "ref": "C6",
+    "value": "TDK CGA4J2X7R2A104K125AA 100nF 100V VBIAS, effective 40\u2013140nF verify",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 23.5,
+    "y": 1.5,
+    "angle": 0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.35,
+    "source": "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/cga4j2x7r2a104k125aa.pdf",
+    "side": "F",
+    "pins": {
+      "1": "VBIAS",
+      "2": "PORT_GND"
+    },
+    "height": 1.35,
+    "dnp": true
+  },
+  {
+    "ref": "C7",
+    "value": "100nF 50V VBUS_LV - candidate",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 21.25,
+    "y": 8.75,
+    "angle": 0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "source": "https://www.ti.com/tool/PMP41115",
+    "side": "F",
+    "pins": {
+      "1": "VBUS_DIVIDED",
+      "2": "PORT_GND"
+    },
+    "height": 0.55,
+    "dnp": true
+  },
+  {
+    "ref": "C9",
+    "value": "220pF 50V C0G",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 8,
+    "y": 1.0,
+    "angle": 0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6",
+    "side": "F",
+    "pins": {
+      "1": "PD_CC1_PROTECTED",
+      "2": "PORT_GND"
+    },
+    "height": 0.55,
+    "dnp": true
+  },
+  {
+    "ref": "C12",
+    "value": "220pF 50V C0G",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 17,
+    "y": 1,
+    "angle": 0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6",
+    "side": "F",
+    "pins": {
+      "1": "PD_CC2_PROTECTED",
+      "2": "PORT_GND"
+    },
+    "height": 0.55,
+    "dnp": true
+  },
+  {
+    "ref": "Q1",
+    "value": "CSD18543Q3A 60V SPR bypass candidate",
+    "footprint": "DOCK_PD:TI_DNH0008A_CSD18543Q3A",
+    "x": 13,
+    "y": 7.5,
+    "angle": 0,
+    "w": 3.5,
+    "d": 3.25,
+    "h": 0.9,
+    "source": "https://www.ti.com/lit/ds/symlink/csd18543q3a.pdf",
+    "side": "B",
+    "pins": {
+      "1": "VBUS_DIVIDED",
+      "2": "VBUS_DIVIDED",
+      "3": "VBUS_DIVIDED",
+      "4": "SPR_BYPASS_GATE",
+      "5": "PORT_VBUS_ISOLATED",
+      "6": "PORT_VBUS_ISOLATED",
+      "7": "PORT_VBUS_ISOLATED",
+      "8": "PORT_VBUS_ISOLATED",
+      "9": "PORT_VBUS_ISOLATED"
+    },
+    "height": 0.9,
+    "dnp": true
+  },
+  {
+    "ref": "C13",
+    "value": "TDK C2012X5R1V226M125AC 22uF 35V X5R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 10,
+    "y": 1.8,
+    "angle": 0,
+    "w": 2.2,
+    "d": 1.45,
+    "h": 1.45,
+    "source": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1v226m125ac_20190710.pdf",
+    "side": "B",
+    "pins": {
+      "1": "PP5V_PENDING",
+      "2": "PORT_GND"
+    },
+    "height": 1.45,
+    "dnp": true
+  },
+  {
+    "ref": "C14",
+    "value": "TDK C2012X5R1V226M125AC 22uF 35V X5R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 15,
+    "y": 1.8,
+    "angle": 0,
+    "w": 2.2,
+    "d": 1.45,
+    "h": 1.45,
+    "source": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x5r1v226m125ac_20190710.pdf",
+    "side": "B",
+    "pins": {
+      "1": "PP5V_PENDING",
+      "2": "PORT_GND"
+    },
+    "height": 1.45,
+    "dnp": true
+  },
+  {
+    "ref": "C15",
+    "value": "100nF 100V port bypass candidate",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 18.0,
+    "y": 6.5,
+    "angle": 0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.35,
+    "source": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+    "side": "B",
+    "pins": {
+      "1": "PORT_VBUS_ISOLATED",
+      "2": "PORT_GND"
+    },
+    "height": 1.35,
+    "dnp": true
+  },
+  {
+    "ref": "R1",
+    "value": "10k FLT pullup",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 21.25,
+    "y": 2.0,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.6,
+    "source": "https://www.ti.com/lit/ds/symlink/tpd4s480.pdf",
+    "side": "B",
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "FAULT_N"
+    },
+    "height": 0.6,
+    "dnp": true
+  },
+  {
+    "ref": "U3",
+    "value": "CAT24C512HU5IGT3 UDFN8 EP electrical state pending",
+    "footprint": "DOCK_LOCAL:ON_517BU_UDFN8",
+    "x": 21.25,
+    "y": 5.4,
+    "w": 2,
+    "d": 3,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PORT_GND",
+      "2": "PORT_GND",
+      "3": "PORT_GND",
+      "4": "PORT_GND",
+      "5": "CFG_SDA",
+      "6": "CFG_SCL",
+      "7": "PORT_GND",
+      "8": "PD_LDO_3V3"
+    },
+    "source": "https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf"
+  },
+  {
+    "ref": "C1",
+    "value": "10uF 10V X5R (verify effective C)",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 1.9,
+    "y": 1.2,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "PORT_GND"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "C2",
+    "value": "10uF 10V X5R (verify effective C)",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 5.25,
+    "y": 1.25,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "LDO_1V5",
+      "2": "PORT_GND"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "C3",
+    "value": "10uF 10V X5R (verify effective C)",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 2,
+    "y": 8.8,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "PD_3V3_IN_PENDING",
+      "2": "PORT_GND"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "C8",
+    "value": "10nF 100V X7R candidate",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 24,
+    "y": 8.8,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "PORT_VBUS_ISOLATED",
+      "2": "PORT_GND"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "C16",
+    "value": "KEMET T520V227M010ATE025 220uF 10V polymer",
+    "footprint": "Capacitor_Tantalum_SMD:CP_EIA-7343-20_Kemet-V",
+    "x": 4.75,
+    "y": 5.5,
+    "w": 7.6,
+    "d": 4.6,
+    "h": 1.9,
+    "height": 1.9,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PP5V_PENDING",
+      "2": "PORT_GND"
+    },
+    "source": "https://search.kemet.com/download/specsheet/T520V227M010ATE025"
+  },
+  {
+    "ref": "TP1",
+    "value": "Direct hand-solder power land 3\u00d71.3mm (current and strain pending)",
+    "footprint": "DOCK_LOCAL:DIRECT_WIRE_PAD_3x1.3",
+    "x": 2.5,
+    "y": 1.5,
+    "w": 3,
+    "d": 1.3,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PP5V_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP2",
+    "value": "Direct hand-solder power land 3\u00d71.3mm (current and strain pending)",
+    "footprint": "DOCK_LOCAL:DIRECT_WIRE_PAD_3x1.3",
+    "x": 6.25,
+    "y": 1.5,
+    "w": 3,
+    "d": 1.3,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PORT_GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP3",
+    "value": "Direct hand-solder power land 3\u00d71.3mm (current and strain pending)",
+    "footprint": "DOCK_LOCAL:DIRECT_WIRE_PAD_3x1.3",
+    "x": 24.0,
+    "y": 4.5,
+    "w": 3,
+    "d": 1.3,
+    "h": 0,
+    "height": 0,
+    "angle": 90,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PORT_VBUS_ISOLATED"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP4",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 11.5,
+    "y": 3.75,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PD_3V3_IN_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP5",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 13.25,
+    "y": 3.75,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PD_LDO_3V3"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP6",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 17.75,
+    "y": 2.5,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "POWER_PATH_EN_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP7",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 17.25,
+    "y": 4.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "FAULT_N"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP8",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 23.75,
+    "y": 1.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PD_SOURCE_ROLE_VALID_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP9",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 23.75,
+    "y": 7.25,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PD_HOST_SCL"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP10",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 18.75,
+    "y": 1.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PD_HOST_SDA"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP11",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 16.25,
+    "y": 9.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "CFG_SCL"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP12",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 18.25,
+    "y": 9.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "CFG_SDA"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP13",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 20.25,
+    "y": 9.0,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "BQ_I2CC_IRQ_PENDING"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP14",
+    "value": "Direct insulated wire solder land (signal only)",
+    "footprint": "DOCK_LOCAL:DIRECT_SIGNAL_PAD_1.1x0.8",
+    "x": 4,
+    "y": 9,
+    "w": 1.1,
+    "d": 0.8,
+    "h": 0,
+    "height": 0,
+    "angle": 0,
+    "side": "B",
+    "dnp": true,
+    "pins": {
+      "1": "PORT_GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R2",
+    "value": "2.2k I2Cc SCL pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 10.25,
+    "y": 1.0,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "CFG_SCL"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "R3",
+    "value": "2.2k I2Cc SDA pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 12.5,
+    "y": 1.75,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "PD_LDO_3V3",
+      "2": "CFG_SDA"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  },
+  {
+    "ref": "R4",
+    "value": "100k EPR_EN fail-low",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 14.75,
+    "y": 1.75,
+    "w": 1,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "angle": 0,
+    "side": "F",
+    "dnp": true,
+    "pins": {
+      "1": "EPR_EN",
+      "2": "PORT_GND"
+    },
+    "source": "https://www.ti.com/lit/pdf/SLVUDL6"
+  }
+]

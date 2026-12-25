@@ -1,0 +1,16 @@
+{
+  "DOCK-PD-PANEL-A4": {
+    "footprints": 37,
+    "pads": 156,
+    "assigned_unique_endpoints": 119,
+    "nets": 22,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {
+      "hole_clearance": 4,
+      "clearance": 3
+    },
+    "unconnected_items": 89,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
