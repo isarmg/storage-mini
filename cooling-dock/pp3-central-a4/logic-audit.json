@@ -1,0 +1,13 @@
+{
+  "static_no_attach_cases": 1024,
+  "gate_min_source_uA": 39,
+  "old_divider_load_uA_62V": 308.4577114427861,
+  "ov_upstream_cutoff_screen_min_max_V": [
+    53.96545962886672,
+    57.46118303259011
+  ],
+  "5V_converter_to_port_drop_budget_mOhm_at3A": 50,
+  "2FET_25C_max_mOhm_10V": 13,
+  "2FET_screen_1p6_mOhm": 20.8,
+  "note": "Logical static and nominal resistor screen only; no qualified startup, loss-of-supply, transistor, single-fault, transient or compliance proof."
+}
