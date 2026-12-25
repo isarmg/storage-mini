@@ -1,5 +1,7 @@
 # 验证状态
 
+A35继续仅摆件。 [现行主板验证](../electrical/mainboard/A35-SIDEBAND-PLACEMENT.md)：636件（旧592件及所有旧原生块保持），5925焊盘/原98网519赋网焊盘，0段/孔/区；`electrical/mainboard/verify.py` 当前校验0物理违规，415未连是清线后既有预期。A34之前的连铜及热结果仅历史。
+
 A34主板按用户要求全清线、只布局。 [当前布局验收](../electrical/mainboard/A34-UNROUTED-LAYOUT.md)：当前 `electrical/mainboard/verify.py` 核验实际板0线段/0布线孔/0填铜区、保留旧物理焊盘与网络、几何/DRC。历史电路连通验证仅追溯；A34的415未连是预期，不能用过去连通通过结果证明当前电气。
 
 `python -m unittest discover -s verification -v` 复算两类盘位的平面非重叠与圆角净空、电池占位、Z 高度、USB-C 坐标、供电算例和交付文件。E1.S 高度冲突作为显式验收门槛；测试通过不是实装通过。

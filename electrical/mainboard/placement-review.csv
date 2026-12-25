@@ -16,6 +16,46 @@ R547,B,42.0,7.2,0,1,0.5,0.42,12V_MASTER_A32,"Panasonic ERJ2RKF3012X 30.1k 1% 040
 R548,B,46.95,7.0,0.0,1,0.5,0.42,12V_MASTER_A32,Panasonic ERJ2RKF1003X 100k 1% / master PG pullup to local analog bias / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 R549,B,49.25,7.0,0.0,1,0.5,0.42,12V_MASTER_A32,Panasonic ERJ2RKF1004X 1M 1% / master PG default low if bias absent / DNP,Resistor_SMD/R_0402_1005Metric,2,land present
 TP9,B,49.2,5.2,0.0,1,1,0,12V_MASTER_A32,MASTER PGOOD monitor 5V domain only / not permission / DNP,TestPoint/TestPoint_Pad_D1.0mm,1,land present
+C800,B,-47.2,-44.6,0,1,0.5,0.55,A35_TRAY_A,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+C801,B,-53.5,-44.6,0,1,0.5,0.55,A35_TRAY_A,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+R800,B,-44.2,-38.3,0,1,0.5,0.42,A35_TRAY_A,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R801,B,-46.45,-38.3,0,1,0.5,0.42,A35_TRAY_A,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R802,B,-48.7,-38.3,0,1,0.5,0.42,A35_TRAY_A,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R803,B,-50.95,-38.3,0,1,0.5,0.42,A35_TRAY_A,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R804,B,-50.0,-36.7,0,1,0.5,0.42,A35_TRAY_A,EN default-low 100k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R805,B,-52.25,-36.7,0,1,0.5,0.42,A35_TRAY_A,READY open-drain pullup 10k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R806,B,-54.5,-36.7,0,1,0.5,0.42,A35_TRAY_A,branch SDA pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R807,B,-56.75,-36.7,0,1,0.5,0.42,A35_TRAY_A,branch SCL pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+U71,B,-47.2,-41.5,0,2.5,3,0.8,A35_TRAY_A,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,SM128_TI/TI_BQA0014A_A35,16,land present
+U74,B,-53.5,-41.5,0,5,3.1,1.1,A35_TRAY_A,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,SM128_TI/TI_DGK0008A_A35,8,land present
+C824,B,42.7,-45.6,0,1,0.5,0.55,A35_TRAY_B,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+C825,B,49.0,-45.6,0,1,0.5,0.55,A35_TRAY_B,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+R824,B,39.7,-39.3,0,1,0.5,0.42,A35_TRAY_B,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R825,B,41.95,-39.3,0,1,0.5,0.42,A35_TRAY_B,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R826,B,44.2,-39.3,0,1,0.5,0.42,A35_TRAY_B,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R827,B,46.45,-39.3,0,1,0.5,0.42,A35_TRAY_B,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R828,B,45.5,-37.7,0,1,0.5,0.42,A35_TRAY_B,EN default-low 100k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R829,B,47.75,-37.7,0,1,0.5,0.42,A35_TRAY_B,READY open-drain pullup 10k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R830,B,50.0,-37.7,0,1,0.5,0.42,A35_TRAY_B,branch SDA pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R831,B,52.25,-37.7,0,1,0.5,0.42,A35_TRAY_B,branch SCL pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+U73,B,42.7,-42.5,0,2.5,3,0.8,A35_TRAY_B,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,SM128_TI/TI_BQA0014A_A35,16,land present
+U76,B,49.0,-42.5,0,5,3.1,1.1,A35_TRAY_B,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,SM128_TI/TI_DGK0008A_A35,8,land present
+C812,B,-2.8,-46.1,0,1,0.5,0.55,A35_TRAY_C,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+C813,B,3.5,-46.1,0,1,0.5,0.55,A35_TRAY_C,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+R812,B,-5.8,-39.8,0,1,0.5,0.42,A35_TRAY_C,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R813,B,-3.55,-39.8,0,1,0.5,0.42,A35_TRAY_C,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R814,B,-1.3,-39.8,0,1,0.5,0.42,A35_TRAY_C,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R815,B,0.95,-39.8,0,1,0.5,0.42,A35_TRAY_C,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R816,B,0.0,-38.2,0,1,0.5,0.42,A35_TRAY_C,EN default-low 100k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R817,B,2.25,-38.2,0,1,0.5,0.42,A35_TRAY_C,READY open-drain pullup 10k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R818,B,4.5,-38.2,0,1,0.5,0.42,A35_TRAY_C,branch SDA pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R819,B,6.75,-38.2,0,1,0.5,0.42,A35_TRAY_C,branch SCL pullup 4.7k candidate; value not qualified / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+U72,B,-2.8,-43.0,0,2.5,3,0.8,A35_TRAY_C,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,SM128_TI/TI_BQA0014A_A35,16,land present
+U75,B,3.5,-43.0,0,5,3.1,1.1,A35_TRAY_C,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,SM128_TI/TI_DGK0008A_A35,8,land present
+C840,B,10.0,-40.5,0,1,0.5,0.55,A35_TRAY_C_QUAL,Murata GRM155R71C104KA88D / 100nF 16V X7R / DNP,SM128_A35/C0402_1005Metric_A35,2,land present
+R840,B,7.4,-36.1,0,1,0.5,0.42,A35_TRAY_C_QUAL,100k candidate / qualifier default-low / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+R841,B,12.6,-36.1,0,1,0.5,0.42,A35_TRAY_C_QUAL,100k candidate / permission default-low / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+U70,B,10.0,-38.0,0,2.4,2.15,1.1,A35_TRAY_C_QUAL,TI SN74LVC1G08DCKR / TRAY_C common power/reset qualification / DNP,SM128_A35/SOT353_SC70_5_A35,5,land present
 C452,B,-18.9,32.5,0,1,0.5,0.55,AON,33nF 10V X7R / AON soft-start,Capacitor_SMD/C_0402_1005Metric,2,land present
 R450,B,-9.0,38.0,0,1,0.5,0.5,AON,0.50 ohm 5% / AON COT ripple ESR,Resistor_SMD/R_0402_1005Metric,2,land present
 R451,B,-11.35,37.5,0,1,0.5,0.5,AON,121k 1% / AON COT frequency,Resistor_SMD/R_0402_1005Metric,2,land present
@@ -425,6 +465,10 @@ QB2,F,48.8,26.9,270,5.3,6.3,1.1,12V,"12V low side, Vgs pending / NVMFS6H848NLT1G
 U9,F,47,12,0,3.5,5.5,1,12V,TI LM5149RGYR,SM128_TI/TI_RGY0024F,28,land present
 J5,F,-48,-37.65,270,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
 J6,F,48,-32,90,8.4,9.2,2.6,12V_OUT,12V harness / outward cable exit / Molex 205338-0002 / P2 trial,Connector_Molex/Molex_Pico-Lock_205338-0002_1x02-1MP_P2.00mm_Horizontal,4,land present
+C841,F,22.65,54.0,0,1.6,0.8,0.95,A35_USB_SPR_PROTECT,Murata GRM188R71C105KA12D / 1uF 16V X7R / VPWR / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+C842,F,26.5,50.95,0,1.6,0.8,0.95,A35_USB_SPR_PROTECT,TDK C1608X7R1H224K080AB / 220nF 50V X7R / VBIAS; effective cap >=100nF TBD / DNP,SM128_A35/C0603_1608Metric_A35,2,land present
+R842,F,29.9,54.0,0,1,0.5,0.42,A35_USB_SPR_PROTECT,10k candidate / FLT open-drain pull-up / DNP,SM128_A35/R0402_1005Metric_A35,2,land present
+U77,F,26.5,54.0,0,3,3,0.8,A35_USB_SPR_PROTECT,TI TPD6S300ARUKR / right J4 5V-only CC/SBU/USB2 ESD-OVP / DNP,SM128_TI/TI_RUK0020B_A35,25,land present
 C450,F,-10.3,33.3,90,1.6,3.2,1.8,AON,Murata GRM31CR72A105KA01L / 1uF 100V X7R AON input,Capacitor_SMD/C_1206_3216Metric,2,land present
 C451,F,-9.8,39.25,0,2,1.25,1.35,AON,Murata GRM21BR660J226ME39K / 22uF 6.3V X7S AON output,Capacitor_SMD/C_0805_2012Metric,2,land present
 D1,F,-19.4,28.8,180,5.3,2.8,2.4,AON,STPS1H100A / isolated AON OR candidate,Diode_SMD/D_SMA,2,land present

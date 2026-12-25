@@ -1,6 +1,8 @@
 # Storage Mini · SM128-L50
 
-**最新主板A34：** [清除所有主板布线、全面优化摆件](electrical/mainboard/A34-UNROUTED-LAYOUT.md) · [完整正面](electrical/mainboard/renders/A34-placement-front.png) · [完整背面](electrical/mainboard/renders/A34-placement-back.png) · [完整斜视](electrical/mainboard/renders/A34-placement-iso.png) · [全板器件清单](electrical/mainboard/a34-placement-bom.csv)。删除1560线段、363布线过孔及33填铜区，现均为0；393个元件位置/角度/板面调整，69个低器件转背面。592封装/5751焊盘与既有98网519赋网焊盘原样保留。物理DRC为0违规，415未连为预期。主板仅布局，不可上电、不投板；盘板及机械不变。
+**最新主板A35：** [补齐三层盘板复位/管理边带、右USB-C端口保护候选布局](electrical/mainboard/A35-SIDEBAND-PLACEMENT.md) · [正面](electrical/mainboard/renders/A35-placement-front.png) · [背面](electrical/mainboard/renders/A35-placement-back.png) · [斜视](electrical/mainboard/renders/A35-placement-iso.png) · [完整器件清单](electrical/mainboard/a35-placement-bom.csv)。新增44个物理候选（8芯片/9电容/27电阻；正4背40），共636封装/5925焊盘、原592件及98网/519赋网焊盘不变，0走线/0布线孔/0铜区；实板DRC 0违规/415预期未连，装配名义无干涉。仅摆件，不可投板/通电。
+
+**历史主板A34：** [清除所有主板布线、全面优化摆件](electrical/mainboard/A34-UNROUTED-LAYOUT.md) · [完整正面](electrical/mainboard/renders/A34-placement-front.png) · [完整背面](electrical/mainboard/renders/A34-placement-back.png) · [完整斜视](electrical/mainboard/renders/A34-placement-iso.png) · [全板器件清单](electrical/mainboard/a34-placement-bom.csv)。删除1560线段、363布线过孔及33填铜区，现均为0；393个元件位置/角度/板面调整，69个低器件转背面。592封装/5751焊盘与既有98网519赋网焊盘原样保留。物理DRC为0违规，415未连为预期。主板仅布局，不可上电、不投板；盘板及机械不变。
 
 **历史主板A33：** [仅器件布局，正反面新增79件](electrical/mainboard/A33-PLACEMENT.md) · [完整正面](electrical/mainboard/renders/A33-placement-front.png) · [完整背面](electrical/mainboard/renders/A33-placement-back.png) · [完整斜视](electrical/mainboard/renders/A33-placement-iso.png)。592封装；原1923铜对象、33区及513旧封装保持原样。DNP摆件视图不是实装或电气完成。
 

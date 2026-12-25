@@ -1,0 +1,12 @@
+{
+  "source": "A34 native no-copper baseline + deterministic A35 UUID generator + frozen 44-part rows + linked exact vendor footprints",
+  "source_a34_sha256": "35cdad9229b288c2e945521464905d60c7e093b170c7174a351faa46c522ea8c",
+  "byte_identical_reconstruction": {
+    "SM128-mainboard.kicad_pcb": "4394e728b84de5334e46fd8c0431c37ba45805290a3d03def14e408973708520",
+    "placement.json": "9accf028c4b0a540288d843c003e2698e081c1e2de3ad22272e0f8de66ed9202",
+    "placement-review.csv": "aee917dee4dfa76cb705d27b5b7ba680d8743c639efcb2728b5a1278a6ea9dd5"
+  },
+  "tracks": 0,
+  "routing_vias": 0,
+  "zones": 0
+}

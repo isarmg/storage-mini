@@ -1,6 +1,6 @@
 {
   "platform": "SM128-L50",
-  "status": "hx470_p7_a34_mainboard_placement_only_unrouted",
+  "status": "hx470_p7_a35_mainboard_placement_only_unrouted",
   "outer_mm": [
     128,
     128,
@@ -87,7 +87,7 @@
       "dnp": true,
       "paste": false
     },
-    "pcb_placement_revision": "HX470-P7-A34-UNROUTED",
+    "pcb_placement_revision": "HX470-P7-A35-UNROUTED",
     "mainboard_routing": {"segments": 0, "vias": 0, "zones": 0, "net_names_retained": 98, "assigned_pad_objects_retained": 519, "unconnected_expected": 415, "routing_complete": false},
     "pcb_nominal_size_mm": [
       122,

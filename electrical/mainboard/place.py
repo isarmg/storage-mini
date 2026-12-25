@@ -1,12 +1,12 @@
 #!/usr/bin/python3
-"""A34 unrouted component placement source. No routing/fill generator is imported."""
+"""A35 unrouted component placement source. No routing/fill generator is imported."""
 from pathlib import Path
 import argparse,json,pcbnew as p
 from hx_placement import inventory
 H=Path(__file__).resolve().parent
 FIXED=set('U1 U21 U22 U23 U24 U26 J1 J2 J3 J4 J5 J6 J7 J8 J9 H1 H2 H3 H4 U27 U28 U56'.split())
 def xy(x,y):return p.VECTOR2I(round((x+75)*1e6),round((y+75)*1e6))
-def generate(output):
+def generate(output,a34_only=False):
     board=p.LoadBoard(str(H/'A34-native-placement-template.kicad_pcb'))
     assert not list(board.GetTracks()) and not list(board.Zones())
     meta=json.loads((H/'a34-template-placement.json').read_text())
@@ -30,11 +30,17 @@ def generate(output):
     assert sum(pad.GetNetCode()>0 for f in refs.values() for pad in f.Pads())==519
     meta['revision']='HX470-P7-A34-UNROUTED'
     meta['mainboard_routing']={'segments':0,'vias':0,'zones':0,'assigned_pad_objects':519,'net_count':98,'status':'placement_only_no_routing'}
+    if not a34_only:
+        from placement_a35 import apply
+        apply(board,meta['components'])
+        assert not list(board.GetTracks()) and not list(board.Zones())
+        assert sum(pad.GetNetCode()>0 for f in board.GetFootprints() for pad in f.Pads())==519
+        meta['revision']='HX470-P7-A35-UNROUTED'
     output.mkdir(parents=True,exist_ok=True)
     p.SaveBoard(str(output/'SM128-mainboard.kicad_pcb'),board)
     (output/'placement.json').write_text(json.dumps(meta,indent=2)+'\n')
     inventory(output,meta['components'])
-    print('592 footprints, 5751 pad objects, 98 retained net names, 519 assigned pad objects, 0 segments / 0 vias / 0 zones')
+    print(f'{len(list(board.GetFootprints()))} footprints, {sum(len(list(f.Pads())) for f in board.GetFootprints())} pad objects, 98 retained net names, 519 assigned pad objects, 0 segments / 0 vias / 0 zones')
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=H)
-    generate(parser.parse_args().output)
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=H);parser.add_argument('--a34-only',action='store_true')
+    args=parser.parse_args();generate(args.output,args.a34_only)

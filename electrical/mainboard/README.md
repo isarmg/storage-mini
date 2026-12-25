@@ -1,4 +1,8 @@
-# A34 现行无布线主板元器件布局
+# A35 现行无布线主板 · 三层复位/边带和USB保护候选
+
+[完整说明和原厂出处](A35-SIDEBAND-PLACEMENT.md) · [正面](renders/A35-placement-front.png) · [背面](renders/A35-placement-back.png) · [斜视](renders/A35-placement-iso.png) · [完整BOM](a35-placement-bom.csv)。新增44件，全部DNP、未赋网且不进入生产输出；原592封装、所有旧网络/板框/接口位置和原生非封装块逐字不变。共636封装（183正/453背）、5925焊盘；0段/0布线孔/0铜区。真实DRC 0/415预期未连。现行复现 `place.py --output /tmp/a35-rebuild`，现行校验 `verify.py`。历史A34源可用 `place.py --a34-only --output /tmp/a34-rebuild` 重建，A34校验结果保留为历史。
+
+# A34 历史无布线主板元器件布局
 
 [完整说明](A34-UNROUTED-LAYOUT.md) · [完整正面](renders/A34-placement-front.png) · [完整背面](renders/A34-placement-back.png) · [完整斜视](renders/A34-placement-iso.png) · [全板BOM](a34-placement-bom.csv) · [变更坐标](a34-placement-delta.csv) · [实际验证](a34-layout-validation.json)。共592封装（179正/413背），5751焊盘，原98网、519赋网焊盘及UUID全部保留。删除1560线段、363布线过孔、33填铜区。现主板为0线段/0布线孔/0填铜区，物理DRC 0、415未连是预期。仅主板摆件，不投板不通电。历史所有布线说明不是当前状态。
 
