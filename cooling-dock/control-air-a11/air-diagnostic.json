@@ -1,0 +1,22 @@
+{
+  "all_single_bit_corruptions_rejected": 48,
+  "bus_Rmax_ohm": 4935.0,
+  "bus_assumed_r_nom_ohm": 4700,
+  "bus_assumed_tolerance": 0.05,
+  "checksum_reference": "BEEF:92",
+  "fast_400k_Cmax_pf": 71.7460487017525,
+  "heater_disabled": true,
+  "humidity_display_clamps": true,
+  "invalid_lengths_rejected": 4,
+  "max_pullup_current_mA": 0.8062709966405375,
+  "nack_stale_early_rejected": 3,
+  "one_bus_plus_sensor_mA": 2.112541993281075,
+  "one_sensor_measurement_current_max_mA": 0.5,
+  "sample": {
+    "rh_display_percent": 59.80453192950331,
+    "rh_raw_percent": 59.80453192950331,
+    "t_C": 25.0
+  },
+  "standard_100k_Cmax_pf": 239.1534956725083,
+  "synthetic_state_combinations_all_actuators_false": 8
+}
