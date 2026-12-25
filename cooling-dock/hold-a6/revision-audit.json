@@ -1,0 +1,174 @@
+{
+  "all_DNP": true,
+  "central_A5_JP301_DNP_unchanged": true,
+  "central_discharge_R_Q_unchanged": true,
+  "changed_original_endpoints": {
+    "C611": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "C612": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "C613": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "C614": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "C615": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "C616": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "R601": {
+      "2": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    },
+    "R612": {
+      "1": [
+        "HOLD_12V",
+        "HOLD_RESERVOIR"
+      ]
+    }
+  },
+  "moved_original_refs": {
+    "C611": [
+      [
+        41.5,
+        182
+      ],
+      [
+        41.5,
+        182.5
+      ]
+    ],
+    "C612": [
+      [
+        54.5,
+        182
+      ],
+      [
+        54.0,
+        182.5
+      ]
+    ],
+    "C801": [
+      [
+        71,
+        179.7
+      ],
+      [
+        71,
+        178.3
+      ]
+    ],
+    "Q801": [
+      [
+        74.5,
+        184.5
+      ],
+      [
+        74.95,
+        184.5
+      ]
+    ],
+    "TP604": [
+      [
+        64.5,
+        181
+      ],
+      [
+        64.5,
+        179.0
+      ]
+    ],
+    "TP605": [
+      [
+        64.5,
+        185
+      ],
+      [
+        61.5,
+        179.0
+      ]
+    ],
+    "TP610": [
+      [
+        63,
+        190
+      ],
+      [
+        58.5,
+        190.75
+      ]
+    ],
+    "TP801": [
+      [
+        69.3,
+        186
+      ],
+      [
+        74.0,
+        180.0
+      ]
+    ],
+    "TP802": [
+      [
+        69.5,
+        192
+      ],
+      [
+        72.5,
+        193.25
+      ]
+    ],
+    "TP807": [
+      [
+        69.3,
+        182.5
+      ],
+      [
+        68.0,
+        179.25
+      ]
+    ]
+  },
+  "new_refs": [
+    "C617",
+    "D602",
+    "D603"
+  ],
+  "old_footprints": 98,
+  "old_footprints_and_pad_UUIDs_preserved_except_seven_real_replacements": 91,
+  "release": false,
+  "replacement_refs": [
+    "C611",
+    "C612",
+    "C613",
+    "C614",
+    "C615",
+    "C616",
+    "D601"
+  ]
+}

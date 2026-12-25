@@ -1,0 +1,13 @@
+{
+  "DOCK-AUX-HOLD-A6": {
+    "footprints": 101,
+    "pads": 269,
+    "assigned_unique_endpoints": 235,
+    "nets": 40,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 195,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
