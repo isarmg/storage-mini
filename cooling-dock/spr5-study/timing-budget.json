@@ -1,0 +1,236 @@
+{
+  "discharge_resistor_nom_ohm": 1020,
+  "worst_model_ohm": 1040.2,
+  "initial_each_resistor_W": 0.6375000000000001,
+  "initial_charge_A": 0.36363636363636365,
+  "initial_charge_R_W": 4.363636363636363,
+  "hold_gate_min_V": 5.2,
+  "hold": [
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.023465219999999995,
+      "hold_s": 0.7821739999999998,
+      "max_discharge_cap_uF": 180.97505573480177
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.023465219999999995,
+      "hold_s": 0.3910869999999999,
+      "max_discharge_cap_uF": 90.48752786740089
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.023465219999999995,
+      "hold_s": 0.23465219999999995,
+      "max_discharge_cap_uF": 54.29251672044053
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.023465219999999995,
+      "hold_s": 0.11732609999999997,
+      "max_discharge_cap_uF": 27.146258360220266
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.026496719999999994,
+      "hold_s": 0.8832239999999999,
+      "max_discharge_cap_uF": 204.35544089462778
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.026496719999999994,
+      "hold_s": 0.44161199999999995,
+      "max_discharge_cap_uF": 102.17772044731389
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.026496719999999994,
+      "hold_s": 0.2649671999999999,
+      "max_discharge_cap_uF": 61.30663226838832
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.026496719999999994,
+      "hold_s": 0.13248359999999995,
+      "max_discharge_cap_uF": 30.65331613419416
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.029669219999999996,
+      "hold_s": 0.9889739999999999,
+      "max_discharge_cap_uF": 228.82328582932936
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.029669219999999996,
+      "hold_s": 0.49448699999999995,
+      "max_discharge_cap_uF": 114.41164291466468
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.029669219999999996,
+      "hold_s": 0.29669219999999996,
+      "max_discharge_cap_uF": 68.64698574879881
+    },
+    {
+      "cap_fraction": 0.6,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.029669219999999996,
+      "hold_s": 0.14834609999999998,
+      "max_discharge_cap_uF": 34.323492874399406
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.03128696,
+      "hold_s": 1.0428986666666669,
+      "max_discharge_cap_uF": 241.30007431306913
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.03128696,
+      "hold_s": 0.5214493333333334,
+      "max_discharge_cap_uF": 120.65003715653457
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.03128696,
+      "hold_s": 0.3128696,
+      "max_discharge_cap_uF": 72.39002229392072
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 10.5,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.03128696,
+      "hold_s": 0.1564348,
+      "max_discharge_cap_uF": 36.19501114696036
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.03532896,
+      "hold_s": 1.177632,
+      "max_discharge_cap_uF": 272.47392119283705
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.03532896,
+      "hold_s": 0.588816,
+      "max_discharge_cap_uF": 136.23696059641853
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.03532896,
+      "hold_s": 0.3532896,
+      "max_discharge_cap_uF": 81.74217635785111
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.0,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.03532896,
+      "hold_s": 0.1766448,
+      "max_discharge_cap_uF": 40.871088178925554
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.03,
+      "energy_J": 0.039558960000000004,
+      "hold_s": 1.3186320000000002,
+      "max_discharge_cap_uF": 305.0977144391059
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.06,
+      "energy_J": 0.039558960000000004,
+      "hold_s": 0.6593160000000001,
+      "max_discharge_cap_uF": 152.54885721955296
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.1,
+      "energy_J": 0.039558960000000004,
+      "hold_s": 0.39558960000000004,
+      "max_discharge_cap_uF": 91.52931433173177
+    },
+    {
+      "cap_fraction": 0.8,
+      "vstart_V": 11.5,
+      "total_cap_input_power_W": 0.2,
+      "energy_J": 0.039558960000000004,
+      "hold_s": 0.19779480000000002,
+      "max_discharge_cap_uF": 45.764657165865884
+    }
+  ],
+  "discharge": [
+    {
+      "C_uF": 10,
+      "t_to_24V_s": 0.007840734288319107,
+      "t_to_0p8V_s": 0.04321998945236885
+    },
+    {
+      "C_uF": 22,
+      "t_to_24V_s": 0.017249615434302035,
+      "t_to_0p8V_s": 0.09508397679521147
+    },
+    {
+      "C_uF": 47,
+      "t_to_24V_s": 0.0368514511550998,
+      "t_to_0p8V_s": 0.20313395042613358
+    },
+    {
+      "C_uF": 100,
+      "t_to_24V_s": 0.07840734288319107,
+      "t_to_0p8V_s": 0.4321998945236885
+    },
+    {
+      "C_uF": 220,
+      "t_to_24V_s": 0.17249615434302035,
+      "t_to_0p8V_s": 0.9508397679521147
+    }
+  ],
+  "notes": [
+    "Cap fraction 0.6 sensitivity vs initial capacitor tolerance -20%; ESR, aging and temperature not known; use actual measured rail load.",
+    "Effective power includes converter loss, comparators, PD IC and gate drive; not 3.3V output power.",
+    "10 ohm MOSFET high model conditional on >4.5V gate; below 5.2V reservoir the model no longer applies.",
+    "No external source connected. 51V to 0.8V is resistor-capacitor model only, no certified protocol timing or switch SOA.",
+    "Actual capacitor bank charge resistor pulse and brownout order, command and mutual exclusion unresolved."
+  ]
+}
