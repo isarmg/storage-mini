@@ -1,0 +1,3 @@
+J118 counts [0, 0, 0] closest []
+J119 counts [9, 0, 0] closest []
+pairs

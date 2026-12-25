@@ -1,0 +1,70 @@
+{
+  "connectors": {
+    "J118": {
+      "combined_top_body_and_full_insertion": {
+        "envelope": [
+          73.0,
+          100.05,
+          13.6,
+          85.0,
+          104.7,
+          28.35
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "old_side_plug": {
+        "envelope": [
+          74.0,
+          105.225,
+          13.6,
+          84.0,
+          110.925,
+          17.75
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {
+          "R121": 0.94545,
+          "U104": 16.480875
+        }
+      }
+    },
+    "J119": {
+      "combined_top_body_and_full_insertion": {
+        "envelope": [
+          62.5,
+          115.05,
+          13.6,
+          69.5,
+          119.7,
+          28.35
+        ],
+        "native_hits": {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 81.206976
+        },
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "old_side_plug": {
+        "envelope": [
+          63.5,
+          108.825,
+          13.6,
+          68.5,
+          114.525,
+          17.75
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {
+          "U101": 16.88592
+        }
+      }
+    }
+  },
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_solids": 93,
+  "source": "JST eGH pp2-3 actual nominal dimensions; vendor STEP fetch returned403; no production stroke, bend radius/tolerance or human access proof"
+}

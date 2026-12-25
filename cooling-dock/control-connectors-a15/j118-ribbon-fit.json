@@ -1,0 +1,43 @@
+{
+  "after_bend_straight_mm": 5,
+  "centerline_bend_radius_mm": 5,
+  "hypothetical_ribbon_thickness_mm": 1.1,
+  "hypothetical_ribbon_width_mm": 9,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_solids": 93,
+  "options": {
+    "fully_mated_minus_Y": {
+      "native_hits": [
+        {}
+      ],
+      "other_board_hits": [
+        {}
+      ],
+      "same_board_hits": [
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        127.254418
+      ]
+    },
+    "unseated_full_housing_minus_Y": {
+      "native_hits": [
+        {}
+      ],
+      "other_board_hits": [
+        {}
+      ],
+      "same_board_hits": [
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        127.254418
+      ]
+    }
+  },
+  "wire_exit_positions_nominal_not_vendor_confirmed": true,
+  "wire_exit_y_global": 102.375,
+  "x_wire_centres_global": [
+    79
+  ]
+}

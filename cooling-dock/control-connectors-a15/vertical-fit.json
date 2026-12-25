@@ -1,0 +1,292 @@
+{
+  "connectors": {
+    "J118": {
+      "native_upward_thin_ray_witnesses": [
+        [
+          73.85,
+          100.14999999999999,
+          [
+            [
+              34.23597,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          73.85,
+          104.60000000000001,
+          [
+            [
+              30.511559,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          84.15,
+          100.14999999999999,
+          [
+            [
+              34.23597,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          84.15,
+          104.60000000000001,
+          [
+            [
+              30.511559,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          79,
+          102,
+          [
+            [
+              32.496585,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ]
+      ],
+      "old_side_plug": {
+        "envelope": [
+          74.0,
+          105.225,
+          13.6,
+          84.0,
+          110.925,
+          17.75
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {
+          "R121": 0.94545,
+          "U104": 16.480875
+        }
+      },
+      "top_full_unseated_housing": {
+        "envelope": [
+          74.0,
+          100.3,
+          17.65,
+          84.0,
+          104.45,
+          23.35
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_header_body": {
+        "envelope": [
+          73.0,
+          100.25,
+          13.6,
+          85.0,
+          104.5,
+          17.65
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_initial_axial_wire_corridor": {
+        "envelope": [
+          73.75,
+          100.05,
+          23.35,
+          84.25,
+          104.7,
+          28.35
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_seated_exposed_housing": {
+        "envelope": [
+          74.0,
+          100.3,
+          17.65,
+          84.0,
+          104.45,
+          20.9
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      }
+    },
+    "J119": {
+      "native_upward_thin_ray_witnesses": [
+        [
+          63.35,
+          115.14999999999999,
+          [
+            [
+              26.15459,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          63.35,
+          119.60000000000001,
+          [
+            [
+              25.663506,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          68.65,
+          115.14999999999999,
+          [
+            [
+              26.15459,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          68.65,
+          119.60000000000001,
+          [
+            [
+              25.663506,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ],
+        [
+          66,
+          117.75,
+          [
+            [
+              25.781267,
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE"
+            ],
+            [
+              97.0,
+              "TOP_SSD_CONTACT"
+            ]
+          ]
+        ]
+      ],
+      "old_side_plug": {
+        "envelope": [
+          63.5,
+          108.825,
+          13.6,
+          68.5,
+          114.525,
+          17.75
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {
+          "U101": 16.88592
+        }
+      },
+      "top_full_unseated_housing": {
+        "envelope": [
+          63.5,
+          115.3,
+          17.65,
+          68.5,
+          119.45,
+          23.35
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_header_body": {
+        "envelope": [
+          62.5,
+          115.25,
+          13.6,
+          69.5,
+          119.5,
+          17.65
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_initial_axial_wire_corridor": {
+        "envelope": [
+          63.25,
+          115.05,
+          23.35,
+          68.75,
+          119.7,
+          28.35
+        ],
+        "native_hits": {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 63.805481
+        },
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "top_seated_exposed_housing": {
+        "envelope": [
+          63.5,
+          115.3,
+          17.65,
+          68.5,
+          119.45,
+          20.9
+        ],
+        "native_hits": {},
+        "other_board_hits": {},
+        "same_board_hits": {}
+      }
+    }
+  },
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_solids": 93,
+  "source": "JST eGH pp2-3 actual nominal dimensions; vendor STEP fetch returned403; no production stroke, bend radius/tolerance or human access proof"
+}
