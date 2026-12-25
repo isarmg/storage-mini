@@ -1,0 +1,55 @@
+{
+  "moved_body_boxes": {
+    "J119": [
+      61.875,
+      114.525,
+      13.6,
+      70.125,
+      120.975,
+      17.85
+    ],
+    "U101": [
+      64.345,
+      105.595,
+      13.6,
+      72.655,
+      113.905,
+      14.4
+    ]
+  },
+  "moved_body_native_collisions": {},
+  "moved_body_other_board_collisions": {},
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "note": "GHR-03V-S actual 5.00x5.70x4.15mm body envelope conservatively wholly outside side header at board surface; engagement depth, z, stroke, hand access and cable bend unresolved. Nominal component-body fit only; not production fit.",
+  "plug_body_conservative_hits_new": {
+    "U101": 16.88592
+  },
+  "plug_body_conservative_hits_old": {
+    "U101": 20.32
+  },
+  "plug_envelope_new": [
+    63.5,
+    108.825,
+    13.6,
+    68.5,
+    114.525,
+    17.75
+  ],
+  "plug_envelope_old": [
+    63.5,
+    108.075,
+    13.6,
+    68.5,
+    113.775,
+    17.75
+  ],
+  "plug_native_and_other_boards_new": [
+    {},
+    {}
+  ],
+  "plug_native_and_other_boards_old": [
+    {},
+    {}
+  ]
+}

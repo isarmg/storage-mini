@@ -1,0 +1,135 @@
+{
+  "all_DNP": true,
+  "all_original_uuids_and_pads_nets_preserved": true,
+  "copper_object_counts_by_net": {
+    "CTRL_3V3": 24,
+    "CTRL_SWCLK": 12,
+    "CTRL_SWDIO": 10,
+    "GND": 34
+  },
+  "footprints": 289,
+  "high_pad_projected_screen_count": 141,
+  "maximum_screen_note": "Geometric x-y projection against listed floating/high pad bounding boxes, not board isolation qualification or full voltage-domain audit.",
+  "minimum_projected_high_pad_edge_clearance_mm": [
+    1.025,
+    "CTRL_3V3",
+    "F.Cu",
+    [
+      25.62,
+      25.35
+    ],
+    [
+      28.6,
+      25.35
+    ],
+    "C508",
+    "1",
+    "GATE_MON_ISO5"
+  ],
+  "missing_pair_descriptions_added_count": 25,
+  "missing_pair_descriptions_removed_count": 25,
+  "moves_mm": {
+    "J119": [
+      0.0,
+      0.75
+    ],
+    "U101": [
+      1.5,
+      0.75
+    ]
+  },
+  "native_connected_groups": {
+    "J102.1": [
+      [
+        "C101",
+        "1"
+      ],
+      [
+        "C102",
+        "1"
+      ],
+      [
+        "C103",
+        "1"
+      ],
+      [
+        "J101",
+        "1"
+      ],
+      [
+        "J102",
+        "1"
+      ],
+      [
+        "U101",
+        "4"
+      ],
+      [
+        "U101",
+        "5"
+      ],
+      [
+        "U101",
+        "6"
+      ]
+    ],
+    "J102.2": [
+      [
+        "J102",
+        "2"
+      ],
+      [
+        "U101",
+        "35"
+      ]
+    ],
+    "J102.3": [
+      [
+        "J102",
+        "3"
+      ],
+      [
+        "U101",
+        "36"
+      ]
+    ],
+    "J102.4": [
+      [
+        "C101",
+        "2"
+      ],
+      [
+        "C102",
+        "2"
+      ],
+      [
+        "C103",
+        "2"
+      ],
+      [
+        "J101",
+        "2"
+      ],
+      [
+        "J102",
+        "4"
+      ],
+      [
+        "U101",
+        "49"
+      ],
+      [
+        "U101",
+        "7"
+      ]
+    ]
+  },
+  "outline_exact": true,
+  "pads": 931,
+  "physical_drc_violations": 0,
+  "tracks": 66,
+  "unconnected_after": 499,
+  "unconnected_before": 499,
+  "vias": 14,
+  "zones": 0
+}
