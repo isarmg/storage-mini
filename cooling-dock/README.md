@@ -7,6 +7,8 @@
 
 **[PD EPR 供电输出 A1 三板布局（未放行）](pd-source-study/README.md)** · [75×55 功率板](pd-source-study/DOCK-PD-POWER-A1-iso.png) · [26×10.5 USB-C 面板](pd-source-study/DOCK-PD-PANEL-A1-iso.png) · [24×16 辅助电源](pd-source-study/DOCK-AUX-3V3-A1-iso.png)。保留原开口和92mm壳体；最大240W为目标，三板均未布线、全部DNP，功率路径未闭合。600W档须实证风量及温度；禁止未经验证的并发及上电。
 
+**[独立48→12V辅助电源](aux48-study/README.md)** · [PCB渲染](aux48-study/DOCK-AUX-48-12-A1-iso.png)；**[PD A2启动及单向反灌阻断研究](pd-source-a2/README.md)** · [接口板背面](pd-source-a2/DOCK-PD-PANEL-A2-back.png) · [单向防反灌板](pd-source-a2/guard/DOCK-PD-REVERSE-GUARD-A1-iso.png)。不再依赖CN2的候选辅助链路，增加SPR旁路及独立方向保护；仍缺实际5V/3A来源、VBUS双向断开与放电，未布线、禁止投板上电。
+
 **[现行 200×200×92mm G4 · Ø1.5 / 40排 · 内侧相切无脚垫](DOCK-G4-92MM-15MM-40-ROWS.md)** · [原生精确CAD XBF.xz](cad/studies/studio-dock-g4-tangent-15mm-40rows-study.xbf.xz)。实际5348孔、93有效实体；相切STEP交换限制及未放行事项见报告。
 
 **[现行共享气路几何与条件阻力复核](DOCK-G4-92MM-SHARED-AIRFLOW-REVIEW.md)** · [原生几何/条件压力JSON](reports/studio-dock-g4-shared-airflow-geometry.json)。真实框外旁路、铜翅格间面积、PSU原厂23CFM方向/公差；不改原生CAD、不报告虚构工作点。

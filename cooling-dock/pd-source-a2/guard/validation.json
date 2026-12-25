@@ -1,0 +1,13 @@
+{
+  "DOCK-PD-REVERSE-GUARD-A1": {
+    "footprints": 10,
+    "pads": 26,
+    "assigned_unique_endpoints": 24,
+    "nets": 5,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 19,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}

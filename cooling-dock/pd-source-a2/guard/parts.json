@@ -1,0 +1,186 @@
+[
+  {
+    "ref": "U1",
+    "value": "LTC4359IMS8#PBF",
+    "footprint": "Package_SO:MSOP-8_3x3mm_P0.65mm",
+    "x": 12,
+    "y": 10,
+    "angle": 0,
+    "w": 5.1,
+    "d": 3.2,
+    "h": 1.1,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "GATE",
+      "2": "LOP_BUS_INPUT",
+      "4": "LOP_BUS_INPUT",
+      "5": "LOP_BUS_INPUT",
+      "6": "VSS",
+      "8": "DCDC_BATT_ISOLATED"
+    },
+    "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4359.pdf"
+  },
+  {
+    "ref": "Q1",
+    "value": "FDMS86101 100V Power56",
+    "footprint": "Package_SO:ONSemi_SO-8FL_488AA",
+    "x": 14,
+    "y": 4.5,
+    "angle": 0,
+    "w": 6.3,
+    "d": 5.2,
+    "h": 1.2,
+    "height": 1.2,
+    "dnp": true,
+    "pins": {
+      "1": "LOP_BUS_INPUT",
+      "2": "LOP_BUS_INPUT",
+      "3": "LOP_BUS_INPUT",
+      "4": "GATE",
+      "5": "DCDC_BATT_ISOLATED"
+    },
+    "source": "https://www.onsemi.com/pdf/datasheet/fdms86101-d.pdf"
+  },
+  {
+    "ref": "D1",
+    "value": "SMAT70A reference transient clamp, availability/energy TBD",
+    "footprint": "Diode_SMD:D_SMA",
+    "x": 4.5,
+    "y": 8.5,
+    "angle": 0,
+    "w": 5.3,
+    "d": 2.8,
+    "h": 2.3,
+    "height": 2.3,
+    "dnp": true,
+    "pins": {
+      "1": "LOP_BUS_INPUT",
+      "2": "VSS"
+    },
+    "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4359.pdf"
+  },
+  {
+    "ref": "D2",
+    "value": "DDZ9699T-7 12V gate clamp",
+    "footprint": "Diode_SMD:D_SOD-523",
+    "x": 17,
+    "y": 9,
+    "angle": 0,
+    "w": 1.65,
+    "d": 0.85,
+    "h": 0.8,
+    "height": 0.8,
+    "dnp": true,
+    "pins": {
+      "1": "GATE",
+      "2": "LOP_BUS_INPUT"
+    },
+    "source": "https://www.diodes.com/part/view/DDZ9699T"
+  },
+  {
+    "ref": "D3",
+    "value": "SMAT70A reference differential clamp, availability/energy TBD",
+    "footprint": "Diode_SMD:D_SMA",
+    "x": 22,
+    "y": 4.5,
+    "angle": 0,
+    "w": 5.3,
+    "d": 2.8,
+    "h": 2.3,
+    "height": 2.3,
+    "dnp": true,
+    "pins": {
+      "1": "DCDC_BATT_ISOLATED",
+      "2": "LOP_BUS_INPUT"
+    },
+    "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4359.pdf"
+  },
+  {
+    "ref": "R1",
+    "value": "1k VSS reference protection resistor",
+    "footprint": "Resistor_SMD:R_1206_3216Metric",
+    "x": 12,
+    "y": 13.5,
+    "angle": 0,
+    "w": 3.2,
+    "d": 1.6,
+    "h": 0.8,
+    "height": 0.8,
+    "dnp": true,
+    "pins": {
+      "1": "VSS",
+      "2": "GND"
+    },
+    "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4359.pdf"
+  },
+  {
+    "ref": "C1",
+    "value": "47nF 100V C0G/X7R candidate",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 20.5,
+    "y": 10,
+    "angle": 0,
+    "w": 2,
+    "d": 1.25,
+    "h": 1.25,
+    "height": 1.25,
+    "dnp": true,
+    "pins": {
+      "1": "DCDC_BATT_ISOLATED",
+      "2": "VSS"
+    },
+    "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4359.pdf"
+  },
+  {
+    "ref": "TP1",
+    "value": "Harness land occupancy only: full-load ampacity TBD",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 4,
+    "y": 3.5,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "LOP_BUS_INPUT"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP2",
+    "value": "Harness land occupancy only: full-load ampacity TBD",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 24,
+    "y": 12.5,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "DCDC_BATT_ISOLATED"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP3",
+    "value": "Harness land occupancy only: full-load ampacity TBD",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 4,
+    "y": 13.5,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "GND"
+    },
+    "source": ""
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "DOCK-AUX-48-12-A1": {
+    "footprints": 19,
+    "pads": 46,
+    "assigned_unique_endpoints": 40,
+    "nets": 9,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 31,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}

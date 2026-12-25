@@ -1,0 +1,474 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T03:11:41",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "DOCK-PD-REVERSE-GUARD-A1.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GATE] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 6.405
+                    },
+                    "uuid": "6260a6eb-fddb-46ad-ab26-a048f0ec8281"
+                },
+                {
+                    "description": "Pad 1 [GATE] of U1 on F.Cu",
+                    "pos": {
+                        "x": 9.8875,
+                        "y": 9.025
+                    },
+                    "uuid": "45468855-6065-4272-9a7a-1f17b4e91fcb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GATE] of D2 on F.Cu",
+                    "pos": {
+                        "x": 16.3,
+                        "y": 9.0
+                    },
+                    "uuid": "2704075c-440b-4234-9427-b83a18a2d89e"
+                },
+                {
+                    "description": "Pad 4 [GATE] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 6.405
+                    },
+                    "uuid": "6260a6eb-fddb-46ad-ab26-a048f0ec8281"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [LOP_BUS_INPUT] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 3.5
+                    },
+                    "uuid": "9aa73527-9868-4b79-957c-613129853c51"
+                },
+                {
+                    "description": "Pad 1 [LOP_BUS_INPUT] of D1 on F.Cu",
+                    "pos": {
+                        "x": 2.5,
+                        "y": 8.5
+                    },
+                    "uuid": "a7e8ba37-c7d2-4e94-98ed-43159a5b5747"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 9.8875,
+                        "y": 9.675
+                    },
+                    "uuid": "adb1bac0-9d8b-4dcf-8dab-cfcc11b43957"
+                },
+                {
+                    "description": "Pad 4 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 9.8875,
+                        "y": 10.975
+                    },
+                    "uuid": "5cd33c96-9d73-4c66-a9cb-702629843d36"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 9.8875,
+                        "y": 10.975
+                    },
+                    "uuid": "5cd33c96-9d73-4c66-a9cb-702629843d36"
+                },
+                {
+                    "description": "Pad 5 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 14.1125,
+                        "y": 10.975
+                    },
+                    "uuid": "f858eee3-e0a7-4678-9a26-4e95bdd352b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 3.865
+                    },
+                    "uuid": "7a9e5a7a-b691-4c87-9640-678d5d98b640"
+                },
+                {
+                    "description": "Pad 1 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 2.595
+                    },
+                    "uuid": "169e533f-8968-4271-80a1-e53efb05977a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 3.865
+                    },
+                    "uuid": "7a9e5a7a-b691-4c87-9640-678d5d98b640"
+                },
+                {
+                    "description": "Pad 1 [LOP_BUS_INPUT] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 3.5
+                    },
+                    "uuid": "9aa73527-9868-4b79-957c-613129853c51"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 5.135
+                    },
+                    "uuid": "d00a2d07-172f-4c93-a02b-94a8d7ec9d66"
+                },
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 3.865
+                    },
+                    "uuid": "7a9e5a7a-b691-4c87-9640-678d5d98b640"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [LOP_BUS_INPUT] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 11.25275,
+                        "y": 5.135
+                    },
+                    "uuid": "d00a2d07-172f-4c93-a02b-94a8d7ec9d66"
+                },
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 9.8875,
+                        "y": 9.675
+                    },
+                    "uuid": "adb1bac0-9d8b-4dcf-8dab-cfcc11b43957"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [LOP_BUS_INPUT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 14.1125,
+                        "y": 10.975
+                    },
+                    "uuid": "f858eee3-e0a7-4678-9a26-4e95bdd352b5"
+                },
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of D2 on F.Cu",
+                    "pos": {
+                        "x": 17.7,
+                        "y": 9.0
+                    },
+                    "uuid": "0b231c3c-4051-446d-a8a5-269b5bedd2a7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of D2 on F.Cu",
+                    "pos": {
+                        "x": 17.7,
+                        "y": 9.0
+                    },
+                    "uuid": "0b231c3c-4051-446d-a8a5-269b5bedd2a7"
+                },
+                {
+                    "description": "Pad 2 [LOP_BUS_INPUT] of D3 on F.Cu",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 4.5
+                    },
+                    "uuid": "0bcfbc03-82c0-4457-a677-6e87f4c00a98"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [DCDC_BATT_ISOLATED] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 14.745,
+                        "y": 4.5
+                    },
+                    "uuid": "48087e25-eff5-4323-8264-7f1c1f0d752f"
+                },
+                {
+                    "description": "Pad 8 [DCDC_BATT_ISOLATED] of U1 on F.Cu",
+                    "pos": {
+                        "x": 14.1125,
+                        "y": 9.025
+                    },
+                    "uuid": "915a6e31-0b94-46a8-b8fe-6212c2a3e824"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DCDC_BATT_ISOLATED] of C1 on F.Cu",
+                    "pos": {
+                        "x": 19.55,
+                        "y": 10.0
+                    },
+                    "uuid": "5c9259a7-5800-4f66-9eea-39f0f9b73b87"
+                },
+                {
+                    "description": "Pad 1 [DCDC_BATT_ISOLATED] of TP2 on F.Cu",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 12.5
+                    },
+                    "uuid": "2915420b-aa6d-4a8d-bdfc-a3c979f85ac0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DCDC_BATT_ISOLATED] of D3 on F.Cu",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 4.5
+                    },
+                    "uuid": "7fc10791-97a0-4db8-bafb-2b87a0567f8a"
+                },
+                {
+                    "description": "Pad 5 [DCDC_BATT_ISOLATED] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 14.745,
+                        "y": 4.5
+                    },
+                    "uuid": "48087e25-eff5-4323-8264-7f1c1f0d752f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DCDC_BATT_ISOLATED] of D3 on F.Cu",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 4.5
+                    },
+                    "uuid": "7fc10791-97a0-4db8-bafb-2b87a0567f8a"
+                },
+                {
+                    "description": "Pad 1 [DCDC_BATT_ISOLATED] of C1 on F.Cu",
+                    "pos": {
+                        "x": 19.55,
+                        "y": 10.0
+                    },
+                    "uuid": "5c9259a7-5800-4f66-9eea-39f0f9b73b87"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VSS] of D1 on F.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 8.5
+                    },
+                    "uuid": "68ad320b-fd1e-42d6-a93b-a2c0d9ca9a8e"
+                },
+                {
+                    "description": "Pad 1 [VSS] of R1 on F.Cu",
+                    "pos": {
+                        "x": 10.5375,
+                        "y": 13.5
+                    },
+                    "uuid": "3417265a-a904-463d-9d51-53368a6fba3a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSS] of R1 on F.Cu",
+                    "pos": {
+                        "x": 10.5375,
+                        "y": 13.5
+                    },
+                    "uuid": "3417265a-a904-463d-9d51-53368a6fba3a"
+                },
+                {
+                    "description": "Pad 6 [VSS] of U1 on F.Cu",
+                    "pos": {
+                        "x": 14.1125,
+                        "y": 10.325
+                    },
+                    "uuid": "fa39d37b-cb77-49f5-b582-8f5c32b63cef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VSS] of C1 on F.Cu",
+                    "pos": {
+                        "x": 21.45,
+                        "y": 10.0
+                    },
+                    "uuid": "67768feb-17e0-46a7-8cdf-21d41d18878b"
+                },
+                {
+                    "description": "Pad 6 [VSS] of U1 on F.Cu",
+                    "pos": {
+                        "x": 14.1125,
+                        "y": 10.325
+                    },
+                    "uuid": "fa39d37b-cb77-49f5-b582-8f5c32b63cef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of TP3 on F.Cu",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 13.5
+                    },
+                    "uuid": "9fbb54a7-606f-4f52-8dbf-94b20f193b42"
+                },
+                {
+                    "description": "Pad 2 [GND] of R1 on F.Cu",
+                    "pos": {
+                        "x": 13.4625,
+                        "y": 13.5
+                    },
+                    "uuid": "0fd55fa7-fd39-4e72-8807-c7e81419e95e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "ref": "U1",
+    "value": "LM5164DDAR",
+    "footprint": "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm",
+    "x": 13,
+    "y": 10,
+    "angle": 0,
+    "w": 6.2,
+    "d": 5.0,
+    "h": 1.7,
+    "height": 1.7,
+    "dnp": true,
+    "pins": {
+      "1": "GND",
+      "2": "VIN_FUSED",
+      "3": "VIN_FUSED",
+      "4": "RON",
+      "5": "FB",
+      "7": "BST",
+      "8": "SW",
+      "9": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "L1",
+    "value": "MSS1246T-683MLC 68uH",
+    "footprint": "Inductor_SMD:L_Coilcraft_MSS1246T-XXX",
+    "x": 25,
+    "y": 12,
+    "angle": 0,
+    "w": 12.6,
+    "d": 12.6,
+    "h": 4.8,
+    "height": 4.8,
+    "dnp": true,
+    "pins": {
+      "1": "SW",
+      "2": "AUX_12V"
+    },
+    "source": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/ferrite-drum/mss-mos/mss1246t/mss1246t-683/"
+  },
+  {
+    "ref": "C1",
+    "value": "CGA6N3X7R2A225K230AB 2.2uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 7,
+    "y": 7,
+    "angle": 0,
+    "w": 3.6,
+    "d": 2.8,
+    "h": 2.6,
+    "height": 2.6,
+    "dnp": true,
+    "pins": {
+      "1": "VIN_FUSED",
+      "2": "GND"
+    },
+    "source": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA6N3X7R2A225K230AB"
+  },
+  {
+    "ref": "C2",
+    "value": "CGA6N3X7R2A225K230AB 2.2uF 100V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 7,
+    "y": 11,
+    "angle": 0,
+    "w": 3.6,
+    "d": 2.8,
+    "h": 2.6,
+    "height": 2.6,
+    "dnp": true,
+    "pins": {
+      "1": "VIN_FUSED",
+      "2": "GND"
+    },
+    "source": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA6N3X7R2A225K230AB"
+  },
+  {
+    "ref": "C3",
+    "value": "TMK325B7226KMHT 22uF 25V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 27,
+    "y": 22,
+    "angle": 0,
+    "w": 3.6,
+    "d": 2.8,
+    "h": 2.8,
+    "height": 2.8,
+    "dnp": true,
+    "pins": {
+      "1": "AUX_12V",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "C4",
+    "value": "TMK325B7226KMHT 22uF 25V",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "x": 32,
+    "y": 22,
+    "angle": 0,
+    "w": 3.6,
+    "d": 2.8,
+    "h": 2.8,
+    "height": 2.8,
+    "dnp": true,
+    "pins": {
+      "1": "AUX_12V",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "C5",
+    "value": "GCM155R71H222KA37D 2.2nF 50V",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 17.5,
+    "y": 7,
+    "angle": 0,
+    "w": 1.0,
+    "d": 0.5,
+    "h": 0.55,
+    "height": 0.55,
+    "dnp": true,
+    "pins": {
+      "1": "BST",
+      "2": "SW"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "C6",
+    "value": "CGA3E2X7R2A332K080AA 3.3nF 100V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 19,
+    "y": 21,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "dnp": true,
+    "pins": {
+      "1": "RIPPLE",
+      "2": "AUX_12V"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "C7",
+    "value": "C0603C560J5GACTU 56pF C0G 50V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 14.8,
+    "y": 17.5,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.9,
+    "height": 0.9,
+    "dnp": true,
+    "pins": {
+      "1": "RIPPLE",
+      "2": "FB"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "R1",
+    "value": "RG1608P-1053-B-T5 100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 12,
+    "y": 14.5,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.7,
+    "height": 0.7,
+    "dnp": true,
+    "pins": {
+      "1": "RON",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "R2",
+    "value": "453k 1% 0603",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 17,
+    "y": 15.2,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.7,
+    "height": 0.7,
+    "dnp": true,
+    "pins": {
+      "1": "AUX_12V",
+      "2": "FB"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "R3",
+    "value": "RG1608P-4992-B-T5 49.9k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 14,
+    "y": 23,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.7,
+    "height": 0.7,
+    "dnp": true,
+    "pins": {
+      "1": "FB",
+      "2": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "R4",
+    "value": "453k 1% 0603",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "x": 16,
+    "y": 20,
+    "angle": 0,
+    "w": 1.6,
+    "d": 0.8,
+    "h": 0.7,
+    "height": 0.7,
+    "dnp": true,
+    "pins": {
+      "1": "SW",
+      "2": "RIPPLE"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/lm5164.pdf"
+  },
+  {
+    "ref": "F1",
+    "value": "0453001.MR 1A 125VDC; DC interrupt gate",
+    "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "x": 9,
+    "y": 3.5,
+    "angle": 0,
+    "w": 6.1,
+    "d": 2.69,
+    "h": 2.69,
+    "height": 2.69,
+    "dnp": true,
+    "pins": {
+      "1": "BUS_48V_BRANCH",
+      "2": "VIN_FUSED"
+    },
+    "source": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/surface-mount-fuses/nano-2-fuses/453/0453001"
+  },
+  {
+    "ref": "TP1",
+    "value": "Harness land only; no current rating",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 2.5,
+    "y": 3.5,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "BUS_48V_BRANCH"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP2",
+    "value": "Harness land only; no current rating",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 2.5,
+    "y": 10,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP3",
+    "value": "Harness land only; no current rating",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 33.5,
+    "y": 4,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "AUX_12V"
+    },
+    "source": ""
+  },
+  {
+    "ref": "TP4",
+    "value": "Harness land only; no current rating",
+    "footprint": "TestPoint:TestPoint_Pad_D2.5mm",
+    "x": 33.5,
+    "y": 9,
+    "angle": 0,
+    "w": 2.5,
+    "d": 2.5,
+    "h": 0,
+    "height": 0,
+    "dnp": true,
+    "pins": {
+      "1": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C8",
+    "value": "EDH226M100S9MAA 22uF 100V DNP; damping not qualified",
+    "footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+    "x": 7.5,
+    "y": 20,
+    "angle": 0,
+    "w": 8.5,
+    "d": 8.5,
+    "h": 10.5,
+    "height": 10.5,
+    "dnp": true,
+    "pins": {
+      "1": "VIN_FUSED",
+      "2": "GND"
+    },
+    "source": "https://search.kemet.com/component-documentation/download/specsheet/EDH226M100S9MAA"
+  }
+]
