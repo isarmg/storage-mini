@@ -1,0 +1,99 @@
+{
+  "A4_unchanged_footprints_and_pad_UUIDs_net_mapping": 255,
+  "new_footprints": 34,
+  "original_positions_moved_only": {
+    "C104": {
+      "old_mm": [
+        52,
+        102
+      ],
+      "new_mm": [
+        52.0,
+        100.0
+      ]
+    },
+    "R114": {
+      "old_mm": [
+        49,
+        110
+      ],
+      "new_mm": [
+        53.0,
+        112.0
+      ]
+    },
+    "R113": {
+      "old_mm": [
+        49,
+        102
+      ],
+      "new_mm": [
+        49.0,
+        100.0
+      ]
+    },
+    "C105": {
+      "old_mm": [
+        52,
+        110
+      ],
+      "new_mm": [
+        46.0,
+        106.0
+      ]
+    }
+  },
+  "old_JP301_open_DNP": true,
+  "old_SPR5_5V_RAW_preserved": true,
+  "diagnostic_observed_outputs_not_on_enable_network": true,
+  "actual_all_DNP": true,
+  "gate_monitor_current_nominal_uA_15V": 2.6315789473684212,
+  "gate_monitor_current_screen_upper_uA_15V": 2.8159679869777534,
+  "HGATE_datasheet_min_uA": 39,
+  "load_fraction_of_min_pct": 7.2204307358403925,
+  "gate_low_threshold_screen_V": [
+    0.02520591419485509,
+    0.30202826606103156
+  ],
+  "gate_active_threshold_screen_V": [
+    0.401278461188642,
+    0.807587578148841
+  ],
+  "board_midpoint_leakage_assumed_not_verified_nA": 10,
+  "additional_gate_to_source_leakage_assumed_not_verified_nA": 100,
+  "hold_reservoir_energy_J_assumed": 0.149778,
+  "hold_sensitivity": [
+    {
+      "input_W": 0.2,
+      "hold_s": 0.74889,
+      "ratio_to_48V_220uF_discharge": 1.330177619893428,
+      "cap_nominal_mF_for_10pct_time_margin": 4.961743380202701
+    },
+    {
+      "input_W": 0.25,
+      "hold_s": 0.599112,
+      "ratio_to_48V_220uF_discharge": 1.0641420959147425,
+      "cap_nominal_mF_for_10pct_time_margin": 6.202179225253376
+    },
+    {
+      "input_W": 0.27,
+      "hold_s": 0.5547333333333333,
+      "ratio_to_48V_220uF_discharge": 0.9853167554766135,
+      "cap_nominal_mF_for_10pct_time_margin": 6.698353563273646
+    },
+    {
+      "input_W": 0.3,
+      "hold_s": 0.49926,
+      "ratio_to_48V_220uF_discharge": 0.8867850799289521,
+      "cap_nominal_mF_for_10pct_time_margin": 7.442615070304051
+    },
+    {
+      "input_W": 0.35,
+      "hold_s": 0.42793714285714285,
+      "ratio_to_48V_220uF_discharge": 0.760101497081959,
+      "cap_nominal_mF_for_10pct_time_margin": 8.683050915354725
+    }
+  ],
+  "release": false,
+  "notes": "No proven hot FET off threshold, no single-fault proof, no dynamic gate load proof; top divider resistor open can falsely read low, and actual EMI/creepage/3.3V brownout unqualified. 5.7M divider is a modeled <10% load under explicit assumptions only. UCC33020 no-load max15mA on 3.3V, additional 0.07W held-input screen not guaranteed."
+}
