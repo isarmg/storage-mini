@@ -3,7 +3,9 @@
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 
-**[制冷底座低压控制板 A1（未布线）](control-pcb/README.md)** · [正面](control-pcb/A1-front.png) · [斜视](control-pcb/A1-iso.png)。70×60 mm，64封装/41网，主机和压缩机独立低压开关、风扇与温湿度检测、安全联锁；待完成实际 EPR PD功率级和低压供电、真实OEM接口及布线。没有市电通过本板，禁止投板/上电。
+**[制冷底座低压控制板 A1（未布线）](control-pcb/README.md)** · [正面](control-pcb/A1-front.png) · [斜视](control-pcb/A1-iso.png)。70×60 mm，64封装/41网，主机和压缩机独立低压开关、风扇与温湿度检测、安全联锁；EPR PD 功率级与低压供电已有下列布局研究，仍待实际电源路径、OEM接口及布线验证。没有市电通过本板，禁止投板/上电。
+
+**[PD EPR 供电输出 A1 三板布局（未放行）](pd-source-study/README.md)** · [75×55 功率板](pd-source-study/DOCK-PD-POWER-A1-iso.png) · [26×10.5 USB-C 面板](pd-source-study/DOCK-PD-PANEL-A1-iso.png) · [24×16 辅助电源](pd-source-study/DOCK-AUX-3V3-A1-iso.png)。保留原开口和92mm壳体；最大240W为目标，三板均未布线、全部DNP，功率路径未闭合。600W档须实证风量及温度；禁止未经验证的并发及上电。
 
 **[现行 200×200×92mm G4 · Ø1.5 / 40排 · 内侧相切无脚垫](DOCK-G4-92MM-15MM-40-ROWS.md)** · [原生精确CAD XBF.xz](cad/studies/studio-dock-g4-tangent-15mm-40rows-study.xbf.xz)。实际5348孔、93有效实体；相切STEP交换限制及未放行事项见报告。
 

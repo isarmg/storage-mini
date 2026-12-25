@@ -1,0 +1,55 @@
+{
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "original_part_count": 93,
+  "vertical_power_board_bounds": [
+    56.0,
+    150.0,
+    23.0,
+    131.0,
+    151.6,
+    78.0
+  ],
+  "power_max_envelope_bounds": [
+    56.0,
+    150.0,
+    23.0,
+    131.0,
+    164.2,
+    78.0
+  ],
+  "power_board_intersections": {},
+  "power_envelope_intersections": {},
+  "power_body_envelopes_all_contained_in_checked_max": true,
+  "panel_board_bounds": [
+    3.5,
+    112.0,
+    15.07,
+    14.0,
+    138.0,
+    16.67
+  ],
+  "panel_board_intersections_except_PD_placeholder": {},
+  "panel_body_intersections_except_PD_placeholder": {
+    "panel_max": {},
+    "J1": {}
+  },
+  "aux_max_bounds": [
+    35.0,
+    143.0,
+    12.0,
+    59.0,
+    159.0,
+    18.0
+  ],
+  "aux_max_intersections": {},
+  "panel_receptacle_envelope": [
+    2.9000000000000004,
+    120.53,
+    16.67,
+    10.25,
+    129.47,
+    19.93
+  ],
+  "LV_A1_disjoint": true,
+  "note": "Nominal only. Conservative max envelope has 1.15mm to QX main Y148.85, 0.8mm to suction tank Y165, 2mm to fan X133; no verified isolation/thermal/vibration margins. Original PD_SERVICE_VOLUME concept remains unchanged in official XBF. No harness or mounting validated. Body boxes only, not supplier STEP."
+}
