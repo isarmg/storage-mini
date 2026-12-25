@@ -1,0 +1,91 @@
+{
+  "xbf_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "unchanged_native_parts": 93,
+  "board_bounds": [
+    35.0,
+    80.0,
+    12.0,
+    105.0,
+    140.0,
+    13.6
+  ],
+  "entire_control_board_upper_envelope_bounds": [
+    35.0,
+    80.0,
+    12.0,
+    105.0,
+    140.0,
+    18.0
+  ],
+  "board_intersections": {},
+  "envelope_intersections": {},
+  "PMP41115_nominal_reference_fit_probes": [
+    {
+      "position": "above_QX_shell",
+      "bounds_mm": [
+        27.0,
+        89.0,
+        82.5,
+        124.99,
+        131.49,
+        96.5
+      ],
+      "native_intersections_mm3": {}
+    },
+    {
+      "position": "beneath_QX_shell",
+      "bounds_mm": [
+        28.0,
+        90.0,
+        11.5,
+        125.99,
+        132.49,
+        25.5
+      ],
+      "native_intersections_mm3": {
+        "QX19_GROMMET_3_OUTER_ENVELOPE": 14.124377426599267
+      }
+    },
+    {
+      "position": "back_upper",
+      "bounds_mm": [
+        28.0,
+        145.0,
+        82.5,
+        125.99,
+        187.49,
+        96.5
+      ],
+      "native_intersections_mm3": {
+        "QX19_GROMMET_2_OUTER_ENVELOPE": 32.25809282970603
+      }
+    },
+    {
+      "position": "back_mid",
+      "bounds_mm": [
+        28.0,
+        145.0,
+        70.0,
+        125.99,
+        187.49,
+        84.0
+      ],
+      "native_intersections_mm3": {
+        "QX19_GROMMET_2_OUTER_ENVELOPE": 5.405779193058836
+      }
+    },
+    {
+      "position": "rotate_above_QX",
+      "bounds_mm": [
+        33.0,
+        78.0,
+        82.5,
+        75.49000000000001,
+        175.99,
+        96.5
+      ],
+      "native_intersections_mm3": {}
+    }
+  ],
+  "note": "Only sampled nominal placements, no optimized fit proof; reference 97.99\u00d742.49 board in TI layer plot, 14mm overall presentation. Not a validated source-only design; no mounting, harness, thermal clearance or mains insulation approval."
+}

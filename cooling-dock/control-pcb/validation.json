@@ -1,0 +1,12 @@
+{
+  "footprints": 64,
+  "pads": 280,
+  "assigned_pads": 199,
+  "nets": 41,
+  "schematic_pcb_exact_assigned_endpoint_agreement": true,
+  "physical_DRC_violations": 0,
+  "unconnected_items": 158,
+  "track_or_via_count": 0,
+  "zone_count": 0,
+  "status": "placement and explicit logical connectivity study; no routed/qualified electrical implementation"
+}

@@ -12,7 +12,7 @@ def frame(t,*,temp=25,rh=25,surf=24,req=True,reset=False,**kw):
     flags={k:True for k in ('fans_ok','condenser_ok','dock_present','dry_detector_ok','hw_watchdog_ok','configuration_ok')};flags.update(kw)
     return Frame(t,a,s,cooling_request=req,reset=reset,**flags)
 
-def warm(g,stop=120):
+def warm(g,stop=180):
     for t in range(stop+1):
         d=g.step(frame(t))
     return d
@@ -35,26 +35,26 @@ class GuardTest(unittest.TestCase):
         with self.assertRaises(ValueError):decode_tmp117(bytes.fromhex('f380'),True)
     def test_start_idle_and_deadtime(self):
         g=Guard()
-        for t in range(120):
+        for t in range(180):
             self.assertFalse(g.step(frame(t)).compressor_permit)
-        self.assertTrue(g.step(frame(120)).compressor_permit)
-        self.assertFalse(g.step(frame(121,req=False)).compressor_permit)
-        for t in range(122,241):
+        self.assertTrue(g.step(frame(180)).compressor_permit)
+        self.assertFalse(g.step(frame(181,req=False)).compressor_permit)
+        for t in range(182,361):
             self.assertFalse(g.step(frame(t)).compressor_permit)
-        self.assertTrue(g.step(frame(241)).compressor_permit)
+        self.assertTrue(g.step(frame(361)).compressor_permit)
     def test_no_autoreset_and_held_reset(self):
         g=Guard();self.assertTrue(warm(g).compressor_permit)
-        self.assertEqual(g.step(frame(121,dry_detector_ok=False)).state,'FAULT')
-        for t in range(122,242):
+        self.assertEqual(g.step(frame(181,dry_detector_ok=False)).state,'FAULT')
+        for t in range(182,362):
             self.assertFalse(g.step(frame(t,reset=True)).compressor_permit)
-        self.assertFalse(g.step(frame(242,reset=False)).compressor_permit)
-        self.assertEqual(g.step(frame(243,reset=True)).state,'ARMED')
-        self.assertTrue(g.step(frame(244)).compressor_permit)
+        self.assertFalse(g.step(frame(362,reset=False)).compressor_permit)
+        self.assertEqual(g.step(frame(363,reset=True)).state,'ARMED')
+        self.assertTrue(g.step(frame(364)).compressor_permit)
     def test_all_hardware_permutations(self):
         k=['fans_ok','condenser_ok','dock_present','dry_detector_ok','hw_watchdog_ok','configuration_ok']
         for b in product([False,True],repeat=len(k)):
             g=Guard();warm(g)
-            d=g.step(replace(frame(121),**dict(zip(k,b))))
+            d=g.step(replace(frame(181),**dict(zip(k,b))))
             self.assertEqual(d.compressor_permit,all(b))
             self.assertEqual(d.host_cooling_signal,all(b))
             if not all(b):self.assertTrue(g.latched)
@@ -62,13 +62,13 @@ class GuardTest(unittest.TestCase):
         # Each of five sensors by itself must veto. Faulty low RH or warm surface never voted away.
         for k in AIR_IDS+SURFACE_IDS:
             for mode in ['missing','bad','stale','future','replay','nan','skew']:
-                g=Guard();warm(g);f=frame(121)
+                g=Guard();warm(g);f=frame(181)
                 src=f.air if k in AIR_IDS else f.surface
                 v=src[k]
                 if mode=='missing':del src[k]
                 else:
-                    changes={'bad':{'ok':False},'stale':{'sample_time':118},'future':{'sample_time':122},
-                             'replay':{'seq':1201},'nan':{'t':float('nan')},'skew':{'sample_time':119.8}}[mode]
+                    changes={'bad':{'ok':False},'stale':{'sample_time':178},'future':{'sample_time':182},
+                             'replay':{'seq':1801},'nan':{'t':float('nan')},'skew':{'sample_time':179.8}}[mode]
                     src[k]=replace(v,**changes)
                 self.assertFalse(g.step(f).compressor_permit,(k,mode))
                 self.assertTrue(g.latched)
@@ -76,19 +76,19 @@ class GuardTest(unittest.TestCase):
         f=frame(1);g=Guard(running=True,last_time=0)
         self.assertFalse(g.step(Frame(1,f.air,f.surface,configuration_ok=True,cooling_request=True)).compressor_permit)
     def test_corrupt_typed_inputs(self):
-        for changes in [{'fans_ok':'false'},{'cooling_request':1},{'reset':1},{'air':None},{'requested_c':'10'},{'time':'121'}]:
+        for changes in [{'fans_ok':'false'},{'cooling_request':1},{'reset':1},{'air':None},{'requested_c':'10'},{'time':'181'}]:
             g=Guard();warm(g)
-            self.assertFalse(g.step(replace(frame(121),**changes)).compressor_permit)
+            self.assertFalse(g.step(replace(frame(181),**changes)).compressor_permit)
     def test_watchdog_gap_and_backwards(self):
-        for t in [120,119,123,float('nan')]:
+        for t in [180,179,183,float('nan')]:
             g=Guard();warm(g)
-            self.assertFalse(g.step(frame(t if isfinite(t) else 121) if isfinite(t) else replace(frame(121),time=t)).compressor_permit)
+            self.assertFalse(g.step(frame(t if isfinite(t) else 181) if isfinite(t) else replace(frame(181),time=t)).compressor_permit)
     def test_surface_worst_and_air_worst(self):
-        g=Guard();warm(g);f=frame(121)
+        g=Guard();warm(g);f=frame(181)
         f.surface['edge_coldspot']=replace(f.surface['edge_coldspot'],t=4)
         self.assertFalse(g.step(f).compressor_permit)
         g=Guard()
-        for t in range(120):
+        for t in range(180):
             f=frame(t);f.air['interface']=replace(f.air['interface'],rh=85)
             self.assertFalse(g.step(f).compressor_permit)
     def test_boundary_exhaustive(self):
@@ -106,7 +106,7 @@ class GuardTest(unittest.TestCase):
         self.assertEqual(n,570)
     def test_fast_rise_veto(self):
         g=Guard();warm(g)
-        self.assertFalse(g.step(frame(121,rh=26)).compressor_permit)
+        self.assertFalse(g.step(frame(181,rh=26)).compressor_permit)
         self.assertTrue(g.latched)
     def test_random_reference_margin(self):
         rng=Random(34827)
