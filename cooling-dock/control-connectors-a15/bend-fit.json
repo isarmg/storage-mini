@@ -1,0 +1,122 @@
+{
+  "after_bend_straight_mm": 5,
+  "centerline_bend_radius_mm": 5,
+  "hypothetical_wire_diameter_mm": 1.1,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_solids": 93,
+  "options": {
+    "fully_mated_minus_Y": {
+      "native_hits": [
+        {},
+        {},
+        {}
+      ],
+      "other_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "same_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        12.215547,
+        12.215547,
+        12.215547
+      ]
+    },
+    "fully_mated_plus_Y": {
+      "native_hits": [
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 3.075976
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 3.075976
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 3.075976
+        }
+      ],
+      "other_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "same_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        12.215547,
+        12.215547,
+        12.215547
+      ]
+    },
+    "unseated_full_housing_minus_Y": {
+      "native_hits": [
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 8.640399
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 8.640399
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 8.640399
+        }
+      ],
+      "other_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "same_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        12.215547,
+        12.215547,
+        12.215547
+      ]
+    },
+    "unseated_full_housing_plus_Y": {
+      "native_hits": [
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 9.822487
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 9.822487
+        },
+        {
+          "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 9.822487
+        }
+      ],
+      "other_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "same_board_hits": [
+        {},
+        {},
+        {}
+      ],
+      "tube_each_volume_mm3": [
+        12.215547,
+        12.215547,
+        12.215547
+      ]
+    }
+  },
+  "wire_exit_positions_nominal_not_vendor_confirmed": true,
+  "wire_exit_y_global": 117.375,
+  "x_wire_centres_global": [
+    64.75,
+    66,
+    67.25
+  ]
+}
