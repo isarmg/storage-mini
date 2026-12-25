@@ -1,0 +1,359 @@
+{
+  "nominal_hold_uF": 6000,
+  "capacitance_tolerance_pct": 20,
+  "initial_charge_A": 0.36363636363636365,
+  "initial_resistor_W": 4.363636363636363,
+  "charge_R_energy_J": 0.432,
+  "nominal_5tau_charge_s": 0.99,
+  "discharge_R_nominal_ohm": 600,
+  "discharge_R_model_ohm": 616.0,
+  "initial_R_each_W": 1.08375,
+  "initial_current_A": 0.085,
+  "energy_each_220uF_J": 0.07152750000000001,
+  "hold_ready_falling_min_V": 10.538182560864138,
+  "hold_ready_rising_max_V": 11.057053246671671,
+  "design_assumption_case": {
+    "cap_fraction": 0.6,
+    "held_input_W": 0.2,
+    "vbus_uF": 220,
+    "hold_s": 0.74889,
+    "discharge_s": 0.5630814238209024,
+    "margin_ratio": 1.3299852709014195,
+    "with_10percent_timing_margin_pass": true
+  },
+  "cases": [
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.1,
+      "vbus_uF": 47,
+      "hold_s": 1.2481499999999999,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 10.37577161696143,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.1,
+      "vbus_uF": 100,
+      "hold_s": 1.2481499999999999,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 4.876612659971872,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.1,
+      "vbus_uF": 220,
+      "hold_s": 1.2481499999999999,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 2.2166421181690326,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.1,
+      "vbus_uF": 330,
+      "hold_s": 1.2481499999999999,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 1.4777614121126885,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.2,
+      "vbus_uF": 47,
+      "hold_s": 0.6240749999999999,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 5.187885808480715,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.2,
+      "vbus_uF": 100,
+      "hold_s": 0.6240749999999999,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 2.438306329985936,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.2,
+      "vbus_uF": 220,
+      "hold_s": 0.6240749999999999,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 1.1083210590845163,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.2,
+      "vbus_uF": 330,
+      "hold_s": 0.6240749999999999,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 0.7388807060563443,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.3,
+      "vbus_uF": 47,
+      "hold_s": 0.41605,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 3.4585905389871434,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.3,
+      "vbus_uF": 100,
+      "hold_s": 0.41605,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 1.6255375533239576,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.3,
+      "vbus_uF": 220,
+      "hold_s": 0.41605,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 0.7388807060563441,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.5,
+      "held_input_W": 0.3,
+      "vbus_uF": 330,
+      "hold_s": 0.41605,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 0.4925871373708962,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.1,
+      "vbus_uF": 47,
+      "hold_s": 1.49778,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 12.450925940353716,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.1,
+      "vbus_uF": 100,
+      "hold_s": 1.49778,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 5.851935191966247,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.1,
+      "vbus_uF": 220,
+      "hold_s": 1.49778,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 2.659970541802839,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.1,
+      "vbus_uF": 330,
+      "hold_s": 1.49778,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 1.7733136945352264,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.2,
+      "vbus_uF": 47,
+      "hold_s": 0.74889,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 6.225462970176858,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.2,
+      "vbus_uF": 100,
+      "hold_s": 0.74889,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 2.9259675959831233,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.2,
+      "vbus_uF": 220,
+      "hold_s": 0.74889,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 1.3299852709014195,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.2,
+      "vbus_uF": 330,
+      "hold_s": 0.74889,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 0.8866568472676132,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.3,
+      "vbus_uF": 47,
+      "hold_s": 0.49926,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 4.1503086467845725,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.3,
+      "vbus_uF": 100,
+      "hold_s": 0.49926,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 1.9506450639887492,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.3,
+      "vbus_uF": 220,
+      "hold_s": 0.49926,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 0.8866568472676131,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.6,
+      "held_input_W": 0.3,
+      "vbus_uF": 330,
+      "hold_s": 0.49926,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 0.5911045648450755,
+      "with_10percent_timing_margin_pass": false
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.1,
+      "vbus_uF": 47,
+      "hold_s": 1.99704,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 16.60123458713829,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.1,
+      "vbus_uF": 100,
+      "hold_s": 1.99704,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 7.802580255954997,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.1,
+      "vbus_uF": 220,
+      "hold_s": 1.99704,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 3.5466273890704523,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.1,
+      "vbus_uF": 330,
+      "hold_s": 1.99704,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 2.364418259380302,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.2,
+      "vbus_uF": 47,
+      "hold_s": 0.99852,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 8.300617293569145,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.2,
+      "vbus_uF": 100,
+      "hold_s": 0.99852,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 3.9012901279774983,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.2,
+      "vbus_uF": 220,
+      "hold_s": 0.99852,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 1.7733136945352261,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.2,
+      "vbus_uF": 330,
+      "hold_s": 0.99852,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 1.182209129690151,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.3,
+      "vbus_uF": 47,
+      "hold_s": 0.66568,
+      "discharge_s": 0.12029466781628369,
+      "margin_ratio": 5.5337448623794305,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.3,
+      "vbus_uF": 100,
+      "hold_s": 0.66568,
+      "discharge_s": 0.2559461017367738,
+      "margin_ratio": 2.6008600853183323,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.3,
+      "vbus_uF": 220,
+      "hold_s": 0.66568,
+      "discharge_s": 0.5630814238209024,
+      "margin_ratio": 1.182209129690151,
+      "with_10percent_timing_margin_pass": true
+    },
+    {
+      "cap_fraction": 0.8,
+      "held_input_W": 0.3,
+      "vbus_uF": 330,
+      "hold_s": 0.66568,
+      "discharge_s": 0.8446221357313535,
+      "margin_ratio": 0.788139419793434,
+      "with_10percent_timing_margin_pass": false
+    }
+  ],
+  "limits": [
+    "Hold cap effective 60% nominal is sensitivity, not device guaranteed after ESR/temp/aging.",
+    "Total load 0.2W including loss, gate and PD controller is an assumption. Need actual load and VBUS capacitance measurement.",
+    "R each 2W specified only with vendor thermal pad area. 1.084W pulse initial, 0.0715J each for 220uF; verify pad heat, repetition, BSS123 gate/SOA and absence of external source.",
+    "Charge 33R initially 4.36W, 0.432J nominal, verify pulse chart and 1A converter current including concurrent loads.",
+    "HOLD_READY must gate actual hardware and both rails; comparator 450us start-up valid and brownout sequence test required.",
+    "Use 10.5V starting model below calculated min hold threshold; 5.2V ending model supports BSS123 gate only under established conducting conditions.",
+    "Model does not establish USB-PD standard timing or actual fault tolerance."
+  ]
+}

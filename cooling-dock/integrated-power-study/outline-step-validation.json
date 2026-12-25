@@ -1,0 +1,30 @@
+{
+  "radius_mm": 1.0,
+  "nominal_board_gap_mm": 1.0,
+  "substrate_thickness_mm": 1.6,
+  "board_bounds": {
+    "central": [
+      35.0,
+      80.0,
+      12.0,
+      141.5,
+      148.0,
+      13.6
+    ],
+    "auxiliary": [
+      35.0,
+      143.0,
+      12.0,
+      129.0,
+      195.0,
+      13.6
+    ]
+  },
+  "volumes_mm3": {
+    "central": 10689.82654824575,
+    "auxiliary": 7048.226548245755
+  },
+  "all_readback_valid": true,
+  "readback_solid_count": 2,
+  "note": "Conservative un-drilled exact outline envelopes. Existing mounting holes exist in actual KiCad; this exchange envelope omits holes/attachment details; nominal clearance not production tolerances."
+}

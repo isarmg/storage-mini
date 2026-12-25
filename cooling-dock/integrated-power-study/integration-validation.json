@@ -1,0 +1,44 @@
+{
+  "central": {
+    "prior_parts_preserved_or_explicitly_replaced": 145,
+    "new_parts": 4,
+    "prior_moves": [],
+    "explicit_replacements": [
+      "GATE:U2 became three-input gate",
+      "GATE:R1 CRCW2512255RFKEAHP 255R 1.5W pulse candidate -> CRM2512-FX-1500ELF 150R 2W pulse candidate",
+      "GATE:R2 CRCW2512255RFKEAHP 255R 1.5W pulse candidate -> CRM2512-FX-1500ELF 150R 2W pulse candidate",
+      "GATE:R3 CRCW2512255RFKEAHP 255R 1.5W pulse candidate -> CRM2512-FX-1500ELF 150R 2W pulse candidate",
+      "GATE:R4 CRCW2512255RFKEAHP 255R 1.5W pulse candidate -> CRM2512-FX-1500ELF 150R 2W pulse candidate",
+      "GATE:R11 100k default source nonpermit -> 22k default source nonpermit"
+    ],
+    "actual_outline_segments_and_R1_arcs_match": true,
+    "zero_tracks_vias_zones": true,
+    "all_DNP": true
+  },
+  "auxiliary": {
+    "prior_parts_preserved_or_explicitly_replaced": 71,
+    "new_parts": 16,
+    "prior_moves": [
+      "TP604",
+      "TP605",
+      "TP606"
+    ],
+    "explicit_replacements": [
+      "HOLD:R1 33R pulse rated charging resistor candidate 1.5W -> CRM2512-FX-33R0ELF 33R 2W charge pulse candidate",
+      "HOLD:C1 replaced by C611-C616",
+      "HOLD:C2 replaced by C611-C616"
+    ],
+    "actual_outline_segments_and_R1_arcs_match": true,
+    "zero_tracks_vias_zones": true,
+    "all_DNP": true
+  },
+  "shared_harness_contracts": [
+    "5V_RAW",
+    "CTRL_3V3",
+    "GND",
+    "HOLD_12V",
+    "HOLD_READY",
+    "PD_HOLD_3V3",
+    "SOURCE_ALLOWED"
+  ]
+}

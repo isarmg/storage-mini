@@ -3,6 +3,8 @@
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 
+**[当前四板集成候选 A2](integrated-power-study/README.md)** · [中央控制板](integrated-power-study/central/DOCK-CENTRAL-A2-iso.png) · [辅助电源板](integrated-power-study/auxiliary/DOCK-AUX-INTEGRATED-A2-iso.png) · [整机占位图](integrated-power-study/integrated-dock-iso.png) · [R1基板 STEP](integrated-power-study/integrated-substrate-envelopes.step)。将前八个功能模块合成两块236件的PCB，另保留PD竖功率板与USB-C面板A2，四板名义装配零碰撞。6mF保持方案在限定模型下有裕量；真实保护、接口、布线、生产与上电仍未放行。下列独立模块保留作为历史和参考，不能重复装配。
+
 **[制冷底座低压控制板 A1（未布线）](control-pcb/README.md)** · [正面](control-pcb/A1-front.png) · [斜视](control-pcb/A1-iso.png)。70×60 mm，64封装/41网，主机和压缩机独立低压开关、风扇与温湿度检测、安全联锁；EPR PD 功率级与低压供电已有下列布局研究，仍待实际电源路径、OEM接口及布线验证。没有市电通过本板，禁止投板/上电。
 
 **[PD EPR 供电输出 A1 三板布局（未放行）](pd-source-study/README.md)** · [75×55 功率板](pd-source-study/DOCK-PD-POWER-A1-iso.png) · [26×10.5 USB-C 面板](pd-source-study/DOCK-PD-PANEL-A1-iso.png) · [24×16 辅助电源](pd-source-study/DOCK-AUX-3V3-A1-iso.png)。保留原开口和92mm壳体；最大240W为目标，三板均未布线、全部DNP，功率路径未闭合。600W档须实证风量及温度；禁止未经验证的并发及上电。

@@ -1,0 +1,13 @@
+{
+  "DOCK-CENTRAL-A2": {
+    "footprints": 149,
+    "pads": 522,
+    "assigned_unique_endpoints": 411,
+    "nets": 85,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 320,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
