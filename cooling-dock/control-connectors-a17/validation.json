@@ -1,0 +1,450 @@
+{
+  "all_DNP": true,
+  "assigned_endpoints": 815,
+  "footprints": 290,
+  "global_unconnected": 499,
+  "moved_new": {
+    "R330": [
+      "100k fail-low receiver/output",
+      "R_0603_1608Metric",
+      [
+        63.5,
+        3.0
+      ],
+      90.0,
+      66
+    ],
+    "R331": [
+      "100k fail-low receiver/output",
+      "R_0603_1608Metric",
+      [
+        61.75,
+        1.8
+      ],
+      90.0,
+      66
+    ]
+  },
+  "moved_old": {
+    "R330": [
+      "100k fail-low receiver/output",
+      "R_0603_1608Metric",
+      [
+        61.0,
+        3.5
+      ],
+      0.0,
+      66
+    ],
+    "R331": [
+      "100k fail-low receiver/output",
+      "R_0603_1608Metric",
+      [
+        57.0,
+        3.5
+      ],
+      0.0,
+      66
+    ]
+  },
+  "new_moved_pads": {
+    "R330": {
+      "4003c7e3-c086-4142-8319-5da50fde9efb": [
+        "2",
+        "GND",
+        [
+          63.5,
+          2.175
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ],
+      "c47834fb-96cb-4e08-8917-aeae41f99b05": [
+        "1",
+        "TPD_FAULT_OK_PENDING",
+        [
+          63.5,
+          3.825
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ]
+    },
+    "R331": {
+      "6b3e6f0e-6fe1-4159-94cd-f4a69b09b443": [
+        "1",
+        "PD_SOURCE_ROLE_VALID_PENDING",
+        [
+          61.75,
+          2.625
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ],
+      "c89ca6bd-9855-45ec-82c3-a062646e72cb": [
+        "2",
+        "GND",
+        [
+          61.75,
+          0.975
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ]
+    }
+  },
+  "old_copper_UUID_geometry_net_exact": 803,
+  "old_footprint_pad_UUIDs_and_assigned_clusters_exact": true,
+  "original": {
+    "R330": {
+      "actual_courtyard_intersections": [],
+      "high_body_count": 56,
+      "high_pad_count": 149,
+      "high_tracks_count": 0,
+      "min_high_body": [
+        22.77773035225415,
+        "R383"
+      ],
+      "min_high_pad": [
+        23.625939134773027,
+        "2",
+        "R383",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED"
+      ],
+      "min_high_track": null,
+      "minimum_pad_to_F_copper": [
+        5.775,
+        "1",
+        "CTRL_3V3",
+        "F.Cu"
+      ],
+      "nearest_courtyards": [
+        [
+          0.47999999999999954,
+          "J110"
+        ],
+        [
+          0.9500000000000028,
+          "R331"
+        ],
+        [
+          1.977488000000001,
+          "H102"
+        ],
+        [
+          2.624271327435485,
+          "U306"
+        ],
+        [
+          4.680002000000002,
+          "TP330"
+        ]
+      ],
+      "receiver_pin_center_distance_mm": 6.21973924292651,
+      "test_land_pin_center_distance_mm": 6.841463659188724
+    },
+    "R331": {
+      "actual_courtyard_intersections": [],
+      "high_body_count": 56,
+      "high_pad_count": 149,
+      "high_tracks_count": 0,
+      "min_high_body": [
+        23.442322837125168,
+        "C506"
+      ],
+      "min_high_pad": [
+        24.278436934860526,
+        "1",
+        "C506",
+        "2",
+        "GATE_COMMON_SOURCE"
+      ],
+      "min_high_track": null,
+      "minimum_pad_to_F_copper": [
+        5.644009589494284,
+        "1",
+        "CTRL_3V3",
+        "F.Cu"
+      ],
+      "nearest_courtyards": [
+        [
+          0.47999999999999954,
+          "J110"
+        ],
+        [
+          0.6800020000000018,
+          "TP330"
+        ],
+        [
+          0.9500000000000028,
+          "R330"
+        ],
+        [
+          3.6800020000000018,
+          "TP331"
+        ],
+        [
+          4.724447057593093,
+          "J109"
+        ]
+      ],
+      "receiver_pin_center_distance_mm": 9.938506238364,
+      "test_land_pin_center_distance_mm": 5.869891395928886
+    }
+  },
+  "original_moved_pads": {
+    "R330": {
+      "4003c7e3-c086-4142-8319-5da50fde9efb": [
+        "2",
+        "GND",
+        [
+          61.825,
+          3.5
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ],
+      "c47834fb-96cb-4e08-8917-aeae41f99b05": [
+        "1",
+        "TPD_FAULT_OK_PENDING",
+        [
+          60.175,
+          3.5
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ]
+    },
+    "R331": {
+      "6b3e6f0e-6fe1-4159-94cd-f4a69b09b443": [
+        "1",
+        "PD_SOURCE_ROLE_VALID_PENDING",
+        [
+          56.175,
+          3.5
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ],
+      "c89ca6bd-9855-45ec-82c3-a062646e72cb": [
+        "2",
+        "GND",
+        [
+          57.825,
+          3.5
+        ],
+        [
+          0.8,
+          0.95
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        4,
+        1,
+        [
+          0,
+          1,
+          13
+        ]
+      ]
+    }
+  },
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "revised": {
+    "R330": {
+      "actual_courtyard_intersections": [],
+      "high_body_count": 56,
+      "high_pad_count": 149,
+      "high_tracks_count": 0,
+      "min_high_body": [
+        21.42195135836135,
+        "R383"
+      ],
+      "min_high_pad": [
+        22.267914136712484,
+        "1",
+        "R383",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED"
+      ],
+      "min_high_track": null,
+      "minimum_pad_to_F_copper": [
+        6.346946951852481,
+        "1",
+        "CTRL_3V3",
+        "F.Cu"
+      ],
+      "nearest_courtyards": [
+        [
+          0.20000000000000284,
+          "R331"
+        ],
+        [
+          0.22748799999999392,
+          "H102"
+        ],
+        [
+          0.22999999999999954,
+          "J110"
+        ],
+        [
+          2.33,
+          "U306"
+        ],
+        [
+          4.3092690795539745,
+          "U319"
+        ]
+      ],
+      "receiver_pin_center_distance_mm": 4.827735623457441,
+      "test_land_pin_center_distance_mm": 10.165167239155489
+    },
+    "R331": {
+      "actual_courtyard_intersections": [],
+      "high_body_count": 56,
+      "high_pad_count": 149,
+      "high_tracks_count": 0,
+      "min_high_body": [
+        23.47706327460911,
+        "R383"
+      ],
+      "min_high_pad": [
+        24.324319106606044,
+        "1",
+        "R383",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED"
+      ],
+      "min_high_track": null,
+      "minimum_pad_to_F_copper": [
+        6.867110233088034,
+        "1",
+        "CTRL_3V3",
+        "F.Cu"
+      ],
+      "nearest_courtyards": [
+        [
+          0.20000000000000284,
+          "R330"
+        ],
+        [
+          1.4299999999999997,
+          "J110"
+        ],
+        [
+          1.977488000000001,
+          "H102"
+        ],
+        [
+          3.562485087688088,
+          "U306"
+        ],
+        [
+          6.180002000000002,
+          "TP330"
+        ]
+      ],
+      "receiver_pin_center_distance_mm": 5.932603243939378,
+      "test_land_pin_center_distance_mm": 11.267347735824966
+    }
+  },
+  "schematic_endpoints": 839,
+  "unchanged_other_footprints": 288,
+  "zones": 0
+}

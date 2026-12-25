@@ -1,0 +1,249 @@
+{
+  "fixed_connector_envelopes": {
+    "J109": [
+      [
+        77.875,
+        79.075,
+        13.6,
+        84.125,
+        84.775,
+        17.75
+      ],
+      [
+        77.625,
+        74.075,
+        13.6,
+        84.375,
+        79.075,
+        18.0
+      ]
+    ],
+    "J110": [
+      [
+        89.875,
+        79.075,
+        13.6,
+        96.125,
+        84.775,
+        17.75
+      ],
+      [
+        89.625,
+        74.075,
+        13.6,
+        96.375,
+        79.075,
+        18.0
+      ]
+    ],
+    "J111": [
+      [
+        99.755,
+        94.875,
+        13.6,
+        105.455,
+        101.125,
+        17.75
+      ],
+      [
+        105.455,
+        94.625,
+        13.6,
+        110.455,
+        101.375,
+        18.0
+      ]
+    ]
+  },
+  "limitations": "Nominal full pre-engagement housing and 5 mm straight lead corridor; no supplier STEP, validated actual bend radius, manufacturing tolerances, harness egress or in-situ tool-access proof.",
+  "manufacturer": "JST GHR-04V-S 6.25x4.15x5.7mm; SSHL-002T-P0.2 AWG30-26 OD0.76\u20131.0mm, GH eGH.pdf pp2-3",
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "new_moved": {
+    "R330": [
+      98.1,
+      82.2,
+      13.6,
+      98.9,
+      83.8,
+      14.25
+    ],
+    "R331": [
+      96.35,
+      81.0,
+      13.6,
+      97.15,
+      82.6,
+      14.25
+    ]
+  },
+  "nominal_results": {
+    "new": {
+      "J109": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 13.974999999999994,
+          "R331": 12.224999999999994
+        }
+      },
+      "J110": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 1.9749999999999943,
+          "R331": 0.22499999999999432
+        }
+      },
+      "J111": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1320": 0.5436,
+            "C1321": 0.017213,
+            "C1327": 1.152,
+            "C202": 3.350312,
+            "C361": 0.5436,
+            "R363": 0.286,
+            "U320": 7.6846
+          }
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1307": 0.7524,
+            "U307": 0.249287,
+            "U308": 7.485363,
+            "U320": 1.2474
+          }
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 11.10795435712625,
+          "R331": 12.54837240441963
+        }
+      },
+      "R330": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R331": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "old": {
+      "J109": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 11.075000000000003,
+          "R331": 7.075000000000003
+        }
+      },
+      "J110": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "R330": 0.481,
+            "R331": 0.832
+          }
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 0.0,
+          "R331": 0.0
+        }
+      },
+      "J111": {
+        "additional_axial_5mm_wire_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1320": 0.5436,
+            "C1321": 0.017213,
+            "C1327": 1.152,
+            "C202": 3.350312,
+            "C361": 0.5436,
+            "R363": 0.286,
+            "U320": 7.6846
+          }
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1307": 0.7524,
+            "U307": 0.249287,
+            "U308": 7.485363,
+            "U320": 1.2474
+          }
+        },
+        "receiver_resistor_body_to_plug_gap_mm": {
+          "R330": 11.365854565319752,
+          "R331": 12.993177055670404
+        }
+      },
+      "R330": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R331": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    }
+  },
+  "old_moved": {
+    "R330": [
+      95.2,
+      83.1,
+      13.6,
+      96.8,
+      83.9,
+      14.25
+    ],
+    "R331": [
+      91.2,
+      83.1,
+      13.6,
+      92.8,
+      83.9,
+      14.25
+    ]
+  }
+}
