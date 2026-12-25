@@ -1,0 +1,232 @@
+{
+  "source_profile_sha256": "926166828772df7c7d17ed0a5c2ef49ac0efd6f06748b1c08f589637ba835320",
+  "source_STEP_sha256": "5c545f760b41aa26e02f454e275b1b4ab2c069b8a17bf054b5711fe92eb54e2e",
+  "scale": 1.015228426395939,
+  "outer_bounds": [
+    -1.0000000007177418e-07,
+    -1.0000000007177418e-07,
+    -1e-07,
+    200.0000001,
+    200.0000001,
+    1.0000001
+  ],
+  "inner_bounds": [
+    2.9999999000000144,
+    2.9999999000000144,
+    -1e-07,
+    197.0000001,
+    197.0000001,
+    1.0000001
+  ],
+  "outer_area_mm2": 39117.83277918497,
+  "source_scaled_area_mm2": 39117.832779184144,
+  "inner_area_mm2": 36910.14016965757,
+  "normal_wall_min_mm": 2.9999993421994673,
+  "normal_wall_max_mm": 3.000000550178386,
+  "normal_offset_max_vector_error_mm": 1.4250524791311792e-06,
+  "source_outer_edges": 12,
+  "source_curve_degree": 7,
+  "dimensions_mm": [
+    -1e-07,
+    -1e-07,
+    0.0,
+    200.0000001,
+    200.0000001,
+    100.0000001
+  ],
+  "reopened_solids": 112,
+  "pairwise_collision_mm3": {},
+  "fin_counts": {
+    "PSU": 23,
+    "COND": 45
+  },
+  "fit": {
+    "new_internal_XY_except_case_feet_overhang_mm3": {},
+    "feet_full_support": [
+      {
+        "name": "FOOT_1",
+        "outer_overhang_mm3": 0.0,
+        "foot_top_area_mm2": 201.06193,
+        "actual_shell_supported_area_mm2": 201.06193
+      },
+      {
+        "name": "FOOT_2",
+        "outer_overhang_mm3": 0.0,
+        "foot_top_area_mm2": 201.06193,
+        "actual_shell_supported_area_mm2": 201.06193
+      },
+      {
+        "name": "FOOT_3",
+        "outer_overhang_mm3": 0.0,
+        "foot_top_area_mm2": 201.06193,
+        "actual_shell_supported_area_mm2": 201.06193
+      },
+      {
+        "name": "FOOT_4",
+        "outer_overhang_mm3": 0.0,
+        "foot_top_area_mm2": 201.06193,
+        "actual_shell_supported_area_mm2": 201.06193
+      }
+    ],
+    "actual_curve_opening_depth_checks": [
+      {
+        "Y": [
+          15,
+          48
+        ],
+        "Z": [
+          42,
+          95
+        ],
+        "projected_gross_mm2": 1749,
+        "minimum_cut_extent_into_actual_inner_mm": 11.905741965494286,
+        "margin_past_outer_mm": 1.0000005496557662
+      },
+      {
+        "Y": [
+          48,
+          70
+        ],
+        "Z": [
+          36,
+          95
+        ],
+        "projected_gross_mm2": 1298,
+        "minimum_cut_extent_into_actual_inner_mm": 16.999999450998445,
+        "margin_past_outer_mm": 1.0
+      },
+      {
+        "Y": [
+          75,
+          185
+        ],
+        "Z": [
+          34,
+          95
+        ],
+        "projected_gross_mm2": 6710,
+        "minimum_cut_extent_into_actual_inner_mm": 11.905741965494173,
+        "margin_past_outer_mm": 0.9999999999999716
+      }
+    ],
+    "service_full_throughwall_checks": [
+      {
+        "name": "C14",
+        "minimum_cut_extent_inside_actual_wall_mm": 1.5920293042482854
+      },
+      {
+        "name": "USB-C",
+        "minimum_cut_extent_inside_actual_wall_mm": 0.9999994509984447
+      },
+      {
+        "name": "SW1",
+        "minimum_cut_extent_inside_actual_wall_mm": 1.0
+      },
+      {
+        "name": "SW2",
+        "minimum_cut_extent_inside_actual_wall_mm": 1.0
+      }
+    ],
+    "all_bottom_holes_within_inner_profile": true,
+    "full_fan_envelopes": [
+      {
+        "name": "FAN_9GA_FRAME_1",
+        "bounds_mm": [
+          133.0,
+          8.0,
+          34.0,
+          171.0,
+          68.0,
+          94.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          60.0,
+          60.0
+        ]
+      },
+      {
+        "name": "FAN_9GA_FRAME_2",
+        "bounds_mm": [
+          133.0,
+          74.0,
+          34.0,
+          171.0,
+          134.0,
+          94.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          60.0,
+          60.0
+        ]
+      },
+      {
+        "name": "FAN_9GA_FRAME_3",
+        "bounds_mm": [
+          133.0,
+          134.0,
+          34.0,
+          171.0,
+          194.0,
+          94.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          60.0,
+          60.0
+        ]
+      }
+    ],
+    "original_square_STEP_sha256": "b34cf284cfa554a5afa8fefbaa17c69c892aa39be55db741757f1d4b9f67dc30",
+    "original_components_outside_new_G4_inner_or_outer_mm3": {
+      "LOP60048_FLAT_MAX_THICKNESS_ENVELOPE": 15.981937,
+      "PSU_DEFLECTOR_ROOF": 27.485875,
+      "PSU_DUAL_PLENUM_FLOOR_SEPARATOR": 34.357344,
+      "PSU_CROSSBOARD_PATH_LEFT": 526.011754,
+      "PSU_AIR_INTAKE_BLOCKOFF_AT_FRONT": 80.050838,
+      "LOWER_STEP_SHROUD_1": 268.275769,
+      "LOWER_STEP_SHROUD_2": 0.020635,
+      "LOWER_STEP_SHROUD_3": 268.296588,
+      "C14_SHROUD_STEP_RETURN": 0.013229,
+      "FULL_WIDTH_TOP_SHROUD": 536.593305,
+      "SHROUD_LEFT_SEAL": 1696.179846,
+      "SHROUD_RIGHT_SEAL": 648.024183,
+      "AC_C14_SERVICE_VOLUME": 1602.333208,
+      "PD_SERVICE_VOLUME": 0.019612,
+      "DEEP_LOCAL_PAN_NO_COMPRESSOR_APPROVAL": 12.03245,
+      "DEEP_PAN_WALL_1": 38.10472,
+      "DEEP_PAN_WALL_4": 7.859279,
+      "FOOT_1": 627.513909,
+      "FOOT_2": 1325.329112,
+      "FOOT_3": 627.513909,
+      "FOOT_4": 627.513909,
+      "PSU_COPPER_FIN_01": 151.661226,
+      "PSU_COPPER_FIN_02": 98.333326,
+      "PSU_COPPER_FIN_03": 63.273859,
+      "PSU_COPPER_FIN_04": 36.19232,
+      "PSU_COPPER_FIN_05": 13.995672,
+      "COND_COPPER_FIN_45": 15.020587,
+      "COND_COPPER_FIN_46": 40.242482,
+      "COND_COPPER_FIN_47": 71.393775,
+      "COND_COPPER_FIN_48": 111.572367,
+      "COND_COPPER_FIN_49": 171.761314,
+      "PSU_STRAIGHT_TUBE_VISUAL_1": 0.016614,
+      "PSU_STRAIGHT_TUBE_VISUAL_2": 35.840557,
+      "PSU_STRAIGHT_TUBE_VISUAL_3": 0.016614,
+      "COND_STRAIGHT_TUBE_VISUAL_1": 3.848704,
+      "COND_STRAIGHT_TUBE_VISUAL_2": 46.540013,
+      "COND_STRAIGHT_TUBE_VISUAL_3": 3.849267
+    },
+    "original_count_by_type": {
+      "other": 17,
+      "feet": 4,
+      "fins": 10,
+      "tubes": 6
+    },
+    "original_outside_component_count": 37
+  },
+  "placement_only": true,
+  "pressure_circuit_qualified": false,
+  "fabrication_qualified": false
+}

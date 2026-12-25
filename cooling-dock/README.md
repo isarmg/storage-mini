@@ -2,6 +2,9 @@
 
 200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
 
+
+**[现行 200mm Studio G4真轮廓整机](DOCK-G4-200MM.md)** · [STEP](cad/studies/studio-dock-g4-200x200x100-study.step) · [外观](figures/dock-g4-closed.png) · [真实内部](figures/dock-g4-fan-intake.png)。实际112实体回读零交叠，3个完整风扇框；完整压缩机吸气侧另有真实碰撞见证，当前不得制造、通电或宣称热性能通过。
+
 - **[露点安全联锁参考逻辑及瞬态筛查](DEWPOINT-GUARD.md)** · [合成瞬态图](figures/dewpoint-guard-scenarios.png)
 - **[M.2 A6 板外铜桥及三层堆叠](../storage/pcb/M2-A6-THREE-LAYER.md)** · [A6 STEP](../mechanical/fpc/A6-three-layer-stack.step)；旧热网络为双层历史计算，需重建三层模型，不能继承旧热结论。
 - **历史 [M.2 A5 右下贯通铜桥](../storage/pcb/M2-A5-CURVE-BRIDGE.md)** · [新局部STEP](../mechanical/fpc/A5-local-bridge.step)。旧两侧铜桥已被替代。
@@ -18,6 +21,6 @@
 
 - [100 mm 外高的后续选型条件](DOCK-100MM-NEXT-GATES.md)
 
-- [右侧全宽铜管翅片风道试排](DOCK-FULL-FACE.md) · [整机 STEP](cad/studies/studio-dock-full-face-step-study.stp) · [剖切 STEP](cad/studies/studio-dock-full-face-section.stp)
+- [历史直角方盒右侧全宽铜管翅片风道试排](DOCK-FULL-FACE.md) · [整机 STEP](cad/studies/studio-dock-full-face-step-study.stp) · [剖切 STEP](cad/studies/studio-dock-full-face-section.stp)
 
 底座独立维护；联合模拟所用主机是对应历史工况，不代表现行 SM128-L50 与冷板已完成装配核验。200 W 是目标；冷量、实际风量和市电安全仍待实物验证。

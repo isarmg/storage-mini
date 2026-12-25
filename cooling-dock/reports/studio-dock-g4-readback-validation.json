@@ -1,0 +1,72 @@
+{
+  "step_sha256": "8acb6e63fbaf5070391426710da45f3151d8b4e06636822e12df5ae218303339",
+  "step_reopen_pairwise_collision_mm3": {},
+  "readback_bounds_mm": [
+    -1e-07,
+    -1e-07,
+    0.0,
+    200.0000001,
+    200.0000001,
+    100.0000001
+  ],
+  "readback_solids": 112,
+  "clear_service_approach": {
+    "C14": {
+      "clear_axis_witness_volume_mm3": 4032.0,
+      "solid_obstructions_mm3": {}
+    },
+    "USB-C": {
+      "clear_axis_witness_volume_mm3": 184.00000000000003,
+      "solid_obstructions_mm3": {}
+    },
+    "button_1": {
+      "clear_axis_witness_volume_mm3": 109.3588402714607,
+      "solid_obstructions_mm3": {}
+    },
+    "button_2": {
+      "clear_axis_witness_volume_mm3": 109.35884027146069,
+      "solid_obstructions_mm3": {}
+    }
+  },
+  "service_full_mated_plug_qualified": false,
+  "continuous_firewall_solids": 1,
+  "firewall_Z_mm": [
+    18,
+    97
+  ],
+  "actual_seal_or_mains_safety_qualified": false,
+  "actual_readback_fan_mm": [
+    [
+      38.0,
+      60.0,
+      60.0
+    ],
+    [
+      38.0,
+      60.0,
+      60.0
+    ],
+    [
+      38.0,
+      60.0,
+      60.0
+    ]
+  ],
+  "actual_readback_PSU_mm": [
+    127.0,
+    76.2,
+    37.5
+  ],
+  "actual_readback_body_only_mm": [
+    56.7,
+    56.7,
+    79.7
+  ],
+  "actual_floor_cut_projected_mm2": {
+    "PSU": 3388.0,
+    "cold": 7449.0,
+    "pan": 7200.0
+  },
+  "airflow_qualified": false,
+  "fabrication_qualified": false
+}

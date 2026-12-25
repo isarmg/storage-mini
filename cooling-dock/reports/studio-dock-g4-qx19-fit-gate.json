@@ -1,0 +1,68 @@
+{
+  "manufacturer_source": "https://uploads.strikinglycdn.com/files/85a578ab-936f-4547-9c36-33dd290668be/48V%20QX1903VDL%28H%29%20Spec..pdf",
+  "main_assembly_sha256": "8acb6e63fbaf5070391426710da45f3151d8b4e06636822e12df5ae218303339",
+  "existing_Z_datum_mm": 8,
+  "compressor_full_fit_qualified": false,
+  "drive_and_actual_cap_height_known": false,
+  "warning": "Suction envelope is conservative manufacturer-drawing bound, not exact physical pipe. Case height remains 100mm.",
+  "cases": {
+    "current": {
+      "suction_bounds_mm": [
+        -0.5,
+        128.0,
+        8.0,
+        29.5,
+        158.0,
+        97.7
+      ],
+      "body_bounds_mm": [
+        44.65,
+        114.65,
+        8.0,
+        101.35,
+        171.35,
+        87.7
+      ],
+      "suction_shoulder_above_lid_underside_mm": 0.7,
+      "outside_inner_XY_envelope_mm3": {
+        "QX19_BODY_DRAWING_ENVELOPE": 0,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE": 4135.966969
+      },
+      "actual_case_and_internal_part_intersections_mm3": {
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/CASE_G4": 4268.27417,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/LIFT_OFF_G4_FRAME": 493.002515,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/DEEP_PAN_WALL_1": 297.264294
+      },
+      "witness_step_sha256": "1729045828f942e1c987e1f9e359d4bf7f9391a5f7b9f08f5041c5a98ce5a98a",
+      "witness_reopened_solids": 14
+    },
+    "shifted_5mm_study_only": {
+      "suction_bounds_mm": [
+        4.5,
+        128.0,
+        8.0,
+        34.5,
+        158.0,
+        97.7
+      ],
+      "body_bounds_mm": [
+        49.65,
+        114.65,
+        8.0,
+        106.35,
+        171.35,
+        87.7
+      ],
+      "suction_shoulder_above_lid_underside_mm": 0.7,
+      "outside_inner_XY_envelope_mm3": {
+        "QX19_BODY_DRAWING_ENVELOPE": 0,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE": 0
+      },
+      "actual_case_and_internal_part_intersections_mm3": {
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/CASE_G4": 414.574773,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/LIFT_OFF_G4_FRAME": 494.800843,
+        "QX19_SUCTION_DRAWING_ENVELOPE_NOT_REAL_PIPE/DEEP_PAN_WALL_1": 265.249639
+      }
+    }
+  }
+}
