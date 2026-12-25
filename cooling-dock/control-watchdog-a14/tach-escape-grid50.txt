@@ -1,0 +1,3 @@
+CTRL_FAN1_TACH 32 reachable 299 via candidates 1 [(37.9, 28.5)]
+CTRL_FAN2_TACH 33 reachable 299 via candidates 1 [(37.9, 28.5)]
+CTRL_FAN3_TACH 34 reachable 299 via candidates 1 [(37.9, 28.5)]

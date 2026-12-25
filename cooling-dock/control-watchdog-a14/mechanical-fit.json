@@ -1,0 +1,142 @@
+{
+  "J118": {
+    "conservative_envelope": [
+      74.0,
+      105.225,
+      13.6,
+      84.0,
+      110.925,
+      17.75
+    ],
+    "mating_housing": "GHR-07V-S nominal10x5.7x4.15mm",
+    "native_hits": {},
+    "new_same_board_hits": {
+      "R121": 0.94545,
+      "U104": 16.480875
+    },
+    "old_same_board_hits": {
+      "R121": 0.94545,
+      "U104": 16.63175
+    },
+    "other_board_hits": {}
+  },
+  "moved": {
+    "C106": {
+      "new": {
+        "envelope": [
+          84.565,
+          106.515,
+          13.6,
+          86.435,
+          107.485,
+          14.15
+        ],
+        "native_hits": {},
+        "nearest_same_side_bbox_gap_mm": [
+          [
+            0.5224999999999937,
+            "U104"
+          ],
+          [
+            1.1149999999999949,
+            "U322"
+          ],
+          [
+            1.2900000000000063,
+            "J118"
+          ]
+        ],
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "old": {
+        "envelope": [
+          84.065,
+          106.515,
+          13.6,
+          85.935,
+          107.485,
+          14.15
+        ],
+        "native_hits": {},
+        "nearest_same_side_bbox_gap_mm": [
+          [
+            0.7224999999999966,
+            "U104"
+          ],
+          [
+            1.2900000000000063,
+            "J118"
+          ],
+          [
+            1.5300000000000011,
+            "C107"
+          ]
+        ],
+        "other_board_hits": {},
+        "same_board_hits": {}
+      }
+    },
+    "U104": {
+      "new": {
+        "envelope": [
+          79.3575,
+          105.225,
+          13.6,
+          84.0425,
+          108.775,
+          14.6
+        ],
+        "native_hits": {},
+        "nearest_same_side_bbox_gap_mm": [
+          [
+            0.0,
+            "J118"
+          ],
+          [
+            0.24105238019981728,
+            "C107"
+          ],
+          [
+            0.5224999999999937,
+            "C106"
+          ]
+        ],
+        "other_board_hits": {},
+        "same_board_hits": {}
+      },
+      "old": {
+        "envelope": [
+          78.6575,
+          105.225,
+          13.6,
+          83.3425,
+          108.775,
+          14.6
+        ],
+        "native_hits": {},
+        "nearest_same_side_bbox_gap_mm": [
+          [
+            0.0,
+            "J118"
+          ],
+          [
+            0.7224999999999966,
+            "C106"
+          ],
+          [
+            0.7613187571575999,
+            "C107"
+          ]
+        ],
+        "other_board_hits": {},
+        "same_board_hits": {}
+      }
+    }
+  },
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "note": "Nominal conservative full external housing sweep, not actual insertion stroke, tolerances or wire bend. J118 remains unqualified. No actuation or manufacture.",
+  "prior_fan_housing_envelopes_unchanged": true,
+  "unchanged_other_component_envelopes": 254
+}
