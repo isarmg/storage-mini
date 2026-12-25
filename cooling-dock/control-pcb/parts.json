@@ -1,0 +1,1029 @@
+[
+  {
+    "ref": "H1",
+    "value": "M2 mounting hole (support pending)",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 3,
+    "y": 3,
+    "angle": 0,
+    "height": 0,
+    "dnp": false,
+    "pins": {},
+    "source": ""
+  },
+  {
+    "ref": "H2",
+    "value": "M2 mounting hole (support pending)",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 67,
+    "y": 3,
+    "angle": 0,
+    "height": 0,
+    "dnp": false,
+    "pins": {},
+    "source": ""
+  },
+  {
+    "ref": "H3",
+    "value": "M2 mounting hole (support pending)",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 3,
+    "y": 57,
+    "angle": 0,
+    "height": 0,
+    "dnp": false,
+    "pins": {},
+    "source": ""
+  },
+  {
+    "ref": "H4",
+    "value": "M2 mounting hole (support pending)",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "x": 67,
+    "y": 57,
+    "angle": 0,
+    "height": 0,
+    "dnp": false,
+    "pins": {},
+    "source": ""
+  },
+  {
+    "ref": "U1",
+    "value": "STM32G0B1CEU6",
+    "footprint": "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm",
+    "x": 32,
+    "y": 29,
+    "angle": 0,
+    "height": 0.8,
+    "dnp": false,
+    "pins": {
+      "4": "3V3",
+      "5": "3V3",
+      "6": "3V3",
+      "7": "GND",
+      "11": "HOST_SW",
+      "12": "DOCK_SW",
+      "13": "HOST_REQ",
+      "14": "COMP_REQ",
+      "15": "WD_TICK",
+      "16": "WD_OK",
+      "17": "DRY_OK",
+      "18": "POWER_OK",
+      "19": "AIR1_SCL",
+      "20": "AIR1_SDA",
+      "21": "AIR2_SCL",
+      "22": "AIR2_SDA",
+      "23": "SURF_SCL",
+      "24": "SURF_SDA",
+      "25": "FAN1_TACH",
+      "26": "FAN2_TACH",
+      "27": "FAN3_TACH",
+      "28": "FAN1_PWM",
+      "30": "FAN2_PWM",
+      "31": "FAN3_PWM",
+      "35": "SWDIO",
+      "36": "SWCLK",
+      "37": "PD_ALERT",
+      "38": "PD_REQ",
+      "39": "PD_STATUS",
+      "40": "MOISTURE",
+      "41": "HOST_STATUS",
+      "49": "GND"
+    },
+    "source": "https://www.st.com/resource/en/datasheet/stm32g0b1ce.pdf"
+  },
+  {
+    "ref": "C1",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 26.1,
+    "y": 24.0,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C2",
+    "value": "4.7uF",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "x": 26.1,
+    "y": 21.9,
+    "angle": 0,
+    "height": 1.3,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C3",
+    "value": "100nF VREF+",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 26.1,
+    "y": 26.1,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "J1",
+    "value": "3.3V regulated auxiliary input",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 8,
+    "y": 10,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J2",
+    "value": "SWD",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 16,
+    "y": 16,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "SWDIO",
+      "3": "SWCLK",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J3",
+    "value": "Host button",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 8,
+    "y": 22,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "HOST_SW",
+      "2": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J4",
+    "value": "Dock button",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 8,
+    "y": 30,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "DOCK_SW",
+      "2": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J5",
+    "value": "Host isolated contact REQUIRES verified host header",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 8,
+    "y": 40,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "HOST_COM",
+      "2": "HOST_NO"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J6",
+    "value": "OEM enable permission REQUIRES interface confirmation",
+    "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "x": 8,
+    "y": 49,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "COMP_COM",
+      "2": "COMP_NO"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J7",
+    "value": "SHT45 ambient",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 22,
+    "y": 8,
+    "angle": 180,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR1_SCL",
+      "3": "AIR1_SDA",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J8",
+    "value": "SHT45 interface",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 34,
+    "y": 8,
+    "angle": 180,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR2_SCL",
+      "3": "AIR2_SDA",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J9",
+    "value": "TMP117 coldplate",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 46,
+    "y": 8,
+    "angle": 180,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "SURF_SCL",
+      "3": "SURF_SDA",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J10",
+    "value": "TMP117 lid",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 58,
+    "y": 8,
+    "angle": 180,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "SURF_SCL",
+      "3": "SURF_SDA",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J11",
+    "value": "TMP117 edge",
+    "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "x": 60,
+    "y": 18,
+    "angle": 90,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "SURF_SCL",
+      "3": "SURF_SDA",
+      "4": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J12",
+    "value": "Moisture sensor",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 60,
+    "y": 29,
+    "angle": 90,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "MOISTURE",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J13",
+    "value": "Host sense isolated interface",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 60,
+    "y": 38,
+    "angle": 90,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "HOST_STATUS",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J14",
+    "value": "PD control/status stage interface TBD",
+    "footprint": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+    "x": 57,
+    "y": 49,
+    "angle": 90,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "PD_REQ",
+      "3": "PD_ALERT",
+      "4": "PD_STATUS",
+      "5": "POWER_OK",
+      "6": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J15",
+    "value": "Fan 1 control only",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 20,
+    "y": 52,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "FAN1_PWM_OD",
+      "2": "FAN1_TACH",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J16",
+    "value": "Fan 2 control only",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 32,
+    "y": 52,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "FAN2_PWM_OD",
+      "2": "FAN2_TACH",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "J17",
+    "value": "Fan 3 control only",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 44,
+    "y": 52,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "FAN3_PWM_OD",
+      "2": "FAN3_TACH",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "Q1",
+    "value": "2N7002",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "x": 24,
+    "y": 43,
+    "angle": 0,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "FAN1_PWM",
+      "2": "GND",
+      "3": "FAN1_PWM_OD"
+    },
+    "source": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
+  },
+  {
+    "ref": "R1",
+    "value": "100k gate pulldown",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 24,
+    "y": 46,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "FAN1_PWM",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R4",
+    "value": "10k tach pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 27.6,
+    "y": 43,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "FAN1_TACH"
+    },
+    "source": ""
+  },
+  {
+    "ref": "Q2",
+    "value": "2N7002",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "x": 34,
+    "y": 43,
+    "angle": 0,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "FAN2_PWM",
+      "2": "GND",
+      "3": "FAN2_PWM_OD"
+    },
+    "source": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
+  },
+  {
+    "ref": "R2",
+    "value": "100k gate pulldown",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 34,
+    "y": 46,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "FAN2_PWM",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R5",
+    "value": "10k tach pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 37.6,
+    "y": 43,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "FAN2_TACH"
+    },
+    "source": ""
+  },
+  {
+    "ref": "Q3",
+    "value": "2N7002",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "x": 44,
+    "y": 43,
+    "angle": 0,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "FAN3_PWM",
+      "2": "GND",
+      "3": "FAN3_PWM_OD"
+    },
+    "source": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
+  },
+  {
+    "ref": "R3",
+    "value": "100k gate pulldown",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 44,
+    "y": 46,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "FAN3_PWM",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R6",
+    "value": "10k tach pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 47.6,
+    "y": 43,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "FAN3_TACH"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R7",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 23,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR1_SCL"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R8",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 27,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR1_SDA"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R9",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 32,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR2_SCL"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R10",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 36,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "AIR2_SDA"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R11",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 42,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "SURF_SCL"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R12",
+    "value": "4.7k candidate I2C pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 46,
+    "y": 13,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "SURF_SDA"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R13",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 14,
+    "y": 22,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "HOST_SW"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R14",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 14,
+    "y": 30,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "DOCK_SW"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C4",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 17,
+    "y": 22,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "HOST_SW",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C5",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 17,
+    "y": 30,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "DOCK_SW",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "U2",
+    "value": "Panasonic AQY212GS PhotoMOS candidate",
+    "footprint": "Package_SO:SOP-4_3.8x4.1mm_P2.54mm",
+    "x": 15,
+    "y": 36,
+    "angle": 0,
+    "height": 2.1,
+    "dnp": true,
+    "pins": {
+      "1": "PHOTO2_A",
+      "2": "GND",
+      "3": "HOST_COM",
+      "4": "HOST_NO"
+    },
+    "source": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gs"
+  },
+  {
+    "ref": "R15",
+    "value": "330R LED candidate",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 21,
+    "y": 36,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "HOST_REQ",
+      "2": "PHOTO2_A"
+    },
+    "source": ""
+  },
+  {
+    "ref": "U3",
+    "value": "Panasonic AQY212GS PhotoMOS candidate",
+    "footprint": "Package_SO:SOP-4_3.8x4.1mm_P2.54mm",
+    "x": 15,
+    "y": 45,
+    "angle": 0,
+    "height": 2.1,
+    "dnp": true,
+    "pins": {
+      "1": "PHOTO3_A",
+      "2": "GND",
+      "3": "COMP_COM",
+      "4": "COMP_NO"
+    },
+    "source": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gs"
+  },
+  {
+    "ref": "R16",
+    "value": "330R LED candidate",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 21,
+    "y": 45,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "COMP_SAFE_PERMIT",
+      "2": "PHOTO3_A"
+    },
+    "source": ""
+  },
+  {
+    "ref": "J18",
+    "value": "External watchdog + hard interlock candidate",
+    "footprint": "Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal",
+    "x": 44,
+    "y": 22,
+    "angle": 0,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "WD_TICK",
+      "3": "WD_OK",
+      "4": "DRY_OK",
+      "5": "COMP_REQ",
+      "6": "GND",
+      "7": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "R17",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 39,
+    "y": 32,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "COMP_REQ",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R18",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 39,
+    "y": 35,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "COMP_SAFE_PERMIT",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R19",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 24,
+    "y": 34,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "HOST_REQ",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R20",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 43,
+    "y": 33,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "PD_REQ",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "J19",
+    "value": "External safety power/status",
+    "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+    "x": 31,
+    "y": 37,
+    "angle": 180,
+    "height": 4.25,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "2": "POWER_OK",
+      "3": "GND"
+    },
+    "source": "https://www.jst-mfg.com/product/detail_e.php?series=105"
+  },
+  {
+    "ref": "U4",
+    "value": "TPS3430DRCR watchdog DNP",
+    "footprint": "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+    "x": 46,
+    "y": 27,
+    "angle": 0,
+    "height": 1.0,
+    "dnp": true,
+    "pins": {
+      "1": "3V3",
+      "3": "3V3",
+      "4": "WD_CRST",
+      "5": "GND",
+      "6": "3V3",
+      "7": "WD_TICK",
+      "8": "WD_OK",
+      "10": "3V3",
+      "11": "GND"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/tps3430.pdf"
+  },
+  {
+    "ref": "C6",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 50,
+    "y": 27,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C7",
+    "value": "CRST delay C TBD",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 50,
+    "y": 29.5,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "WD_CRST",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R21",
+    "value": "10k watchdog pullup",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 41.5,
+    "y": 27,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "WD_OK"
+    },
+    "source": ""
+  },
+  {
+    "ref": "U5",
+    "value": "SN74LVC1G11DCKR interlock candidate",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "x": 46,
+    "y": 36,
+    "angle": 0,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "COMP_REQ",
+      "2": "GND",
+      "3": "WD_OK",
+      "4": "COMP_GATE1",
+      "5": "3V3",
+      "6": "DRY_OK"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf"
+  },
+  {
+    "ref": "U6",
+    "value": "SN74LVC1G11DCKR power interlock candidate",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "x": 50,
+    "y": 39,
+    "angle": 0,
+    "height": 1.1,
+    "dnp": true,
+    "pins": {
+      "1": "COMP_GATE1",
+      "2": "GND",
+      "3": "POWER_OK",
+      "4": "COMP_SAFE_PERMIT",
+      "5": "3V3",
+      "6": "3V3"
+    },
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf"
+  },
+  {
+    "ref": "R22",
+    "value": "100k dry input pulldown",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 44,
+    "y": 39,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "DRY_OK",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "R23",
+    "value": "100k power input pulldown",
+    "footprint": "Resistor_SMD:R_0402_1005Metric",
+    "x": 52,
+    "y": 43,
+    "angle": 0,
+    "height": 0.5,
+    "dnp": false,
+    "pins": {
+      "1": "POWER_OK",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C8",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 49,
+    "y": 35,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  },
+  {
+    "ref": "C9",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 53,
+    "y": 39,
+    "angle": 0,
+    "height": 0.55,
+    "dnp": false,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "source": ""
+  }
+]
