@@ -1,0 +1,1582 @@
+{
+  "native_xbf_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "actual_sections_mm2": {
+    "5.5": {
+      "inner_area_mm2": 13735.716234059762,
+      "free_area_mm2": 10553.5368139241,
+      "obstruction_count": 5
+    },
+    "10": {
+      "inner_area_mm2": 15054.266200440543,
+      "free_area_mm2": 11368.086780304891,
+      "obstruction_count": 6
+    },
+    "16": {
+      "inner_area_mm2": 15914.973748114488,
+      "free_area_mm2": 7685.348631442268,
+      "obstruction_count": 5
+    },
+    "25": {
+      "inner_area_mm2": 16491.300116428483,
+      "free_area_mm2": 9923.681347516967,
+      "obstruction_count": 7
+    },
+    "35": {
+      "inner_area_mm2": 16666.925372494137,
+      "free_area_mm2": 11112.45667097042,
+      "obstruction_count": 3
+    },
+    "50": {
+      "inner_area_mm2": 16683.99999999668,
+      "free_area_mm2": 10173.749892146448,
+      "obstruction_count": 5
+    },
+    "90": {
+      "inner_area_mm2": 16684.000000008535,
+      "free_area_mm2": 10422.672951422805,
+      "obstruction_count": 4
+    },
+    "110": {
+      "inner_area_mm2": 16684.000000008535,
+      "free_area_mm2": 12039.721376061005,
+      "obstruction_count": 4
+    },
+    "120": {
+      "inner_area_mm2": 16684.000000008535,
+      "free_area_mm2": 13654.500000006985,
+      "obstruction_count": 2
+    },
+    "132": {
+      "inner_area_mm2": 16683.999999984826,
+      "free_area_mm2": 15083.249999986281,
+      "obstruction_count": 2
+    },
+    "133.5": {
+      "inner_area_mm2": 16683.999999984826,
+      "free_area_mm2": 13011.48833282019,
+      "obstruction_count": 1
+    },
+    "150": {
+      "inner_area_mm2": 16683.999999984826,
+      "free_area_mm2": 13011.488332820187,
+      "obstruction_count": 1
+    },
+    "170.5": {
+      "inner_area_mm2": 16607.208880584498,
+      "free_area_mm2": 12934.697213419859,
+      "obstruction_count": 1
+    },
+    "171.75": {
+      "inner_area_mm2": 16582.67407511815,
+      "free_area_mm2": 16582.67407511815,
+      "obstruction_count": 0
+    },
+    "173": {
+      "inner_area_mm2": 16552.651168791144,
+      "free_area_mm2": 15427.611168792162,
+      "obstruction_count": 68
+    },
+    "178": {
+      "inner_area_mm2": 16361.81918434487,
+      "free_area_mm2": 13839.37524959796,
+      "obstruction_count": 72
+    },
+    "185": {
+      "inner_area_mm2": 15807.787416227726,
+      "free_area_mm2": 13984.045448855224,
+      "obstruction_count": 70
+    },
+    "190.5": {
+      "inner_area_mm2": 14951.342303732008,
+      "free_area_mm2": 13826.302303733028,
+      "obstruction_count": 68
+    },
+    "193": {
+      "inner_area_mm2": 14304.598066225048,
+      "free_area_mm2": 14304.598066225048,
+      "obstruction_count": 0
+    },
+    "196": {
+      "inner_area_mm2": 12794.546082041934,
+      "free_area_mm2": 12794.546082041934,
+      "obstruction_count": 0
+    }
+  },
+  "pre_fan_lane_sections_mm2": {
+    "5.5": {
+      "PSU": {
+        "inner_area_mm2": 3513.858117370686,
+        "free_area_mm2": 656.3581173707465,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 10049.858117152675,
+        "free_area_mm2": 9897.178697016947,
+        "obstruction_count": 4
+      }
+    },
+    "10": {
+      "PSU": {
+        "inner_area_mm2": 4173.133100583095,
+        "free_area_mm2": 1315.633100583156,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 10709.133100364994,
+        "free_area_mm2": 10052.453680229277,
+        "obstruction_count": 5
+      }
+    },
+    "16": {
+      "PSU": {
+        "inner_area_mm2": 4603.486874434095,
+        "free_area_mm2": 1745.9868744339014,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11139.486874216542,
+        "free_area_mm2": 5939.361757544528,
+        "obstruction_count": 4
+      }
+    },
+    "25": {
+      "PSU": {
+        "inner_area_mm2": 4891.650058600396,
+        "free_area_mm2": 2034.1500585999486,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11427.650058383688,
+        "free_area_mm2": 7889.5312894726485,
+        "obstruction_count": 6
+      }
+    },
+    "35": {
+      "PSU": {
+        "inner_area_mm2": 4979.462686637033,
+        "free_area_mm2": 2121.9626866376016,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11515.462686418448,
+        "free_area_mm2": 8990.493984894127,
+        "obstruction_count": 2
+      }
+    },
+    "50": {
+      "PSU": {
+        "inner_area_mm2": 4987.999999999008,
+        "free_area_mm2": 2130.4999999995766,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11523.999999997706,
+        "free_area_mm2": 8043.249892146872,
+        "obstruction_count": 4
+      }
+    },
+    "90": {
+      "PSU": {
+        "inner_area_mm2": 4988.000000002552,
+        "free_area_mm2": 2130.50000000109,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11524.000000005895,
+        "free_area_mm2": 8292.172951421717,
+        "obstruction_count": 3
+      }
+    },
+    "110": {
+      "PSU": {
+        "inner_area_mm2": 4988.000000002552,
+        "free_area_mm2": 2130.50000000109,
+        "obstruction_count": 1
+      },
+      "COND": {
+        "inner_area_mm2": 11524.000000005895,
+        "free_area_mm2": 9909.221376059915,
+        "obstruction_count": 3
+      }
+    },
+    "120": {
+      "PSU": {
+        "inner_area_mm2": 5934.000000003036,
+        "free_area_mm2": 3076.500000001574,
+        "obstruction_count": 2
+      },
+      "COND": {
+        "inner_area_mm2": 10578.000000005411,
+        "free_area_mm2": 10578.000000005411,
+        "obstruction_count": 0
+      }
+    },
+    "132": {
+      "PSU": {
+        "inner_area_mm2": 5933.999999994603,
+        "free_area_mm2": 4505.249999995903,
+        "obstruction_count": 2
+      },
+      "COND": {
+        "inner_area_mm2": 10577.99999999038,
+        "free_area_mm2": 10577.99999999038,
+        "obstruction_count": 0
+      }
+    }
+  },
+  "fan_return_geometric_sections": {
+    "station_x_mm": 150,
+    "frame_bbox_mm": [
+      133.0,
+      14.0,
+      34.0,
+      171.0,
+      194.0,
+      94.0
+    ],
+    "inner_total_mm2": 16683.999999984826,
+    "frame_outer_projection_mm2": 10799.999999990177,
+    "three_empty_bore_area_mm2": 7127.488332825541,
+    "outside_frame_return_geometric_area_mm2": 5883.9999999946485,
+    "lower_z11_to34_mm2": 4461.999999995942,
+    "upper_z94_to97_mm2": 581.9999999994707,
+    "side_y3_to14_and194_to197_mm2": 839.999999999236,
+    "outside_frame_sampled_station_areas_mm2": {
+      "133.5": 5883.9999999946485,
+      "150": 5883.9999999946485,
+      "170.5": 5807.20888059432
+    },
+    "outside_frame_min_sampled_area_mm2": 5807.20888059432
+  },
+  "fin_geometric_channels": {
+    "PSU": {
+      "actual_fin_count": 23,
+      "actual_interplate_channel_count": 22,
+      "fin_major_air_side_faces_geometric_area_m2": 0.04449867743336216,
+      "fin_total_surface_area_m2": 0.04574724572669222,
+      "fin_depth_mm": 18.5,
+      "interplate_gap_mm_minmax": [
+        2.1699999999999946,
+        2.1700000000000017
+      ],
+      "channel_height_mm_counts": {
+        "53.0": 14,
+        "59.0": 8
+      },
+      "channel_nominal_open_area_mm2": 2634.38,
+      "hydraulic_outer_tube_exclusion_channel_areas_mm2": {
+        "173": 2634.379999997604,
+        "178": 2176.0773261126265,
+        "185": 2405.2286630551234,
+        "190.5": 2634.379999997604
+      },
+      "gaps": [
+        {
+          "gap_mm": 2.17,
+          "height_mm": 53.0,
+          "y0": 15.28,
+          "y1": 17.45,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.169999999999998,
+          "height_mm": 53.0,
+          "y0": 17.73,
+          "y1": 19.9,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 20.18,
+          "y1": 22.35,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 22.63,
+          "y1": 24.8,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 25.08,
+          "y1": 27.25,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.169999999999998,
+          "height_mm": 53.0,
+          "y0": 27.53,
+          "y1": 29.7,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.169999999999998,
+          "height_mm": 53.0,
+          "y0": 29.98,
+          "y1": 32.15,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 32.43,
+          "y1": 34.6,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999946,
+          "height_mm": 53.0,
+          "y0": 34.88,
+          "y1": 37.05,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 37.33,
+          "y1": 39.5,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 39.78,
+          "y1": 41.95,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 42.23,
+          "y1": 44.4,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 53.0,
+          "y0": 44.68,
+          "y1": 46.85,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999946,
+          "height_mm": 53.0,
+          "y0": 47.13,
+          "y1": 49.3,
+          "z0": 42.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 49.58,
+          "y1": 51.75,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 52.03,
+          "y1": 54.2,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 54.48,
+          "y1": 56.65,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 56.93,
+          "y1": 59.1,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999946,
+          "height_mm": 59.0,
+          "y0": 59.38,
+          "y1": 61.55,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 61.83,
+          "y1": 64.0,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 64.28,
+          "y1": 66.45,
+          "z0": 36.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 59.0,
+          "y0": 66.73,
+          "y1": 68.9,
+          "z0": 36.0,
+          "z1": 95.0
+        }
+      ]
+    },
+    "COND": {
+      "actual_fin_count": 45,
+      "actual_interplate_channel_count": 44,
+      "fin_major_air_side_faces_geometric_area_m2": 0.09647349932614335,
+      "fin_total_surface_area_m2": 0.09905878511744129,
+      "fin_depth_mm": 18.5,
+      "interplate_gap_mm_minmax": [
+        2.1699999999999875,
+        2.170000000000016
+      ],
+      "channel_height_mm_counts": {
+        "61.0": 44
+      },
+      "channel_nominal_open_area_mm2": 5824.279999999998,
+      "hydraulic_outer_tube_exclusion_channel_areas_mm2": {
+        "173": 5824.279999994701,
+        "178": 4907.674652224745,
+        "185": 5365.977326109739,
+        "190.5": 5824.279999994701
+      },
+      "gaps": [
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 75.28,
+          "y1": 77.45,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 77.73,
+          "y1": 79.9,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 80.18,
+          "y1": 82.35,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 82.63,
+          "y1": 84.8,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 85.08,
+          "y1": 87.25,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 87.53,
+          "y1": 89.7,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 89.98,
+          "y1": 92.15,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 92.43,
+          "y1": 94.6,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 94.88,
+          "y1": 97.05,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 97.33,
+          "y1": 99.5,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 99.78,
+          "y1": 101.95,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 102.23,
+          "y1": 104.4,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 104.68,
+          "y1": 106.85,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 107.13,
+          "y1": 109.3,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 109.58,
+          "y1": 111.75,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 112.03,
+          "y1": 114.2,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 114.48,
+          "y1": 116.65,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 116.93,
+          "y1": 119.1,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 119.38,
+          "y1": 121.55,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 121.83,
+          "y1": 124.0,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 124.28,
+          "y1": 126.45,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1700000000000017,
+          "height_mm": 61.0,
+          "y0": 126.73,
+          "y1": 128.9,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 129.18,
+          "y1": 131.35,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 131.63,
+          "y1": 133.8,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 134.08,
+          "y1": 136.25,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 136.53,
+          "y1": 138.7,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 138.98,
+          "y1": 141.15,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 141.43,
+          "y1": 143.6,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 143.88,
+          "y1": 146.05,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 146.33,
+          "y1": 148.5,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 148.78,
+          "y1": 150.95,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 151.23,
+          "y1": 153.4,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 153.68,
+          "y1": 155.85,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 156.13,
+          "y1": 158.3,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 158.58,
+          "y1": 160.75,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 161.03,
+          "y1": 163.2,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 163.48,
+          "y1": 165.65,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 165.93,
+          "y1": 168.1,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 168.38,
+          "y1": 170.55,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 170.83,
+          "y1": 173.0,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 173.28,
+          "y1": 175.45,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 175.73,
+          "y1": 177.9,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.1699999999999875,
+          "height_mm": 61.0,
+          "y0": 178.18,
+          "y1": 180.35,
+          "z0": 34.0,
+          "z1": 95.0
+        },
+        {
+          "gap_mm": 2.170000000000016,
+          "height_mm": 61.0,
+          "y0": 180.63,
+          "y1": 182.8,
+          "z0": 34.0,
+          "z1": 95.0
+        }
+      ]
+    }
+  },
+  "downstream_non_interplate_void_mm2": {
+    "173": 6968.9511687998565,
+    "178": 6755.623271260589,
+    "185": 6212.839459690362,
+    "190.5": 5367.642303740722
+  },
+  "psu_tolerance_max_envelopes": {
+    "nominal": {
+      "bbox_mm": [
+        5.0,
+        22.0,
+        16.0,
+        132.0,
+        59.5,
+        92.2
+      ],
+      "outside_true_inner_envelope_mm3": 0,
+      "outside_inner_reference_integral_difference_mm3": 0,
+      "gap_to_fan_start_x133_mm": 1.0,
+      "gap_to_inside_top_z97_mm": 4.799999999999997,
+      "gap_to_inside_floor_z11_mm": 5.0,
+      "gap_to_guide_mm": 1.5
+    },
+    "centered_max": {
+      "bbox_mm": [
+        4.5,
+        21.5,
+        15.5,
+        132.5,
+        60.0,
+        92.7
+      ],
+      "outside_true_inner_envelope_mm3": 36.18639687813324,
+      "outside_inner_reference_integral_difference_mm3": 36.18639687815448,
+      "gap_to_fan_start_x133_mm": 0.5,
+      "gap_to_inside_top_z97_mm": 4.299999999999997,
+      "gap_to_inside_floor_z11_mm": 4.5,
+      "gap_to_guide_mm": 1.0
+    },
+    "x5_anchored_max": {
+      "bbox_mm": [
+        5.0,
+        21.5,
+        15.5,
+        133.0,
+        60.0,
+        92.7
+      ],
+      "outside_true_inner_envelope_mm3": 0.09806427482694584,
+      "outside_inner_reference_integral_difference_mm3": 0.09806427481817082,
+      "gap_to_fan_start_x133_mm": 0.0,
+      "gap_to_inside_top_z97_mm": 4.299999999999997,
+      "gap_to_inside_floor_z11_mm": 4.5,
+      "gap_to_guide_mm": 1.0
+    }
+  },
+  "side_open_area_mm2": {
+    "PSU": 1282.9478999097319,
+    "COND": 3184.396853494954,
+    "SHARED": 4983.35134675681
+  },
+  "right_low_pores": 845,
+  "right_low_normal_area_mm2": 1493.2382581593986,
+  "airflow_qualified": false,
+  "thermal_qualified": false,
+  "manufacturing_qualified": false,
+  "conditional_pressure_screen": {
+    "PSU_23CFM_required_left_designated_hole_drop_only_Pa_by_assumed_Cd": {
+      "0.4": 252.1150996419519,
+      "0.55": 133.35013534780924,
+      "0.75": 71.71273945371075
+    },
+    "conditional_shell_only_pressure_bounds": [
+      {
+        "conditional_fan_static_rise_Pa": 25,
+        "bore_Cd_assumed": 0.4,
+        "upper_shell_only_fresh_CFM": 18.778685308143064,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 8.195903717080082,
+          "0.25": 20.489759292700207,
+          "0.5": 40.97951858540041
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 26.974589025223146,
+          "0.25": 39.26844460084327,
+          "0.5": 59.75820389354348
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 25,
+        "bore_Cd_assumed": 0.55,
+        "upper_shell_only_fresh_CFM": 25.820692298696716,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 8.195903717080082,
+          "0.25": 20.489759292700207,
+          "0.5": 40.97951858540041
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 34.0165960157768,
+          "0.25": 46.31045159139693,
+          "0.5": 66.80021088409713
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 25,
+        "bore_Cd_assumed": 0.75,
+        "upper_shell_only_fresh_CFM": 35.21003495276825,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 8.195903717080082,
+          "0.25": 20.489759292700207,
+          "0.5": 40.97951858540041
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 43.405938669848325,
+          "0.25": 55.69979424546845,
+          "0.5": 76.18955353816867
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 50,
+        "bore_Cd_assumed": 0.4,
+        "upper_shell_only_fresh_CFM": 26.557071446312303,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 11.590758192598713,
+          "0.25": 28.97689548149679,
+          "0.5": 57.95379096299358
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 38.14782963891102,
+          "0.25": 55.53396692780909,
+          "0.5": 84.51086240930589
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 50,
+        "bore_Cd_assumed": 0.55,
+        "upper_shell_only_fresh_CFM": 36.51597323867942,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 11.590758192598713,
+          "0.25": 28.97689548149679,
+          "0.5": 57.95379096299358
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 48.106731431278135,
+          "0.25": 65.4928687201762,
+          "0.5": 94.469764201673
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 50,
+        "bore_Cd_assumed": 0.75,
+        "upper_shell_only_fresh_CFM": 49.794508961835575,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 11.590758192598713,
+          "0.25": 28.97689548149679,
+          "0.5": 57.95379096299358
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 61.38526715443429,
+          "0.25": 78.77140444333236,
+          "0.5": 107.74829992482915
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 100,
+        "bore_Cd_assumed": 0.4,
+        "upper_shell_only_fresh_CFM": 37.55737061628613,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 16.391807434160164,
+          "0.25": 40.97951858540041,
+          "0.5": 81.95903717080083
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 53.94917805044629,
+          "0.25": 78.53688920168653,
+          "0.5": 119.51640778708696
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 100,
+        "bore_Cd_assumed": 0.55,
+        "upper_shell_only_fresh_CFM": 51.64138459739343,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 16.391807434160164,
+          "0.25": 40.97951858540041,
+          "0.5": 81.95903717080083
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 68.0331920315536,
+          "0.25": 92.62090318279385,
+          "0.5": 133.60042176819425
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 100,
+        "bore_Cd_assumed": 0.75,
+        "upper_shell_only_fresh_CFM": 70.4200699055365,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 16.391807434160164,
+          "0.25": 40.97951858540041,
+          "0.5": 81.95903717080083
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 86.81187733969665,
+          "0.25": 111.3995884909369,
+          "0.5": 152.37910707633733
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 200,
+        "bore_Cd_assumed": 0.4,
+        "upper_shell_only_fresh_CFM": 53.114142892624606,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 23.181516385197426,
+          "0.25": 57.95379096299358,
+          "0.5": 115.90758192598716
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 76.29565927782204,
+          "0.25": 111.06793385561818,
+          "0.5": 169.02172481861177
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 200,
+        "bore_Cd_assumed": 0.55,
+        "upper_shell_only_fresh_CFM": 73.03194647735884,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 23.181516385197426,
+          "0.25": 57.95379096299358,
+          "0.5": 115.90758192598716
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 96.21346286255627,
+          "0.25": 130.9857374403524,
+          "0.5": 188.939528403346
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 200,
+        "bore_Cd_assumed": 0.75,
+        "upper_shell_only_fresh_CFM": 99.58901792367115,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 23.181516385197426,
+          "0.25": 57.95379096299358,
+          "0.5": 115.90758192598716
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 122.77053430886858,
+          "0.25": 157.54280888666472,
+          "0.5": 215.4965998496583
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 300,
+        "bore_Cd_assumed": 0.4,
+        "upper_shell_only_fresh_CFM": 65.05127410610201,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 28.39144330385064,
+          "0.25": 70.97860825962661,
+          "0.5": 141.95721651925322
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 93.44271740995265,
+          "0.25": 136.0298823657286,
+          "0.5": 207.00849062535525
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 300,
+        "bore_Cd_assumed": 0.55,
+        "upper_shell_only_fresh_CFM": 89.44550189589029,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 28.39144330385064,
+          "0.25": 70.97860825962661,
+          "0.5": 141.95721651925322
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 117.83694519974092,
+          "0.25": 160.4241101555169,
+          "0.5": 231.4027184151435
+        }
+      },
+      {
+        "conditional_fan_static_rise_Pa": 300,
+        "bore_Cd_assumed": 0.75,
+        "upper_shell_only_fresh_CFM": 121.97113894894129,
+        "return_CFM_by_effective_Cd": {
+          "0.1": 28.39144330385064,
+          "0.25": 70.97860825962661,
+          "0.5": 141.95721651925322
+        },
+        "reference_gross_required_at_shell_only_flow_CFM": {
+          "0.1": 150.36258225279192,
+          "0.25": 192.94974720856789,
+          "0.5": 263.9283554681945
+        }
+      }
+    ],
+    "conditional_parallel_core_branches": [
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 11.874069193705925,
+          "COND": 26.81927715538457
+        },
+        "conditional_non_interplate_CFM": 4.791185248656153,
+        "conditional_interplate_flow_fraction": 0.8898186303815577
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 11.874069193705925,
+          "COND": 26.81927715538457
+        },
+        "conditional_non_interplate_CFM": 11.977963121640382,
+        "conditional_interplate_flow_fraction": 0.7636144941436893
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 11.874069193705925,
+          "COND": 26.81927715538457
+        },
+        "conditional_non_interplate_CFM": 23.955926243280764,
+        "conditional_interplate_flow_fraction": 0.6176184454821929
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 7.921016679297043,
+          "COND": 17.88107097415137
+        },
+        "conditional_non_interplate_CFM": 4.791185248656153,
+        "conditional_interplate_flow_fraction": 0.8433908897558143
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 7.921016679297043,
+          "COND": 17.88107097415137
+        },
+        "conditional_non_interplate_CFM": 11.977963121640382,
+        "conditional_interplate_flow_fraction": 0.6829553461177891
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 7.921016679297043,
+          "COND": 17.88107097415137
+        },
+        "conditional_non_interplate_CFM": 23.955926243280764,
+        "conditional_interplate_flow_fraction": 0.5185513977105204
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 5.503041691110637,
+          "COND": 12.418870034562403
+        },
+        "conditional_non_interplate_CFM": 4.791185248656153,
+        "conditional_interplate_flow_fraction": 0.7890562764703005
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 5.503041691110637,
+          "COND": 12.418870034562403
+        },
+        "conditional_non_interplate_CFM": 11.977963121640382,
+        "conditional_interplate_flow_fraction": 0.5993975498958776
+      },
+      {
+        "assumed_core_drop_Pa": 10,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 5.503041691110637,
+          "COND": 12.418870034562403
+        },
+        "conditional_non_interplate_CFM": 23.955926243280764,
+        "conditional_interplate_flow_fraction": 0.4279569479914287
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 19.802541698242614,
+          "COND": 44.70267743537842
+        },
+        "conditional_non_interplate_CFM": 7.575529038776816,
+        "conditional_interplate_flow_fraction": 0.8949021863555275
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 19.802541698242614,
+          "COND": 44.70267743537842
+        },
+        "conditional_non_interplate_CFM": 18.938822596942043,
+        "conditional_interplate_flow_fraction": 0.7730356511481716
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 19.802541698242614,
+          "COND": 44.70267743537842
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.6300392117110531
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 12.955556737138235,
+          "COND": 29.236017733086697
+        },
+        "conditional_non_interplate_CFM": 7.575529038776816,
+        "conditional_interplate_flow_fraction": 0.8477803909683719
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 12.955556737138235,
+          "COND": 29.236017733086697
+        },
+        "conditional_non_interplate_CFM": 18.938822596942043,
+        "conditional_interplate_flow_fraction": 0.6901897663754248
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 12.955556737138235,
+          "COND": 29.236017733086697
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.5269387493373722
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 8.902307539338366,
+          "COND": 20.085375544839707
+        },
+        "conditional_non_interplate_CFM": 7.575529038776816,
+        "conditional_interplate_flow_fraction": 0.7928100787944505
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 8.902307539338366,
+          "COND": 20.085375544839707
+        },
+        "conditional_non_interplate_CFM": 18.938822596942043,
+        "conditional_interplate_flow_fraction": 0.604836148018972
+      },
+      {
+        "assumed_core_drop_Pa": 25,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 8.902307539338366,
+          "COND": 20.085375544839707
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.4335233794655375
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 28.77076777363962,
+          "COND": 64.92982553835586
+        },
+        "conditional_non_interplate_CFM": 10.71341590878939,
+        "conditional_interplate_flow_fraction": 0.8973948420452306
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 28.77076777363962,
+          "COND": 64.92982553835586
+        },
+        "conditional_non_interplate_CFM": 26.783539771973473,
+        "conditional_interplate_flow_fraction": 0.7777006889919088
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 28.77076777363962,
+          "COND": 64.92982553835586
+        },
+        "conditional_non_interplate_CFM": 53.567079543946946,
+        "conditional_interplate_flow_fraction": 0.6362604330935114
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 18.637794979285466,
+          "COND": 42.051400612339236
+        },
+        "conditional_non_interplate_CFM": 10.71341590878939,
+        "conditional_interplate_flow_fraction": 0.8499576460347356
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 18.637794979285466,
+          "COND": 42.051400612339236
+        },
+        "conditional_non_interplate_CFM": 26.783539771973473,
+        "conditional_interplate_flow_fraction": 0.6938069941377476
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 18.637794979285466,
+          "COND": 42.051400612339236
+        },
+        "conditional_non_interplate_CFM": 53.567079543946946,
+        "conditional_interplate_flow_fraction": 0.5311672861697397
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 12.735790446090487,
+          "COND": 28.731069237450583
+        },
+        "conditional_non_interplate_CFM": 10.71341590878939,
+        "conditional_interplate_flow_fraction": 0.7946845663965013
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 12.735790446090487,
+          "COND": 28.731069237450583
+        },
+        "conditional_non_interplate_CFM": 26.783539771973473,
+        "conditional_interplate_flow_fraction": 0.6075694796565854
+      },
+      {
+        "assumed_core_drop_Pa": 50,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 12.735790446090487,
+          "COND": 28.731069237450583
+        },
+        "conditional_non_interplate_CFM": 53.567079543946946,
+        "conditional_interplate_flow_fraction": 0.43633737610601986
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 41.36372364310189,
+          "COND": 93.31528296038454
+        },
+        "conditional_non_interplate_CFM": 15.151058077553632,
+        "conditional_interplate_flow_fraction": 0.8988783852572754
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 41.36372364310189,
+          "COND": 93.31528296038454
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.780491538289912
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 2,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 41.36372364310189,
+          "COND": 93.31528296038454
+        },
+        "conditional_non_interplate_CFM": 75.75529038776817,
+        "conditional_interplate_flow_fraction": 0.6400050207076441
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 26.678535882575417,
+          "COND": 60.18578715195849
+        },
+        "conditional_non_interplate_CFM": 15.151058077553632,
+        "conditional_interplate_flow_fraction": 0.8514826106378343
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 26.678535882575417,
+          "COND": 60.18578715195849
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.6963520318636834
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 5,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 26.678535882575417,
+          "COND": 60.18578715195849
+        },
+        "conditional_non_interplate_CFM": 75.75529038776817,
+        "conditional_interplate_flow_fraction": 0.5341564969101145
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.1,
+        "conditional_interplate_CFM": {
+          "PSU": 18.158640260412994,
+          "COND": 40.96120999087766
+        },
+        "conditional_non_interplate_CFM": 15.151058077553632,
+        "conditional_interplate_flow_fraction": 0.7960027900766972
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.25,
+        "conditional_interplate_CFM": {
+          "PSU": 18.158640260412994,
+          "COND": 40.96120999087766
+        },
+        "conditional_non_interplate_CFM": 37.877645193884085,
+        "conditional_interplate_flow_fraction": 0.6094987296317005
+      },
+      {
+        "assumed_core_drop_Pa": 100,
+        "assumed_fin_minor_loss_K": 11,
+        "assumed_effective_bypass_Cd": 0.5,
+        "conditional_interplate_CFM": {
+          "PSU": 18.158640260412994,
+          "COND": 40.96120999087766
+        },
+        "conditional_non_interplate_CFM": 75.75529038776817,
+        "conditional_interplate_flow_fraction": 0.4383302213526663
+      }
+    ],
+    "psu_output_heat_loss_W_by_efficiency": {
+      "200": {
+        "0.92": 17.391304347826075,
+        "0.95": 10.526315789473673
+      },
+      "400": {
+        "0.92": 34.78260869565215,
+        "0.95": 21.052631578947345
+      },
+      "600": {
+        "0.92": 52.17391304347822,
+        "0.95": 31.57894736842102
+      }
+    },
+    "bulk_air_sensible_heat_capacity_W": {
+      "10": {
+        "5": 26.753804240344998,
+        "10": 53.507608480689996,
+        "20": 107.01521696137999,
+        "30": 160.52282544206997
+      },
+      "23": {
+        "5": 61.53374975279349,
+        "10": 123.06749950558698,
+        "20": 246.13499901117396,
+        "30": 369.20249851676095
+      },
+      "30": {
+        "5": 80.261412721035,
+        "10": 160.52282544207,
+        "20": 321.04565088414,
+        "30": 481.56847632621
+      },
+      "50": {
+        "5": 133.769021201725,
+        "10": 267.53804240345,
+        "20": 535.0760848069,
+        "30": 802.6141272103499
+      },
+      "70": {
+        "5": 187.276629682415,
+        "10": 374.55325936483,
+        "20": 749.10651872966,
+        "30": 1123.65977809449
+      }
+    },
+    "reference_standalone_fan_only": {
+      "part": "9GA0648P1K03",
+      "url": "https://products.sanyodenki.com/en/sanace/dc/dc-fan/9GA0648P1K03/",
+      "free_delivery_CFM": 53.0,
+      "shutoff_Pa": 600.0,
+      "rated_input_W": 11.52,
+      "three_free_delivery_arithmetic_only_CFM": 159.0,
+      "not_validated_for_concept_common_housing": true
+    },
+    "warning": "No operating point solved; all pressures and coefficients are assumptions, not measured or CFD. Fresh shell-only bound excludes device losses; bypass return closure/weather cannot be inferred. No duty factor, net heat rejection, PSU 23CFM qualification or rating assigned."
+  }
+}
