@@ -1,0 +1,102 @@
+{
+  "status": "assumption sensitivity only, not measured or CFD",
+  "fan_curve_url": "https://publish.sanyodenki.com/library/books/San_Ace_E/book/data/San_Ace_E.pdf#page=88",
+  "fan_curve_CFM_Pa": [
+    [
+      0,
+      600
+    ],
+    [
+      10,
+      457
+    ],
+    [
+      20,
+      328
+    ],
+    [
+      23,
+      302
+    ],
+    [
+      25,
+      294
+    ],
+    [
+      30,
+      290
+    ],
+    [
+      35,
+      263
+    ],
+    [
+      40,
+      208
+    ],
+    [
+      45,
+      129
+    ],
+    [
+      50,
+      49
+    ],
+    [
+      53,
+      0
+    ]
+  ],
+  "old_assumed_effective_floor_mm2": {
+    "PSU": 2202.2000000000003,
+    "COND": 4841.85
+  },
+  "old_CFM": {
+    "PSU": 20.65177419593895,
+    "COND": 46.86436504241895,
+    "total": 67.51613923835791
+  },
+  "new_actual_net_mm2": {
+    "PSU": 4201.880174176348,
+    "COND": 3887.7209088173695
+  },
+  "case_by_bore_Cd": {
+    "0.55": {
+      "CFM": {
+        "PSU": 19.69357066496122,
+        "COND": 44.06596559620991,
+        "total": 63.75953626117113
+      },
+      "change_pct": {
+        "PSU": -4.6398121628027145,
+        "COND": -5.971273575724534,
+        "total": -5.56400739077294
+      }
+    },
+    "0.65": {
+      "CFM": {
+        "PSU": 19.7495691195996,
+        "COND": 44.917287564397796,
+        "total": 64.6668566839974
+      },
+      "change_pct": {
+        "PSU": -4.3686565027268305,
+        "COND": -4.154707902814369,
+        "total": -4.22015030258388
+      }
+    },
+    "0.75": {
+      "CFM": {
+        "PSU": 19.784970999676602,
+        "COND": 45.47951391869043,
+        "total": 65.26448491836703
+      },
+      "change_pct": {
+        "PSU": -4.197233555036628,
+        "COND": -2.9550194961033505,
+        "total": -3.3349867829996493
+      }
+    }
+  },
+  "assumptions": "Same fans at 48V full PWM, ambient hot density 1.127kg/m3, original fin/duct K values, 90Pa PSU drop at 23CFM, old effective floor factor 65%, new true bore Cd 0.55\u20130.75, added 1K per desk entrance and PSU 11mm underplenum/rear turn. Outer access allocated by net bore fraction. No filters, leaks, floor proximity spatial CFD, motor-control measurements or exchanger heat-transfer qualification."
+}

@@ -1,0 +1,22 @@
+{
+  "step_sha256": "6ccfbb417cbc10a204842a681bbd9c5f45be36e7e0cb4dfd6fa4e8243d7069e4",
+  "readback_solids": 115,
+  "readback_bounds_mm": [
+    -1e-07,
+    -1e-07,
+    0.0,
+    200.0000001,
+    200.0000001,
+    100.0000001
+  ],
+  "all_part_pairs_collisions_mm3": {},
+  "preserved_component_count": 108,
+  "actual_bore_count_including_mounts": 416,
+  "real_psu_section_checks": {
+    "PSU_low_cross_y75": 1408.0,
+    "PSU_turnup_z30": 1510.4,
+    "left_partition": 1.0
+  },
+  "airflow_qualified": false,
+  "fabrication_qualified": false
+}
