@@ -1,0 +1,13 @@
+{
+  "DOCK-AUX-INTEGRATED-A2": {
+    "footprints": 87,
+    "pads": 234,
+    "assigned_unique_endpoints": 206,
+    "nets": 36,
+    "schematic_netlist_matches_assigned_endpoints": true,
+    "drc_violation_types": {},
+    "unconnected_items": 170,
+    "route_via_zone_count": 0,
+    "all_DNP": true
+  }
+}
