@@ -1,0 +1,445 @@
+{
+  "solids": 97,
+  "all_pair_intersections_mm3": {},
+  "unchanged_other_components": {
+    "SWITCH_ENVELOPE_2": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_15": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_41": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_20": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_33": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_44": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_32": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_TERMINAL_CLEARANCE_PROXY_UNVERIFIED": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_17": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_24": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_28": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_STRAIGHT_TUBE_VISUAL_1": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_02": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_06": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_11": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_20": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_13": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_STRAIGHT_TUBE_VISUAL_3": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_SUCTION_CONNECTION_CLEARANCE_NOT_TUBE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_STRAIGHT_TUBE_VISUAL_1": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_40": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "LOP60048_UPRIGHT_FULL_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_14": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_STRAIGHT_TUBE_VISUAL_2": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_16": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_19": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_34": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_MOUNT_BRACKET_CONCEPT": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_23": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_GROMMET_3_OUTER_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "FOOT_2": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_15": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PD_SERVICE_VOLUME": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_21": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_25": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_10": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_11": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_43": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_22": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_37": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_01": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_39": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "LIFT_OFF_G4_FRAME": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_29": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "FOOT_1": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_38": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_07": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_03": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "FOOT_3": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_04": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_30": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_03": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_18": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_STRAIGHT_TUBE_VISUAL_3": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_GROMMET_2_OUTER_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_05": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_12": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "FOOT_4": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_21": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_02": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_10": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "TOP_SSD_CONTACT": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_42": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_05": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_36": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "AC_C14_SERVICE_VOLUME": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_12": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_45": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_DISCHARGE_CLEARANCE_NOT_TUBE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_08": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_23": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_08": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_31": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_GROMMET_1_OUTER_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_INLET_GUIDE_ENDS_AT_FAN_X133": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_04": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "SWITCH_ENVELOPE_1": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_27": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_SUCTION_TANK_DIMENSION_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_07": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_17": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_09": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_35": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_22": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_16": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_19": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_STRAIGHT_TUBE_VISUAL_2": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_26": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_14": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_06": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_18": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_09": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "COND_COPPER_FIN_01": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "PSU_COPPER_FIN_13": {
+      "max_bbox_delta_mm": 0.0,
+      "volume_delta_mm3": 0.0
+    }
+  },
+  "left_holes_unchanged": 1467,
+  "left_max_exact_cylinder_area_delta_mm2": 6.0254023992456496e-12,
+  "right_full_height_geometric_bores": 1653,
+  "right_blocked_candidates": [],
+  "right_normal_open_area_mm2": 5193.052656383928,
+  "left_normal_open_area_mm2": 4608.716422816226,
+  "right_low_bores_at_or_below_old_fin_band": 500,
+  "right_low_normal_open_area_mm2": 1570.7963267948965,
+  "all_right_open_exit_probes": true,
+  "right_max_cylindrical_face_area_delta_mm2": 0.00013429337654002893,
+  "right_actual_neighbor_pairs_covered": 4788,
+  "right_translation_equivalent_exact_pair_classes": 338,
+  "right_min_exact_web_mm": 1.149318950874543,
+  "right_exact_45_plane_checks_covered": 406,
+  "right_45_plane_translation_classes": 28,
+  "right_min_exact_45_edge_mm": 0.6496301533134081,
+  "right_min_signed_tessellated_45_edge_mm": 0.6496301533134131,
+  "right_reference_bore_sum_mm3": 15579.614767433988,
+  "right_precise_shell_volume_delta_mm3": 15579.663107760141,
+  "original_6mm_fan_slot_removed": true,
+  "fan_housing_native_solids": 1,
+  "fan_housing_dimensions_mm": [
+    38,
+    180,
+    60
+  ],
+  "fan_centers_y_mm": [
+    44.0,
+    104.0,
+    164.0
+  ],
+  "first_fan_shift_y_mm": 6,
+  "PSU_first_aperture_Y_extent": [
+    16.5,
+    71.5
+  ],
+  "PSU_fin_Y_extent": [
+    15,
+    70
+  ],
+  "old_first_fan_y_coverage_mm": 50.5,
+  "new_first_fan_y_coverage_mm": 53.5,
+  "PSU_guide_end_X": 133,
+  "all_left_ports_preserved": true,
+  "no_indicator_light_existing_model": true,
+  "shared_flow_path": true,
+  "airflow_qualified": false,
+  "heat_transfer_effective_bore_count_not_measured": true,
+  "fabrication_qualified": false,
+  "bounds_mm": [
+    -2.2337224033192992e-07,
+    -1.000000001051676e-07,
+    0.0,
+    200.0000002036865,
+    200.0000001,
+    100.0000001
+  ],
+  "parent_step_sha256": "4ca2e33c80e5b5ebe7dcd18dcf12e78172764ac0141aedd12ae32d8ca7607178",
+  "step_sha256": "df76581630890a9a7fe0ba5907917b21402b34e69b35384b38f82f98fe1373a1"
+}

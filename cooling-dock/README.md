@@ -3,7 +3,9 @@
 200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
 
 
-**[现行 200mm Studio G4 取消风扇后罩和隔墙的共享风道试排](DOCK-G4-OPEN-FAN-BANK.md)** · [STEP.xz](cad/studies/studio-dock-g4-open-fan-bank-study.step.xz) · [真实内部](figures/dock-g4-open-fan-bank-internal.png) · [真实俯视](figures/dock-g4-open-fan-bank-top.png)。99实体，原2586孔及接口保留，先前独立支路风量模型不再适用、回流与旁通需新验证。
+**[现行 200mm Studio G4 右面全高2mm圆孔 / 无槽三孔一体风扇壳试排](DOCK-G4-FULL-HEIGHT-OUTLET.md)** · [STEP.xz](cad/studies/studio-dock-g4-full-height-outlet-study.step.xz) · [全高出风](figures/dock-g4-full-height-outlet-right.png) · [真内部](figures/dock-g4-full-height-outlet-internal.png)。右1653几何通孔，左原1467孔保留；真实共享下游流道、低位旁通及设备验证仍未放行。
+
+**[前版 200mm Studio G4 取消风扇后罩和隔墙的共享风道试排](DOCK-G4-OPEN-FAN-BANK.md)** · [STEP.xz](cad/studies/studio-dock-g4-open-fan-bank-study.step.xz) · [真实内部](figures/dock-g4-open-fan-bank-internal.png) · [真实俯视](figures/dock-g4-open-fan-bank-top.png)。99实体，原2586孔及接口保留，先前独立支路风量模型不再适用、回流与旁通需新验证。
 
 **[前版 200mm Studio G4 两侧Ø2mm真法线交错圆孔 / 左侧接口试排](DOCK-G4-ROUND-VENTS.md)** · [无损STEP.xz](cad/studies/studio-dock-g4-round-vents-study.step.xz) · [进风](figures/dock-g4-round-vents-inlet.png) · [出风](figures/dock-g4-round-vents-outlet.png) · [内部](figures/dock-g4-round-vents-internal.png)。111实体真实试排，额定通风、安规、完整压缩机和PSU公差未放行。
 
