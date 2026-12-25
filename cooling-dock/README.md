@@ -3,6 +3,8 @@
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 
+**[PP3中央 A4 单路径供电互锁候选](pp3-central-a4/README.md)** · [原生KiCad布局斜视](pp3-central-a4/DOCK-CENTRAL-PP3-A4-iso.png)。255件、物理DRC 0、499未连接，28新增体名义装配零碰撞；LM74800-Q1双独立门驱反流候选，5V窄窗口及端口断开逻辑。双门真实物理反馈、TI配置、供电动态和布线未完成，JP301开路且两反馈无有效驱动，不能启动，不得制造/上电。四板架构与旧A3保留。
+
 **[接口 A5 封装修正及 PP3 单源候选](spr-isolation-a4/README.md)** · [接口A5正面](spr-isolation-a4/panel/DOCK-PD-PANEL-A5-front.png) · [背面](spr-isolation-a4/panel/DOCK-PD-PANEL-A5-back.png)。实际EEPROM原厂焊盘修正使物理DRC从7降至4，37件名义装配零碰撞；PP3备选仅删除Q1，不增加板数，未完成中央互锁、实际TI配置/固件与固定48V输入验证。两者均未布线、全部DNP，JP301仍物理开路，不允许制造或上电。
 
 **[四板互锁 A3 / 接口 A4 研究](interlock-a3/README.md)** · [中央板](interlock-a3/central/DOCK-CENTRAL-A3-iso.png) · [辅助板](interlock-a3/auxiliary/DOCK-AUX-INTEGRATED-A3-iso.png) · [接口A4背面](interlock-a3/panel/DOCK-PD-PANEL-A4-back.png)。真实中央/辅助候选、PP5V持续供VCONN及断开反馈默认禁止高压；接口A4有7条制造限制，未生产放行，原A2可作历史参考。BQ立板A2保留，四板不重复装配。未完成独立SPR物理反馈/控制、线束及PD固件，JP301物理开路，禁止高压、制造或上电。
