@@ -27,6 +27,17 @@
     "2",
     "GATE_COMMON_SOURCE"
   ],
+  "minimum_new_via_pad_bbox_edge_clearance_mm": [
+    0.08052595180880778,
+    "CTRL_3V3",
+    [
+      41.2,
+      13.7
+    ],
+    "R111",
+    "1",
+    "CTRL_3V3"
+  ],
   "moved": {},
   "native_connected_groups": {
     "J102.1": [
@@ -263,6 +274,12 @@
         "10"
       ]
     ]
+  },
+  "new_trace_length_mm": {
+    "CTRL_3V3": 71.91711095159658,
+    "CTRL_SURF_SCL": 53.95010709246769,
+    "CTRL_SURF_SDA": 61.267978940379066,
+    "GND": 62.83741398962959
   },
   "old_assigned_pads_exact_except_two_surface_pin_corrections": [
     [

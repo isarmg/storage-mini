@@ -82,6 +82,20 @@ for t in added:
  for f,k,n,r in hp:
   near.append((dist(a,b,r)-radius,t.GetNetname(),t.GetLayerName(),a,b,f,k,n))
 near.sort();print('closest new copper to floating/high projected pad',near[:5],flush=True);assert near[0][0]>=1,near[0]
+# All new via annuli must remain outside every existing pad bounding rectangle.
+nearest=[]
+for t in added:
+ if t.GetClass()!='PCB_VIA':continue
+ v=p.Cast_to_PCB_VIA(t);q=coords(v.GetStart());rad=p.ToMM(v.GetWidth(p.F_Cu))/2
+ for f in B.GetFootprints():
+  for pad in f.Pads():
+   if not(pad.IsOnLayer(p.F_Cu)or pad.IsOnLayer(p.B_Cu)):continue
+   box=pad.GetBoundingBox();r=tuple(p.ToMM(i)for i in(box.GetX(),box.GetY(),box.GetRight(),box.GetBottom()))
+   nearest.append((dist(q,q,r)-rad,t.GetNetname(),q,f.GetReference(),pad.GetNumber(),pad.GetNetname()))
+nearest.sort();assert nearest[0][0]>0,nearest[0]
+lengths=collections.Counter()
+for t in added:
+ if t.GetClass()=='PCB_TRACK':lengths[t.GetNetname()]+=p.ToMM(t.GetLength())
 drc=json.loads((R/'drc.json').read_text());assert not drc['violations']
-result=dict(footprints=len(fb),pads=sum(len(f.Pads())for f in fb.values()),old_footprints_preserved=len(fa),old_assigned_pads_exact_except_two_surface_pin_corrections=changed,old_copper_uuid_geometry_net_exact=len(old),moved=moved,outline_exact=True,all_DNP=True,added_tracks=sum(t.GetClass()=='PCB_TRACK'for t in added),added_vias=sum(t.GetClass()=='PCB_VIA'for t in added),total_copper_objects=len(new),zones=len(B.Zones()),added_copper_object_counts_by_net=dict(ns),native_connected_groups=got,schematic_exact_assigned_endpoints=len(expected_n),physical_drc_violations=len(drc['violations']),global_unconnected=len(drc['unconnected_items']),minimum_new_projected_high_pad_edge_clearance_mm=near[0],high_pad_projected_screen_count=len(hp))
+result=dict(footprints=len(fb),pads=sum(len(f.Pads())for f in fb.values()),old_footprints_preserved=len(fa),old_assigned_pads_exact_except_two_surface_pin_corrections=changed,old_copper_uuid_geometry_net_exact=len(old),moved=moved,outline_exact=True,all_DNP=True,added_tracks=sum(t.GetClass()=='PCB_TRACK'for t in added),added_vias=sum(t.GetClass()=='PCB_VIA'for t in added),total_copper_objects=len(new),zones=len(B.Zones()),added_copper_object_counts_by_net=dict(ns),native_connected_groups=got,schematic_exact_assigned_endpoints=len(expected_n),physical_drc_violations=len(drc['violations']),global_unconnected=len(drc['unconnected_items']),minimum_new_projected_high_pad_edge_clearance_mm=near[0],high_pad_projected_screen_count=len(hp),minimum_new_via_pad_bbox_edge_clearance_mm=nearest[0],new_trace_length_mm=dict(lengths))
 (R/'validation.json').write_text(json.dumps(result,sort_keys=True,indent=2)+'\n');print(json.dumps(result,indent=2))

@@ -1,0 +1,58 @@
+{
+  "all_component_body_envelopes_unchanged": true,
+  "contact": "SSHL-002T-P0.2 AWG30-26 insulated OD 0.76-1.0mm",
+  "mating_housing": "GHR-04V-S nominal 6.25x5.7x4.15mm",
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "note": "Hypothetical pre-engagement full external housing volume at PCB-level, actual insertion stroke, wire bend, connector tolerances, thermal sensor endpoint and contact pressure not validated; no new PCB/component-body placement.",
+  "plugs": {
+    "J109": {
+      "conservative_envelope": [
+        77.875,
+        79.075,
+        13.6,
+        84.125,
+        84.775,
+        17.75
+      ],
+      "native_intersections": {},
+      "other_board_intersections": {},
+      "same_board_body_intersections": {}
+    },
+    "J110": {
+      "conservative_envelope": [
+        89.875,
+        79.075,
+        13.6,
+        96.125,
+        84.775,
+        17.75
+      ],
+      "native_intersections": {},
+      "other_board_intersections": {},
+      "same_board_body_intersections": {
+        "R330": 0.481,
+        "R331": 0.832
+      }
+    },
+    "J111": {
+      "conservative_envelope": [
+        99.755,
+        94.875,
+        13.6,
+        105.455,
+        101.125,
+        17.75
+      ],
+      "native_intersections": {},
+      "other_board_intersections": {},
+      "same_board_body_intersections": {
+        "C1307": 0.7524,
+        "U307": 0.249287,
+        "U308": 7.485363,
+        "U320": 1.2474
+      }
+    }
+  },
+  "prior_reset_nominal_floor_gap_mm": 0.35
+}
