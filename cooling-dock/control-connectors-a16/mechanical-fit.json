@@ -1,0 +1,84 @@
+{
+  "axial_wire_corridor": [
+    53.625,
+    74.075,
+    13.6,
+    60.375,
+    79.075,
+    18.0
+  ],
+  "fixed_J107": [
+    52.245,
+    84.775,
+    13.6,
+    61.755,
+    91.225,
+    17.85
+  ],
+  "limitations": "Nominal full pre-engagement housing and 5 mm straight lead corridor; no supplier STEP, validated actual bend radius, manufacturing tolerances, harness egress or in-situ tool-access proof.",
+  "manufacturer": "JST GHR-04V-S 6.25x4.15x5.7mm; SSHL-002T-P0.2 AWG30-26 OD0.76\u20131.0mm, GH eGH.pdf pp2-3",
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "new_C513": [
+    52.65,
+    81.60000000000001,
+    13.6,
+    53.449999999999996,
+    83.2,
+    14.5
+  ],
+  "nominal_results": {
+    "new": {
+      "C513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "additional_axial_5mm_wire_corridor": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "full_unseated_plug": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "old": {
+      "C513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "additional_axial_5mm_wire_corridor": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "full_unseated_plug": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {
+          "C513": 0.486
+        }
+      }
+    }
+  },
+  "old_C513": [
+    52.95,
+    83.35,
+    13.6,
+    54.55,
+    84.15,
+    14.5
+  ],
+  "plug": [
+    53.875,
+    79.075,
+    13.6,
+    60.125,
+    84.775,
+    17.75
+  ]
+}

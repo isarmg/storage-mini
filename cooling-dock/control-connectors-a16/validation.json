@@ -1,0 +1,182 @@
+{
+  "C513_new": [
+    "100nF 25V X7R",
+    "C_0603_1608Metric",
+    [
+      18.05,
+      2.4
+    ],
+    -90.0,
+    66
+  ],
+  "C513_old": [
+    "100nF 25V X7R",
+    "C_0603_1608Metric",
+    [
+      18.75,
+      3.75
+    ],
+    0.0,
+    66
+  ],
+  "all_DNP": true,
+  "assigned_endpoints": 815,
+  "footprints": 290,
+  "global_unconnected": 499,
+  "new_C513_pads": {
+    "5cc68773-d85e-4114-9c45-c62320a6dc78": [
+      "2",
+      "GND",
+      [
+        18.05,
+        3.175
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ]
+    ],
+    "f974666a-421c-49b4-86ce-36755aab34ea": [
+      "1",
+      "PD_HOLD_3V3",
+      [
+        18.05,
+        1.625
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ]
+    ]
+  },
+  "old_copper_UUID_geometry_net_exact": 803,
+  "old_footprint_pad_UUIDs_and_assigned_clusters_exact": true,
+  "original": {
+    "actual_courtyard_intersections": [],
+    "decoupling_pin16_to_C513_1_center_distance_mm": 3.049124874451686,
+    "high_body_count": 56,
+    "high_pad_count": 149,
+    "high_tracks_count": 0,
+    "min_high_body": [
+      0.23000000000000043,
+      "U507"
+    ],
+    "min_high_pad": [
+      6.099999999999998,
+      "1",
+      "U507",
+      "4",
+      "DGATE_LOW_FLOAT_VALID"
+    ],
+    "min_high_track": null,
+    "minimum_pad_to_F_copper": [
+      3.0906120391457352,
+      "1",
+      "CTRL_AIR1_SDA",
+      "F.Cu"
+    ],
+    "pin15_to_C513_2_center_distance_mm": 3.9688238182111326
+  },
+  "original_C513_pads": {
+    "5cc68773-d85e-4114-9c45-c62320a6dc78": [
+      "2",
+      "GND",
+      [
+        19.525,
+        3.75
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ]
+    ],
+    "f974666a-421c-49b4-86ce-36755aab34ea": [
+      "1",
+      "PD_HOLD_3V3",
+      [
+        17.975,
+        3.75
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ]
+    ]
+  },
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "revised": {
+    "actual_courtyard_intersections": [],
+    "decoupling_pin16_to_C513_1_center_distance_mm": 2.1646968609946304,
+    "high_body_count": 56,
+    "high_pad_count": 149,
+    "high_tracks_count": 0,
+    "min_high_body": [
+      0.2799999999999976,
+      "U507"
+    ],
+    "min_high_pad": [
+      6.149999999999999,
+      "1",
+      "U507",
+      "1",
+      "GATE_MON_ISO5"
+    ],
+    "min_high_track": null,
+    "minimum_pad_to_F_copper": [
+      3.6876371449769594,
+      "2",
+      "GND",
+      "F.Cu"
+    ],
+    "pin15_to_C513_2_center_distance_mm": 2.3877944844563164
+  },
+  "schematic_endpoints": 839,
+  "unchanged_other_footprints": 289,
+  "zones": 0
+}
