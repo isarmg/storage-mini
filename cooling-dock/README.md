@@ -3,7 +3,9 @@
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 
-**[当前四板集成候选 A2](integrated-power-study/README.md)** · [中央控制板](integrated-power-study/central/DOCK-CENTRAL-A2-iso.png) · [辅助电源板](integrated-power-study/auxiliary/DOCK-AUX-INTEGRATED-A2-iso.png) · [整机占位图](integrated-power-study/integrated-dock-iso.png) · [R1基板 STEP](integrated-power-study/integrated-substrate-envelopes.step)。将前八个功能模块合成两块236件的PCB，另保留PD竖功率板与USB-C面板A2，四板名义装配零碰撞。6mF保持方案在限定模型下有裕量；真实保护、接口、布线、生产与上电仍未放行。下列独立模块保留作为历史和参考，不能重复装配。
+**[当前四板集成候选 A2](integrated-power-study/README.md)** · [中央控制板](integrated-power-study/central/DOCK-CENTRAL-A2-iso.png) · [辅助电源板](integrated-power-study/auxiliary/DOCK-AUX-INTEGRATED-A2-iso.png) · [整机占位图](integrated-power-study/integrated-dock-iso.png) · [R1基板 STEP](integrated-power-study/integrated-substrate-envelopes.step)。将前八个功能模块合成两块236件的PCB，另保留PD竖功率板位置与USB-C面板A2，四板名义装配零碰撞。6mF保持方案在限定模型下有裕量；真实保护、接口、布线、生产与上电仍未放行。下列独立模块保留作为历史和参考，不能重复装配。
+
+**[EPR 竖功率板 A2（当前替代候选）](pd-power-a2/README.md)** · [实际KiCad渲染](pd-power-a2/DOCK-PD-POWER-A2-iso.png)。105件、75×55mm保留原竖置位置，按BQ25756当前Rev A和原厂参考补充检测、驱动及禁充逻辑；插头朝上名义装配通过。不增加第五板；接口A2保留，A3拥挤试排不发布。硬件互锁及实际线束、源端固件未完成，禁止投板/上电。
 
 **[制冷底座低压控制板 A1（未布线）](control-pcb/README.md)** · [正面](control-pcb/A1-front.png) · [斜视](control-pcb/A1-iso.png)。70×60 mm，64封装/41网，主机和压缩机独立低压开关、风扇与温湿度检测、安全联锁；EPR PD 功率级与低压供电已有下列布局研究，仍待实际电源路径、OEM接口及布线验证。没有市电通过本板，禁止投板/上电。
 

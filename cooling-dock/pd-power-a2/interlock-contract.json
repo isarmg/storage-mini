@@ -1,0 +1,647 @@
+{
+  "status": "Boolean design proposal only; central/aux schematic not yet updated",
+  "cases": 64,
+  "simultaneous_enable_cases": 0,
+  "truth_table": [
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": false,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": false,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": false,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": true,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": false,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": true
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": false,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": false,
+      "spr_enable": false,
+      "hv_enable": false
+    },
+    {
+      "source_allowed": true,
+      "pp_en_buffered": true,
+      "hv_request": true,
+      "hv_off_safe": true,
+      "bq_output_ready": true,
+      "spr_off_verified": true,
+      "spr_enable": false,
+      "hv_enable": true
+    }
+  ]
+}
