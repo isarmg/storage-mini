@@ -1,0 +1,16 @@
+{
+  "J107_J110_nominal_complete_plug_and_axial_path_unchanged": true,
+  "J111_and_J119_prior_conflicts_unchanged": true,
+  "actual_readback_all_valid": true,
+  "all_mechanical_envelope_inputs_unchanged": true,
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_solids": 93,
+  "parts_table_sha256": "69226e7e0e1d0e3ae3290de1a11d629b28ad6fb5e10e39755403840bfaa58a99",
+  "prior_mechanical_evidence_sha256": {
+    "control-connectors-a15": "d7fedae4d0c063350b78b5656313f43cbed47a2872120a4c1bbef8e010b781de",
+    "control-connectors-a16": "210eaeddd68e662856f542986097e93a2a56d22a628c514ba8279c80c8a064a7",
+    "control-connectors-a17": "deff8da442aef4eadf787b9c4aa729adb4fbb18ffdd54e347aea46f797c964a3"
+  },
+  "qualification": "Identical physical component and board envelopes; nine new F.Cu tracks in existing PCB surface. No new physical volume or new mating claim. Nominal fits remain conditional, no hardware or certified supplier tolerance."
+}
