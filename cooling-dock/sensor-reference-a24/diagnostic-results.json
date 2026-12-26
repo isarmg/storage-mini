@@ -1,0 +1,30 @@
+{
+  "SHT45_heater_disabled": true,
+  "SHT45_serial_command_reference": "0x89 (no actual command emitted)",
+  "SHT45_single_bit_corruptions_rejected": 96,
+  "actual_hardware_operations": 0,
+  "air_invalid_records_rejected": 12,
+  "duplicate_serial_and_duplicate_role_rejected": true,
+  "example": {
+    "actual_measurements_verified": false,
+    "air_synthetic_records_complete": true,
+    "compressor_enable": false,
+    "dewpoint_interlock_qualified": false,
+    "hardware_transactions_emitted": 0,
+    "host_enable": false,
+    "hv_enable": false,
+    "surface_min_C": -0.125,
+    "surface_synthetic_records_complete": true
+  },
+  "exhaustive_TMP117_16bit_codes_checked": 65536,
+  "freshness_policy_ms": 2000,
+  "maximum_config_to_temperature_policy_ms": 100,
+  "operating_range_codes_accepted": 26241,
+  "reset_or_range_codes_rejected": 39295,
+  "stale_sequence_rejected": true,
+  "surface_device_id_mask": "0x0fff == 0x0117 (not individual identity)",
+  "surface_invalid_records_rejected": 16,
+  "surface_temperature_LSB_C": 0.0078125,
+  "synthetic_presence_combinations_no_permissions": 32,
+  "synthetic_valid_corrupted_TMP117_word_not_detectable_without_transport_integrity": true
+}
