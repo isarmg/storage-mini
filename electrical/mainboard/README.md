@@ -1,4 +1,8 @@
-# A39 现行无布线主板 · C432 VDDIO邻近摆位优化
+# A40 现行无布线主板 · 电池隔离余量
+
+[原厂包高、真实正背斜图、全板后件高度审计和STEP](A40-BATTERY-ISOLATION-PLACEMENT.md) · [完整候选BOM](a40-placement-bom.csv)。三件U44/U45/U46从背面移正面，最高名义后件1.25→1.10mm；真实堆叠的电池名义上限Z21、隔离预留Z21–22，元件至隔离区上边界名义额外余量0.25→0.40mm；不等于实际麦拉片厚或绝缘资格。675封装/6003焊盘及所有旧网保留，无线路/过孔/铜区，DRC 0/415。现行 `place.py --output /tmp/a40-rebuild` 和 `verify.py`，历史 `--a39-only`。仍禁止投板/上电。
+
+# A39 历史无布线主板 · C432 VDDIO邻近摆位优化
 
 [原厂依据、实际三图、功能阻塞与验证](A39-LOCAL-VDDIO-PLACEMENT.md) · [完整候选BOM](a39-placement-bom.csv)。只平移原无网C432背面位置，距U16针42几何投影7.813→1.051mm；675封装、6003焊盘、98网/519赋网保持，0走线/布线孔/铺铜，KiCad实DRC 0/415预期未连，原真实STEP25实体零交。现行 `place.py --output /tmp/a39-rebuild` 与 `verify.py`；A38历史仍逐字重建。无真实球图与完整电路，禁止投板/上电。
 

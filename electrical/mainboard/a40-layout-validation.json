@@ -1,0 +1,188 @@
+{
+  "A39_sha256": "cce89a4c3ccac0f2cef1b950bdd1e486af34388f96317d73bb85f3fbaf3069b1",
+  "A40_hashes": {
+    "SM128-mainboard.kicad_pcb": "b774c2085c29148a51eaac26093c5a955627e1a40066de5b94c43d250c40cdb7",
+    "placement.json": "03d99f868a3147015b6b1dba5180b730977ee3fdfdfd42de9718e6ce21067215",
+    "placement-review.csv": "551912714d07fdb9e44498e3ac860be0355f8210d4e81160d441603a07f78b68",
+    "a40-placement-bom.csv": "f8bc28803349fbfab2bd6f8f41d53c3a99f04b260bce493b276bbec12ad4dd62"
+  },
+  "two_independent_generations_equal": true,
+  "native_footprint_blocks_unchanged": 672,
+  "native_all_other_records_equal": true,
+  "native_outline_unchanged": true,
+  "preserved_pad_uuids": 6003,
+  "preserved_footprint_uuids": 675,
+  "assigned_pad_objects": 519,
+  "distinct_nets": 98,
+  "DRC_violations_before_after": [
+    0,
+    0
+  ],
+  "DRC_expected_unconnected_before_after": [
+    415,
+    415
+  ],
+  "DRC_unconnected_uuid_sets_equal": true,
+  "tracks_vias_zones": [
+    0,
+    0,
+    0
+  ],
+  "all_21_fixed_unchanged": true,
+  "actual_Z_definition": {
+    "battery_nominal_span_mm": [
+      2,
+      21
+    ],
+    "reserved_insulation_span_mm": [
+      21,
+      22
+    ],
+    "substrate_span_mm": [
+      23.5,
+      25.1
+    ],
+    "first_VC_span_mm": [
+      30,
+      32
+    ]
+  },
+  "moved": {
+    "U45": {
+      "old_xy": [
+        -18.5,
+        35.0
+      ],
+      "new_xy": [
+        -23.0,
+        20.5
+      ],
+      "uuid": "7e56cf0d-f14b-440c-b725-6d5d938c6ee3",
+      "pad_uuids": [
+        "2116b134-3f7e-4d7e-915f-df39302d3585",
+        "24da1581-90cc-48e0-9f1a-1e7763f4eaec",
+        "368dc72d-4804-4f73-9423-89a96e36e35f",
+        "71a1af43-daec-457b-93f3-45d36fe10a6d",
+        "76fef0d4-c179-4116-afbf-8c55a682835c",
+        "96a253e0-40dd-4c76-b0d5-827f1683b4bb"
+      ],
+      "minimum_courtyard_gap_mm": 1.3100000000000023,
+      "nearest": "U44"
+    },
+    "U46": {
+      "old_xy": [
+        -13.0,
+        35.0
+      ],
+      "new_xy": [
+        -17.5,
+        20.5
+      ],
+      "uuid": "a7c1bfb1-4708-4971-9ec0-dc39486c431d",
+      "pad_uuids": [
+        "076d6b11-1f90-4028-926e-b0c4f17cf983",
+        "448d633a-306e-42bf-96c9-bb4b44e33b1d",
+        "5483039d-d7cf-4eed-bad1-a8b9c4b11eac",
+        "70139ad1-c0ef-472b-baf4-ab43c3961069",
+        "9883c37f-8a1b-4c6e-9a52-51f6f3d1e12b",
+        "b0250f24-93c7-4bf2-87dc-9ddd342362e0"
+      ],
+      "minimum_courtyard_gap_mm": 1.134999999999998,
+      "nearest": "U36"
+    },
+    "U44": {
+      "old_xy": [
+        -24.0,
+        35.0
+      ],
+      "new_xy": [
+        -28.5,
+        20.5
+      ],
+      "uuid": "bfc38e18-c181-4600-b911-1ba8a118a0c2",
+      "pad_uuids": [
+        "3df728f3-b752-4197-a93c-1ab567742b0a",
+        "6fad952d-6401-4dcf-babb-2894fdd4ac01",
+        "70ebc5a2-186d-4d1f-b79a-85e0af3c57a7",
+        "7a5ec8e4-706a-4a1e-861f-1081d729f456",
+        "918e8a5b-613e-4487-98b4-f71209757118",
+        "9dee35d8-d47c-4f94-a52b-cb0735c89ab2"
+      ],
+      "minimum_courtyard_gap_mm": 1.25,
+      "nearest": "C25"
+    }
+  },
+  "rear_audit": {
+    "A39": {
+      "rear_count": 463,
+      "rear_nominal_height_counts": {
+        "0": 9,
+        "0.42": 89,
+        "0.5": 125,
+        "0.55": 134,
+        "0.65": 4,
+        "0.8": 6,
+        "0.9": 2,
+        "0.95": 69,
+        "1": 4,
+        "1.1": 18,
+        "1.25": 3
+      },
+      "model_count": 454,
+      "missing_model_refs": [
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "TP6",
+        "TP7",
+        "TP8",
+        "TP9"
+      ],
+      "model_height_max_mm": 1.26,
+      "highest_nominal_h_mm": 1.25,
+      "nominal_battery_clearance_min_mm": 1.25,
+      "nominal_above_isolation_zone_min_mm": 0.25,
+      "individually_package_height_evidence_count": 14,
+      "known_package_max_margin_above_isolation_zone_mm": 0.05,
+      "unverified_manufacturer_count": 449
+    },
+    "A40": {
+      "rear_count": 460,
+      "rear_nominal_height_counts": {
+        "0": 9,
+        "0.42": 89,
+        "0.5": 125,
+        "0.55": 134,
+        "0.65": 4,
+        "0.8": 6,
+        "0.9": 2,
+        "0.95": 69,
+        "1": 4,
+        "1.1": 18
+      },
+      "model_count": 451,
+      "missing_model_refs": [
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "TP6",
+        "TP7",
+        "TP8",
+        "TP9"
+      ],
+      "model_height_max_mm": 1.11,
+      "highest_nominal_h_mm": 1.1,
+      "nominal_battery_clearance_min_mm": 1.4,
+      "nominal_above_isolation_zone_min_mm": 0.4,
+      "individually_package_height_evidence_count": 11,
+      "known_package_max_margin_above_isolation_zone_mm": 0.4,
+      "unverified_manufacturer_count": 449
+    }
+  },
+  "all_parts_max_height_qualification": false,
+  "battery_or_Mylar_actual_manufacturing_qualified": false
+}

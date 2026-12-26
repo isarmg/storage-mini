@@ -1,0 +1,120 @@
+{
+  "source_stack_sha256": "e82a2a69ce2dbd0f5a9ac98a8a118a49e6b3a26554d11d430ed1ed4ea231fa90",
+  "source_shell_sha256": "34c309b5cd0dacdd60dc4ef716f17e9652982f366cb75511cd9d1c4ea011c527",
+  "named_assembly_objects_with_geometry": 345,
+  "tested_mechanical_objects": 25,
+  "source_stack_contains_battery_or_mylar_geometry": false,
+  "source_substrate_bbox_mm": [
+    -61.0,
+    61.0,
+    -60.9996,
+    61.9,
+    23.5,
+    25.1
+  ],
+  "source_VC1_bbox_mm": [
+    -61.0,
+    61.0,
+    -61.0,
+    61.0,
+    30.0,
+    32.0
+  ],
+  "nominal_battery_z_mm": [
+    2,
+    21
+  ],
+  "nominal_separation_reserved_z_mm": [
+    21,
+    22
+  ],
+  "tested_body_conservative_mm": [
+    4.19,
+    3.49,
+    1.45
+  ],
+  "moved": {
+    "U44": {
+      "old_xy_mm": [
+        -24,
+        35
+      ],
+      "new_xy_mm": [
+        -28.5,
+        20.5
+      ],
+      "prior_rear_package_z_span_mm": [
+        22.05,
+        23.5
+      ],
+      "prior_nominal_battery_gap_mm": 1.05,
+      "prior_above_isolation_top_mm": 0.05,
+      "new_front_package_z_span_mm": [
+        25.1,
+        26.55
+      ],
+      "new_VC_clearance_mm": 3.45,
+      "rear_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      },
+      "front_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      }
+    },
+    "U45": {
+      "old_xy_mm": [
+        -18.5,
+        35
+      ],
+      "new_xy_mm": [
+        -23,
+        20.5
+      ],
+      "prior_rear_package_z_span_mm": [
+        22.05,
+        23.5
+      ],
+      "prior_nominal_battery_gap_mm": 1.05,
+      "prior_above_isolation_top_mm": 0.05,
+      "new_front_package_z_span_mm": [
+        25.1,
+        26.55
+      ],
+      "new_VC_clearance_mm": 3.45,
+      "rear_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      },
+      "front_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      }
+    },
+    "U46": {
+      "old_xy_mm": [
+        -13,
+        35
+      ],
+      "new_xy_mm": [
+        -17.5,
+        20.5
+      ],
+      "prior_rear_package_z_span_mm": [
+        22.05,
+        23.5
+      ],
+      "prior_nominal_battery_gap_mm": 1.05,
+      "prior_above_isolation_top_mm": 0.05,
+      "new_front_package_z_span_mm": [
+        25.1,
+        26.55
+      ],
+      "new_VC_clearance_mm": 3.45,
+      "rear_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      },
+      "front_exact_intersections_mm3": {
+        "P7_shell_full": 0.0
+      }
+    }
+  },
+  "actual_pack_or_insulation_qualified": false
+}
