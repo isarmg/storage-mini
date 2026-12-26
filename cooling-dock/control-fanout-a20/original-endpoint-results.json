@@ -1,0 +1,54 @@
+{
+  "attempts": [
+    {
+      "net": "HGATE_LOW_OBS",
+      "reason": "('no route', 'HGATE_LOW_OBS', (20.25, 3.125), (37.75, 17.5))",
+      "status": "blocked",
+      "target": "TP501"
+    },
+    {
+      "net": "HGATE_LOW_OBS",
+      "reason": "('no route', 'HGATE_LOW_OBS', (20.25, 3.125), (34.224999999999994, 16.4))",
+      "status": "blocked",
+      "target": "R511"
+    },
+    {
+      "net": "DGATE_LOW_OBS",
+      "reason": "('no route', 'DGATE_LOW_OBS', (20.25, 3.55), (40.25, 17.5))",
+      "status": "blocked",
+      "target": "TP502"
+    },
+    {
+      "net": "DGATE_LOW_OBS",
+      "reason": "('no route', 'DGATE_LOW_OBS', (20.25, 3.55), (35.175, 15.0))",
+      "status": "blocked",
+      "target": "R512"
+    },
+    {
+      "net": "HGATE_ACTIVE_OBS",
+      "reason": "('no route', 'HGATE_ACTIVE_OBS', (20.25, 4.2675), (42.75, 17.5))",
+      "status": "blocked",
+      "target": "TP503"
+    },
+    {
+      "net": "HGATE_ACTIVE_OBS",
+      "reason": "('no route', 'HGATE_ACTIVE_OBS', (20.25, 4.2675), (38.425, 15.25))",
+      "status": "blocked",
+      "target": "R513"
+    }
+  ],
+  "grid_mm": 0.05,
+  "high_courtyard_center_margin_mm": 1.15,
+  "order": [
+    "HGATE_LOW_OBS",
+    "DGATE_LOW_OBS",
+    "HGATE_ACTIVE_OBS"
+  ],
+  "region": [
+    19,
+    0.5,
+    47,
+    21
+  ],
+  "via_margin_mm": 1.35
+}

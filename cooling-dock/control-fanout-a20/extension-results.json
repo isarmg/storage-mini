@@ -1,0 +1,60 @@
+{
+  "attempts": [
+    {
+      "net": "HGATE_LOW_OBS",
+      "segments": 2,
+      "status": "routed",
+      "target": "TP501",
+      "vias": 1
+    },
+    {
+      "net": "HGATE_LOW_OBS",
+      "segments": 1,
+      "status": "routed",
+      "target": "R511",
+      "vias": 0
+    },
+    {
+      "net": "DGATE_LOW_OBS",
+      "segments": 2,
+      "status": "routed",
+      "target": "TP502",
+      "vias": 1
+    },
+    {
+      "net": "DGATE_LOW_OBS",
+      "segments": 1,
+      "status": "routed",
+      "target": "R512",
+      "vias": 0
+    },
+    {
+      "net": "HGATE_ACTIVE_OBS",
+      "segments": 2,
+      "status": "routed",
+      "target": "TP503",
+      "vias": 1
+    },
+    {
+      "net": "HGATE_ACTIVE_OBS",
+      "segments": 1,
+      "status": "routed",
+      "target": "R513",
+      "vias": 0
+    }
+  ],
+  "grid_mm": 0.05,
+  "high_courtyard_center_margin_mm": 1.15,
+  "order": [
+    "HGATE_LOW_OBS",
+    "DGATE_LOW_OBS",
+    "HGATE_ACTIVE_OBS"
+  ],
+  "region": [
+    19,
+    0.5,
+    47,
+    21
+  ],
+  "via_margin_mm": 1.35
+}

@@ -1,0 +1,329 @@
+{
+  "all_native_valid": true,
+  "fixed_connector_envelopes": {
+    "J107": [
+      [
+        53.875,
+        79.075,
+        13.6,
+        60.125,
+        84.775,
+        17.75
+      ],
+      [
+        53.625,
+        74.075,
+        13.6,
+        60.375,
+        79.075,
+        18.0
+      ]
+    ],
+    "J108": [
+      [
+        65.875,
+        79.075,
+        13.6,
+        72.125,
+        84.775,
+        17.75
+      ],
+      [
+        65.625,
+        74.075,
+        13.6,
+        72.375,
+        79.075,
+        18.0
+      ]
+    ]
+  },
+  "limitations": "Nominal 5mm probe-tip clearance and longer vertical sensitivity, not verified instrument, enclosure access, cable routing, actual production fixture or tolerance. JST catalog conservative plug sweep; no supplier STEP. No actuation.",
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "new_moved": {
+    "C513": [
+      52.65,
+      80.95,
+      13.6,
+      53.449999999999996,
+      82.55,
+      14.5
+    ],
+    "R511": [
+      63.5,
+      83.1,
+      13.6,
+      65.1,
+      83.9,
+      14.35
+    ],
+    "R512": [
+      62.6,
+      85.5,
+      13.6,
+      63.4,
+      87.1,
+      14.35
+    ],
+    "R513": [
+      62.6,
+      88.85000000000001,
+      13.6,
+      63.4,
+      90.45,
+      14.35
+    ]
+  },
+  "nominal_results": {
+    "new": {
+      "C513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "J107": {
+        "additional_5mm_axial_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        }
+      },
+      "J108": {
+        "additional_5mm_axial_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        }
+      },
+      "R511": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R512": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "TP501": {
+        "25mm_vertical_sensitivity": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          61.4,
+          81.1,
+          13.6
+        ]
+      },
+      "TP502": {
+        "25mm_vertical_sensitivity": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          64.3,
+          81.1,
+          13.6
+        ]
+      },
+      "TP503": {
+        "25mm_vertical_sensitivity": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          61.4,
+          83.4,
+          13.6
+        ]
+      }
+    },
+    "old": {
+      "C513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "J107": {
+        "additional_5mm_axial_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        }
+      },
+      "J108": {
+        "additional_5mm_axial_corridor": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "full_unseated_plug": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        }
+      },
+      "R511": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R512": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "R513": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "TP501": {
+        "25mm_vertical_sensitivity": {
+          "native": {
+            "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+          },
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          72.75,
+          97.5,
+          13.6
+        ]
+      },
+      "TP502": {
+        "25mm_vertical_sensitivity": {
+          "native": {
+            "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+          },
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          75.25,
+          97.5,
+          13.6
+        ]
+      },
+      "TP503": {
+        "25mm_vertical_sensitivity": {
+          "native": {
+            "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+          },
+          "other_boards": {},
+          "same_board": {}
+        },
+        "25mm_vs_plug": {},
+        "5mm_tip_clearance": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {}
+        },
+        "5mm_tip_vs_full_plug_and_cable": {},
+        "centre_global": [
+          77.75,
+          97.5,
+          13.6
+        ]
+      }
+    }
+  },
+  "old_moved": {
+    "C513": [
+      52.65,
+      81.60000000000001,
+      13.6,
+      53.449999999999996,
+      83.2,
+      14.5
+    ],
+    "R511": [
+      68.95,
+      96.35,
+      13.6,
+      70.55,
+      97.15,
+      14.35
+    ],
+    "R512": [
+      70.2,
+      94.6,
+      13.6,
+      71.8,
+      95.4,
+      14.35
+    ],
+    "R513": [
+      73.45,
+      94.85,
+      13.6,
+      75.05,
+      95.65,
+      14.35
+    ]
+  },
+  "probe_diameter_mm": 1.5,
+  "short_probe_height_mm": 5,
+  "vertical_sensitivity_height_mm": 25
+}

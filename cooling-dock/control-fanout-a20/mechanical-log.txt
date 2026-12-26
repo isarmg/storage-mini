@@ -1,0 +1,212 @@
+old {
+  "C513": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R511": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R512": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R513": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "J107": {
+    "full_unseated_plug": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "additional_5mm_axial_corridor": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    }
+  },
+  "J108": {
+    "full_unseated_plug": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "additional_5mm_axial_corridor": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    }
+  },
+  "TP501": {
+    "centre_global": [
+      72.75,
+      97.5,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {
+        "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+      },
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  },
+  "TP502": {
+    "centre_global": [
+      75.25,
+      97.5,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {
+        "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+      },
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  },
+  "TP503": {
+    "centre_global": [
+      77.75,
+      97.5,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {
+        "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 2.053976
+      },
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  }
+}
+new {
+  "C513": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R511": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R512": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "R513": {
+    "native": {},
+    "other_boards": {},
+    "same_board": {}
+  },
+  "J107": {
+    "full_unseated_plug": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "additional_5mm_axial_corridor": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    }
+  },
+  "J108": {
+    "full_unseated_plug": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "additional_5mm_axial_corridor": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    }
+  },
+  "TP501": {
+    "centre_global": [
+      61.4,
+      81.1,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  },
+  "TP502": {
+    "centre_global": [
+      64.3,
+      81.1,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  },
+  "TP503": {
+    "centre_global": [
+      61.4,
+      83.4,
+      13.6
+    ],
+    "5mm_tip_clearance": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "5mm_tip_vs_full_plug_and_cable": {},
+    "25mm_vertical_sensitivity": {
+      "native": {},
+      "other_boards": {},
+      "same_board": {}
+    },
+    "25mm_vs_plug": {}
+  }
+}

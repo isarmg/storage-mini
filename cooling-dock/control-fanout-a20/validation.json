@@ -1,0 +1,595 @@
+{
+  "added_trace_centerline_lengths_mm": {
+    "DGATE_LOW_OBS": 21.205156377427183,
+    "GND": 40.923218910072436,
+    "HGATE_ACTIVE_OBS": 18.702665940288703,
+    "HGATE_LOW_OBS": 14.796430547406876,
+    "PD_HOLD_3V3": 2.391352993211137
+  },
+  "added_tracks": 77,
+  "added_vias": 13,
+  "all_DNP": true,
+  "all_footprint_pad_UUIDs_net_identity_exact": true,
+  "all_other_assigned_physical_clusters_exact": true,
+  "assigned_endpoints": 815,
+  "bypass_return_path": {
+    "center_to_center_route_mm": 2.3330382556179687,
+    "exposed_between_exact_pad_edges_mm": 0.9219024143902387,
+    "straight_pad_center_distance_mm": 2.1926724561593796
+  },
+  "bypass_supply_path": {
+    "center_to_center_route_mm": 2.391352993211137,
+    "exposed_between_exact_pad_edges_mm": 1.2710102807364259,
+    "straight_pad_center_distance_mm": 2.231963821391379
+  },
+  "footprints": 290,
+  "global_unconnected": 499,
+  "high_other_courtyard_count": 55,
+  "high_pad_count": 150,
+  "moved": {
+    "C513": {
+      "closest_old_copper_edge_mm": [
+        2.314935299340336,
+        "2",
+        "GND"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        8.056208785775103,
+        "C512"
+      ],
+      "nearest_courtyards": [
+        [
+          0.2799999999999976,
+          "U507"
+        ],
+        [
+          1.48,
+          "J107"
+        ],
+        [
+          6.527447000000002,
+          "TP501"
+        ]
+      ],
+      "new": [
+        "bb5836d6-1240-4382-a586-6f6310a3d001",
+        "100nF 25V X7R",
+        "C_0603_1608Metric",
+        [
+          18.05,
+          1.75
+        ],
+        -90.0,
+        66,
+        false
+      ],
+      "old": [
+        "bb5836d6-1240-4382-a586-6f6310a3d001",
+        "100nF 25V X7R",
+        "C_0603_1608Metric",
+        [
+          18.05,
+          2.4
+        ],
+        -90.0,
+        66,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        6.149999999999999,
+        "U507",
+        "1",
+        "GATE_MON_ISO5",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 0.525
+    },
+    "R511": {
+      "closest_old_copper_edge_mm": [
+        3.6523727050975348,
+        "2",
+        "GND"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        11.629999999999999,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.33000200000000035,
+          "TP503"
+        ],
+        [
+          0.47999999999999954,
+          "J108"
+        ],
+        [
+          0.5,
+          "R512"
+        ]
+      ],
+      "new": [
+        "a1f90b6e-9183-4936-a329-7d209bbfaac6",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          29.3,
+          3.5
+        ],
+        0.0,
+        66,
+        false
+      ],
+      "old": [
+        "a1f90b6e-9183-4936-a329-7d209bbfaac6",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          34.75,
+          16.75
+        ],
+        0.0,
+        66,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        12.598834271471311,
+        "U501",
+        "12",
+        "GATE_COMMON_SOURCE",
+        "2"
+      ],
+      "pad_top_straight_edge_clearance_mm": 3.025
+    },
+    "R512": {
+      "closest_old_copper_edge_mm": [
+        3.3257757790574973,
+        "1",
+        "GND"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        8.079999999999998,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.2999999999999998,
+          "R513"
+        ],
+        [
+          0.3287280000000008,
+          "TP503"
+        ],
+        [
+          0.45000000000000284,
+          "J107"
+        ]
+      ],
+      "new": [
+        "36581c1d-2da8-43ac-9c0e-533e9129f480",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          28.0,
+          6.3
+        ],
+        90.0,
+        66,
+        false
+      ],
+      "old": [
+        "36581c1d-2da8-43ac-9c0e-533e9129f480",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          36.0,
+          15.0
+        ],
+        0.0,
+        66,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        9.656247977346068,
+        "U501",
+        "12",
+        "GATE_COMMON_SOURCE",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 5.075
+    },
+    "R513": {
+      "closest_old_copper_edge_mm": [
+        0.32500000000000073,
+        "1",
+        "GND"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        4.729999999999999,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.2999999999999998,
+          "R512"
+        ],
+        [
+          0.45000000000000284,
+          "J107"
+        ],
+        [
+          0.45000000000000284,
+          "J108"
+        ]
+      ],
+      "new": [
+        "55889b59-3f36-4b3a-beed-46898ead7d57",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          28.0,
+          9.65
+        ],
+        90.0,
+        66,
+        false
+      ],
+      "old": [
+        "55889b59-3f36-4b3a-beed-46898ead7d57",
+        "100k 1% diagnostic fail-low",
+        "R_0603_1608Metric",
+        [
+          39.25,
+          15.25
+        ],
+        0.0,
+        66,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        6.670878877629245,
+        "U501",
+        "12",
+        "GATE_COMMON_SOURCE",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 8.425
+    },
+    "TP501": {
+      "closest_old_copper_edge_mm": [
+        6.692138442565337,
+        "1",
+        "CTRL_3V3"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        13.758728,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.20745499999999995,
+          "TP503"
+        ],
+        [
+          0.6662037360957983,
+          "R511"
+        ],
+        [
+          0.8074490000000019,
+          "TP502"
+        ]
+      ],
+      "new": [
+        "89d36949-c683-4d0c-8900-82576983d241",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          26.4,
+          1.1
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "old": [
+        "89d36949-c683-4d0c-8900-82576983d241",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          37.75,
+          17.5
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        14.474999999999998,
+        "U507",
+        "1",
+        "GATE_MON_ISO5",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 0.6
+    },
+    "TP502": {
+      "closest_old_copper_edge_mm": [
+        6.125729530566939,
+        "1",
+        "GND"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        13.758728,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.5787279999999999,
+          "R511"
+        ],
+        [
+          0.8074490000000019,
+          "TP501"
+        ],
+        [
+          0.8336734760240384,
+          "TP503"
+        ]
+      ],
+      "new": [
+        "c93ae098-367d-48e5-9c03-38ee0437e499",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          29.3,
+          1.1
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "old": [
+        "c93ae098-367d-48e5-9c03-38ee0437e499",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          40.25,
+          17.5
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        15.051764846688247,
+        "U501",
+        "12",
+        "GATE_COMMON_SOURCE",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 0.6
+    },
+    "TP503": {
+      "closest_old_copper_edge_mm": [
+        4.533218389437829,
+        "1",
+        "CTRL_3V3"
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_other_high_bbox_mm": [
+        11.458728,
+        "U501"
+      ],
+      "nearest_courtyards": [
+        [
+          0.20745499999999995,
+          "TP501"
+        ],
+        [
+          0.30872800000000034,
+          "J107"
+        ],
+        [
+          0.3287280000000008,
+          "R512"
+        ]
+      ],
+      "new": [
+        "2edc4776-8d7d-41e6-88fa-cfb42f50a87f",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          26.4,
+          3.4
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "old": [
+        "2edc4776-8d7d-41e6-88fa-cfb42f50a87f",
+        "DNP diagnostic test land only",
+        "TestPoint_Pad_D1.0mm",
+        [
+          42.75,
+          17.5
+        ],
+        0.0,
+        76,
+        false
+      ],
+      "pad_to_high_bbox_mm": [
+        13.607741362915451,
+        "U501",
+        "12",
+        "GATE_COMMON_SOURCE",
+        "1"
+      ],
+      "pad_top_straight_edge_clearance_mm": 2.9
+    }
+  },
+  "new_copper_top_straight_edge_min_mm": [
+    0.8,
+    "DGATE_LOW_OBS",
+    "ca775942-4008-508e-a211-804a0804f438"
+  ],
+  "new_independent_diagnostic_groups": [
+    [
+      [
+        "R511",
+        "1"
+      ],
+      [
+        "TP501",
+        "1"
+      ],
+      [
+        "U507",
+        "14"
+      ]
+    ],
+    [
+      [
+        "R512",
+        "1"
+      ],
+      [
+        "TP502",
+        "1"
+      ],
+      [
+        "U507",
+        "13"
+      ]
+    ],
+    [
+      [
+        "R513",
+        "1"
+      ],
+      [
+        "TP503",
+        "1"
+      ],
+      [
+        "U507",
+        "12"
+      ]
+    ]
+  ],
+  "new_min_high_pad_bbox_clearance_mm": [
+    4.362499999999999,
+    "U507",
+    "1",
+    "GATE_MON_ISO5",
+    "PD_HOLD_3V3",
+    [
+      15.8875,
+      1.5275
+    ],
+    [
+      16.25,
+      1.5275
+    ]
+  ],
+  "new_min_other_high_courtyard_bbox_clearance_mm": [
+    5.33,
+    "U501",
+    "HGATE_ACTIVE_OBS",
+    [
+      28.0,
+      10.45
+    ],
+    [
+      28.0,
+      10.475
+    ]
+  ],
+  "new_other_pad_bbox_clearance_min_mm": [
+    0.2,
+    "C513",
+    "2",
+    "GND",
+    "HGATE_LOW_OBS",
+    [
+      17.075,
+      2.7975
+    ],
+    [
+      17.075,
+      2.7975
+    ]
+  ],
+  "new_via_annulus_to_any_pad_bbox_min_mm": [
+    0.07500000000000001,
+    "U507",
+    "10",
+    "GND",
+    "GND",
+    [
+      17.075,
+      5.3375
+    ]
+  ],
+  "new_via_drill_to_any_pad_bbox_min_mm": 0.225,
+  "old_copper_total": 820,
+  "old_local_gnd_group_preserved_extended": [
+    [
+      "C513",
+      "2"
+    ],
+    [
+      "R511",
+      "2"
+    ],
+    [
+      "R512",
+      "2"
+    ],
+    [
+      "R513",
+      "2"
+    ],
+    [
+      "U507",
+      "10"
+    ],
+    [
+      "U507",
+      "11"
+    ],
+    [
+      "U507",
+      "15"
+    ],
+    [
+      "U507",
+      "9"
+    ]
+  ],
+  "other_283_footprints_exact": true,
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "removed_explicit_segments": 7,
+  "schematic_endpoints": 839,
+  "total_copper_objects": 903,
+  "unchanged_old_copper_UUID_geometry_net_exact": 813,
+  "unchanged_vcc_group": [
+    [
+      "C513",
+      "1"
+    ],
+    [
+      "U507",
+      "16"
+    ]
+  ],
+  "zones": 0
+}
