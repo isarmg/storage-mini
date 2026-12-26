@@ -1,0 +1,10 @@
+native read 93
+header {'bbox': [88.7, 93.875, 13.6, 92.95, 102.125, 17.65], 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+seated {'bbox': [88.75, 94.875, 17.65, 92.9, 101.125, 20.9], 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+unseated {'bbox': [88.75, 94.875, 17.65, 92.9, 101.125, 23.35], 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+axial {'bbox': [88.5, 94.625, 23.35, 93.15, 101.375, 28.35], 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+combined {'bbox': [88.5, 93.875, 13.6, 93.15, 102.125, 28.35], 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+seated_bend_minus_X {'volume_mm3': 74.231744, 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+seated_bend_plus_X {'volume_mm3': 74.231744, 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+unseated_bend_minus_X {'volume_mm3': 74.231744, 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}
+unseated_bend_plus_X {'volume_mm3': 74.231744, 'hits': {'native': {}, 'other_boards': {}, 'same_board': {}}}

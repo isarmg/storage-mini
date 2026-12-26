@@ -1,0 +1,1015 @@
+{
+  "J111_all_four_signal_pad_positions_size_net_UUID_exact": true,
+  "J111_native_library_SHA256": "c0e5c962366864b39ad3a295bb6419547e18f0f5ac49060d75ea51d0e7079732",
+  "J111_native_library_pattern_exact": true,
+  "J111_new_actual_FFab_body_pcb": [
+    53.7,
+    13.875,
+    57.95,
+    22.125
+  ],
+  "J111_new_pads": {
+    "1efca8c4-005a-4118-8e4d-6a52b0ee986d": [
+      "4",
+      "GND",
+      [
+        58.15,
+        16.125
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "3421ae35-7db5-4816-b196-37f00c3a4c68": [
+      "2",
+      "CTRL_SURF_SCL",
+      [
+        58.15,
+        18.625
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "4cf66da5-f2c5-4a6f-bbf4-7008595d3c25": [
+      "MP",
+      "",
+      [
+        54.8,
+        14.275
+      ],
+      [
+        1.0,
+        2.8
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "5205ff20-6126-4806-a1c8-ecfa3a6f7dd0": [
+      "1",
+      "CTRL_3V3",
+      [
+        58.15,
+        19.875
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "5537a07d-ea8c-4c0e-bd13-fe4406b050e3": [
+      "MP",
+      "",
+      [
+        54.8,
+        21.725
+      ],
+      [
+        1.0,
+        2.8
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "a058278f-ce07-4a2e-82b8-883d29cd84ab": [
+      "3",
+      "CTRL_SURF_SDA",
+      [
+        58.15,
+        17.375
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ]
+  },
+  "J111_old_actual_FFab_body_pcb": [
+    58.4,
+    13.875,
+    62.45,
+    22.125
+  ],
+  "J111_old_pads": {
+    "1efca8c4-005a-4118-8e4d-6a52b0ee986d": [
+      "4",
+      "GND",
+      [
+        58.15,
+        16.125
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "3421ae35-7db5-4816-b196-37f00c3a4c68": [
+      "2",
+      "CTRL_SURF_SCL",
+      [
+        58.15,
+        18.625
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "4cf66da5-f2c5-4a6f-bbf4-7008595d3c25": [
+      "MP",
+      "",
+      [
+        61.35,
+        14.275
+      ],
+      [
+        1.0,
+        2.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "5205ff20-6126-4806-a1c8-ecfa3a6f7dd0": [
+      "1",
+      "CTRL_3V3",
+      [
+        58.15,
+        19.875
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "5537a07d-ea8c-4c0e-bd13-fe4406b050e3": [
+      "MP",
+      "",
+      [
+        61.35,
+        21.725
+      ],
+      [
+        1.0,
+        2.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ],
+    "a058278f-ce07-4a2e-82b8-883d29cd84ab": [
+      "3",
+      "CTRL_SURF_SDA",
+      [
+        58.15,
+        17.375
+      ],
+      [
+        0.6,
+        1.7
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      4,
+      1,
+      [
+        0,
+        1,
+        13
+      ],
+      90.0
+    ]
+  },
+  "J111_original_pin_physically_connected_cluster_counts": {
+    "1": 30,
+    "2": 5,
+    "3": 5,
+    "4": 29
+  },
+  "added_tracks": 0,
+  "added_vias": 0,
+  "all_DNP": true,
+  "all_assigned_physical_clusters_exact": true,
+  "all_footprint_pad_UUIDs_net_identity_exact": true,
+  "all_four_moved_TPs_singleton_exact": true,
+  "assigned_endpoints": 815,
+  "footprints": 290,
+  "global_unconnected": 499,
+  "moved_new": {
+    "J111": [
+      "a0481522-72ab-4af4-bae9-d61d66cb052b",
+      "BM04B-GHS-TBT TMP117 edge (top entry)",
+      "JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical",
+      [
+        56.2,
+        18.0
+      ],
+      90.0,
+      66,
+      false
+    ],
+    "TP333": [
+      "e94ddce5-3e24-440c-89a7-cbbfdf248060",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        61.95,
+        15.4
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP335": [
+      "c6054fbb-afc0-4762-b7c5-2c365ef74f5e",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        61.1,
+        18.0
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP336": [
+      "3f0297c3-e3e7-4d0f-a165-55c05757560c",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        61.1,
+        12.75
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP339": [
+      "ca1292e9-c79e-4778-a86c-ce71eaf1834b",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        61.1,
+        21.0
+      ],
+      0.0,
+      76,
+      false
+    ]
+  },
+  "moved_old": {
+    "J111": [
+      "a0481522-72ab-4af4-bae9-d61d66cb052b",
+      "TMP117 edge",
+      "JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+      [
+        60.0,
+        18.0
+      ],
+      90.0,
+      66,
+      false
+    ],
+    "TP333": [
+      "e94ddce5-3e24-440c-89a7-cbbfdf248060",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        55.0,
+        15.0
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP335": [
+      "c6054fbb-afc0-4762-b7c5-2c365ef74f5e",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        55.0,
+        18.0
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP336": [
+      "3f0297c3-e3e7-4d0f-a165-55c05757560c",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        52.0,
+        16.0
+      ],
+      0.0,
+      76,
+      false
+    ],
+    "TP339": [
+      "ca1292e9-c79e-4778-a86c-ce71eaf1834b",
+      "Harness solder landing (signal only)",
+      "TestPoint_Pad_D1.5mm",
+      [
+        55.0,
+        21.0
+      ],
+      0.0,
+      76,
+      false
+    ]
+  },
+  "old_copper_UUID_geometry_net_exact": 903,
+  "original": {
+    "J111": {
+      "actual_polygon_gaps_near": [
+        [
+          0.3299999999999983,
+          "C1308"
+        ],
+        [
+          0.35999999999999943,
+          "U307"
+        ],
+        [
+          0.5600019999999972,
+          "TP335"
+        ],
+        [
+          0.5799999999999983,
+          "C1307"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.23000000000000398,
+          "C1307"
+        ],
+        [
+          0.23000000000000398,
+          "C1308"
+        ],
+        [
+          0.23000000000000398,
+          "R336"
+        ],
+        [
+          0.2600000000000051,
+          "U307"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        5.56663273442752,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        6.52576623853475,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "MP"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        2.177019378204377,
+        "MP",
+        "CTRL_3V3",
+        "a9ec1513-c3a3-5cd4-bda0-edfe09186622"
+      ]
+    },
+    "TP333": {
+      "actual_polygon_gaps_near": [
+        [
+          0.5075010000000013,
+          "TP335"
+        ],
+        [
+          0.5287500000000005,
+          "R336"
+        ],
+        [
+          0.5915410671131532,
+          "J111"
+        ],
+        [
+          0.6701168622210569,
+          "TP336"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.40749600000000186,
+          "TP336"
+        ],
+        [
+          0.4075009999999999,
+          "TP335"
+        ],
+        [
+          0.4287499999999991,
+          "R336"
+        ],
+        [
+          0.4600020000000029,
+          "J111"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        14.112238665073836,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        15.277966160454735,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.6500000000000028,
+        "1",
+        "GND",
+        "9ab7a42d-c3a1-5fa1-82b5-6e64a18faae1"
+      ]
+    },
+    "TP335": {
+      "actual_polygon_gaps_near": [
+        [
+          0.5075010000000013,
+          "TP333"
+        ],
+        [
+          0.5075010000000013,
+          "TP339"
+        ],
+        [
+          0.5600019999999972,
+          "J111"
+        ],
+        [
+          1.1131358983744972,
+          "TP336"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.40749600000000186,
+          "TP336"
+        ],
+        [
+          0.4075009999999999,
+          "TP333"
+        ],
+        [
+          0.4075009999999999,
+          "TP339"
+        ],
+        [
+          0.4600020000000029,
+          "J111"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        11.661165213648461,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        12.851702221884851,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.6500000000000028,
+        "1",
+        "CTRL_SURF_SCL",
+        "a0e48ee4-abb3-56f1-8e75-3799d308655c"
+      ]
+    },
+    "TP336": {
+      "actual_polygon_gaps_near": [
+        [
+          0.5574939999999984,
+          "U327"
+        ],
+        [
+          0.6701168622210569,
+          "TP333"
+        ],
+        [
+          1.1131358983744972,
+          "TP335"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.40749600000000186,
+          "TP333"
+        ],
+        [
+          0.40749600000000186,
+          "TP335"
+        ],
+        [
+          0.45749400000000406,
+          "U327"
+        ],
+        [
+          1.3599668525508275,
+          "J118"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        14.294805823796176,
+        "C507"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        15.328119584606585,
+        "C506",
+        "2",
+        "GATE_COMMON_SOURCE",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.25000000000000144,
+        "1",
+        "GND",
+        "849e2227-2d29-53b6-85cf-46eebc29016d"
+      ]
+    },
+    "TP339": {
+      "actual_polygon_gaps_near": [
+        [
+          0.5075010000000013,
+          "TP335"
+        ],
+        [
+          0.5915408885569711,
+          "J111"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.4075009999999999,
+          "TP335"
+        ],
+        [
+          0.4600020000000029,
+          "J111"
+        ],
+        [
+          2.4417440600965943,
+          "TP336"
+        ],
+        [
+          2.5997708591345137,
+          "J112"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        9.52944217360098,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        10.719899719680217,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.7124228365658325,
+        "1",
+        "CTRL_3V3",
+        "c406a7db-0d5f-5292-b9be-c12de6ce7eea"
+      ]
+    }
+  },
+  "other_285_footprints_exact": true,
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "revised": {
+    "J111": {
+      "actual_polygon_gaps_near": [
+        [
+          0.05000000000000071,
+          "R336"
+        ],
+        [
+          0.35749400000000264,
+          "TP335"
+        ],
+        [
+          0.3911429658897168,
+          "TP339"
+        ],
+        [
+          1.4831107701912518,
+          "TP336"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.0,
+          "R336"
+        ],
+        [
+          0.2574940000000012,
+          "TP335"
+        ],
+        [
+          0.2574940000000012,
+          "TP336"
+        ],
+        [
+          0.2574940000000012,
+          "TP339"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        6.91804885787893,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        9.805769985064916,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.19999999999999715,
+        "MP",
+        "GND",
+        "849e2227-2d29-53b6-85cf-46eebc29016d"
+      ]
+    },
+    "TP333": {
+      "actual_polygon_gaps_near": [
+        [
+          0.24542201447605358,
+          "TP335"
+        ],
+        [
+          0.29297477913485215,
+          "TP336"
+        ],
+        [
+          0.4271407605228012,
+          "U307"
+        ],
+        [
+          0.4341270889124894,
+          "C1307"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.0075009999999977595,
+          "TP335"
+        ],
+        [
+          0.057501000000000246,
+          "TP336"
+        ],
+        [
+          0.23000199999999893,
+          "C1307"
+        ],
+        [
+          0.26000200000000007,
+          "U307"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        11.636698481098707,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        12.539986044649334,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        2.950000000000004,
+        "1",
+        "GND",
+        "9da18006-56cc-5fca-92f9-de22b6f1e8e3"
+      ]
+    },
+    "TP335": {
+      "actual_polygon_gaps_near": [
+        [
+          0.24542201447605358,
+          "TP333"
+        ],
+        [
+          0.35749400000000264,
+          "J111"
+        ],
+        [
+          0.5075010000000013,
+          "TP339"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.0075009999999977595,
+          "TP333"
+        ],
+        [
+          0.2574940000000012,
+          "J111"
+        ],
+        [
+          0.4075009999999999,
+          "TP339"
+        ],
+        [
+          1.0800020000000004,
+          "C1307"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        9.119032280894995,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        10.101051925418462,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        2.1000000000000028,
+        "1",
+        "CTRL_SURF_SCL",
+        "534d54d9-554f-5ace-921a-e2a3369e4f05"
+      ]
+    },
+    "TP336": {
+      "actual_polygon_gaps_near": [
+        [
+          0.29297477913485215,
+          "TP333"
+        ],
+        [
+          0.36810072673492483,
+          "J110"
+        ],
+        [
+          1.0902943156620561,
+          "C1306"
+        ],
+        [
+          1.4831107701912518,
+          "J111"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.057501000000000246,
+          "TP333"
+        ],
+        [
+          0.2087500000000002,
+          "J110"
+        ],
+        [
+          0.2574940000000012,
+          "J111"
+        ],
+        [
+          0.5800020000000004,
+          "C1306"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        14.336008344026764,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        15.273547394105929,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        0.5321658488546628,
+        "1",
+        "CTRL_3V3",
+        "a9ec1513-c3a3-5cd4-bda0-edfe09186622"
+      ]
+    },
+    "TP339": {
+      "actual_polygon_gaps_near": [
+        [
+          0.3911429658897168,
+          "J111"
+        ],
+        [
+          0.5075010000000013,
+          "TP335"
+        ]
+      ],
+      "closest_courtyards": [
+        [
+          0.2574940000000012,
+          "J111"
+        ],
+        [
+          0.4075009999999999,
+          "TP335"
+        ],
+        [
+          1.0876493644575906,
+          "C1308"
+        ],
+        [
+          1.510002,
+          "U308"
+        ]
+      ],
+      "courtyard_polygon_intersections": [],
+      "courtyard_to_high_bbox_mm": [
+        6.163135869020331,
+        "R340"
+      ],
+      "high_body_count": 56,
+      "high_pad_count": 150,
+      "pad_to_high_bbox_mm": [
+        7.1959189823121275,
+        "R340",
+        "1",
+        "GATE_CONVERTER_VBUS_ISOLATED",
+        "1"
+      ],
+      "unrouted_or_MP_pad_to_existing_F_copper_min_mm": [
+        2.1317313906471838,
+        "1",
+        "CTRL_3V3",
+        "6b3b8729-db5e-5e52-84f9-472bcae75ffb"
+      ]
+    }
+  },
+  "schematic_endpoints": 839,
+  "zones": 0
+}
