@@ -1,0 +1,16 @@
+{
+  "candidates": {
+    "Horizontal0": [],
+    "Horizontal180": [],
+    "Horizontal270": [],
+    "Horizontal90": [],
+    "Vertical0": [],
+    "Vertical180": [],
+    "Vertical270": [],
+    "Vertical90": []
+  },
+  "minbody": 5.33,
+  "minpad": 4.3625,
+  "old_high_courtyard": 0.33000000000000185,
+  "old_high_pad": 1.1749999999999972
+}
