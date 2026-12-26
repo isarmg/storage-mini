@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "source": "U507_GND2_via",
+      "status": "routed",
+      "target": "R512",
+      "vias": 1
+    },
+    {
+      "source": "R512",
+      "status": "routed",
+      "target": "R511",
+      "vias": 2
+    },
+    {
+      "source": "R512",
+      "status": "routed",
+      "target": "R513",
+      "vias": 2
+    }
+  ],
+  "remaining": []
+}
