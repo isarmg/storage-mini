@@ -1,0 +1,594 @@
+{
+  "all_probe_results": {
+    "new": {
+      "TP333": {
+        "centre": [
+          96.95,
+          95.4,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {
+              "seated_bend_plus_X": 1.013173,
+              "unseated_bend_plus_X": 1.013173
+            },
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP335": {
+        "centre": [
+          96.1,
+          98.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {
+              "seated_bend_plus_X": 1.944443,
+              "unseated_bend_plus_X": 1.944443
+            },
+            "hits": {
+              "native": {
+                "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 3.245102
+              },
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP336": {
+        "centre": [
+          96.1,
+          92.75,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP339": {
+        "centre": [
+          96.1,
+          101.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {
+              "seated_bend_plus_X": 0.380073,
+              "unseated_bend_plus_X": 0.380073
+            },
+            "hits": {
+              "native": {
+                "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 9.1396
+              },
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP501": {
+        "centre": [
+          61.4,
+          81.1,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP502": {
+        "centre": [
+          64.3,
+          81.1,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP503": {
+        "centre": [
+          61.4,
+          83.4,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      }
+    },
+    "old": {
+      "TP333": {
+        "centre": [
+          90.0,
+          95.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP335": {
+        "centre": [
+          90.0,
+          98.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {
+                "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 3.245102
+              },
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP336": {
+        "centre": [
+          87.0,
+          96.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP339": {
+        "centre": [
+          90.0,
+          101.0,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {
+                "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 9.1396
+              },
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP501": {
+        "centre": [
+          61.4,
+          81.1,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP502": {
+        "centre": [
+          64.3,
+          81.1,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      },
+      "TP503": {
+        "centre": [
+          61.4,
+          83.4,
+          13.6
+        ],
+        "probes": {
+          "25mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          },
+          "5mm": {
+            "J111_top_and_bend_envelopes": {},
+            "hits": {
+              "native": {},
+              "other_boards": {},
+              "same_board": {}
+            },
+            "retained_interface_envelopes": {}
+          }
+        }
+      }
+    }
+  },
+  "historical_and_actual_side": {
+    "actual_FFab_mouth": {
+      "additional_5mm_axial_corridor": {
+        "bbox": [
+          103.15,
+          94.625,
+          13.6,
+          108.15,
+          101.375,
+          18.0
+        ],
+        "hits": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1327": 1.152,
+            "R363": 0.286,
+            "U320": 8.932
+          }
+        }
+      },
+      "full_unseated_plug": {
+        "bbox": [
+          97.45,
+          94.875,
+          13.6,
+          103.15,
+          101.125,
+          17.75
+        ],
+        "hits": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1307": 1.152,
+            "U307": 0.40425,
+            "U308": 8.05475
+          }
+        }
+      }
+    },
+    "historical_conservative": {
+      "additional_5mm_axial_corridor": {
+        "bbox": [
+          105.455,
+          94.625,
+          13.6,
+          110.455,
+          101.375,
+          18.0
+        ],
+        "hits": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1320": 0.5436,
+            "C1321": 0.017213,
+            "C1327": 1.152,
+            "C202": 3.350312,
+            "C361": 0.5436,
+            "R363": 0.286,
+            "U320": 7.6846
+          }
+        }
+      },
+      "full_unseated_plug": {
+        "bbox": [
+          99.755,
+          94.875,
+          13.6,
+          105.455,
+          101.125,
+          17.75
+        ],
+        "hits": {
+          "native": {},
+          "other_boards": {},
+          "same_board": {
+            "C1307": 0.7524,
+            "U307": 0.249287,
+            "U308": 7.485363,
+            "U320": 1.2474
+          }
+        }
+      }
+    }
+  },
+  "native_all_valid": true,
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "new_J111_body_vs_prior_plug_and_wire_envelopes": {},
+  "new_top": {
+    "axial": {
+      "bbox": [
+        88.5,
+        94.625,
+        23.35,
+        93.15,
+        101.375,
+        28.35
+      ],
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {}
+    },
+    "combined": {
+      "bbox": [
+        88.5,
+        93.875,
+        13.6,
+        93.15,
+        102.125,
+        28.35
+      ],
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {}
+    },
+    "header": {
+      "bbox": [
+        88.7,
+        93.875,
+        13.6,
+        92.95,
+        102.125,
+        17.65
+      ],
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {}
+    },
+    "seated": {
+      "bbox": [
+        88.75,
+        94.875,
+        17.65,
+        92.9,
+        101.125,
+        20.9
+      ],
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {}
+    },
+    "seated_bend_minus_X": {
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {},
+      "volume_mm3": 74.231744
+    },
+    "seated_bend_plus_X": {
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {},
+      "volume_mm3": 74.231744
+    },
+    "unseated": {
+      "bbox": [
+        88.75,
+        94.875,
+        17.65,
+        92.9,
+        101.125,
+        23.35
+      ],
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {}
+    },
+    "unseated_bend_minus_X": {
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {},
+      "volume_mm3": 74.231744
+    },
+    "unseated_bend_plus_X": {
+      "native_hits_exact_prior_operand": {},
+      "other_board_hits": {},
+      "same_board_hits": {},
+      "volume_mm3": 74.231744
+    }
+  },
+  "note": "Original historical side envelope preserved; precise F.Fab body mouth world x97.45 on actual SM04 footprint. Re-run 93 native intersections for every old/new probe; unchanged A20 probe coordinates cached only by exact geometry. Top native shapes directly measured by top-fit-probe; same exact nominal operands; new board body collisions recalculated. No manufacturer STEP, actual wire bend radius, full enclosure access or tolerance/safety certification.",
+  "old_25mm_native_restrictions_exact_no_worsening": true,
+  "other_retained_interfaces_unchanged_inputs": true,
+  "preferred_nominal_wire_bend": "minus_X (positive X conflicts with 25mm access; not a qualified actual wire path)",
+  "probe_heights_mm": [
+    5,
+    25
+  ],
+  "probe_nominal_diameter_mm": 1.5
+}

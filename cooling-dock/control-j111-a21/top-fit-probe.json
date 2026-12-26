@@ -1,0 +1,123 @@
+{
+  "J111_new_centre_pcb": [
+    56.2,
+    18.0
+  ],
+  "model": "BM04B-GHS-TBT/GHR-04V-S nominal catalogue envelopes; no supplier STEP; 5mm radius assumed nonqualified",
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "new_centre_global": [
+    91.2,
+    98.0
+  ],
+  "orientation_deg": 90,
+  "results": {
+    "axial": {
+      "bbox": [
+        88.5,
+        94.625,
+        23.35,
+        93.15,
+        101.375,
+        28.35
+      ],
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "combined": {
+      "bbox": [
+        88.5,
+        93.875,
+        13.6,
+        93.15,
+        102.125,
+        28.35
+      ],
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "header": {
+      "bbox": [
+        88.7,
+        93.875,
+        13.6,
+        92.95,
+        102.125,
+        17.65
+      ],
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "seated": {
+      "bbox": [
+        88.75,
+        94.875,
+        17.65,
+        92.9,
+        101.125,
+        20.9
+      ],
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "seated_bend_minus_X": {
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "volume_mm3": 74.231744
+    },
+    "seated_bend_plus_X": {
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "volume_mm3": 74.231744
+    },
+    "unseated": {
+      "bbox": [
+        88.75,
+        94.875,
+        17.65,
+        92.9,
+        101.125,
+        23.35
+      ],
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      }
+    },
+    "unseated_bend_minus_X": {
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "volume_mm3": 74.231744
+    },
+    "unseated_bend_plus_X": {
+      "hits": {
+        "native": {},
+        "other_boards": {},
+        "same_board": {}
+      },
+      "volume_mm3": 74.231744
+    }
+  }
+}
