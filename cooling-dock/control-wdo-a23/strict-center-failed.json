@@ -1,0 +1,28 @@
+{
+  "attempts": [
+    {
+      "reason": "('blocked own pin grid', 'CTRL_WD_OK', (0, 264, 245), (0, 140, 440), True, True)",
+      "status": "blocked",
+      "target": [
+        "R121",
+        "2"
+      ]
+    },
+    {
+      "reason": "('blocked own pin grid', 'CTRL_WD_OK', (0, 264, 245), (0, 140, 563), True, False)",
+      "status": "blocked",
+      "target": [
+        "U104",
+        "8"
+      ]
+    }
+  ],
+  "grid_mm": 0.05,
+  "plan": [],
+  "region": [
+    20,
+    20,
+    61,
+    49
+  ]
+}
