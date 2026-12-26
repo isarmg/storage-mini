@@ -1,0 +1,563 @@
+{
+  "cases": {
+    "local_side": {
+      "position_pcb": [
+        32,
+        37.5,
+        180
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            64.25,
+            104.35,
+            13.6,
+            69.75,
+            109.35,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "U101": 16.23662
+            }
+          }
+        },
+        "head": {
+          "bbox": [
+            63.5,
+            115.05,
+            13.6,
+            70.5,
+            119.1,
+            17.85
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated": {
+          "bbox": [
+            64.5,
+            109.35,
+            13.6,
+            69.5,
+            115.05,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "U101": 18.22
+            }
+          }
+        }
+      },
+      "type": "Horizontal"
+    },
+    "local_top": {
+      "position_pcb": [
+        32,
+        37.5,
+        0
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            64.25,
+            114.8,
+            23.35,
+            69.75,
+            119.45,
+            28.35
+          ],
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 63.065078
+            },
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "head": {
+          "bbox": [
+            63.5,
+            115.0,
+            13.6,
+            70.5,
+            119.25,
+            17.65
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated": {
+          "bbox": [
+            64.5,
+            115.05,
+            17.65,
+            69.5,
+            119.2,
+            20.9
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated_bend_-1": {
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "seated_bend_1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 14.324914
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated": {
+          "bbox": [
+            64.5,
+            115.05,
+            17.65,
+            69.5,
+            119.2,
+            23.35
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated_bend_-1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 36.250954
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated_bend_1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 42.527984
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        }
+      },
+      "type": "Vertical"
+    },
+    "lower_side_in": {
+      "position_pcb": [
+        10.75,
+        56.5,
+        180
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            43.0,
+            123.35,
+            13.6,
+            48.5,
+            128.35,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "J106": 37.455306,
+              "U103": 18.823613
+            }
+          }
+        },
+        "head": {
+          "bbox": [
+            42.25,
+            134.05,
+            13.6,
+            49.25,
+            138.1,
+            17.85
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated": {
+          "bbox": [
+            43.25,
+            128.35,
+            13.6,
+            48.25,
+            134.05,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "J106": 52.344469
+            }
+          }
+        }
+      },
+      "type": "Horizontal"
+    },
+    "lower_side_out": {
+      "position_pcb": [
+        10.75,
+        56.5,
+        0
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            43.0,
+            144.65,
+            13.6,
+            48.5,
+            149.65,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "head": {
+          "bbox": [
+            42.25,
+            134.9,
+            13.6,
+            49.25,
+            138.95,
+            17.85
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated": {
+          "bbox": [
+            43.25,
+            138.95,
+            13.6,
+            48.25,
+            144.65,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        }
+      },
+      "type": "Horizontal"
+    },
+    "lower_top_0": {
+      "position_pcb": [
+        10.75,
+        56.25,
+        0
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            43.0,
+            133.55,
+            23.35,
+            48.5,
+            138.2,
+            28.35
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "head": {
+          "bbox": [
+            42.25,
+            133.75,
+            13.6,
+            49.25,
+            138.0,
+            17.65
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated": {
+          "bbox": [
+            43.25,
+            133.8,
+            17.65,
+            48.25,
+            137.95,
+            20.9
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated_bend_-1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 0.729944
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "seated_bend_1": {
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated": {
+          "bbox": [
+            43.25,
+            133.8,
+            17.65,
+            48.25,
+            137.95,
+            23.35
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated_bend_-1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 26.01357
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated_bend_1": {
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        }
+      },
+      "type": "Vertical"
+    },
+    "lower_top_180": {
+      "position_pcb": [
+        10.75,
+        56.25,
+        180
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            43.0,
+            134.3,
+            23.35,
+            48.5,
+            138.95,
+            28.35
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "head": {
+          "bbox": [
+            42.25,
+            134.5,
+            13.6,
+            49.25,
+            138.75,
+            17.65
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated": {
+          "bbox": [
+            43.25,
+            134.55,
+            17.65,
+            48.25,
+            138.7,
+            20.9
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "seated_bend_-1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 0.139647
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "seated_bend_1": {
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated": {
+          "bbox": [
+            43.25,
+            134.55,
+            17.65,
+            48.25,
+            138.7,
+            23.35
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated_bend_-1": {
+          "hits": {
+            "native": {
+              "QX19_HORIZONTAL_MAIN_SHELL_DIMENSION_ENVELOPE": 23.779096
+            },
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        },
+        "unseated_bend_1": {
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          },
+          "volume_mm3": 53.022674
+        }
+      },
+      "type": "Vertical"
+    },
+    "old": {
+      "position_pcb": [
+        31,
+        37.75,
+        180
+      ],
+      "results": {
+        "axial": {
+          "bbox": [
+            63.25,
+            104.6,
+            13.6,
+            68.75,
+            109.6,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "U101": 14.11362
+            }
+          }
+        },
+        "head": {
+          "bbox": [
+            62.5,
+            115.3,
+            13.6,
+            69.5,
+            119.35,
+            17.85
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {}
+          }
+        },
+        "unseated": {
+          "bbox": [
+            63.5,
+            109.6,
+            13.6,
+            68.5,
+            115.3,
+            17.75
+          ],
+          "hits": {
+            "native": {},
+            "other_board": {},
+            "same_board": {
+              "U101": 14.30982
+            }
+          }
+        }
+      },
+      "type": "Horizontal"
+    }
+  },
+  "native_sha": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "native_valid_solids": 93,
+  "not_adopted": true,
+  "sensitivity_only": true
+}
