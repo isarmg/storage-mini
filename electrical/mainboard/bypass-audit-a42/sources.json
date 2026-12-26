@@ -1,0 +1,28 @@
+{
+  "formal_parent": "1822a0e6cf36d3c7cf6656b57f0d77adfba3c25f",
+  "actual_PCB_git_blob": "c4d95c5df2d2a67121b1371b64f7e8d19209ee51",
+  "actual_PCB_sha256": "b774c2085c29148a51eaac26093c5a955627e1a40066de5b94c43d250c40cdb7",
+  "previous_A41_CSV_git_blob": "e34d764c8b2b26383015910365b1799da96a9643",
+  "historical_A26_design_note_git_blob": "56c65398bc5b1acda10aa24522552e168bf91ee5",
+  "source_PDFs": [
+    {"name":"Murata-list-2608.pdf","sha256":"7f336abcb29584923ed609fd5383c737013cc6b5bfad6831f2972b1f88898513","url":"https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-gb","pages":[190],"evidence":"GRM188R71E105KA12 base part, 1uF 25V X7R 0603, T max 0.9mm, nominal tolerance ±10%; old A26 note 0.95 not current material max. D packing suffix and DC-bias performance not independently qualified."},
+    {"name":"TPS25947.pdf","sha256":"8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4","url":"https://www.ti.com/lit/ds/symlink/tps25947.pdf","pages":[60,61,62,63],"evidence":"SLVSFC9C, May 2026. §8.3 power recommendation if supply several inches from device; §8.3.1 transient recommendations OUT low ESR >1uF, CIN 1uF and voltage rating ≥2× input. §8.4.1 layout IN ≥0.1uF and OUT ≥1uF, local short connections. Recommendations not unconditional quantified circuit guarantee."}
+  ],
+  "web_visual_no_PDF_bytes": {"url":"https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1608x7r1e105k080ab.pdf","source_product_url":"https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1E105K080AB","date_label":"January 3, 2016","page":1,"direct_download_status":"403 on both official URL forms; official web screenshot viewed; no source PDF hash claimed","part":"C1608X7R1E105K080AB","nominal_uF":1,"nominal_tolerance_percent":10,"voltage_V":25,"dielectric":"X7R","dimensions_mm":{"L":[1.5,1.7],"W":[0.7,0.9],"T":[0.7,0.9]},"approximate_curve_points_V_percent":[[0,0],[5,-7.5],[10,-28],[12.5,-39],[16,-52.5],[25,-72]],"note":"TDK characterization graph visual approximate points, typical example; not measured or worst-case guarantee, not the old Murata candidate's curve. The product page explicitly says characteristic graphs are reference and not guaranteed. No approval to substitute."},
+  "unchanged_board_refs": {
+    "C340":{"group":"TRAY_A","device":"U27","device_pin":"5","rail":"TRAY12_SRC","direction":"IN"},
+    "C341":{"group":"TRAY_A","device":"U27","device_pin":"6","rail":"TRAY1_12V","direction":"OUT"},
+    "C342":{"group":"TRAY_B","device":"U28","device_pin":"5","rail":"TRAY12_SRC","direction":"IN"},
+    "C343":{"group":"TRAY_B","device":"U28","device_pin":"6","rail":"TRAY2_12V","direction":"OUT"},
+    "C490":{"group":"TRAY_C","device":"U56","device_pin":"5","rail":"TRAY12_SRC","direction":"IN"},
+    "C491":{"group":"TRAY_C","device":"U56","device_pin":"6","rail":"TRAY3_12V","direction":"OUT"}
+  },
+  "unknown_groups": [
+    {"category":"APU phase input / candidate VIN ceramics","refs":["C300","C303","C306","C309","C312","C315"],"gate":"actual VRM controller/DrMOS rail voltage and ripple-current envelope, number of caps, local input loop, manufacturer effective capacitance and transient requirements"},
+    {"category":"APU phase output / LP ceramics","refs":["C320","C321","C322","C323","C324","C325","C326","C327","C328","C329","C330","C331"],"gate":"AMD FP8 rail identity, load-line, current slew, ripple budget and controller loop compensation incl ESR/ESL and effective capacitance"},
+    {"category":"boot NVMe U26 bypass","refs":["C350","C351","C352","C353","C354","C355","C356","C357"],"gate":"exact BGA system SSD and verified power balls, rails and manufacturer bypass bank"},
+    {"category":"5V standby IO bypass","refs":["C358","C359","C360"],"gate":"actual local load, upstream regulator and transient requirements, voltage and minimum effective capacitance"},
+    {"category":"SoC memory IO / auxiliary rail bypass","refs":["C362","C363","C364","C365","C366","C367"],"gate":"actual ballmap/rail load and regulator architecture, minimum effective capacitance and stability range"},
+    {"category":"AON and monitoring bypass","refs":["C407","C408","C409","C410"],"gate":"specific IC rail and pin mapping, manufacturer mandated decoupling/hold-up capacitance and bias voltage"}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "parent": "1822a0e6cf36d3c7cf6656b57f0d77adfba3c25f",
+  "PCB_sha256": "b774c2085c29148a51eaac26093c5a955627e1a40066de5b94c43d250c40cdb7",
+  "all_0_95_rear": 69,
+  "A41_previously_screened_0_95": 24,
+  "A42_remaining": 45,
+  "all_45_native": true,
+  "six_assigned_DNP": 6,
+  "unassigned_unknown": 39,
+  "known_IN": 3,
+  "known_OUT": 3,
+  "unknown_group_counts": {
+    "APU phase input / candidate VIN ceramics": 6,
+    "APU phase output / LP ceramics": 12,
+    "boot NVMe U26 bypass": 8,
+    "5V standby IO bypass": 3,
+    "SoC memory IO / auxiliary rail bypass": 6,
+    "AON and monitoring bypass": 4
+  },
+  "Murata_old_nominal_model_height_mm": 0.95,
+  "Murata_old_reference_note_height_mm": 0.95,
+  "Murata_current_vendor_base_T_max_mm": 0.9,
+  "Murata_capacitor_specific_DC_curve_obtained": false,
+  "TDK_illustrative_curve_only": [
+    {
+      "voltage_V": 11.4,
+      "typical_curve_change_percent_approx": -34.2,
+      "typical_nominal_1uF_capacitance_uF_approx": 0.66,
+      "twice_voltage_V": 22.8,
+      "25V_twice_voltage_headroom_V": 2.2
+    },
+    {
+      "voltage_V": 12,
+      "typical_curve_change_percent_approx": -36.8,
+      "typical_nominal_1uF_capacitance_uF_approx": 0.63,
+      "twice_voltage_V": 24,
+      "25V_twice_voltage_headroom_V": 1
+    },
+    {
+      "voltage_V": 12.5,
+      "typical_curve_change_percent_approx": -39.0,
+      "typical_nominal_1uF_capacitance_uF_approx": 0.61,
+      "twice_voltage_V": 25.0,
+      "25V_twice_voltage_headroom_V": 0.0
+    },
+    {
+      "voltage_V": 13.48,
+      "typical_curve_change_percent_approx": -42.8,
+      "typical_nominal_1uF_capacitance_uF_approx": 0.57,
+      "twice_voltage_V": 26.96,
+      "25V_twice_voltage_headroom_V": -1.96
+    }
+  ],
+  "TDK_comparison_not_substituted": true,
+  "isolation_margin_before_assembly_for_TDK_or_Murata_base_0_9_mm": 0.6,
+  "absolute_local_effective_C_requirement_proven": false,
+  "native_footprints": 675,
+  "native_pads": 6003,
+  "native_assigned_pad_objects": 519,
+  "native_nets": 98,
+  "tracks_vias_zones": [
+    0,
+    0,
+    0
+  ],
+  "PCB_or_BOM_altered": false,
+  "production_or_energizing_qualified": false
+}
