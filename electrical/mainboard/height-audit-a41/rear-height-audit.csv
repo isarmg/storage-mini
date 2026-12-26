@@ -1,0 +1,461 @@
+ref,native_footprint_id,native_footprint_uuid,value,DNP,nominal_height_mm,VRML_z_mm,manufacturer_height_mm,package_evidence_status,manufacturer_part_identifier,source_keys,PDF_pages_1_indexed,isolating_envelope_top_margin_before_assembly_mm,nominal_battery_top_gap_before_assembly_mm,native_z_board_back_mm
+C1,:C_0402_1005Metric,3a4d4921-d6d5-4cbc-84fa-c50afac4f6b1,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C10,:C_0402_1005Metric,5a0a070a-e41f-48b3-8414-99699c7b10dc,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C11,:C_0402_1005Metric,f3efb42d-34d3-4331-9b8a-bc97d03256e5,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C12,:C_0402_1005Metric,e06e63f5-4ac4-4490-9f79-dcfb69815281,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C2,:C_0402_1005Metric,ff70e6af-6f40-4ad7-972c-7202ae0b1753,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C201,:C_0402_1005Metric,e4d87351-8402-4571-bd35-366af31a2e3f,U19 VCC 100nF,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C202,:C_0402_1005Metric,8c23a8af-7b5e-4ab2-8ef5-3154b52a5cde,U6 LDO_3V3 bypass; value pending,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C203,:C_0402_1005Metric,b4a1bc7c-6a54-443c-b752-f7f8a708cc11,U6 LDO_1V5 bypass; value pending,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C206,:C_0402_1005Metric,9a8c4e7d-9e8a-491d-827a-87b0bcde31d1,TDK C1005X7R1H473K050BB 47nF 50V X7R / CCOMP / DNP,True,0.55,0.5,,unverified_manufacturer_height,,,,,,23.5
+C208,:C_0402_1005Metric,88f8f673-af42-4478-bb73-ba14f9de3f90,USB4 retimer local bypass reservation,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C209,:C_0402_1005Metric,dae48a3f-6316-4c75-8309-917c7e431e2b,USB4 retimer local bypass reservation,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C210,:C_0402_1005Metric,b98ca077-d3bd-4576-9287-db29c8c66a68,CCG8S local bypass reservation,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C217,:C_0603_1608Metric,c3059811-e465-492f-8622-aa4caa9e35e2,"100nF 100V X7R - Murata GCJ188R72A104KA01D, controller VIN bypass",False,0.95,0.95,0.9,local_original_base_part_max_T,GCJ188R72A104KA01,murata,7,0.6,1.6,23.5
+C218,:C_0402_1005Metric,0582dc8f-6e41-44e5-9937-774bdd0f63e0,"33pF 50V C0G - Murata GCM1555C1H330JA16D, differential sense filter",False,0.55,0.55,0.55,local_original_base_part_max_T,GCM1555C1H330JA16,murata,23,0.95,1.95,23.5
+C219,:C_0603_1608Metric,d69cee6b-7f08-4b59-abb6-30463de562a8,"1uF 100V X7T - Murata GRM188D72A105KE01D, VIN bypass candidate",False,1.1,1.1,1,local_original_base_part_max_T,GRM188D72A105KE01,murata,190,0.5,1.5,23.5
+C220,:C_0603_1608Metric,20058617-67c4-45c9-a19c-4dc01751c2a5,Murata GCJ188R72A104KA01D - 100nF 100V X7R ACP common mode,False,0.95,0.95,0.9,local_original_base_part_max_T,GCJ188R72A104KA01,murata,7,0.6,1.6,23.5
+C221,:C_0603_1608Metric,8c668e28-77c6-43c4-9487-16ecec71751a,Murata GCJ188R72A104KA01D - 100nF 100V X7R SRP common mode,False,0.95,0.95,0.9,local_original_base_part_max_T,GCJ188R72A104KA01,murata,7,0.6,1.6,23.5
+C3,:C_0402_1005Metric,563ea451-33bf-4e2e-aa8c-305228b5abd2,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C300,:C_0603_1608Metric,2871ee4f-39c6-4514-8967-53ca6526a568,QP1 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C301,:C_0402_1005Metric,03646557-6719-41cb-86a1-2e4887038531,QP1 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C302,:C_0402_1005Metric,94d2b748-b11d-411b-a05c-d697cb51d272,QP1 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C303,:C_0603_1608Metric,8c5636a2-9f23-420f-9deb-7cf3ee2d70d5,QP2 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C304,:C_0402_1005Metric,f6d64fb3-e643-45c8-86e6-3b7bbe2ab952,QP2 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C305,:C_0402_1005Metric,8b073813-dd52-418d-8ef8-4442c4a6fe15,QP2 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C306,:C_0603_1608Metric,88cc51af-2568-408c-a25c-2dc4d87b4f2a,QP3 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C307,:C_0402_1005Metric,5ab0c9ef-9899-4934-a6ed-38110891239c,QP3 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C308,:C_0402_1005Metric,09c249c2-cee6-4c67-854f-e055c09a3baa,QP3 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C309,:C_0603_1608Metric,be0f7942-220b-4b24-9cfb-e4df8a802cc8,QP4 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C310,:C_0402_1005Metric,9f5cc280-89fb-4c08-8996-58c0d7e0cd71,QP4 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C311,:C_0402_1005Metric,93e61842-667f-49af-a8d9-42e797e4156b,QP4 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C312,:C_0603_1608Metric,3a7e1273-bb3b-4c8a-9234-795f5e2767cb,QP5 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C313,:C_0402_1005Metric,d7c3d392-c79d-48fe-a312-4f6c5a931dff,QP5 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C314,:C_0402_1005Metric,ad1d536c-dc52-4982-9df1-5c8791dd1913,QP5 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C315,:C_0603_1608Metric,f016f60a-ae4f-4ed1-a248-08d5cda25411,QP6 VIN ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C316,:C_0402_1005Metric,0ef23849-baab-4da5-a744-c5d5008db808,QP6 VCC bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C317,:C_0402_1005Metric,5cce5e89-2dfc-4492-aaf7-9d160ded41ba,QP6 BOOT capacitor / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C320,:C_0603_1608Metric,4c95e2f3-865a-4956-bc47-831753ed8372,LP1 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C321,:C_0603_1608Metric,baf90f7d-2aba-46d1-860b-66f73d2a2877,LP1 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C322,:C_0603_1608Metric,674e344a-8f86-4b7f-81c7-731ae379c836,LP2 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C323,:C_0603_1608Metric,95093caf-5a94-409f-979d-9f0633045586,LP2 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C324,:C_0603_1608Metric,e48e6401-d286-4250-a2f3-ecd2ca69f241,LP3 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C325,:C_0603_1608Metric,fc8793fd-562d-4c0c-bfd1-751ad4404acd,LP3 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C326,:C_0603_1608Metric,8c2392c3-4b66-4ab9-a2ad-0bea358e8192,LP4 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C327,:C_0603_1608Metric,1122a298-b556-42f8-a8e3-0d1011c415c3,LP4 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C328,:C_0603_1608Metric,7c36a324-bfa0-4d20-b6db-70c5a182c537,LP5 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C329,:C_0603_1608Metric,64e0c4a0-032d-426a-a618-09de52291b9e,LP5 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C330,:C_0603_1608Metric,8ba3b814-75d3-4e2a-8493-142adeb37f47,LP6 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C331,:C_0603_1608Metric,aa7f6861-eed9-4c0f-9bd6-a6e1abe12736,LP6 output ceramic / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C340,:C_0603_1608Metric,d2bc7406-436a-4586-b785-ebb06d5a3994,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C341,:C_0603_1608Metric,2b34c9d4-7aef-49d0-bbf8-0e870a743b12,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C342,:C_0603_1608Metric,723cbef9-ae67-42db-a1b8-e40d7b70cdeb,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C343,:C_0603_1608Metric,0c95cfb6-e7f9-4c42-aa2c-95b5a4857231,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C344,:C_0402_1005Metric,1cd44d24-a7f3-484a-b3c7-61f5d5c1260a,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C345,:C_0402_1005Metric,3d56a9fe-aed1-4d0c-ab0c-159cee579040,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C346,:C_0402_1005Metric,a9160185-2118-4880-a339-fe4fd5745f88,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C347,:C_0402_1005Metric,7e94cd0d-ff93-4075-bab5-0ea620b6c72a,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C350,:C_0603_1608Metric,2771b009-6092-4e7e-a4c6-62fa9ac6bf13,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C351,:C_0603_1608Metric,9953f926-0d89-4b21-a989-60d01e287c9a,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C352,:C_0603_1608Metric,e3a54863-0f91-4271-93ce-1724461cefac,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C353,:C_0603_1608Metric,3d5676a3-e6ec-4c42-a50e-6bde80ffad1f,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C354,:C_0603_1608Metric,c6d048b4-8b63-45a5-b81e-f43d8a54c463,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C355,:C_0603_1608Metric,eb65239f-30f8-4a71-b0b0-d7f8bc8dec52,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C356,:C_0603_1608Metric,48b8eb3f-9156-4cc3-8aad-f007d0de18de,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C357,:C_0603_1608Metric,43335532-3bbd-4db8-8f7d-89bd0631cd15,U26 bypass bank / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C358,:C_0603_1608Metric,734da66e-4c03-4442-a9ee-124d126ac6a2,5V standby I/O bypass / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C359,:C_0603_1608Metric,1d2e0220-23fa-432c-b573-8c0d12d5fffa,5V standby I/O bypass / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C360,:C_0603_1608Metric,4ab90c21-d81b-4b3e-8f04-1b05ce015008,5V standby I/O bypass / TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C362,:C_0603_1608Metric,67c652ed-6b90-4c2c-8d90-97d50d81d32c,SoC memory I/O / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C363,:C_0603_1608Metric,ef67db42-5fe5-4026-8e04-f104ce8731e9,SoC memory I/O / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C364,:C_0603_1608Metric,64810b3c-6c96-4a95-b559-808443cf55e5,0V75 auxiliary / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C365,:C_0603_1608Metric,2e18248c-5791-428c-886e-a60ead512d0d,0V75 auxiliary / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C366,:C_0603_1608Metric,873d5a2d-6998-4bf3-824d-8a9572553705,1V8 and 3V3 auxiliary / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C367,:C_0603_1608Metric,4fed96a8-eb16-4896-95ae-08adece16495,1V8 and 3V3 auxiliary / bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C370,:C_0402_1005Metric,a3b6b7c4-847a-48bd-99ad-978058c1459e,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C371,:C_0402_1005Metric,b961a118-db11-470a-9f31-a4b90307d80e,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C372,:C_0402_1005Metric,4925cc3b-86f4-4102-aa9a-eeabf477c1f6,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C373,:C_0402_1005Metric,13233972-215d-4f30-8f2d-5cb71facc240,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C374,:C_0402_1005Metric,e05b832d-38b5-4997-aa4d-72fd0d2eecaa,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C375,:C_0402_1005Metric,b0968f9f-14ba-4271-b255-e1ddcdb16020,U21 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C376,:C_0402_1005Metric,adc54120-a047-4b0c-93a9-551fd86d0c1d,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C377,:C_0402_1005Metric,78b3b0fb-2254-4a38-b3bd-7b362b0412dc,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C378,:C_0402_1005Metric,bf807d95-1148-43f4-9e34-d738359f22e0,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C379,:C_0402_1005Metric,c8bb0bec-1add-4a95-b29f-6cb004d34a04,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C380,:C_0402_1005Metric,09e09c2f-e603-4d67-a06e-3bf3d5efbc13,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C381,:C_0402_1005Metric,c1e78582-9e47-4b4e-a046-30d746313d1b,U22 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C382,:C_0402_1005Metric,4dc61340-8a25-4534-81ba-651704225ae3,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C383,:C_0402_1005Metric,5067b25f-5108-49ea-8cba-0f05de14ac4e,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C384,:C_0402_1005Metric,4c5b3820-920b-4d95-af83-8b9e2970847f,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C385,:C_0402_1005Metric,0bc79bfa-a394-4653-8208-dc8c83341240,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C386,:C_0402_1005Metric,b0ad14e0-b81d-48a5-a65c-6ee644c992b6,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C387,:C_0402_1005Metric,53b504bf-530a-4088-a215-ddeb8efabd11,U23 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C388,:C_0402_1005Metric,f62b35e6-1307-4e75-a4d4-681b523de3a0,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C389,:C_0402_1005Metric,af68e544-8170-4466-8915-8865a0407d84,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C39,:C_0402_1005Metric,4c65e3de-d4d6-4505-bf2e-8931d7a49898,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C390,:C_0402_1005Metric,04c6956b-ac00-4a80-8e48-5ef5e5615387,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C391,:C_0402_1005Metric,d9ab1b23-d513-473c-80b7-878239ae47fc,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C392,:C_0402_1005Metric,c0963811-7f13-4eeb-905f-e9d392931ac6,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C393,:C_0402_1005Metric,663a6e67-de03-4ddc-8c21-be6d7503ffc4,U24 local LPDDR bypass / TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C4,:C_0402_1005Metric,c6033b0b-11d3-46ed-a364-a8dcdfebd6a0,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C40,:C_0402_1005Metric,92dbd852-37e8-4483-835b-5c550c030ad6,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C400,:C_0402_1005Metric,a3a6d766-f1be-4a01-b041-deb2344dc99f,Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass,False,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C401,:C_0402_1005Metric,bcf720b8-cc95-4ced-ab72-9946b922680d,Local AON / monitoring bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C402,:C_0402_1005Metric,73147e31-bc50-4b98-afa3-935767e8e5e7,Murata GRM155R71C104KA88D / 100nF X7R 16V supervisor and latch bypass,False,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C403,:C_0402_1005Metric,c96c96b0-f17d-48b7-98e1-cc9e0f459e87,Local AON / monitoring bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C404,:C_0402_1005Metric,e02cab59-d428-4cad-90ae-acc70e8c42b0,Local AON / monitoring bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C405,:C_0402_1005Metric,a87e3a6c-84ab-4a34-b44d-7b4f7e9b1ce0,Local AON / monitoring bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C406,:C_0402_1005Metric,4e60dfd5-4618-4251-b247-356c6fa967e6,Local AON / monitoring bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C407,:C_0603_1608Metric,143faf5a-f6b9-4fa2-9a1e-8441d8af47ee,Local AON / monitoring bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C408,:C_0603_1608Metric,5e3599e4-7e2b-445a-a4cf-92bf51558ab5,Local AON / monitoring bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C409,:C_0603_1608Metric,7871b793-be1d-442e-a4a5-4502cb42a916,Local AON / monitoring bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C41,:C_0402_1005Metric,f6d52d4e-6947-4e6f-92ff-4048a9d92907,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C410,:C_0603_1608Metric,ad14b9fe-b578-4379-9d3e-c81078c75c13,Local AON / monitoring bypass TBD,False,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C42,:C_0402_1005Metric,95bffeb2-33a1-4f95-b0f1-d78c46c0cb47,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C43,:C_0402_1005Metric,29cc980c-914f-4f95-a478-6d10c4f3ec94,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C430,:C_0402_1005Metric,a77404e9-6f79-42a9-b3e5-4860e658114c,USB supply bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C431,:C_0402_1005Metric,618002b4-9291-4ab1-b140-3ee00f91afab,USB supply bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C432,:C_0402_1005Metric,425c0ab2-cd5e-4d61-8988-cac11701f57c,USB supply bypass TBD,False,0.55,0.55,0.55,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.95,1.95,23.5
+C433,:C_0402_1005Metric,b8c2c35c-a0a8-4e97-b7b9-824c6a067c32,USB supply bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C434,:C_0402_1005Metric,c412bd47-f62f-4674-8138-5ed87f04788c,USB supply bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C435,:C_0402_1005Metric,444b83d1-94c5-4abf-86e2-9326810d2675,USB supply bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C436,:C_0402_1005Metric,5c4e399c-6115-49d8-8f5f-39735560a2b2,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C437,:C_0402_1005Metric,3b591226-8097-4774-acad-decf5daaef60,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C438,:C_0402_1005Metric,6039cdd9-efde-4dd8-b28e-59aed143c40c,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C439,:C_0402_1005Metric,6601ecd0-6898-440f-a6d4-891adfbb66cf,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C44,:C_0402_1005Metric,a8d06422-c139-460a-b528-d1d091dd88fa,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C440,:C_0402_1005Metric,1b77cdc1-c3a4-4edd-8ca9-72dd165c15a4,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C441,:C_0402_1005Metric,6c213498-6f2c-496a-85c8-7e836b5eb0d7,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C442,:C_0402_1005Metric,0ef60b44-edcd-4dd5-8da1-aeb7abcaced2,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C443,:C_0402_1005Metric,3e9e6828-ea81-479e-a81c-0c20d62a2e61,Logic bypass TBD,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C45,:C_0402_1005Metric,d4add613-5c69-4168-bc4e-77a931cb43b1,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C452,:C_0402_1005Metric,8f526bb5-83e9-4bf0-ad04-9eb3067305ec,33nF 10V X7R / AON soft-start,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C453,:C_0402_1005Metric,f09c0380-ed06-4327-9665-2624a73b0388,Murata GRM155R71C104KA88D / 100nF X7R 16V Schmitt bypass,False,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C46,:C_0402_1005Metric,617b8f1f-099d-42dd-9869-6f2072f0c53f,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C47,:C_0402_1005Metric,ac127c9f-fff3-4b70-9e14-1c8e4cae5bd2,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C472,:C_0402_1005Metric,a4413205-8d09-4c43-8991-f277b8092ed5,6.8nF 25V X7R / slew candidate / DNP,True,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C48,:C_0402_1005Metric,8614f183-038b-43c7-a239-8cbbca732616,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C482,:C_0402_1005Metric,19d78212-b5ef-4955-b4d0-279cfc9963c7,6.8nF 25V X7R / slew candidate / DNP,True,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C49,:C_0402_1005Metric,13bbd099-59f8-4098-877d-8c51dcecc067,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C490,:C_0603_1608Metric,30dcd066-4a58-47a9-a353-f5648b993647,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C491,:C_0603_1608Metric,0b76423a-b982-4f30-b13f-c607ce7a89b5,1uF 25V X7R 0603 / local 12V bypass / DNP,True,0.95,0.95,,unverified_manufacturer_height,,,,,,23.5
+C492,:C_0402_1005Metric,bf419545-23f6-49a2-ad56-4c8ececfc7ff,6.8nF 25V X7R / slew candidate / DNP,True,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+C5,:C_0402_1005Metric,5af17bc6-ecc7-4abe-b40c-dddee52faae2,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C50,:C_0402_1005Metric,8019f18e-fa42-4965-8e3f-af362e5b3ee9,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C503,:C_0603_1608Metric,b58ac1f0-e67f-4344-886c-b2bce5d4b289,Murata GCJ188R72A104KA01D 100nF 100V X7R / local hot-loop bypass / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GCJ188R72A104KA01,murata,7,0.6,1.6,23.5
+C51,:C_0402_1005Metric,6b9bd74f-1231-46aa-89f0-beb38f9127ef,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C510,:C_0402_1005Metric,e9e5feb6-1002-4d8c-88f0-2137ddd416d3,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C511,:C_0402_1005Metric,18b1a9f5-509f-4017-b22b-0a883ad32a0b,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C512,:C_0402_1005Metric,8ded016e-56aa-4c8d-b9ca-0c44f4e463ac,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C513,:C_0402_1005Metric,f2a64553-e213-47f7-bae2-68f9ff30409f,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C514,:C_0402_1005Metric,29ec33b7-1a8d-451a-9ab9-ed99b08a53ce,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C515,:C_0402_1005Metric,910cf05e-ee11-46a4-9cbb-da6eee427512,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C516,:C_0402_1005Metric,c9b19a56-cb19-4c07-b5d0-fbb6b3f90a05,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C517,:C_0603_1608Metric,5d05708f-f6fc-40b2-b31a-a7827e870387,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C518,:C_0603_1608Metric,d236f2d1-196b-4c09-bf2b-9277aa3bacbf,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C519,:C_0603_1608Metric,7c06aa7e-6c1c-4ce4-be31-6a2f8748c15a,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C52,:C_0402_1005Metric,e0988dd7-ec98-46d6-af80-aa5c73bca581,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C520,:C_0603_1608Metric,b8d0f7da-9a8f-4e3a-9601-060dd0fbfa4e,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C53,:C_0402_1005Metric,f4bbe196-9269-4dbf-8962-ced54fdf07c1,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C530,:C_0402_1005Metric,55a6ec99-0ab4-4ca4-8647-69837ae55df7,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C531,:C_0402_1005Metric,f53fa91e-070e-48ee-a451-aba343451ea2,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C532,:C_0402_1005Metric,4f96069f-7fc5-425a-ab44-d19e5709d67f,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C533,:C_0402_1005Metric,aec1c20a-560d-436b-9540-7088d26a9136,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C534,:C_0402_1005Metric,423e53af-70d4-4acb-9906-591ae52566d2,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C535,:C_0402_1005Metric,308e8243-e8a5-4d40-87bc-d64aec56a006,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C536,:C_0402_1005Metric,30a8d95b-76bc-4e6d-a53c-f1bb5f45a315,Murata GRM155R71A104KA01D 100nF 10V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71A104KA01,murata,171,0.95,1.95,23.5
+C537,:C_0603_1608Metric,3dbdab2e-b437-4a50-92c6-a39fe81c9372,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C538,:C_0603_1608Metric,9cc08665-eb79-4ee9-b5ff-cac2f9282711,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C539,:C_0603_1608Metric,a5766896-f558-4261-b4ce-e6a375d46e37,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C54,:C_0402_1005Metric,b834b417-ab64-4a5b-adaf-f6cb1f4a044a,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C540,:C_0603_1608Metric,02385c92-0350-45a9-b2e2-98d17f941594,Murata GRM188R71A105KA61D 1uF 10V X7R / DNP,True,0.95,0.95,0.9,local_original_base_part_max_T,GRM188R71A105KA61,murata,190,0.6,1.6,23.5
+C55,:C_0402_1005Metric,bd71d069-b423-480d-8fe1-6eac5eabd831,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C550,:C_0603_1608Metric,bc5374df-e7bc-49d8-84e1-0fb121b22220,Murata GRM188Z71A475ME15D 4.7uF 10V X7R / DNP,True,0.95,0.95,0.95,local_original_base_part_max_T,GRM188Z71A475ME15,murata,191,0.55,1.55,23.5
+C551,:C_0603_1608Metric,ffa2e413-cb8f-4da1-9bc6-2b787efcd1b7,Murata GRM188Z71A475ME15D 4.7uF 10V X7R / DNP,True,0.95,0.95,0.95,local_original_base_part_max_T,GRM188Z71A475ME15,murata,191,0.55,1.55,23.5
+C552,:C_0603_1608Metric,cddad08d-dc33-4b82-b739-aa2cdaf55089,Murata GRM188Z71A475ME15D 4.7uF 10V X7R / DNP,True,0.95,0.95,0.95,local_original_base_part_max_T,GRM188Z71A475ME15,murata,191,0.55,1.55,23.5
+C553,:C_0603_1608Metric,51d0d372-e208-49d9-b1b3-c3edf0e682a1,Murata GRM188Z71A475ME15D 4.7uF 10V X7R / DNP,True,0.95,0.95,0.95,local_original_base_part_max_T,GRM188Z71A475ME15,murata,191,0.55,1.55,23.5
+C56,:C_0402_1005Metric,9845f7eb-7030-430d-a40b-b2d75090ff65,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C561,:C_0402_1005Metric,e112824e-8167-41c7-87cf-dc4b98b7b355,TDK C1005C0G1H101J050BA 100pF 50V C0G / CHF / DNP,True,0.55,0.5,,unverified_manufacturer_height,,,,,,23.5
+C57,:C_0402_1005Metric,723649f4-1b3f-4e81-8893-3d5619bf0002,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C58,:C_0402_1005Metric,985f6e33-a187-40b0-9271-7cab6f6ad8c8,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C59,:C_0402_1005Metric,3ab2cdac-d566-4b2f-90fc-03f8bef4d950,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C6,:C_0402_1005Metric,4b211388-620e-4fb9-b99f-0b39c14d3dba,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C60,:C_0402_1005Metric,bb1f25c1-847f-40d3-8809-7457038f4c0a,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C600,:C_0603_1608Metric,7b81b97a-d481-4a7e-a29f-e8975174eac7,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 1V8 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C601,:C_0603_1608Metric,bc95c429-ae83-44d3-aade-3b933c95b17a,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 1V8 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C61,:C_0402_1005Metric,73297541-394b-4be7-a6f3-38587b9275f2,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C610,:C_0603_1608Metric,d4ea4535-b157-41ce-8cf3-ba4446f92187,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 1V1 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C611,:C_0603_1608Metric,67a47a34-a8b6-4e5c-820e-0bbc6d5d3ba1,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 1V1 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C62,:C_0402_1005Metric,4461c9b8-f98f-4426-8db9-4c7584dc08df,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C620,:C_0603_1608Metric,8faa0a82-f76a-4652-87d3-9a9a842298bf,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 3V3 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C621,:C_0603_1608Metric,14ff25b1-ade0-4837-b52b-be0a2ff6f2ac,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 3V3 SSD input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C63,:C_0402_1005Metric,f19902d1-40fd-4f3b-8d85-92df75c9f7c8,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C630,:C_0603_1608Metric,d7afb424-0c26-44c4-a8a5-584144eb0749,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 3V3 APU input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C631,:C_0603_1608Metric,d8cb10fd-6d53-4dc4-a190-4ccb0e49cc05,Murata GRM188Z71A106KA73 / 10uF 10V X7R / 3V3 APU input / DNP,True,0.95,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C64,:C_0402_1005Metric,c8beb940-9660-40ee-be6e-b95cadc317cb,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C65,:C_0402_1005Metric,bb716000-56b2-45f4-b744-91b11f604291,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C66,:C_0402_1005Metric,52f9fed4-98ac-4c44-b679-984386f0c7cc,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C67,:C_0402_1005Metric,2f347803-442d-40c3-b85c-689aacbfdc05,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C68,:C_0402_1005Metric,41199407-f1d0-43b5-b87c-831fa8fe2f26,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C69,:C_0402_1005Metric,2b7f74c7-9a49-4fa6-901f-26ead252718c,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C7,:C_0402_1005Metric,8b47c02e-ea90-493f-915b-36c340e94b04,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C70,:C_0402_1005Metric,dde79db6-7ba7-4172-a834-b37b990a98ae,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C700,:C_0402_1005Metric,8b38042f-7a36-4339-b038-e694bf17650e,Murata GRM155R71C104KA88D / 100nF 16V X7R supply bypass / PD_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C701,:C_0402_1005Metric,412445b6-d2a1-44de-b0a7-40df7d7f780e,Murata GRM155R71C104KA88D / 100nF 16V X7R gate bypass / PD_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C71,:C_0402_1005Metric,25ce10c5-21e7-4e3f-804c-728a53d37a88,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C72,:C_0402_1005Metric,f6ebd4c7-aecb-48c4-bed8-a17d6da37e7d,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C720,:C_0402_1005Metric,7cb77d46-f2b8-4e3b-90b1-7351541fcce2,Murata GRM155R71C104KA88D / 100nF 16V X7R supply bypass / PACK_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C721,:C_0402_1005Metric,43ef27f0-4868-4670-90c3-c4be618f815a,Murata GRM155R71C104KA88D / 100nF 16V X7R gate bypass / PACK_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C73,:C_0402_1005Metric,9981ce6f-b637-470e-b15b-223557d62ae5,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C74,:C_0402_1005Metric,7577b4e2-784f-4a95-a90f-70610f3b5774,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C740,:C_0402_1005Metric,bd8fdc03-8e25-4c6e-b2ca-6aa4fdb305e3,Murata GRM155R71C104KA88D / 100nF 16V X7R supply bypass / SOURCE_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C741,:C_0402_1005Metric,aace47a7-cd8a-4e0e-be7f-8c07781142c3,Murata GRM155R71C104KA88D / 100nF 16V X7R gate bypass / SOURCE_WINDOW / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C75,:C_0402_1005Metric,c245ec59-1bd2-4e77-87d2-4656614c0391,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C76,:C_0402_1005Metric,199c1604-827e-4bac-99d0-229ee702ce89,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C77,:C_0402_1005Metric,f3285d4e-310d-4ff4-9387-3b72ac08e4ff,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C78,:C_0402_1005Metric,708bd669-1ae3-43e3-b5f2-8869175eb5e3,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C79,:C_0402_1005Metric,eac2ec07-61ea-4f72-874b-771780fe33c9,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C8,:C_0402_1005Metric,31233b15-8bd2-4482-9a1a-53aa7a164bd5,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C80,:C_0402_1005Metric,23d0a5e6-5ac6-478d-9f42-5dff367dc483,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C800,SM128_A35:C0402_1005Metric_A35,38d36b42-c759-5a39-ad82-c21413e85ffc,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C801,SM128_A35:C0402_1005Metric_A35,26f7fd19-c69b-50b6-8828-8c354c1a0afb,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C81,:C_0402_1005Metric,b37ac55a-3aca-4cc9-9917-9c107b4991d9,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C812,SM128_A35:C0402_1005Metric_A35,d0ea7320-420c-5fb6-8eb1-146579095252,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C813,SM128_A35:C0402_1005Metric_A35,bc1b7539-5f99-5f3e-9c3c-b8ed7d69a0b4,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C82,:C_0402_1005Metric,4a822fb4-de1c-40e5-98e7-0d43c0132b58,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C824,SM128_A35:C0402_1005Metric_A35,fe53e831-45c5-5347-96c5-1d014ceefb73,Murata GRM155R71C104KA88D / 100nF 16V X7R / quad gate VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C825,SM128_A35:C0402_1005Metric_A35,ee03cbc0-4409-5633-bfcf-fb7622bdf182,Murata GRM155R71C104KA88D / 100nF 16V X7R / bus buffer VCC / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C83,:C_0402_1005Metric,2f5c97b3-2cb1-48fd-a2e0-c3486021cdac,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C84,:C_0402_1005Metric,c2aff12b-1cbf-41d9-affd-b03499f59417,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C840,SM128_A35:C0402_1005Metric_A35,9701ccc4-9d9f-5188-b322-252018af5a7f,Murata GRM155R71C104KA88D / 100nF 16V X7R / DNP,True,0.55,0.55,0.55,local_original_base_part_max_T,GRM155R71C104KA88,murata,171,0.95,1.95,23.5
+C85,:C_0402_1005Metric,d33b2d62-f6a2-49a4-92b3-82238008e468,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C857,SM128_A35:C0603_1608Metric_A35,31690732-bddc-54ba-9c24-75529c98bea6,Murata GRM188Z71A106KA73D 10uF 10V X7R / U6 LDO_1V5 effective 4.5-12uF required / DNP,True,1.0,0.95,1,local_original_base_part_max_T,GRM188Z71A106KA73,murata,191,0.5,1.5,23.5
+C86,:C_0402_1005Metric,e2b7904e-ef83-4d5c-955c-e06cc87a5ef4,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C861,SM128_A35:C0603_1608Metric_A35,8f6d51b7-b194-5a32-9a04-859cceba0d3c,Murata GRM188Z71A475KE15D 4.7uF 10V X7R / U12 VDD/VDDA local bulk / DNP,True,1.0,0.95,0.95,local_original_base_part_max_T,GRM188Z71A475KE15,murata,191,0.55,1.55,23.5
+C87,:C_0402_1005Metric,f86f9a0e-7771-4404-997e-19e4c2f91c08,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C88,:C_0402_1005Metric,2b09dd31-37f5-4510-9ef8-a7e0211f0fb4,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+C9,:C_0402_1005Metric,41cc15b8-6aea-4966-a97e-c27323162ade,MLCC land / value TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+CBS1,:C_0603_1608Metric,482b570d-2640-4e2e-8664-cc508a52589d,CAP-VS effective capacitance >=100nF; part pending,False,0.65,0.65,,unverified_manufacturer_height,,,,,,23.5
+CBS2,:C_0603_1608Metric,6b29937a-868c-4012-b35e-db338b795d83,VS bypass; voltage and capacitance pending,False,0.65,0.65,,unverified_manufacturer_height,,,,,,23.5
+CPS1,:C_0603_1608Metric,1eff88b9-30ce-4d19-9b9a-6d537842aaa1,CAP-VS effective capacitance >=100nF; part pending,False,0.65,0.65,,unverified_manufacturer_height,,,,,,23.5
+CPS2,:C_0603_1608Metric,21390005-330e-4b1b-9240-cfa82bcf1437,VS bypass; voltage and capacitance pending,False,0.65,0.65,,unverified_manufacturer_height,,,,,,23.5
+FB20,:R_0402_1005Metric,8d78c399-2fa7-4b2f-91b3-f55fb85b75aa,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+FB21,:R_0402_1005Metric,66d7dba5-5afd-48fe-a7ad-608073ea6688,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+FB22,:R_0402_1005Metric,d5909aa3-b8d9-46f2-9347-6a0449d3387e,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+FB23,:R_0402_1005Metric,d6b780f2-9632-428a-bd6f-2ef91b6a0b1c,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+FB24,:R_0402_1005Metric,8e92b5b1-7449-4f84-a566-f337171811a1,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+FB25,:R_0402_1005Metric,3e7f5997-7daa-4a74-b8d7-24f1ebff0eb2,Murata BLM15AG601SN1D 600R@100MHz / 0.52R max / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+Q42,SM128_Onsemi:NTS4172N_CASE419,624acec9-d852-42ea-8ef8-12c7c8836a6a,CE sink candidate / permission unconnected / NTS4172NT1G / P2 trial,False,1.0,1.01,1.016,local_original_exact_package_pdf,NTS4172NT1G,nts4172n,5,0.484,1.484,23.5
+Q43,:SOT-323_SC-70,1e47d5eb-8d67-4667-b1ec-e793a161260e,logic MOSFET / drive TBD / PMF250XNE / P2 trial,False,1.1,1.11,1.1,official_web_pdf_visual_only,PMF250XNE,pmf250xne,10,0.4,1.4,23.5
+R1,:R_0402_1005Metric,45bc20a2-c346-41cb-ab4b-dffa2a48e465,EPR control bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R10,:R_0402_1005Metric,2dabba07-7299-46c5-a7d0-de750eef24a3,4.7k 1% / refclk CKPWRGD_PD default low / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R11,:R_0402_1005Metric,7f9a6df5-1888-4fc8-a499-78339683d89a,4.7k 1% / refclk CKPWRGD_PD default low / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R12,:R_0402_1005Metric,3963f627-6670-4f9e-8fc3-281c9c40402a,10k 1% / refclk LOS local pull-up / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R13,:R_0402_1005Metric,c022d239-32b3-4904-b625-fac6c2739385,EC bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R14,:R_0402_1005Metric,2282a4ca-d1f9-4707-9ed5-ecaa489451b8,EC bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R2,:R_0402_1005Metric,8854b8f8-4059-4fe1-b260-3ebe9905e6bf,EPR control bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R201,:R_0402_1005Metric,92abfb3c-012d-4154-a68d-7d91f31b971d,I2Cc SDA pull-up; value pending,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R202,:R_0402_1005Metric,f02baeef-5c72-4337-bd70-9b54ba762bde,I2Cc SCL pull-up; value pending,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R203,:R_0402_1005Metric,05b9dd30-837d-43c0-ab4b-bd9b696cc271,"49.9k 1% 0402 - FB to VDDA, fixed 12V",False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R205,:R_0402_1005Metric,06279f24-908f-40ac-8f7a-b11f6882a049,49.9 ohm 1% 0402 - U9 ISNS+ series filter,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R206,:R_0402_1005Metric,8da6f638-c363-43a3-bc2b-74112c23b83d,Panasonic ERJ2RKF1201X 1.20k 1% 0402 / LM5149 external RCOMP / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R217,:R_0402_1005Metric,ee2c102c-4cbd-43f6-82bb-591027a6e986,"54.9k 1% 0402 - U9 RT, 396kHz nominal target",False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R218,:R_0402_1005Metric,6d9bf925-b482-42c2-8bef-903202ce3bf6,49.9 ohm 1% 0402 - U9 VOUT series filter,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R220,:R_0402_1005Metric,1708c1b6-90c0-4c14-b3fe-dfb866db353d,49.9k 1% - U5 FSW_SYNC 500kHz nominal,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R221,:R_0402_1005Metric,fb61ab0e-ca58-4bd2-9fe6-b9c91b0cf882,36.0k 1% - U5 ICHG provisional hardware ceiling,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R222,:R_0402_1005Metric,54863263-5b53-4588-b7b4-4642386e955a,11.0k 1% - U5 ILIM_HIZ provisional adapter branch ceiling,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R223,:R_0603_1608Metric,b1b554bc-4c40-49ed-be26-f9c4451ab5bc,Vishay TNPW0603 14.7k 0.1% 25ppm/K - FB return,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R224,:R_0603_1608Metric,4058263f-03af-4c03-aead-16e2508dc37c,Vishay TNPW0603 249k 0.1% 25ppm/K - battery CV sense,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R225,:R_0402_1005Metric,152378a6-0d89-453c-9367-11f076bd8ddf,Vishay TNPW0402 5.23k 0.1% - TS pull-up from REGN,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R226,:R_0402_1005Metric,6f0446d8-3791-4116-adae-30e65af65929,Vishay TNPW0402 30.1k 0.1% - TS pull-down to PGND,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R227,:R_0603_1608Metric,3dc1028e-1c5e-4a37-ab2e-7b4319ace99c,Vishay TNPW0603 100k 0.1% 25ppm/K - VAC window top,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R228,:R_0402_1005Metric,47670fed-b2fa-4bb7-9208-873f8e5e54e8,Vishay TNPW0402 8.87k 0.1% 25ppm/K - ACUV to ACOV,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R229,:R_0402_1005Metric,b366a207-7f76-452c-b4a0-8100a4ab119d,Vishay TNPW0402 2.49k 0.1% 25ppm/K - ACOV return,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R3,:R_0402_1005Metric,17191fd1-05ec-4a76-9ed1-3ad0f9716505,EPR control bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R301,:R_0402_1005Metric,5d290aff-061f-44d8-b1d8-1b2f28b07b8d,ID sense / TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R302,:R_0402_1005Metric,59bd5b2f-0680-4cce-8608-e56f1039cc2f,10k 1% / tray enable default OFF / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R303,:R_0402_1005Metric,63dc2010-0184-4cc5-adaf-18fe4ee0bc09,reset bias / TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R304,:R_0402_1005Metric,a3ac37b6-bac1-4101-968d-0dcbdf753fc0,ID sense / TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R305,:R_0402_1005Metric,2e326994-3167-414e-8103-299fa00e498d,10k 1% / tray enable default OFF / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R306,:R_0402_1005Metric,7adbfc3e-cd5f-46b7-9af6-7047f6c05a03,reset bias / TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R310,:R_0402_1005Metric,a62890d3-3a94-4153-bc46-4d86937209d5,CE AON pull-up 10k 1% / RC0402FR-0710KL candidate,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R311,:R_0402_1005Metric,cc8e963d-51b7-43c8-8afd-34036936b309,CE gate default low 10k 1% / RC0402FR-0710KL candidate,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R312,:R_0402_1005Metric,ebc292cc-cd27-47f8-b443-510b057aa0ec,ARM default low / 10k 1%,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R313,:R_0402_1005Metric,425d35d8-6b2b-454a-b3b4-337cd9810e10,AON reset pull / 10k 1%,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R314,:R_0402_1005Metric,52b871c2-7cfa-4e88-94d7-7536c87cc20d,WDO fault pull / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R315,:R_0402_1005Metric,efc9e0f0-766e-451b-a0ec-41e801216738,PD valid default low / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R316,:R_0402_1005Metric,d1cecb31-7da0-44df-8f9c-25388eb7cbd8,BMS permit default low / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R317,:R_0402_1005Metric,949ca563-2c2f-43bf-9eb5-64b13b25ceb8,temperature default low / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R318,:R_0402_1005Metric,51531b0b-77c8-4d85-8d19-b4d8880b76e0,isolation default off / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R319,:R_0402_1005Metric,6959e0d9-60e0-4bb2-bd30-6943fb5f9975,DRV default off / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R320,:R_0402_1005Metric,94284fde-8c3b-40f0-84e7-8f2c5d3dbcd3,DRV upper divider / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R321,:R_0402_1005Metric,67b33081-b89f-43b7-b375-45b72dd0c956,DRV lower divider / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R322,:R_0402_1005Metric,6927b56b-2ac1-4ec6-8ce0-faefc2e7e73e,eFuse ILIM / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R323,:R_0402_1005Metric,9ad05465-214f-4528-bc8f-d31dc2101ae5,eFuse UVLO / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R324,:R_0402_1005Metric,580c56c2-f940-45e7-a29c-dfa766236ec2,eFuse OVP / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R325,:R_0402_1005Metric,8976fd53-9ed4-4582-a2d6-ef48c8a70570,DRV discharge pull / unqualified,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R330,:R_0402_1005Metric,7d6b7ab8-554a-4b9e-8d6d-a3369fad10fb,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R331,:R_0402_1005Metric,2ba1f942-02d8-4d8e-9f18-a70dad150b67,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R332,:R_0402_1005Metric,468a1562-afc0-468b-85d7-a5526ed51eaa,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R333,:R_0402_1005Metric,013ac8e5-a40e-4a91-962e-5dfb7b5db96c,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R334,:R_0402_1005Metric,2d5f0229-283d-44c0-b405-3b53b88087d2,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R335,:R_0402_1005Metric,fb9f39cb-0737-4d27-9abf-b41cbcbe87e4,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R336,:R_0402_1005Metric,1ac22f0e-b68f-41c5-9912-18b01b4085ab,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R337,:R_0402_1005Metric,44ae655b-76ce-41dd-9894-2fa8c7c8a6f7,EC / SPI / PD bias TBD,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R4,:R_0402_1005Metric,56e420b1-cdf9-429e-bda2-cf2566bca6ba,EPR control bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R450,:R_0402_1005Metric,69d3bc74-f5f0-4966-a93e-c03d30701c8a,0.50 ohm 5% / AON COT ripple ESR,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R451,:R_0402_1005Metric,d85914c7-f8d8-4d8d-92ad-314f50a8b8c9,121k 1% / AON COT frequency,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R452,:R_0402_1005Metric,175f529b-4a6b-4402-baff-7d03eca9fcb8,10k 1% / AON PGOOD pull-up,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R453,:R_0402_1005Metric,f715e634-a50b-4cd4-bc83-0dc50c844096,24.9k 0.1% / AON ILIM 180mA preset,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R454,:R_0402_1005Metric,5480ffe1-e74a-4018-b5f8-234ace73487d,10k 1% / armed output fail-low,False,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R455,:R_0402_1005Metric,08d19f18-b57e-4007-81ec-5598532f9dd7,0 ohm reference test link / DEFAULT DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R472,:R_0402_1005Metric,986fd9a9-ef66-4bd2-af25-03eab92e7443,100k 0.1% / OVLO top / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R473,:R_0402_1005Metric,42055b59-eee4-457f-97af-ae6e3d8cedaf,10k 0.1% / OVLO bottom / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R474,:R_0402_1005Metric,29698fdf-c799-465b-959b-4d186f1f77aa,909R 1% / local OCP screening / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R482,:R_0402_1005Metric,c25ffaf1-17a9-4b25-853b-293fef0a829a,100k 0.1% / OVLO top / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R483,:R_0402_1005Metric,de0faa1f-b153-4c01-8687-a6042c646a96,10k 0.1% / OVLO bottom / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R484,:R_0402_1005Metric,94bebd17-0b89-45b2-861e-a8c794dd66cd,909R 1% / local OCP screening / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R491,:R_0402_1005Metric,cff66b75-c814-4668-a0d9-22740f8acbd5,10k 1% / tray enable default OFF / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R492,:R_0402_1005Metric,5d569621-8be0-4f61-870a-966bd17f8612,100k 0.1% / OVLO top / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R493,:R_0402_1005Metric,e3a90db9-dd2a-4c6d-bd79-b4c39561a035,10k 0.1% / OVLO bottom / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R494,:R_0402_1005Metric,3fdb8a16-d69c-4bcd-b810-d477c1a2a2d4,909R 1% / local OCP screening / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R5,:R_0402_1005Metric,6ea46cf2-cc4a-46da-b46d-8f705e97dd5b,USB4 / PD bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R501,:R_0402_1005Metric,942a3559-fb3e-4966-8284-25d6d5eeef17,10k 1% / U9 EN default OFF / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R502,:R_0402_1005Metric,bf4e7605-b865-4a5e-a592-d317aa910865,1k 1% / isolated permit input / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R520,:R_0402_1005Metric,6716a500-be85-4d57-ae00-e6db3866b770,1k 1% / unused OE pins high / DNP,True,0.5,0.42,,unverified_manufacturer_height,,,,,,23.5
+R521,:R_0402_1005Metric,145e8369-3eee-4370-81b5-a1915104bd70,10k 1% / SMBus address high / DNP,True,0.5,0.42,,unverified_manufacturer_height,,,,,,23.5
+R540,:R_0402_1005Metric,7d767fe3-2239-4b27-9d73-5dd4fc5531d3,100k 0.1% / FB top / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R541,:R_0402_1005Metric,29fc2f19-8173-414b-b935-3d8c16efce5d,24.9k 0.1% / FB bottom / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R542,:R_0402_1005Metric,5f2b8738-5477-4e4b-9b0b-027f33999f80,64.9k 1% / RT 400kHz / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R543,:R_0402_1005Metric,f9dfbd65-2ae5-4903-8e55-6a5a67b3e8fd,100k 1% / default disabled / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R544,:R_0402_1005Metric,56db0de6-3cc5-4fde-85ed-808d362fa013,10k 1% / isolated authorized enable input / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R545,:R_0402_1005Metric,5120ffe3-5a2d-4ca5-9827-fa0bdb4af6a2,47k 1% / PG pullup from 5V / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R546,:R_0402_1005Metric,c5590854-3147-4180-af46-392efe9fbd5e,100k 1% / PG defined low / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R547,:R_0402_1005Metric,a55a0483-8d35-4eb2-ae82-ca4854884bbb,"Panasonic ERJ2RKF3012X 30.1k 1% 0402 / CNFG single phase, no DRSS, AEF low / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R548,:R_0402_1005Metric,b4e98f88-9cd3-4755-8419-eb7ba25e0feb,Panasonic ERJ2RKF1003X 100k 1% / master PG pullup to local analog bias / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R549,:R_0402_1005Metric,58239f2a-e758-41e8-a87b-6d886cd56e33,Panasonic ERJ2RKF1004X 1M 1% / master PG default low if bias absent / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R6,:R_0402_1005Metric,dbbe5487-5d5d-44a7-a0c5-5230ba157961,USB4 / PD bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R600,:R_0402_1005Metric,d275e329-ab83-49cd-8f52-8366f17ec9a8,Panasonic ERJ-2RKF 0402 / 133k 1% VSET / 1V8 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R601,:R_0402_1005Metric,2ad05492-f398-4d4a-800f-2088c5597e7b,Panasonic ERJ-2RKF 0402 / 100k 1% PG pull-up / 1V8 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R602,:R_0402_1005Metric,5e7bc10e-bd6d-4a18-81f1-53430a4f827f,Panasonic ERJ-2RKF 0402 / 100k 1% EN default low / 1V8 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R610,:R_0402_1005Metric,15d90163-8221-4a59-a55f-a55801c7e148,Panasonic ERJ-2RKF 0402 / 44.2k 1% VSET / 1V1 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R611,:R_0402_1005Metric,e83c9919-9a53-40d6-985b-2a46216cbb7a,Panasonic ERJ-2RKF 0402 / 100k 1% PG pull-up / 1V1 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R612,:R_0402_1005Metric,3cc348ee-2e40-4469-a024-caa79a41598d,Panasonic ERJ-2RKF 0402 / 100k 1% EN default low / 1V1 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R620,:R_0402_1005Metric,183d041d-abdf-409f-96ad-03843a9ca93c,Panasonic ERJ-2RKF 0402 / 205k 1% VSET / 3V3 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R621,:R_0402_1005Metric,9a06cffb-e1cd-4a3d-a6bd-af7834099f6c,Panasonic ERJ-2RKF 0402 / 100k 1% PG pull-up / 3V3 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R622,:R_0402_1005Metric,5a81cf3b-404a-43ec-a178-667c5e7fd107,Panasonic ERJ-2RKF 0402 / 100k 1% EN default low / 3V3 SSD / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R630,:R_0402_1005Metric,7c6dd2ad-6e20-47a2-8d4a-3b4bdd60eaf9,Panasonic ERJ-2RKF 0402 / 205k 1% VSET / 3V3 APU / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R631,:R_0402_1005Metric,d32b7382-2f3a-4d89-a7cb-b04c86e26383,Panasonic ERJ-2RKF 0402 / 100k 1% PG pull-up / 3V3 APU / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R632,:R_0402_1005Metric,71d1e992-80ba-464c-9702-299116ed3041,Panasonic ERJ-2RKF 0402 / 100k 1% EN default low / 3V3 APU / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R7,:R_0402_1005Metric,ee3ee520-2003-491b-a71b-ca849a4e7146,USB4 / PD bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R700,:R_0603_1608Metric,5b3c9c85-5ab7-47e7-931e-420d84152dbc,Vishay TNPW0603 0.1% 116k / PD_WINDOW UV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R701,:R_0603_1608Metric,7b1905ca-9e82-4dbb-864c-901638e78cdf,Vishay TNPW0603 0.1% 116k / PD_WINDOW UV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R702,:R_0603_1608Metric,a3c24d8f-2585-48f9-956a-1894ef38efae,Vishay TNPW0603 0.1% 116k / PD_WINDOW UV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R703,:R_0603_1608Metric,d834c935-8b03-4810-b3ef-cef982b057d2,Vishay TNPW0603 0.1% 10k / PD_WINDOW UV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R704,:R_0603_1608Metric,b821eb9c-c7a6-4176-bcec-5d0713f1fd73,Vishay TNPW0603 0.1% 133k / PD_WINDOW OV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R705,:R_0603_1608Metric,6e6aa64f-6e20-407a-bf71-1697209cbc50,Vishay TNPW0603 0.1% 133k / PD_WINDOW OV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R706,:R_0603_1608Metric,2b154599-6010-4896-93af-c232a4e83e60,Vishay TNPW0603 0.1% 133k / PD_WINDOW OV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R707,:R_0603_1608Metric,3584f166-ca83-4945-83ad-b8d121424e33,Vishay TNPW0603 0.1% 3.01k / PD_WINDOW OV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R708,:R_0402_1005Metric,cb85ed4e-d493-476d-83bb-d09d230e968b,Panasonic ERJ-2RKF 0402 / 47k OUTA pullup / PD_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R709,:R_0402_1005Metric,4b443c0a-3dc9-4e61-9adc-153e2b810823,Panasonic ERJ-2RKF 0402 / 47k OUTB pullup / PD_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R710,:R_0402_1005Metric,9359f88b-ba7d-4063-a917-df8f30cf859f,Panasonic ERJ-2RKF 0402 / 100k output default low / PD_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R720,:R_0603_1608Metric,6cfcf668-0ba4-46f3-a0d8-045fa0b5a4f0,Vishay TNPW0603 0.1% 116k / PACK_WINDOW UV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R721,:R_0603_1608Metric,49cc75e7-9074-48aa-a952-2d36ae1e7b33,Vishay TNPW0603 0.1% 116k / PACK_WINDOW UV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R722,:R_0603_1608Metric,aea43267-0344-4883-b181-a429fdaa0537,Vishay TNPW0603 0.1% 116k / PACK_WINDOW UV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R723,:R_0603_1608Metric,36dd993f-ae73-4e1f-8682-5fae5a0350d4,Vishay TNPW0603 0.1% 10k / PACK_WINDOW UV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R724,:R_0603_1608Metric,a0d4c1e9-28cc-47c2-be3d-5d259e152c35,Vishay TNPW0603 0.1% 133k / PACK_WINDOW OV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R725,:R_0603_1608Metric,d5bd90f4-69ab-472b-91c2-04cc7f53b781,Vishay TNPW0603 0.1% 133k / PACK_WINDOW OV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R726,:R_0603_1608Metric,cd545f20-e3a9-4a12-a98e-483c47580339,Vishay TNPW0603 0.1% 133k / PACK_WINDOW OV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R727,:R_0603_1608Metric,6ab561b4-658a-44c5-bf51-8f3c6d7711ec,Vishay TNPW0603 0.1% 3.01k / PACK_WINDOW OV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R728,:R_0402_1005Metric,e021a547-e2e0-4bc3-860b-952b1cc79ea1,Panasonic ERJ-2RKF 0402 / 47k OUTA pullup / PACK_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R729,:R_0402_1005Metric,5bdc11ec-1159-4f53-8082-fe0c0e0b757d,Panasonic ERJ-2RKF 0402 / 47k OUTB pullup / PACK_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R730,:R_0402_1005Metric,596d7b71-216e-4cbe-9b9d-2726b3549663,Panasonic ERJ-2RKF 0402 / 100k output default low / PACK_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R740,:R_0603_1608Metric,8ded78fa-ce6d-405b-a764-d73c55afc3d8,Vishay TNPW0603 0.1% 116k / SOURCE_WINDOW UV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R741,:R_0603_1608Metric,3df3ee0f-9b92-441a-ba62-8ef43a765ab5,Vishay TNPW0603 0.1% 116k / SOURCE_WINDOW UV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R742,:R_0603_1608Metric,060c9cb7-30e0-4e2f-ac8f-d6961485be4f,Vishay TNPW0603 0.1% 116k / SOURCE_WINDOW UV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R743,:R_0603_1608Metric,001d0274-f1c2-4f5d-b81b-250f93403db7,Vishay TNPW0603 0.1% 10k / SOURCE_WINDOW UV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R744,:R_0603_1608Metric,87ed5fff-3ef2-47bc-8580-91fd5e5a0eaa,Vishay TNPW0603 0.1% 133k / SOURCE_WINDOW OV series 1 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R745,:R_0603_1608Metric,35ce4527-3b71-4302-895e-8ba5679e4662,Vishay TNPW0603 0.1% 133k / SOURCE_WINDOW OV series 2 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R746,:R_0603_1608Metric,d513cbf8-d420-4bac-a2f3-a8e4988d3a10,Vishay TNPW0603 0.1% 133k / SOURCE_WINDOW OV series 3 / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R747,:R_0603_1608Metric,40cde7d3-f4dc-4859-a6e5-fd5177df0dda,Vishay TNPW0603 0.1% 3.01k / SOURCE_WINDOW OV shunt / DNP,True,0.55,0.42,,unverified_manufacturer_height,,,,,,23.5
+R748,:R_0402_1005Metric,e75e70d6-1c5d-4fae-9e62-837465db7fd6,Panasonic ERJ-2RKF 0402 / 47k OUTA pullup / SOURCE_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R749,:R_0402_1005Metric,ea1dbfad-90f8-403d-bb58-aee20d7576e4,Panasonic ERJ-2RKF 0402 / 47k OUTB pullup / SOURCE_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R750,:R_0402_1005Metric,43ce952d-4b6c-409e-9583-78b1fccc31ce,Panasonic ERJ-2RKF 0402 / 100k output default low / SOURCE_WINDOW / DNP,True,0.5,0.5,,unverified_manufacturer_height,,,,,,23.5
+R8,:R_0402_1005Metric,99116dd5-ea5e-4c21-a5f2-8ad82738d928,USB4 / PD bias reserve / value TBD,False,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R800,SM128_A35:R0402_1005Metric_A35,84f22932-e5ad-5615-bab8-efdaa027f6ba,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R801,SM128_A35:R0402_1005Metric_A35,75705f18-219a-5346-aad4-39d56426883b,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R802,SM128_A35:R0402_1005Metric_A35,57be3d38-73fa-5470-a446-52900213027a,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R803,SM128_A35:R0402_1005Metric_A35,e4c53b91-f30f-5478-a2c5-c89018221490,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R804,SM128_A35:R0402_1005Metric_A35,3b957c0a-9b63-501e-acd1-c42d7707600d,EN default-low 100k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R805,SM128_A35:R0402_1005Metric_A35,01711a4a-7ecf-5a0b-b97b-76873c5b5d5a,READY open-drain pullup 10k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R806,SM128_A35:R0402_1005Metric_A35,c51a886d-45c0-5e22-9ade-f523f94ac4c5,branch SDA pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R807,SM128_A35:R0402_1005Metric_A35,9754825b-a62d-5daf-a5f5-74afbc309055,branch SCL pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R812,SM128_A35:R0402_1005Metric_A35,31decdb6-3e6d-599c-9c86-648c5dd46bf6,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R813,SM128_A35:R0402_1005Metric_A35,2f9c1c7b-9de4-530c-bb44-ce0d0c24c29c,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R814,SM128_A35:R0402_1005Metric_A35,a362f88f-188e-55f3-a2da-37f3b93c4b66,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R815,SM128_A35:R0402_1005Metric_A35,8bf19b11-09ab-5632-81ca-f22edf5d9639,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R816,SM128_A35:R0402_1005Metric_A35,1c85f09a-a226-5127-8142-bd44ac69e20a,EN default-low 100k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R817,SM128_A35:R0402_1005Metric_A35,2be52388-d0eb-5172-838f-6230254f5b00,READY open-drain pullup 10k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R818,SM128_A35:R0402_1005Metric_A35,f937f918-50c2-5144-be30-f868a3bf4662,branch SDA pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R819,SM128_A35:R0402_1005Metric_A35,3fcaa27a-e838-551a-b32a-e02cfd0b503e,branch SCL pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R824,SM128_A35:R0402_1005Metric_A35,ebba96cc-3430-5136-9a18-5b3d161babe9,100k candidate / PERST0 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R825,SM128_A35:R0402_1005Metric_A35,99c019b2-9b39-5c50-b665-6493023b1978,100k candidate / PERST1 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R826,SM128_A35:R0402_1005Metric_A35,f65dce34-15db-57fb-968a-c66838dcffad,100k candidate / PERST2 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R827,SM128_A35:R0402_1005Metric_A35,a775f439-d213-5b90-b8b8-57d4169c3dd9,100k candidate / PERST3 default-low bias; leakage and level pending / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R828,SM128_A35:R0402_1005Metric_A35,993c33cd-754c-580b-bd36-8163c3936910,EN default-low 100k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R829,SM128_A35:R0402_1005Metric_A35,fbfd11c7-f95c-5402-a8c8-120b389f86e0,READY open-drain pullup 10k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R830,SM128_A35:R0402_1005Metric_A35,9e72d75e-9775-57b2-8705-82158fa810fc,branch SDA pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R831,SM128_A35:R0402_1005Metric_A35,06db12b5-f599-5d65-b5c5-d2c1c4a31b03,branch SCL pullup 4.7k candidate; value not qualified / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R840,SM128_A35:R0402_1005Metric_A35,944c1153-2096-58de-baa4-3f920d6ae0e1,100k candidate / qualifier default-low / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R841,SM128_A35:R0402_1005Metric_A35,266bc032-7611-51ab-8938-a4e64f577aa7,100k candidate / permission default-low / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R850,SM128_A35:R0402_1005Metric_A35,fc19277f-4336-5e20-af54-04691cf5435c,Panasonic ERJ-2GE0R00X 0R / dead-battery RPD_G1 to connector CC1 / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R851,SM128_A35:R0402_1005Metric_A35,289980ec-36fb-5219-ae32-29db22468883,Panasonic ERJ-2GE0R00X 0R / dead-battery RPD_G2 to connector CC2 / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R870,SM128_A35:R0402_1005Metric_A35,2735bf8d-2b1a-5360-a8d3-f4c899a6488b,"Panasonic ERJ2RKF1003X 100k 1% / U33 EN default-low candidate, sequencing unqualified / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R871,SM128_A35:R0402_1005Metric_A35,10753bf5-aa19-5b56-a2c4-15b72a60442c,"Panasonic ERJ2RKF1003X 100k 1% / U33 PG open-drain pullup only if used, voltage pending / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R872,SM128_A35:R0402_1005Metric_A35,a27a030a-0e2e-5797-9eae-586c7469e262,"Panasonic ERJ2RKF1003X 100k 1% / U34 EN default-low candidate, sequencing unqualified / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R873,SM128_A35:R0402_1005Metric_A35,9fe2871d-3cd5-55a5-8212-f6b4970f1914,"Panasonic ERJ2RKF1003X 100k 1% / U34 PG open-drain pullup only if used, voltage pending / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R874,SM128_A35:R0402_1005Metric_A35,54552105-5ed9-59cb-b5a6-17641ce3ac0a,"Panasonic ERJ2RKF1003X 100k 1% / U35 EN default-low candidate, sequencing unqualified / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R875,SM128_A35:R0402_1005Metric_A35,4158a5c3-927d-5840-8030-8c1b8dd1706d,"Panasonic ERJ2RKF1003X 100k 1% / U35 PG open-drain pullup only if used, voltage pending / DNP",True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+R9,:R_0402_1005Metric,b207d9fd-f6c9-439c-a006-69288ebb844f,10k 1% / refclk LOS local pull-up / DNP,True,0.42,0.42,,unverified_manufacturer_height,,,,,,23.5
+RBS1,:R_0603_1608Metric,060ce663-b233-4a80-bb4c-97146c6ef52f,EN/UVLO top; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RBS2,:R_0603_1608Metric,6b116e17-2dc5-43c6-a398-976ed5e0decf,EN/UVLO bottom; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RBS3,:R_0603_1608Metric,f2effde5-85f0-4801-90ad-a4bbad9a449b,OV top; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RBS4,:R_0603_1608Metric,6d1dfee8-6020-454b-b1e1-5af0aa0122e6,OV bottom; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RPS1,:R_0603_1608Metric,cdd4849e-3249-427e-bafd-f24738303acf,EN/UVLO top; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RPS2,:R_0603_1608Metric,193984de-2c01-4932-ba73-282ad208ab4c,EN/UVLO bottom; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RPS3,:R_0603_1608Metric,437f3c3a-0fab-45fe-afb6-a1daf27b8299,OV top; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+RPS4,:R_0603_1608Metric,1d948e64-02e4-473f-b00c-b7b9ddc594d1,OV bottom; value pending,False,0.55,0.55,,unverified_manufacturer_height,,,,,,23.5
+TP1,:TestPoint_Pad_D1.0mm,72f85d8d-6b8e-4d5e-8b5c-48fc016f8aaa,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP2,:TestPoint_Pad_D1.0mm,e28cd48b-9894-4ada-8996-69ee7f5c5754,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP3,:TestPoint_Pad_D1.0mm,1f4e8c7f-b9ce-4b63-86f8-95d646ad665d,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP4,:TestPoint_Pad_D1.0mm,96224f18-e105-452d-917e-dd152e6885fd,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP5,:TestPoint_Pad_D1.0mm,b6a2bd02-75c4-4be6-ac98-0ea6a140042a,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP6,:TestPoint_Pad_D1.0mm,f932e560-9f3e-487f-8ea2-68745b7532df,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP7,:TestPoint_Pad_D1.0mm,594ddb6a-c50c-470a-a575-668c07249031,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP8,:TestPoint_Pad_D1.0mm,2d6a5e55-b4a6-472d-bc5f-c6f1ff20f607,Test / debug pad - nets TBD,False,0,,,unverified_manufacturer_height,,,,,,23.5
+TP9,:TestPoint_Pad_D1.0mm,700d04ba-0351-429b-8a60-7007dc860db6,MASTER PGOOD monitor 5V domain only / not permission / DNP,True,0,,,unverified_manufacturer_height,,,,,,23.5
+U29,:SOT-353_SC-70-5,d32fc9a5-91c9-47fa-b29f-e6b6d1b19369,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,False,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U30,:SOT-353_SC-70-5,37a5d98e-c0b9-4c10-84da-40bca246ba4d,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,False,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U32,:SOT-353_SC-70-5,7fd562a1-0b08-4518-86f6-940ca6527879,reset qualification AND gate / SN74LVC1G08DCKR / P2 trial,False,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U41,SM128_TI:TI_DRV0006A,8a91007e-df71-4393-b313-3acf0407f0ed,TPS3808G33DRVR supervisor / 3.07V,False,0.8,0.81,,unverified_manufacturer_height,,,,,,23.5
+U42,SM128_TI:TI_DRC0010R,e0e64dd1-2997-4f8e-bb4f-f0d36fc5403a,TPS3430 window watchdog,False,1,1.01,1.0,conditional_grade_and_outline_not_frozen,TPS3430,tps3430;drc_r_drawing,34;36,0.5,1.5,23.5
+U43,SM128_TI:TI_DCU0008A,c6561e57-cd47-4302-92ad-58025f93e527,SN74LVC1G74DCUR arm latch / VSSOP,False,0.9,0.91,,unverified_manufacturer_height,,,,,,23.5
+U47,:TSOT-23-6,9448d5eb-f598-4839-9287-44bdc6538433,DRV window comparator / TPS3700DDCR / P2 trial,False,1.1,1.11,1.1,vendor_package_code_cross_reference,TPS3700DDCR,tps3700;ddc_drawing,23;23,0.4,1.4,23.5
+U53,:TSOT-23-6,63a817df-8cc2-4f83-a78e-c291767fbc33,pack NTC window comparator / TPS3700DDCR / P2 trial,False,1.1,1.11,1.1,vendor_package_code_cross_reference,TPS3700DDCR,tps3700;ddc_drawing,23;23,0.4,1.4,23.5
+U54,SM128_TI:TI_DCU0008A,375b6064-6274-4981-96f7-9dea65566e62,"dual NAND interlock, arbitration incomplete / SN74LVC2G00DCUR / P2 trial",False,0.9,0.91,,unverified_manufacturer_height,,,,,,23.5
+U55,SM128_TI:TI_DCK0006A,c866c6e5-389e-4af2-86df-d4dd598cec59,SN74LVC2G17DCKR dual Schmitt conditioner,False,1.1,1.11,1.1,local_original_exact_package_pdf,SN74LVC2G17DCKR,sn74lvc2g17,31,0.4,1.4,23.5
+U57,SM128_TI:DSG0008B_WSON8,de84c2ba-24fe-4211-af70-b10c9aad43e7,TI TPS7A2133PQWDSGRQ1 3.3V 500mA low noise / DNP,True,0.8,0.80552,,unverified_manufacturer_height,,,,,,23.5
+U58,SM128_TI:DSG0008B_WSON8,a0e96c84-c8a8-4dec-8ad7-7d077dca0f32,TI TPS7A2133PQWDSGRQ1 3.3V 500mA low noise / DNP,True,0.8,0.80552,,unverified_manufacturer_height,,,,,,23.5
+U64,:TSOT-23-6,8ed7955c-71bb-48a6-a368-f6fd988b3d81,TI TPS3700DDCR / PD_WINDOW wide-window candidate / DNP,True,1.1,1.11,1.1,vendor_package_code_cross_reference,TPS3700DDCR,tps3700;ddc_drawing,23;23,0.4,1.4,23.5
+U65,:TSOT-23-6,7390b644-c83b-44e8-b1ee-b9948af9b4a7,TI TPS3700DDCR / PACK_WINDOW wide-window candidate / DNP,True,1.1,1.11,1.1,vendor_package_code_cross_reference,TPS3700DDCR,tps3700;ddc_drawing,23;23,0.4,1.4,23.5
+U66,:TSOT-23-6,49f0b562-ee96-4437-8373-e5c09f1b096d,TI TPS3700DDCR / SOURCE_WINDOW wide-window candidate / DNP,True,1.1,1.11,1.1,vendor_package_code_cross_reference,TPS3700DDCR,tps3700;ddc_drawing,23;23,0.4,1.4,23.5
+U67,SM128_TI:TI_DCK0006A,128f217b-4156-45ef-8f0f-ac2788d9882e,TI SN74LVC1G11DCKR / PD_WINDOW qualifying AND candidate / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U68,SM128_TI:TI_DCK0006A,640fe219-c6d3-48ba-9077-790f2a76b829,TI SN74LVC1G11DCKR / PACK_WINDOW qualifying AND candidate / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U69,SM128_TI:TI_DCK0006A,1cacf994-c997-4db0-b38c-eb09265a7916,TI SN74LVC1G11DCKR / SOURCE_WINDOW qualifying AND candidate / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U70,SM128_A35:SOT353_SC70_5_A35,02b3d40f-2535-5a21-ba6d-9f8603a1c27a,TI SN74LVC1G08DCKR / TRAY_C common power/reset qualification / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U71,SM128_TI:TI_BQA0014A_A35,13177940-5c32-59db-acea-cf1f2ff3e1b6,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,True,0.8,0.81,,unverified_manufacturer_height,,,,,,23.5
+U72,SM128_TI:TI_BQA0014A_A35,9ae3bf21-6eec-5eec-8f41-db70dee688ec,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,True,0.8,0.81,,unverified_manufacturer_height,,,,,,23.5
+U73,SM128_TI:TI_BQA0014A_A35,4146d55f-bb24-57c4-be03-eb8828a0f6a5,TI SN74LVC08ABQAR / independent 4-drive PERST qualification / DNP,True,0.8,0.81,,unverified_manufacturer_height,,,,,,23.5
+U74,SM128_TI:TI_DGK0008A_A35,900a7c19-28fb-5750-ae41-bfc3b262f6b7,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U75,SM128_TI:TI_DGK0008A_A35,fb669fad-216a-532f-8cb5-2932544a7a96,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5
+U76,SM128_TI:TI_DGK0008A_A35,bf4db41a-5bc9-5a35-afcb-63aa253fb4cd,TI TCA4307DGKR / separable 3.3V management SMBus branch / DNP,True,1.1,1.11,1.1,A40_previous_package_height_evidence,see A40,A40 prior evidence,,0.4,1.4,23.5

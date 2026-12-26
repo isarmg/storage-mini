@@ -1,0 +1,277 @@
+{
+  "source_pdf": {
+    "murata": {
+      "file": "Murata-list-2608.pdf",
+      "sha256": "7f336abcb29584923ed609fd5383c737013cc6b5bfad6831f2972b1f88898513",
+      "url": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-gb",
+      "note": "exact electrical/base PN and T size mm Max.; tape suffix not independently certified"
+    },
+    "tps3700": {
+      "file": "TPS3700.pdf",
+      "sha256": "3bb7daed20b154bf22ded78e23269c6437eb587400b89bce0f543813df94ebf0",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3700.pdf",
+      "note": "SBVS187G, order table PDF p.23 explicitly TPS3700DDCR, DDC 6; no outline in downloaded commercial PDF"
+    },
+    "ddc_drawing": {
+      "file": "TPS3700-Q1.pdf",
+      "sha256": "26a516f57787fbc1ac88e57f3f29347566047f6675b5a1d704d7d527101d943d",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3700-q1.pdf",
+      "note": "PDF p.23 DDC0006A drawing 4214841/E, max 1.1, same vendor package code; Q1 part NOT substituted"
+    },
+    "sn74lvc2g17": {
+      "file": "SN74LVC2G17.pdf",
+      "sha256": "84c73b7b93df5604133b04189d2e1a88b27508630be10daea51508ae2d438cc5",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf",
+      "note": "SCES381O, p.18/21 order table; p.31 DCK0006A drawing 4214835/D max 1.1"
+    },
+    "nts4172n": {
+      "file": "NTS4172N.pdf",
+      "sha256": "5bb1d6ccc910e0e1c45c8a494164d27c36eb2386acdb199fdef84fb38c2a9646",
+      "url": "https://www.onsemi.com/pdf/datasheet/nts4172n-d.pdf",
+      "note": "p.1 NTS4172NT1G CASE419 Style8; p.5 embedded drawing 98ASB42819B issue R, 2022-10-11. Metric A 0.80\u20131.00; controlling inch maximum 0.040 in = 1.016 mm used conservatively."
+    },
+    "tps3430": {
+      "file": "TPS3430.pdf",
+      "sha256": "f9887a28788bac6ae6743e211ae50dddd809e3ff7bf0d6a3447c8d71f62c6b4d",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3430.pdf",
+      "note": "p.29 commercial TPS3430WDRCR order, p.34 DRC0010J 1.0 package height"
+    },
+    "drc_r_drawing": {
+      "file": "TPS3430-Q1.pdf",
+      "sha256": "3b48e1722fd701c6e7cb5d5119483058e3446c3e9a9e39cf4c58baf940907459",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3430-q1.pdf",
+      "note": "p.36 DRC0010R 4223412/A 1.0 package height, also matches native footprint name; no grade/MPN substitution"
+    },
+    "pmf250xne": {
+      "file": null,
+      "sha256": null,
+      "url": "https://assets.nexperia.com/documents/data-sheet/PMF250XNE.pdf",
+      "note": "manufacturer PDF web rendered p.10, 2024-02-02, Fig.18 SOT323 A max 1.1; direct transfer of PDF and official alternate endpoints returned HTTP 403. Do not claim downloaded or hash-imputed."
+    }
+  },
+  "murata_groups": [
+    {
+      "base": "GCJ188R72A104KA01",
+      "page": 7,
+      "h": 0.9,
+      "refs": [
+        "C217",
+        "C220",
+        "C221",
+        "C503"
+      ]
+    },
+    {
+      "base": "GRM188D72A105KE01",
+      "page": 190,
+      "h": 1,
+      "refs": [
+        "C219"
+      ]
+    },
+    {
+      "base": "GCM1555C1H330JA16",
+      "page": 23,
+      "h": 0.55,
+      "refs": [
+        "C218"
+      ]
+    },
+    {
+      "base": "GRM155R71A104KA01",
+      "page": 171,
+      "h": 0.55,
+      "refs": [
+        "C344",
+        "C345",
+        "C346",
+        "C347",
+        "C510",
+        "C511",
+        "C512",
+        "C513",
+        "C514",
+        "C515",
+        "C516",
+        "C530",
+        "C531",
+        "C532",
+        "C533",
+        "C534",
+        "C535",
+        "C536"
+      ]
+    },
+    {
+      "base": "GRM155R71C104KA88",
+      "page": 171,
+      "h": 0.55,
+      "refs": [
+        "C400",
+        "C402",
+        "C453",
+        "C700",
+        "C701",
+        "C720",
+        "C721",
+        "C740",
+        "C741",
+        "C800",
+        "C801",
+        "C812",
+        "C813",
+        "C824",
+        "C825",
+        "C840"
+      ]
+    },
+    {
+      "base": "GRM188R71A105KA61",
+      "page": 190,
+      "h": 0.9,
+      "refs": [
+        "C517",
+        "C518",
+        "C519",
+        "C520",
+        "C537",
+        "C538",
+        "C539",
+        "C540"
+      ]
+    },
+    {
+      "base": "GRM188Z71A475ME15",
+      "page": 191,
+      "h": 0.95,
+      "refs": [
+        "C550",
+        "C551",
+        "C552",
+        "C553"
+      ]
+    },
+    {
+      "base": "GRM188Z71A106KA73",
+      "page": 191,
+      "h": 1,
+      "refs": [
+        "C600",
+        "C601",
+        "C610",
+        "C611",
+        "C620",
+        "C621",
+        "C630",
+        "C631",
+        "C857"
+      ]
+    },
+    {
+      "base": "GRM188Z71A475KE15",
+      "page": 191,
+      "h": 0.95,
+      "refs": [
+        "C861"
+      ]
+    }
+  ],
+  "discrete_groups": [
+    {
+      "part": "TPS3700DDCR",
+      "refs": [
+        "U47",
+        "U53",
+        "U64",
+        "U65",
+        "U66"
+      ],
+      "footprint": "TSOT-23-6",
+      "h": 1.1,
+      "category": "vendor_package_code_cross_reference",
+      "sources": [
+        "tps3700",
+        "ddc_drawing"
+      ],
+      "pages": [
+        23,
+        23
+      ]
+    },
+    {
+      "part": "SN74LVC2G17DCKR",
+      "refs": [
+        "U55"
+      ],
+      "footprint": "TI_DCK0006A",
+      "h": 1.1,
+      "category": "local_original_exact_package_pdf",
+      "sources": [
+        "sn74lvc2g17"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "part": "NTS4172NT1G",
+      "refs": [
+        "Q42"
+      ],
+      "footprint": "NTS4172N_CASE419",
+      "h": 1.016,
+      "category": "local_original_exact_package_pdf",
+      "sources": [
+        "nts4172n"
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "part": "PMF250XNE",
+      "refs": [
+        "Q43"
+      ],
+      "footprint": "SOT-323_SC-70",
+      "h": 1.1,
+      "category": "official_web_pdf_visual_only",
+      "sources": [
+        "pmf250xne"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "part": "TPS3430",
+      "refs": [
+        "U42"
+      ],
+      "footprint": "TI_DRC0010R",
+      "h": 1.0,
+      "category": "conditional_grade_and_outline_not_frozen",
+      "sources": [
+        "tps3430",
+        "drc_r_drawing"
+      ],
+      "pages": [
+        34,
+        36
+      ]
+    }
+  ],
+  "previous_A40_evidence_refs": [
+    "C432",
+    "U29",
+    "U30",
+    "U32",
+    "U67",
+    "U68",
+    "U69",
+    "U70",
+    "U74",
+    "U75",
+    "U76"
+  ]
+}
