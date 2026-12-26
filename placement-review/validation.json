@@ -1,0 +1,238 @@
+{
+  "host": {
+    "input_sha256": "b774c2085c29148a51eaac26093c5a955627e1a40066de5b94c43d250c40cdb7",
+    "output_sha256": "ea822989fb6604c8e4c387fbe97841baf05dfec0ca1bca7d62d86796fdffb4cd",
+    "footprints": 675,
+    "pads": 6003,
+    "moved": 94,
+    "moved_only_native_xy": true,
+    "tracks_and_vias": 0,
+    "zones": 0,
+    "nets": 98,
+    "assigned_pad_objects": 519,
+    "pad_connectivity_partitions_equal": true,
+    "unconnected": 415,
+    "drc_violations": [],
+    "min_moved_courtyard_gap_mm": [
+      0.2,
+      "C221",
+      "R223"
+    ],
+    "all_net_hpwl_mm": [
+      1673.5737,
+      1446.1787
+    ],
+    "increased_hpwl": [
+      {
+        "net": "CHG_FB",
+        "before_mm": 6.175,
+        "after_mm": 6.25,
+        "delta_mm": 0.075
+      }
+    ],
+    "paired_distances_mm": {
+      "CLKA": {
+        "count": 18,
+        "before": 114.89665,
+        "after": 32.71644,
+        "max_before": 10.81713,
+        "max_after": 4.44052
+      },
+      "all": {
+        "count": 94,
+        "before": 447.32542,
+        "after": 168.06615,
+        "max_before": 10.81713,
+        "max_after": 4.44052
+      },
+      "clock_100nF": {
+        "count": 18,
+        "before": 98.43174,
+        "after": 18.71752,
+        "max_before": 9.29478,
+        "max_after": 1.68271
+      },
+      "nearest_same_ground": {
+        "count": 44,
+        "before": 152.0242,
+        "after": 95.06461,
+        "max_before": 6.6713,
+        "max_after": 4.33872
+      },
+      "CLKB": {
+        "count": 20,
+        "before": 115.05278,
+        "after": 37.58174,
+        "max_before": 9.80358,
+        "max_after": 4.44052
+      },
+      "TRAY": {
+        "count": 20,
+        "before": 79.87307,
+        "after": 42.41909,
+        "max_before": 6.6993,
+        "max_after": 3.50009
+      },
+      "LDO": {
+        "count": 4,
+        "before": 14.26844,
+        "after": 7.11385,
+        "max_before": 3.67058,
+        "max_after": 1.79252
+      },
+      "CLK5V": {
+        "count": 7,
+        "before": 24.18276,
+        "after": 11.66333,
+        "max_before": 7.58797,
+        "max_after": 3.81147
+      },
+      "AON": {
+        "count": 9,
+        "before": 34.59604,
+        "after": 12.92094,
+        "max_before": 6.11393,
+        "max_after": 2.58265
+      },
+      "CHG": {
+        "count": 7,
+        "before": 22.54134,
+        "after": 8.0594,
+        "max_before": 6.83177,
+        "max_after": 1.74072
+      },
+      "BUCK12": {
+        "count": 9,
+        "before": 41.91433,
+        "after": 15.59137,
+        "max_before": 5.87185,
+        "max_after": 3.01921
+      }
+    }
+  },
+  "dock": {
+    "input_sha256": "d0283f3b3e14b32882f3e6ce8dce011a05a262d2fdcb4d45377026dd840129a6",
+    "output_sha256": "554747430f46ffbc56c51fe755422436579feaccbfd3aa0917518e2271a1a98f",
+    "footprints": 290,
+    "pads": 933,
+    "moved": 37,
+    "moved_only_native_xy": true,
+    "tracks_and_vias": 911,
+    "zones": 0,
+    "nets": 150,
+    "assigned_pad_objects": 821,
+    "pad_connectivity_partitions_equal": true,
+    "unconnected": 499,
+    "drc_violations": [
+      {
+        "description": "封装 'QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm' 与库 'Package_DFN_QFN' 中的副本不匹配",
+        "items": [
+          {
+            "description": "封装 U101",
+            "pos": {
+              "x": 33.5,
+              "y": 29.75
+            },
+            "uuid": "e76882bc-9e07-4ba5-bf9d-bd80adc46f58"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      }
+    ],
+    "min_moved_courtyard_gap_mm": [
+      0.22,
+      "C109",
+      "R370"
+    ],
+    "all_net_hpwl_mm": [
+      5355.540996,
+      5171.865994
+    ],
+    "increased_hpwl": [
+      {
+        "net": "CTRL_COMP_REQ",
+        "before_mm": 29.2125,
+        "after_mm": 29.3625,
+        "delta_mm": 0.15
+      },
+      {
+        "net": "HOLD_12V",
+        "before_mm": 67.175,
+        "after_mm": 68.6125,
+        "delta_mm": 1.4375
+      },
+      {
+        "net": "PD_HOLD_3V3",
+        "before_mm": 150.3125,
+        "after_mm": 152.5125,
+        "delta_mm": 2.2
+      }
+    ],
+    "paired_distances_mm": {
+      "WATCHDOG": {
+        "count": 1,
+        "before": 4.71518,
+        "after": 2.26173,
+        "max_before": 4.71518,
+        "max_after": 2.26173
+      },
+      "all": {
+        "count": 37,
+        "before": 423.22139,
+        "after": 157.67331,
+        "max_before": 52.8876,
+        "max_after": 11.00671
+      },
+      "nearest_same_ground": {
+        "count": 18,
+        "before": 187.74355,
+        "after": 78.28481,
+        "max_before": 50.83623,
+        "max_after": 9.55498
+      },
+      "CTRL": {
+        "count": 6,
+        "before": 33.33183,
+        "after": 10.73798,
+        "max_before": 13.19406,
+        "max_after": 2.67269
+      },
+      "INTERLOCK": {
+        "count": 15,
+        "before": 171.76041,
+        "after": 67.69089,
+        "max_before": 47.34763,
+        "max_after": 10.58705
+      },
+      "LOGIC": {
+        "count": 12,
+        "before": 183.48166,
+        "after": 58.53996,
+        "max_before": 52.8876,
+        "max_after": 11.00671
+      },
+      "I2C": {
+        "count": 2,
+        "before": 13.65817,
+        "after": 11.66484,
+        "max_before": 7.43678,
+        "max_after": 6.04597
+      },
+      "DELAY": {
+        "count": 1,
+        "before": 16.27414,
+        "after": 6.77792,
+        "max_before": 16.27414,
+        "max_after": 6.77792
+      }
+    },
+    "schematic_endpoints": 839,
+    "assigned_logical_endpoints": 815,
+    "min_moved_to_high_pad_box_gap_mm": [
+      1.4,
+      "C1310",
+      "R346.1"
+    ]
+  }
+}

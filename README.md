@@ -1,5 +1,7 @@
 # Storage Mini · SM128-L50
 
+**[双主板布局复核](placement-review/README.md)** · [整体到局部分析](placement-review/analysis.md) · [交互对照图](placement-review/layout.html) · [Storage A43](electrical/mainboard/SM128-mainboard-A43.kicad_pcb) · [制冷底座 A25](cooling-dock/control-placement-a25/DOCK-CENTRAL-PLACEMENT-A25.kicad_pcb)。保留 A40 与 A23 原版。新版本分别平移 94 和 37 个器件，原板框、接口、布线和连接关系不变。仅供布局评审。
+
 **[主机PD入口A25原厂额定与实板只读审计](electrical/pd-input-a25/README.md)**：现A39的J3/J4及被审计主电源保护器件全部未赋网，实际原生675件6003pad/0走线/孔/区不改变。原厂U7 TPD4S480有电0–51V推荐/63V绝对、失VPWR仅24V；D3 SMAJ54A最大87.1V钳位超界，候选Semtech摘要63V仍无正余量，JAE确切料号20/48V冲突，VBIAS新100V 68nF C0G仅比较、不同封装。原A27满盘筛查167.6W且主级限制，即使240W合同也不能证明全12盘可用。根实际原厂三PDF及原生JSON逐字复验；仅研究，不选型放行、不修改PCB或装机、制造、上电。
 
 **[主机PCIe独立根端口及BTB逐层A26审计](electrical/pcie-topology-a26/README.md)**：AMD HX470仅已证16条PCIe lane，12块x1数据盘加Gen3 x2系统盘至少14 lane、13个独立根端口，尚无原厂矩阵证明。相关Strix公开参考源码仅描述12外部别名、参考板最多7个候选端口，不能当作HX470上限。真实三层BTB逐层36个单点，合计108个高速及边带未桥接实例；当前仍仅布局，0线路，不改任何板、不投板、不上电。

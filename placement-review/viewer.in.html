@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storage Mini | 双主板布局复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#163247;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#102536;color:white;padding:17px 3%;justify-content:space-between}b{font-weight:650}header b{font-size:20px;letter-spacing:.4px}header small{font-size:12px;color:#b7d3dd}nav{padding:13px 3%;background:#fff;border-bottom:1px solid #d5dfe5}button,input,select{font:inherit;background:white;color:#26485e;border:1px solid #c9d6de;padding:6px 12px;border-radius:6px;cursor:pointer}button.on{background:#12646a;color:white;border-color:#12646a}input{width:110px}main{display:grid;grid-template-columns:1fr 338px;gap:18px;padding:18px 3%}section,aside{border-radius:10px;overflow:hidden;background:white;border:1px solid #d9e3e7}section{display:flex;flex-direction:column;background:#091c28}canvas{width:100%;height:calc(100vh - 230px);min-height:480px;touch-action:none;cursor:crosshair}aside{padding:19px;height:calc(100vh - 164px);min-height:554px;display:flex;flex-direction:column}footer{padding:8px 18px 12px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#aec2cf;font-size:12px}.dot:before{content:"";background:var(--c);display:inline-block;border-radius:2px;width:9px;height:9px;margin-right:6px}h1{margin:0;font-size:20px}h2{font-size:14px;margin:0 0 6px}.stats{display:flex;justify-content:space-between;padding:10px 0 14px}.stats div{font-size:12px;color:#526d80}.stats b{display:block;font:600 21px 'Segoe UI';color:#144258}#detail{border-top:1px solid #d9e3e7;padding:12px 0;margin-bottom:12px;border-bottom:1px solid #d9e3e7;min-height:134px;font-size:12px;overflow-wrap:anywhere}#detail strong{display:block;font-size:18px;color:#087275}#detail p{margin:4px 0}#list{overflow-y:auto;min-height:90px;flex:1}#list button{width:100%;text-align:left;border-radius:0;border:0;border-bottom:1px solid #edf1f4;display:grid;grid-template-columns:1fr 1fr 1.6fr;padding:7px 5px;font-size:13px;font-variant-numeric:tabular-nums}#list button:hover{background:#e8f5f3;color:#105963}#list span{text-align:right}small{color:#577489;font-size:12px}.push{margin-left:auto}.intro{font-size:12px;color:#536e81;margin-top:10px}label{cursor:pointer}label input{width:auto;accent-color:#168483}#hint{color:#d6ebf3;padding:12px 18px 0;display:flex;justify-content:space-between;font-size:13px}#msg{color:#ac431d}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:10px}canvas{min-height:355px;height:55vh}aside{height:auto}#list{max-height:280px}.push{margin-left:0}nav{gap:6px}header{padding:12px}button{padding:5px 8px}}
+</style>
+<header><b>Storage Mini　双主板布局复核</b><small>KiCad 10　/　工程试排　·　禁止投板、上电</small></header>
+<nav><button id="host">Storage 主板</button><button id="dock">压缩机底座主控板</button>
+<select id="side"><option value="F">正面 F.Cu</option><option value="B">背面 B.Cu</option></select>
+<button id="orig">调整前</button><button id="latest">调整后</button><label><input type="checkbox" id="names" checked>位号</label>
+<button id="reset">全板</button><form id="find" class="push"><input id="query" placeholder="输入位号" autocomplete="off"> <button>定位</button></form></nav>
+<main><section><div id="hint"><span id="caption"></span><span id="zoom"></span></div><canvas id="cv"></canvas>
+<footer><span class="dot" style="--c:#35d1af">调整器件</span><span class="dot" style="--c:#76a1ba">保留器件</span><span class="dot" style="--c:#f7cc7b">焊盘</span><span class="dot" style="--c:#ff8663">选中位号</span><span>滚轮缩放 · 拖动平移 · 双击全板</span></footer></section>
+<aside><h1 id="title"></h1><small id="sub"></small><div class="stats" id="stats"></div>
+<div id="detail"></div><h2>移动件与目标脚　<small>平面距离 / mm</small></h2>
+<div id="list"></div><div class="intro" id="note"></div><span id="msg"></span></aside></main>
+<script>
+const boards=/*DATA*/null;
+const $=id=>document.getElementById(id),cv=$('cv'),ctx=cv.getContext('2d');
+let key='host',obj,front,prev=false,sel='',zoom=1,scale=1,cx=75,cy=75,z0=1,w,h;
+const fmt=(n,d=2)=>Number(n).toFixed(d), esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function xy(r){const m=obj.moves[r];return prev&&m?[+m.old_x,+m.old_y]:obj.parts[r].xy}
+function diff(r){let a=xy(r),b=obj.parts[r].xy;return [a[0]-b[0],a[1]-b[1]]}
+function transform(){w=cv.clientWidth;h=cv.clientHeight;z0=Math.min((w-30)/(key==='host'?125:108),(h-25)/(key==='host'?125:69));scale=z0*zoom}
+function rect(x,y,b,d,fill,stroke='',rad=.1,width=.07){ctx.beginPath();ctx.roundRect(x,y,b,d,Math.min(b/2,d/2,rad));ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.lineWidth=width;ctx.strokeStyle=stroke;ctx.stroke()}}
+function draw(){
+ transform();let ratio=window.devicePixelRatio||1;cv.width=w*ratio;cv.height=h*ratio;ctx.scale(ratio,ratio);ctx.translate(w/2,h/2);ctx.scale(scale,scale);ctx.translate(-cx,-cy);
+ const outline=()=>{ctx.beginPath();obj.edge.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath()};
+ outline();ctx.fillStyle='#133843';ctx.fill();ctx.strokeStyle='#89bcc8';ctx.lineWidth=1.2/scale;ctx.stroke();ctx.save();ctx.clip();
+ ctx.beginPath();for(let j=0;j<=140;j+=5){ctx.moveTo(j,0);ctx.lineTo(j,140);ctx.moveTo(0,j);ctx.lineTo(140,j)}ctx.lineWidth=.6/scale;ctx.strokeStyle='#204652';ctx.stroke();ctx.restore();
+ let side=$('side').value;
+ for(let [x,y,a,b,t,l] of obj.tracks){if(l==='V'){rect(x-t/2,y-t/2,t,t,'#061f28','#c79f6d',t,.1);continue}if(side!==l)continue;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(a,b);ctx.lineWidth=t;ctx.lineCap='round';ctx.strokeStyle='#507f88';ctx.stroke()}
+ for(const [r,f] of Object.entries(obj.parts)){
+ let [dx,dy]=diff(r),[x,y,b,d]=f.bb;x+=dx;y+=dy;
+ if(x>cx+w/scale/2||y>cy+h/scale/2||x+b<cx-w/scale/2||y+d<cy-h/scale/2)continue;
+ let moved=r in obj.moves,active=r===sel,match=obj.moves[sel]?.target===r;
+ if(f.s===side){rect(x,y,b,d,active?'#9d482d':moved?'#127a71':r.startsWith('J')?'#433b35':'#173142',active?'#ff8663':moved?'#3ddec0':match?'#ffcd79':'#7099ae',.16,Math.max(active?.17:.07,1/scale))}
+ else if(match){ctx.setLineDash([.45,.25]);rect(x,y,b,d,'#ffbb4411','#ffce77',.14,.12);ctx.setLineDash([])}
+ for(let [a,g,u,v,round,num,net,dr,dh] of f.pads){
+ if(f.s!==side&&!dr)continue;
+ rect(a+dx,g+dy,u,v,f.s!==side?'#677d82':moved?'#b4f4e3':'#edc483','',round?10:.055);
+ if(dr)rect(a+dx+(u-dr)/2,g+dy+(v-dh)/2,dr,dh,'#081b25','',10)
+ }
+ if($('names').checked&&f.s===side){
+ let size=Math.min(15/scale,b/(r.length*.68+.35),d*.76);
+ if(size*scale>=7.2||active){size=Math.max(size,active?10/scale:0);
+ ctx.font='bold '+size+'px Arial';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=size*.25;ctx.strokeStyle='#071b29';ctx.strokeText(r,x+b/2,y+d/2);ctx.fillStyle='#fff';ctx.fillText(r,x+b/2,y+d/2)}
+ }
+ }
+ if(sel){
+ let [x,y]=xy(sel),m=obj.moves[sel];if(m){
+ let t=obj.parts[m.target],target=t.pads.filter(p=>p[6]===m.net&&(!m.target_pin||p[5]===m.target_pin))[0];
+ if(target){let [u,v]=diff(m.target),a=target[0]+target[2]/2+u,b=target[1]+target[3]/2+v;
+ ctx.beginPath();ctx.arc(a,b,.37,0,Math.PI*2);ctx.strokeStyle='#ffd084';ctx.lineWidth=2/scale;ctx.stroke()}}
+ ctx.beginPath();ctx.arc(x,y,Math.max(1.55,13/scale),0,Math.PI*2);ctx.strokeStyle='#ff805e';ctx.lineWidth=2/scale;ctx.stroke()
+ }
+ $('zoom').textContent=fmt(zoom,1)+'×　·　同一顶视坐标';
+ $('caption').textContent=(key==='host'?(prev?'A40':'A43'):(prev?'A23':'A25'))+'　'+(side==='B'?'背面透视':'正面')+'　/　'+Object.values(obj.parts).filter(p=>p.s===side).length+' 个封装';
+ $('orig').classList.toggle('on',prev);$('latest').classList.toggle('on',!prev);detail()
+}
+function detail(){
+ let m=obj.moves[sel],s=obj.stats.paired_distances_mm.all;
+ if(!sel){$('detail').innerHTML='<b>移动件到指定焊盘的距离合计</b><strong>'+fmt(s.before)+' → '+fmt(s.after)+' mm</strong><p>缩短 '+fmt((1-s.after/s.before)*100,1)+'%。只统计选定焊盘对，未计走线、过孔及板厚。</p><small>点选器件查看指标与坐标。背面按顶视投影显示。</small>';return}
+ let f=obj.parts[sel],[x,y]=xy(sel);
+ $('detail').innerHTML='<b>'+esc(sel)+' · '+f.s+'.Cu　'+(f.dnp?'DNP':'')+'</b>　X '+fmt(x,3)+'　Y '+fmt(y,3)+' mm<p>'+esc(f.v)+'</p>'+(m?'<span>'+esc(m.net)+'　→ '+m.target+(m.target_pin?'.'+m.target_pin:'')+'</span><strong>'+fmt(m.before_mm)+' → '+fmt(m.after_mm)+' mm</strong>':'<small>'+esc(f.lib)+'</small>')
+}
+function reset(){zoom=1;cx=key==='host'?75:53.25;cy=key==='host'?75:34;sel='';$('msg').textContent='';draw()}
+function select(r,center=true){if(!obj.parts[r]){$('msg').textContent='本板没有该位号';return}
+ $('msg').textContent='';sel=r;$('side').value=obj.parts[r].s;if(center){[cx,cy]=xy(r);zoom=Math.min(5,Math.max(1.5,65/Math.max(...obj.parts[r].bb.slice(2))))}draw()}
+function load(k){
+ obj=boards[key=k];prev=false;let host=k==='host';$('side').value=host?'B':'F';
+ for(let k0 of ['host','dock'])$(k0).classList.toggle('on',key===k0);
+ $('title').textContent=host?'Storage　A40 → A43':'制冷底座　A23 → A25';
+ $('sub').textContent=host?'122 × 122 mm 基准轮廓 · 双面布局':'106.5 × 68 mm L 形板 · 全部 DNP';
+ let st=obj.stats;
+ $('stats').innerHTML=[['封装',st.footprints],['移动',st.moved],['铜线及过孔',st.tracks_and_vias],['未连接',st.unconnected]].map(([a,b])=>'<div>'+a+'<b>'+b+'</b></div>').join('');
+ $('note').textContent=host?'主机未布线。FP8 球位及部分器件仍待确认。':'保留已有部分布线。U101 库差异警告与 A23 一致。';
+ $('list').innerHTML='';for(let q of Object.values(obj.moves).sort((a,b)=>(b.before_mm-b.after_mm)-(a.before_mm-a.after_mm))){
+ let el=document.createElement('button');el.innerHTML='<b>'+q.ref+'</b>'+q.target+'<span>'+fmt(q.before_mm)+' → '+fmt(q.after_mm)+'</span>';el.onclick=()=>select(q.ref);$('list').append(el)}
+ $('list').scrollTop=0;$('query').value='';reset()
+}
+$('find').onsubmit=e=>{e.preventDefault();select($('query').value.trim().toUpperCase())};
+$('host').onclick=()=>load('host');$('dock').onclick=()=>load('dock');
+$('side').onchange=reset;$('names').onchange=draw;$('reset').onclick=reset;cv.ondblclick=reset;
+function compare(b){prev=b;if(sel&&zoom>1)[cx,cy]=xy(sel);draw()}
+$('orig').onclick=()=>compare(true);$('latest').onclick=()=>compare(false);
+let start=null;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);start=[e.clientX,e.clientY,cx,cy]};
+cv.onpointermove=e=>{if(start){cx=start[2]-(e.clientX-start[0])/scale;cy=start[3]-(e.clientY-start[1])/scale;draw()}};
+cv.onpointercancel=()=>start=null;
+cv.onpointerup=e=>{if(start&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<4){
+ let x=(e.offsetX-w/2)/scale+cx,y=(e.offsetY-h/2)/scale+cy;
+ for(let [r,f] of Object.entries(obj.parts)){if(f.s!==$('side').value)continue;
+ let [a,b,u,v]=f.bb,[dx,dy]=diff(r);if(x>=a+dx&&x<=a+dx+u&&y>=b+dy&&y<=b+dy+v){select(r,false);break}}
+ }start=null};
+cv.onwheel=e=>{e.preventDefault();let x=(e.offsetX-w/2)/scale,y=(e.offsetY-h/2)/scale,old=zoom;zoom=Math.min(24,Math.max(1,zoom*Math.exp(-e.deltaY*.0016)));cx+=x*(1-old/zoom);cy+=y*(1-old/zoom);if(zoom===1){reset();return}draw()};
+window.onresize=draw;load('host')
+</script></html>

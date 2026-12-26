@@ -1,0 +1,22 @@
+{
+  "version": "10.0.6",
+  "source": "DOCK-CENTRAL-WDO-A23.kicad_pcb",
+  "violations": [
+    {
+      "description": "封装 'QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm' 与库 'Package_DFN_QFN' 中的副本不匹配",
+      "items": [
+        {
+          "description": "封装 U101",
+          "pos": {
+            "x": 33.5,
+            "y": 29.75
+          },
+          "uuid": "e76882bc-9e07-4ba5-bf9d-bd80adc46f58"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    }
+  ],
+  "unconnected": 499
+}

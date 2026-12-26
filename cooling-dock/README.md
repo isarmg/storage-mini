@@ -1,5 +1,7 @@
 # Storage Mini · 制冷供电底座
 
+**[双主板布局复核](../placement-review/README.md)** · [A25 中央主控 PCB](control-placement-a25/DOCK-CENTRAL-PLACEMENT-A25.kicad_pcb) · [全部 290 件坐标](control-placement-a25/placement.csv) · [三维包络验证](../placement-review/dock-fit.json)。调整 37 个未布线器件，保留 A23 全部 911 个铜对象与接口。仍为全 DNP 研究板。
+
 现行 G4 真轮廓 200 × 200 × 92 mm、3 mm 壁/顶底、无脚垫。左侧进风、右侧出风；两个按钮、AC 输入及 USB-C EPR 输出在左侧。左右均为40排Ø1.5 mm真局部法向交错圆孔（5348孔，内侧上下相切），底板封闭，另两立面保持实体。原100 mm底进/侧进版本见历史记录。
 
 

@@ -1,4 +1,8 @@
-# A40 现行无布线主板 · 电池隔离余量
+# A43 主板布局评审
+
+[双主板布局复核](../../placement-review/README.md) · [A43 PCB](SM128-mainboard-A43.kicad_pcb) · [候选 BOM 与坐标](a43-placement-bom.csv) · [背面调整明细](../../placement-review/host-moves.csv)。保留 A40 输入板与原生成器。新版由 placement-review/build.py 独立生成，94 个背件平移，未布线。
+
+## A40 无布线基线 · 电池隔离余量
 
 [原厂包高、真实正背斜图、全板后件高度审计和STEP](A40-BATTERY-ISOLATION-PLACEMENT.md) · [完整候选BOM](a40-placement-bom.csv)。三件U44/U45/U46从背面移正面，最高名义后件1.25→1.10mm；真实堆叠的电池名义上限Z21、隔离预留Z21–22，元件至隔离区上边界名义额外余量0.25→0.40mm；不等于实际麦拉片厚或绝缘资格。675封装/6003焊盘及所有旧网保留，无线路/过孔/铜区，DRC 0/415。现行 `place.py --output /tmp/a40-rebuild` 和 `verify.py`，历史 `--a39-only`。仍禁止投板/上电。
 
