@@ -1,0 +1,44 @@
+{
+  "all_old_A21_body_connector_probe_operands_unchanged": true,
+  "identical_A21_geometry_report_sha256": "c6531b17c2f2c751004ea6a8700cb0b4eb1c694b9e2679ff8a2522714054fa3d",
+  "identical_parts_sha256": "4aa29606d30ffddbf70c97acb9e94b348c80e46bba52c788ba2d4991965610f9",
+  "native_all_valid": true,
+  "native_parts": 93,
+  "native_sha256": "ad28bc47b4deddec59758411d6c0c42c8fe876d0f183466528c4c83a1ee77d9a",
+  "nominal_copper_thickness_mm": 0.035,
+  "nominal_track_and_via_new_envelopes": {
+    "1d680781-eb48-54d0-8e51-8b81e1645160": {
+      "native": {},
+      "other_board": {}
+    },
+    "3180521e-1bdf-5fbc-bb91-44e00e2d3d61": {
+      "native": {},
+      "other_board": {}
+    },
+    "52983c63-811a-5a29-b79f-81271a53e545": {
+      "native": {},
+      "other_board": {}
+    },
+    "7e9242d7-5efe-5238-9bec-85d5ede7bcdb": {
+      "native": {},
+      "other_board": {}
+    },
+    "85620ad2-0fee-5267-8a34-f077b9d45748": {
+      "native": {},
+      "other_board": {}
+    },
+    "aa5acbc8-a097-52aa-8287-03f41ad713ae": {
+      "native": {},
+      "other_board": {}
+    },
+    "b3616f6b-016f-569f-bfbd-fcdb5b1e46b3": {
+      "native": {},
+      "other_board": {}
+    },
+    "cb9a6cbd-0d98-53d9-a219-3d717f4199c5": {
+      "native": {},
+      "other_board": {}
+    }
+  },
+  "notes": "A21 mechanical body and probe geometry identical by exact parts/footprint/outline identity. No repeated old probe intersections claimed. Actual CAD checked for new conservative surface-copper/via volume against all 93 native solids and other board envelopes. No production stackup or clearance qualification."
+}

@@ -1,0 +1,2 @@
+{'target': ('R121', '2'), 'status': 'blocked', 'reason': "('blocked own pin grid', 'CTRL_WD_OK', (0, 264, 245), (0, 140, 440), True, True)"}
+{'target': ('U104', '8'), 'status': 'blocked', 'reason': "('blocked own pin grid', 'CTRL_WD_OK', (0, 264, 245), (0, 140, 563), True, False)"}

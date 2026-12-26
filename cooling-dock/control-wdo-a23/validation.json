@@ -1,0 +1,622 @@
+{
+  "actual_watchdog_valid": false,
+  "added_tracks": 6,
+  "added_vias": 2,
+  "after": {
+    "R121.2": [
+      [
+        "R121",
+        "2"
+      ],
+      [
+        "U101",
+        "16"
+      ],
+      [
+        "U104",
+        "8"
+      ]
+    ],
+    "U101.16": [
+      [
+        "R121",
+        "2"
+      ],
+      [
+        "U101",
+        "16"
+      ],
+      [
+        "U104",
+        "8"
+      ]
+    ],
+    "U104.8": [
+      [
+        "R121",
+        "2"
+      ],
+      [
+        "U101",
+        "16"
+      ],
+      [
+        "U104",
+        "8"
+      ]
+    ]
+  },
+  "all_DNP": true,
+  "all_original_footprint_and_pad_geometry_UUID_net_exact": true,
+  "assigned_endpoints": 815,
+  "before": {
+    "R121.2": [
+      [
+        "R121",
+        "2"
+      ],
+      [
+        "U104",
+        "8"
+      ]
+    ],
+    "U101.16": [
+      [
+        "U101",
+        "16"
+      ]
+    ],
+    "U104.8": [
+      [
+        "R121",
+        "2"
+      ],
+      [
+        "U104",
+        "8"
+      ]
+    ]
+  },
+  "execution_enabled": false,
+  "existing_high_domain_copper_objects": 0,
+  "footprints": 290,
+  "global_unconnected": 499,
+  "high_body_count": 56,
+  "high_pad_count": 150,
+  "min_high_body_clearance_mm": [
+    5.3388638013836145,
+    "R510",
+    "1d680781-eb48-54d0-8e51-8b81e1645160"
+  ],
+  "min_high_pad_clearance_mm": [
+    5.7069991260547805,
+    "R510",
+    "2",
+    "GATE_MON_ISO_OK",
+    "1d680781-eb48-54d0-8e51-8b81e1645160"
+  ],
+  "min_via_annulus_to_any_pad_mm": [
+    0.5250000000000028,
+    "U101",
+    "16",
+    "52983c63-811a-5a29-b79f-81271a53e545"
+  ],
+  "new_copper_items": {
+    "1d680781-eb48-54d0-8e51-8b81e1645160": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "F.Cu",
+      [
+        32.299999,
+        33.6
+      ],
+      [
+        32.299999,
+        34.45
+      ],
+      200000
+    ],
+    "3180521e-1bdf-5fbc-bb91-44e00e2d3d61": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "F.Cu",
+      [
+        42.0,
+        27.0
+      ],
+      [
+        42.01,
+        27.0
+      ],
+      200000
+    ],
+    "52983c63-811a-5a29-b79f-81271a53e545": [
+      "PCB_VIA",
+      "CTRL_WD_OK",
+      "F.Cu",
+      [
+        32.299999,
+        34.45
+      ],
+      [
+        32.299999,
+        34.45
+      ],
+      600000,
+      300000,
+      0,
+      2
+    ],
+    "7e9242d7-5efe-5238-9bec-85d5ede7bcdb": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "B.Cu",
+      [
+        32.299999,
+        34.45
+      ],
+      [
+        33.2,
+        35.35
+      ],
+      200000
+    ],
+    "85620ad2-0fee-5267-8a34-f077b9d45748": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "B.Cu",
+      [
+        33.2,
+        35.35
+      ],
+      [
+        35.1,
+        35.35
+      ],
+      200000
+    ],
+    "aa5acbc8-a097-52aa-8287-03f41ad713ae": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "F.Cu",
+      [
+        42.0,
+        28.45
+      ],
+      [
+        42.0,
+        27.0
+      ],
+      200000
+    ],
+    "b3616f6b-016f-569f-bfbd-fcdb5b1e46b3": [
+      "PCB_TRACK",
+      "CTRL_WD_OK",
+      "B.Cu",
+      [
+        35.1,
+        35.35
+      ],
+      [
+        42.0,
+        28.45
+      ],
+      200000
+    ],
+    "cb9a6cbd-0d98-53d9-a219-3d717f4199c5": [
+      "PCB_VIA",
+      "CTRL_WD_OK",
+      "F.Cu",
+      [
+        42.0,
+        28.45
+      ],
+      [
+        42.0,
+        28.45
+      ],
+      600000,
+      300000,
+      0,
+      2
+    ]
+  },
+  "old_copper_UUID_geometry_net_exact": 903,
+  "old_global_unconnected": 499,
+  "only_intended_old_clusters_merged": true,
+  "other_wdo_pads_still_singleton": {
+    "J118.3": [
+      [
+        "J118",
+        "3"
+      ]
+    ],
+    "U105.3": [
+      [
+        "U105",
+        "3"
+      ]
+    ],
+    "U305.3": [
+      [
+        "U305",
+        "3"
+      ]
+    ]
+  },
+  "outline_exact": true,
+  "pads": 933,
+  "physical_drc_violations": 0,
+  "schematic_endpoints": 839,
+  "shared_native_power_cluster": [
+    [
+      "C101",
+      "1"
+    ],
+    [
+      "C102",
+      "1"
+    ],
+    [
+      "C103",
+      "1"
+    ],
+    [
+      "C106",
+      "1"
+    ],
+    [
+      "J101",
+      "1"
+    ],
+    [
+      "J102",
+      "1"
+    ],
+    [
+      "J107",
+      "1"
+    ],
+    [
+      "J108",
+      "1"
+    ],
+    [
+      "J109",
+      "1"
+    ],
+    [
+      "J110",
+      "1"
+    ],
+    [
+      "J111",
+      "1"
+    ],
+    [
+      "R104",
+      "1"
+    ],
+    [
+      "R105",
+      "1"
+    ],
+    [
+      "R106",
+      "1"
+    ],
+    [
+      "R107",
+      "1"
+    ],
+    [
+      "R108",
+      "1"
+    ],
+    [
+      "R109",
+      "1"
+    ],
+    [
+      "R110",
+      "1"
+    ],
+    [
+      "R111",
+      "1"
+    ],
+    [
+      "R112",
+      "1"
+    ],
+    [
+      "R113",
+      "1"
+    ],
+    [
+      "R114",
+      "1"
+    ],
+    [
+      "R121",
+      "1"
+    ],
+    [
+      "U101",
+      "4"
+    ],
+    [
+      "U101",
+      "5"
+    ],
+    [
+      "U101",
+      "6"
+    ],
+    [
+      "U104",
+      "1"
+    ],
+    [
+      "U104",
+      "10"
+    ],
+    [
+      "U104",
+      "3"
+    ],
+    [
+      "U104",
+      "6"
+    ]
+  ],
+  "shared_native_return_cluster": [
+    [
+      "C101",
+      "2"
+    ],
+    [
+      "C102",
+      "2"
+    ],
+    [
+      "C103",
+      "2"
+    ],
+    [
+      "C104",
+      "2"
+    ],
+    [
+      "C105",
+      "2"
+    ],
+    [
+      "C106",
+      "2"
+    ],
+    [
+      "C601",
+      "2"
+    ],
+    [
+      "J101",
+      "2"
+    ],
+    [
+      "J102",
+      "4"
+    ],
+    [
+      "J103",
+      "2"
+    ],
+    [
+      "J104",
+      "2"
+    ],
+    [
+      "J107",
+      "4"
+    ],
+    [
+      "J108",
+      "4"
+    ],
+    [
+      "J109",
+      "4"
+    ],
+    [
+      "J110",
+      "4"
+    ],
+    [
+      "J111",
+      "4"
+    ],
+    [
+      "J115",
+      "3"
+    ],
+    [
+      "J116",
+      "3"
+    ],
+    [
+      "J117",
+      "3"
+    ],
+    [
+      "Q101",
+      "2"
+    ],
+    [
+      "Q102",
+      "2"
+    ],
+    [
+      "Q103",
+      "2"
+    ],
+    [
+      "R101",
+      "2"
+    ],
+    [
+      "R102",
+      "2"
+    ],
+    [
+      "R103",
+      "2"
+    ],
+    [
+      "U101",
+      "49"
+    ],
+    [
+      "U101",
+      "7"
+    ],
+    [
+      "U104",
+      "11"
+    ],
+    [
+      "U104",
+      "5"
+    ]
+  ],
+  "source_original_pad_center": [
+    32.25,
+    33.1875
+  ],
+  "source_original_pad_dimensions": [
+    0.25,
+    0.875
+  ],
+  "source_start_inside_original_effective_pad": true,
+  "source_start_pcb_mm": [
+    32.3,
+    33.6
+  ],
+  "unconnected_report_pair_delta_added": {
+    "01bf8ea4-96c3-56b8-a9c5-1951776428fe,34edcd7a-ca29-4188-8832-3402c2a006b6": [
+      "Track [GND] on B.Cu, length 4.6500 mm",
+      "Pad 3 [GND] of U501 on F.Cu"
+    ],
+    "04127002-82e0-5f5d-835f-817c214c5405,d0916e3c-c9e3-4f7d-bf00-c198bd8b4d97": [
+      "Track [CTRL_3V3] on B.Cu, length 4.7000 mm",
+      "Pad 1 [CTRL_3V3] of J118 on F.Cu"
+    ],
+    "0b313fc8-635c-4afd-9230-908a4cd365d4,967f0854-c98c-4a3b-b0cb-6bb1e66cde44": [
+      "Pad 2 [DISCH_GATE_LOW_OK] of R389 on F.Cu",
+      "Pad 4 [DISCH_GATE_LOW_OK] of U328 on F.Cu"
+    ],
+    "21674454-43fe-441d-8608-afd0b1914125,4003c7e3-c086-4142-8319-5da50fde9efb": [
+      "Pad 2 [GND] of U306 on F.Cu",
+      "Pad 2 [GND] of R330 on F.Cu"
+    ],
+    "3eef631c-2fb8-5af1-b55f-016c3b757eaa,678f026e-fd8c-48b7-889a-ce8dc4cda388": [
+      "Pad 3 [CTRL_WD_OK] of J118 on F.Cu",
+      "Track [CTRL_WD_OK] on F.Cu, length 0.7000 mm"
+    ],
+    "5bc8afaa-b272-460e-a2ca-40df45ad17df,5dbc2f32-9ebb-415a-9f8e-d1255f7a220c": [
+      "Pad 5 [PD_HOLD_3V3] of U307 on F.Cu",
+      "Pad 1 [PD_HOLD_3V3] of C1306 on F.Cu"
+    ],
+    "5dbc2f32-9ebb-415a-9f8e-d1255f7a220c,d49588b3-40f9-41a8-a692-312bb827f974": [
+      "Pad 1 [PD_HOLD_3V3] of TP336 on F.Cu",
+      "Pad 1 [PD_HOLD_3V3] of C1306 on F.Cu"
+    ],
+    "6524952c-8553-46f1-911d-cb64d69c6da8,fedc3317-05bc-5100-b0f9-a1d9dc2570de": [
+      "Pad 3 [GND] of U319 on F.Cu",
+      "Track [GND] on F.Cu, length 0.8375 mm"
+    ],
+    "672c691c-a28e-4e84-bdaf-516414215991,6aadb7df-f768-4723-a8db-c3dcf1995c20": [
+      "Pad 2 [GND] of U307 on F.Cu",
+      "Pad 2 [GND] of C1306 on F.Cu"
+    ],
+    "6b264bbc-d742-4ab1-aee6-1f90cf1b44a0,ac28049f-e971-5a58-883a-db7ddf4a3067": [
+      "Track [GND] on B.Cu, length 2.1213 mm",
+      "Pad 2 [GND] of C505 on F.Cu"
+    ],
+    "9606a0e4-45c9-469b-bc00-28960846a24c,ffe2d0cc-ac36-56fc-8966-929ae86305c8": [
+      "Track [GND] on B.Cu, length 0.7000 mm",
+      "Pad 4 [GND] of U327 on F.Cu"
+    ],
+    "99ea1905-9cd1-5cca-be13-770d7425440c,dc2db991-b3f5-4b43-b089-07748098adc0": [
+      "Track [GND] on F.Cu, length 0.0625 mm",
+      "Pad 3 [GND] of J119 on F.Cu"
+    ],
+    "a2911f2e-4786-4956-b527-0d39bb45fd1c,b3616f6b-016f-569f-bfbd-fcdb5b1e46b3": [
+      "Track [CTRL_WD_OK] on B.Cu, length 9.7581 mm",
+      "Pad 3 [CTRL_WD_OK] of U105 on F.Cu"
+    ],
+    "c0d586cd-3b2f-5c12-b4da-42c27d061098,fec185f2-ea4b-5085-9910-47a726ed3bc8": [
+      "Track [GND] on B.Cu, length 16.1000 mm",
+      "Track [GND] on F.Cu, length 0.2828 mm"
+    ]
+  },
+  "unconnected_report_pair_delta_removed": {
+    "062879b3-fffa-52c4-9660-b6f1d356a2ed,fec185f2-ea4b-5085-9910-47a726ed3bc8": [
+      "Track [GND] on B.Cu, length 16.1000 mm",
+      "Track [GND] on F.Cu, length 1.9000 mm"
+    ],
+    "1e10811b-0781-538d-9aa6-40262fe12cf3,5bc8afaa-b272-460e-a2ca-40df45ad17df": [
+      "Pad 5 [PD_HOLD_3V3] of U307 on F.Cu",
+      "Track [PD_HOLD_3V3] on F.Cu, length 0.5250 mm"
+    ],
+    "1e10811b-0781-538d-9aa6-40262fe12cf3,d49588b3-40f9-41a8-a692-312bb827f974": [
+      "Pad 1 [PD_HOLD_3V3] of TP336 on F.Cu",
+      "Track [PD_HOLD_3V3] on F.Cu, length 0.5250 mm"
+    ],
+    "225b0d2c-8e65-5740-8e5b-12eb0963780d,678f026e-fd8c-48b7-889a-ce8dc4cda388": [
+      "Track [CTRL_WD_OK] on B.Cu, length 6.4000 mm",
+      "Pad 3 [CTRL_WD_OK] of J118 on F.Cu"
+    ],
+    "225b0d2c-8e65-5740-8e5b-12eb0963780d,a2911f2e-4786-4956-b527-0d39bb45fd1c": [
+      "Pad 3 [CTRL_WD_OK] of U105 on F.Cu",
+      "Track [CTRL_WD_OK] on B.Cu, length 6.4000 mm"
+    ],
+    "34edcd7a-ca29-4188-8832-3402c2a006b6,ac28049f-e971-5a58-883a-db7ddf4a3067": [
+      "Track [GND] on B.Cu, length 2.1213 mm",
+      "Pad 3 [GND] of U501 on F.Cu"
+    ],
+    "3eef631c-2fb8-5af1-b55f-016c3b757eaa,92cbf333-e412-4e54-895e-384e0bdf0c53": [
+      "Pad 16 [CTRL_WD_OK] of U101 on F.Cu",
+      "Track [CTRL_WD_OK] on F.Cu, length 0.7000 mm"
+    ],
+    "4003c7e3-c086-4142-8319-5da50fde9efb,fedc3317-05bc-5100-b0f9-a1d9dc2570de": [
+      "Track [GND] on F.Cu, length 0.8375 mm",
+      "Pad 2 [GND] of R330 on F.Cu"
+    ],
+    "6524952c-8553-46f1-911d-cb64d69c6da8,e50fdcdc-107f-5613-8377-0f3952589a9f": [
+      "Pad 3 [GND] of U319 on F.Cu",
+      "Track [GND] on F.Cu, length 1.7000 mm"
+    ],
+    "6aadb7df-f768-4723-a8db-c3dcf1995c20,aba24f4c-1c04-5e8a-a295-25e19a92900e": [
+      "Pad 2 [GND] of U307 on F.Cu",
+      "Track [GND] on F.Cu, length 0.2250 mm"
+    ],
+    "6b264bbc-d742-4ab1-aee6-1f90cf1b44a0,85fca8dd-9ca9-5afb-9ceb-66a53dee9a1f": [
+      "Track [GND] on B.Cu, length 8.6250 mm",
+      "Pad 2 [GND] of C505 on F.Cu"
+    ],
+    "9606a0e4-45c9-469b-bc00-28960846a24c,e796471b-30f4-56ff-b5dc-9137407df30f": [
+      "Track [GND] on B.Cu, length 1.9799 mm",
+      "Pad 4 [GND] of U327 on F.Cu"
+    ],
+    "d0916e3c-c9e3-4f7d-bf00-c198bd8b4d97,e708281b-cedf-5b22-99d2-87bce83db69e": [
+      "Track [CTRL_3V3] on F.Cu, length 9.2000 mm",
+      "Pad 1 [CTRL_3V3] of J118 on F.Cu"
+    ],
+    "da9ed2ab-bc37-45f9-9b0e-5c63f38b1305,dc2db991-b3f5-4b43-b089-07748098adc0": [
+      "Pad 2 [GND] of Q102 on F.Cu",
+      "Pad 3 [GND] of J119 on F.Cu"
+    ]
+  },
+  "wire_length_mm": 15.240866,
+  "zones": 0
+}
