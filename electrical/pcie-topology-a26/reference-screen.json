@@ -1,0 +1,1905 @@
+{
+  "coreboot_revision": "8f9087f8b85cdcbbe4ccb8ef02dddb0c0bc59210",
+  "sources": {
+    "chipset": {
+      "sha256": "6b50eaa18d75ba71ea8c3186a494a34a578a517bafcdeeeee73e3e566209e305",
+      "git_blob_sha1": "648a7abe6ea77fe7f6bebc57e9ef1d8cf2645e20"
+    },
+    "descriptors": {
+      "sha256": "853938f09407f5e39e5c4170c1ec9703ea050ae86e21d964153360e8e35646f5",
+      "git_blob_sha1": "bba9dd8d9ee4958a60debd44ea496d5391f5e67a"
+    },
+    "kconfig": {
+      "sha256": "bc1e7503e75e0a3a3aa800aca8b27b0bcc82fa5627567da181c6d30fca958be4",
+      "git_blob_sha1": "1115449044bfa430009e9e3c5a52ee176041e4ec"
+    }
+  },
+  "external_GPP_aliases": [
+    "02.1",
+    "02.2",
+    "02.3",
+    "02.4",
+    "02.5",
+    "02.6",
+    "03.1",
+    "03.2",
+    "03.3",
+    "03.4",
+    "03.5",
+    "03.6"
+  ],
+  "usb4_bridge_aliases": [
+    "01.1",
+    "01.2"
+  ],
+  "represented_configurations": 36,
+  "maximum_described_active_ports": 7,
+  "maximum_described_lanes": 16,
+  "max_port_rows": [
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "sd",
+      "described_active_ports": 7,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    }
+  ],
+  "all_rows": [
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "sd",
+      "described_active_ports": 5,
+      "lane_count": 8,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "x2",
+      "described_active_ports": 4,
+      "lane_count": 8,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "disabled",
+      "described_active_ports": 3,
+      "lane_count": 6,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "sd",
+      "described_active_ports": 4,
+      "lane_count": 8,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "x2",
+      "described_active_ports": 3,
+      "lane_count": 8,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "disabled",
+      "described_active_ports": 2,
+      "lane_count": 6,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "sd",
+      "described_active_ports": 3,
+      "lane_count": 6,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "x2",
+      "described_active_ports": 2,
+      "lane_count": 6,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "disabled",
+      "described_active_ports": 1,
+      "lane_count": 4,
+      "ports": [
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "sd",
+      "described_active_ports": 6,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "x2",
+      "described_active_ports": 5,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "disabled",
+      "described_active_ports": 4,
+      "lane_count": 10,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "sd",
+      "described_active_ports": 5,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "x2",
+      "described_active_ports": 4,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "disabled",
+      "described_active_ports": 3,
+      "lane_count": 10,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "sd",
+      "described_active_ports": 4,
+      "lane_count": 10,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "x2",
+      "described_active_ports": 3,
+      "lane_count": 10,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        }
+      ]
+    },
+    {
+      "eval_card": false,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "disabled",
+      "described_active_ports": 2,
+      "lane_count": 8,
+      "ports": [
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "sd",
+      "described_active_ports": 6,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "x2",
+      "described_active_ports": 5,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "gbe",
+      "wlan": "disabled",
+      "described_active_ports": 4,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "sd",
+      "described_active_ports": 5,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "x2",
+      "described_active_ports": 4,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "x2",
+      "wlan": "disabled",
+      "described_active_ports": 3,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "sd",
+      "described_active_ports": 4,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "x2",
+      "described_active_ports": 3,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": false,
+      "wwan": "disabled",
+      "wlan": "disabled",
+      "described_active_ports": 2,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "sd",
+      "described_active_ports": 7,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "x2",
+      "described_active_ports": 6,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "gbe",
+      "wlan": "disabled",
+      "described_active_ports": 5,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "gbe",
+          "logical_lanes": [
+            13
+          ],
+          "device_function": "02.4",
+          "clk_req": "CLK_REQ6"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "sd",
+      "described_active_ports": 6,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "x2",
+      "described_active_ports": 5,
+      "lane_count": 16,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "x2",
+      "wlan": "disabled",
+      "described_active_ports": 4,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wwan",
+          "logical_lanes": [
+            12,
+            13
+          ],
+          "device_function": "02.5",
+          "clk_req": "CLK_REQ4"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "sd",
+      "described_active_ports": 5,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        },
+        {
+          "role": "sd",
+          "logical_lanes": [
+            14
+          ],
+          "device_function": "02.2",
+          "clk_req": "CLK_REQ5"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "x2",
+      "described_active_ports": 4,
+      "lane_count": 14,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        },
+        {
+          "role": "wlan",
+          "logical_lanes": [
+            14,
+            15
+          ],
+          "device_function": "02.3",
+          "clk_req": "CLK_REQ3"
+        }
+      ]
+    },
+    {
+      "eval_card": true,
+      "ssd1": true,
+      "wwan": "disabled",
+      "wlan": "disabled",
+      "described_active_ports": 3,
+      "lane_count": 12,
+      "ports": [
+        {
+          "role": "mxm",
+          "logical_lanes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "device_function": "03.1",
+          "clk_req": "CLK_REQ0"
+        },
+        {
+          "role": "ssd1",
+          "logical_lanes": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "device_function": "03.2",
+          "clk_req": "CLK_REQ1"
+        },
+        {
+          "role": "ssd0",
+          "logical_lanes": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "device_function": "02.1",
+          "clk_req": "CLK_REQ2"
+        }
+      ]
+    }
+  ]
+}

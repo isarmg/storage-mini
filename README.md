@@ -2,6 +2,8 @@
 
 **[主机PD入口A25原厂额定与实板只读审计](electrical/pd-input-a25/README.md)**：现A39的J3/J4及被审计主电源保护器件全部未赋网，实际原生675件6003pad/0走线/孔/区不改变。原厂U7 TPD4S480有电0–51V推荐/63V绝对、失VPWR仅24V；D3 SMAJ54A最大87.1V钳位超界，候选Semtech摘要63V仍无正余量，JAE确切料号20/48V冲突，VBIAS新100V 68nF C0G仅比较、不同封装。原A27满盘筛查167.6W且主级限制，即使240W合同也不能证明全12盘可用。根实际原厂三PDF及原生JSON逐字复验；仅研究，不选型放行、不修改PCB或装机、制造、上电。
 
+**[主机PCIe独立根端口及BTB逐层A26审计](electrical/pcie-topology-a26/README.md)**：AMD HX470仅已证16条PCIe lane，12块x1数据盘加Gen3 x2系统盘至少14 lane、13个独立根端口，尚无原厂矩阵证明。相关Strix公开参考源码仅描述12外部别名、参考板最多7个候选端口，不能当作HX470上限。真实三层BTB逐层36个单点，合计108个高速及边带未桥接实例；当前仍仅布局，0线路，不改任何板、不投板、不上电。
+
 **主板A41只读后件高度审计：** [真实PCB逐件与原厂最大高度证据](electrical/mainboard/height-audit-a41/README.md)，460个后件中原A40已有11、此次新增71个包高数值证据，378个未逐件确认；18个名义1.1mm均获高度证据，已核最大1.1、名义隔离区外余0.40mm但未计装配公差。U42条件、Q43网页原PDF未取得原始字节明确；主板、全部器件/固定位置、机械、网和0线路均不变，不投板、不上电、不宣称整机合格。
 
 **最新主板A40：** [电池隔离余量优化、后件高度审计及原厂最大包高](electrical/mainboard/A40-BATTERY-ISOLATION-PLACEMENT.md) · [正面](electrical/mainboard/renders/A40-placement-front.png) · [背面](electrical/mainboard/renders/A40-placement-back.png) · [斜视](electrical/mainboard/renders/A40-placement-iso.png)。仅三个原U44/U45/U46高件由背移正；后件最高名义1.25→1.10mm，原机械源电池Z2–21，隔离预留Z21–22，名义额外余量0.25→0.40mm。实DRC 0/415、675/6003，0线路/孔/铜区，原机械不改。原STEP无电池/麦拉实体，449个后件未逐一核原厂最大高度，不能视作电池绝缘/整机资格。仍不投板、不上电。
