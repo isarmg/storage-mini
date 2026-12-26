@@ -1,6 +1,10 @@
-# A38 现行无布线主板 · 右辅助稳压参考配套
+# A39 现行无布线主板 · C432 VDDIO邻近摆位优化
 
-[详细原厂依据、真实三图与验证](A38-AUX-REGULATOR-PLACEMENT.md)。新增22件DNP无网，675封装/6003焊盘，0段/0孔/0区，实际DRC 0/415。历史A37 `place.py --a37-only`；现行`place.py`及`verify.py`。禁止制造/上电。
+[原厂依据、实际三图、功能阻塞与验证](A39-LOCAL-VDDIO-PLACEMENT.md) · [完整候选BOM](a39-placement-bom.csv)。只平移原无网C432背面位置，距U16针42几何投影7.813→1.051mm；675封装、6003焊盘、98网/519赋网保持，0走线/布线孔/铺铜，KiCad实DRC 0/415预期未连，原真实STEP25实体零交。现行 `place.py --output /tmp/a39-rebuild` 与 `verify.py`；A38历史仍逐字重建。无真实球图与完整电路，禁止投板/上电。
+
+# A38 历史无布线主板 · 右辅助稳压参考配套
+
+[详细原厂依据、真实三图与验证](A38-AUX-REGULATOR-PLACEMENT.md)。新增22件DNP无网，675封装/6003焊盘，0段/0孔/0区，实际DRC 0/415。A38历史复现 `place.py --a38-only`、`verify_a38_layout.py`；历史A37 `place.py --a37-only`。禁止制造/上电。
 
 # A37 历史无布线主板 · USB/EC去耦和高速覆盖
 

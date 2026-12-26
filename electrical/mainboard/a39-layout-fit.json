@@ -1,0 +1,49 @@
+{
+  "status": "actual unchanged STEP collision check, not assembly tolerance/insulation verification",
+  "stack_sha256": "e82a2a69ce2dbd0f5a9ac98a8a118a49e6b3a26554d11d430ed1ed4ea231fa90",
+  "shell_sha256": "34c309b5cd0dacdd60dc4ef716f17e9652982f366cb75511cd9d1c4ea011c527",
+  "actual_objects": 25,
+  "C432": {
+    "A38": {
+      "center_xy_mm": [
+        39.0,
+        34.0
+      ],
+      "conservative_xyz_mm": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span_mm": [
+        22.95,
+        23.5
+      ],
+      "nominal_battery_plane_z_mm": 22,
+      "nominal_rear_clearance_mm": 0.95,
+      "AABB_possible_exact_STEP_intersection_mm3": {
+        "P7_shell_full": 0.0
+      }
+    },
+    "A39": {
+      "center_xy_mm": [
+        31.25,
+        32.5
+      ],
+      "conservative_xyz_mm": [
+        1.2,
+        0.7,
+        0.55
+      ],
+      "z_span_mm": [
+        22.95,
+        23.5
+      ],
+      "nominal_battery_plane_z_mm": 22,
+      "nominal_rear_clearance_mm": 0.95,
+      "AABB_possible_exact_STEP_intersection_mm3": {
+        "P7_shell_full": 0.0
+      }
+    }
+  },
+  "manufacturing_qualified": false
+}

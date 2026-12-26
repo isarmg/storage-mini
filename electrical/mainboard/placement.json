@@ -1043,7 +1043,7 @@
       ]
     ]
   ],
-  "revision": "HX470-P7-A38-UNROUTED",
+  "revision": "HX470-P7-A39-UNROUTED",
   "cpu_ballout_verified": false,
   "cpu_geometry": "FP8 stencil inference; TMP labels; no paste; DNP",
   "port_mouth_y_mm": 62.8,
@@ -6861,8 +6861,8 @@
     {
       "ref": "C432",
       "value": "USB supply bypass TBD",
-      "x": 39.0,
-      "y": 34.0,
+      "x": 31.25,
+      "y": 32.5,
       "w": 1,
       "d": 0.5,
       "h": 0.55,
