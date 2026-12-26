@@ -458,7 +458,7 @@ R7,B,43.5,39.0,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor
 R8,B,46.0,39.0,0,1,0.5,0.42,USB_BIAS,USB4 / PD bias reserve / value TBD,Resistor_SMD/R_0402_1005Metric,2,land present
 C430,B,31.0,34.0,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C431,B,35.0,34.0,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
-C432,B,39.0,34.0,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
+C432,B,31.25,32.5,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C433,B,31.0,38.0,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C434,B,35.0,37.75,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present
 C435,B,43.0,45.0,0,1,0.5,0.55,USB_LOCAL,USB supply bypass TBD,Capacitor_SMD/C_0402_1005Metric,2,land present

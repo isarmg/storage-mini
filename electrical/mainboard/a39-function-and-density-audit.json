@@ -1,0 +1,933 @@
+{
+  "scope": "20x20 central tile exact union of native courtyard bounding rectangles (conservative projection, excludes outer rim; not routed congestion or physical overlap certification)",
+  "most_occupied_tiles": {
+    "F": [
+      {
+        "window_relative_xy_mm": [
+          -20,
+          -20,
+          0,
+          0
+        ],
+        "bounding_rect_union_fraction": 0.813354,
+        "courtyards_intersecting_window": 10,
+        "refs": [
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "U1",
+          "U22",
+          "U23"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          0,
+          -20,
+          20,
+          0
+        ],
+        "bounding_rect_union_fraction": 0.811029,
+        "courtyards_intersecting_window": 11,
+        "refs": [
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "LP2",
+          "LP3",
+          "U1",
+          "U23",
+          "U24"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          -40,
+          -20,
+          -20,
+          0
+        ],
+        "bounding_rect_union_fraction": 0.701284,
+        "courtyards_intersecting_window": 9,
+        "refs": [
+          "L15",
+          "LP5",
+          "LP6",
+          "QP5",
+          "QP6",
+          "U1",
+          "U21",
+          "U26",
+          "U39"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          -40,
+          0,
+          -20,
+          20
+        ],
+        "bounding_rect_union_fraction": 0.688484,
+        "courtyards_intersecting_window": 8,
+        "refs": [
+          "C25",
+          "C26",
+          "C27",
+          "C421",
+          "L15",
+          "QC3",
+          "QC4",
+          "U21"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "window_relative_xy_mm": [
+          -20,
+          20,
+          0,
+          40
+        ],
+        "bounding_rect_union_fraction": 0.289489,
+        "courtyards_intersecting_window": 32,
+        "refs": [
+          "C401",
+          "C402",
+          "C404",
+          "C405",
+          "C407",
+          "C436",
+          "C437",
+          "C440",
+          "C441",
+          "C452",
+          "C453",
+          "C861",
+          "R13",
+          "R312",
+          "R317",
+          "R318",
+          "R319",
+          "R330",
+          "R331",
+          "R334",
+          "R335",
+          "R450",
+          "R451",
+          "R452",
+          "R454",
+          "R743",
+          "U42",
+          "U43",
+          "U45",
+          "U46",
+          "U54",
+          "U55"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          -40,
+          20,
+          -20,
+          40
+        ],
+        "bounding_rect_union_fraction": 0.28495,
+        "courtyards_intersecting_window": 34,
+        "refs": [
+          "C201",
+          "C202",
+          "C203",
+          "C400",
+          "C403",
+          "C406",
+          "C701",
+          "Q42",
+          "R201",
+          "R202",
+          "R3",
+          "R313",
+          "R314",
+          "R315",
+          "R316",
+          "R317",
+          "R4",
+          "R453",
+          "R455",
+          "R701",
+          "R702",
+          "R703",
+          "R705",
+          "R706",
+          "R707",
+          "R709",
+          "R710",
+          "U41",
+          "U42",
+          "U44",
+          "U45",
+          "U47",
+          "U64",
+          "U67"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          20,
+          -40,
+          40,
+          -20
+        ],
+        "bounding_rect_union_fraction": 0.197611,
+        "courtyards_intersecting_window": 25,
+        "refs": [
+          "C300",
+          "C301",
+          "C302",
+          "C303",
+          "C304",
+          "C320",
+          "C321",
+          "C322",
+          "C342",
+          "C343",
+          "C536",
+          "C537",
+          "C538",
+          "C539",
+          "C540",
+          "FB23",
+          "FB24",
+          "FB25",
+          "R304",
+          "R305",
+          "R482",
+          "R483",
+          "R824",
+          "R870",
+          "U30"
+        ]
+      },
+      {
+        "window_relative_xy_mm": [
+          -40,
+          -40,
+          -20,
+          -20
+        ],
+        "bounding_rect_union_fraction": 0.174555,
+        "courtyards_intersecting_window": 25,
+        "refs": [
+          "C309",
+          "C310",
+          "C311",
+          "C314",
+          "C326",
+          "C327",
+          "C328",
+          "C352",
+          "C353",
+          "C39",
+          "C516",
+          "C517",
+          "C518",
+          "C519",
+          "C520",
+          "C53",
+          "C551",
+          "FB20",
+          "FB21",
+          "FB22",
+          "R302",
+          "R303",
+          "R473",
+          "R474",
+          "U29"
+        ]
+      }
+    ]
+  },
+  "group_coverage": {
+    "12V": {
+      "footprints": 18,
+      "native_pad_objects": 68,
+      "assigned_pad_objects": 62,
+      "front": 11,
+      "rear": 7
+    },
+    "12V_MASTER_A27": {
+      "footprints": 2,
+      "native_pad_objects": 4,
+      "assigned_pad_objects": 4,
+      "front": 0,
+      "rear": 2
+    },
+    "12V_MASTER_A29": {
+      "footprints": 1,
+      "native_pad_objects": 2,
+      "assigned_pad_objects": 2,
+      "front": 0,
+      "rear": 1
+    },
+    "12V_MASTER_A32": {
+      "footprints": 7,
+      "native_pad_objects": 13,
+      "assigned_pad_objects": 13,
+      "front": 0,
+      "rear": 7
+    },
+    "12V_OUT": {
+      "footprints": 2,
+      "native_pad_objects": 8,
+      "assigned_pad_objects": 4,
+      "front": 2,
+      "rear": 0
+    },
+    "A35_TRAY_A": {
+      "footprints": 12,
+      "native_pad_objects": 44,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 12
+    },
+    "A35_TRAY_B": {
+      "footprints": 12,
+      "native_pad_objects": 44,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 12
+    },
+    "A35_TRAY_C": {
+      "footprints": 12,
+      "native_pad_objects": 44,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 12
+    },
+    "A35_TRAY_C_QUAL": {
+      "footprints": 4,
+      "native_pad_objects": 11,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 4
+    },
+    "A35_USB_SPR_PROTECT": {
+      "footprints": 4,
+      "native_pad_objects": 31,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 0
+    },
+    "A36_EPR_PROTECT": {
+      "footprints": 8,
+      "native_pad_objects": 16,
+      "assigned_pad_objects": 0,
+      "front": 6,
+      "rear": 2
+    },
+    "A36_PD_LOCAL": {
+      "footprints": 5,
+      "native_pad_objects": 10,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 1
+    },
+    "A37_CCG8": {
+      "footprints": 1,
+      "native_pad_objects": 2,
+      "assigned_pad_objects": 0,
+      "front": 1,
+      "rear": 0
+    },
+    "A37_EC": {
+      "footprints": 1,
+      "native_pad_objects": 2,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 1
+    },
+    "A37_USB_5V": {
+      "footprints": 2,
+      "native_pad_objects": 4,
+      "assigned_pad_objects": 0,
+      "front": 2,
+      "rear": 0
+    },
+    "A38_U33": {
+      "footprints": 6,
+      "native_pad_objects": 12,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 2
+    },
+    "A38_U34": {
+      "footprints": 9,
+      "native_pad_objects": 18,
+      "assigned_pad_objects": 0,
+      "front": 7,
+      "rear": 2
+    },
+    "A38_U35": {
+      "footprints": 7,
+      "native_pad_objects": 14,
+      "assigned_pad_objects": 0,
+      "front": 5,
+      "rear": 2
+    },
+    "AON": {
+      "footprints": 11,
+      "native_pad_objects": 37,
+      "assigned_pad_objects": 28,
+      "front": 6,
+      "rear": 5
+    },
+    "APU_AUX": {
+      "footprints": 12,
+      "native_pad_objects": 45,
+      "assigned_pad_objects": 0,
+      "front": 6,
+      "rear": 6
+    },
+    "BATT": {
+      "footprints": 1,
+      "native_pad_objects": 28,
+      "assigned_pad_objects": 0,
+      "front": 1,
+      "rear": 0
+    },
+    "BOOT_NVME": {
+      "footprints": 1,
+      "native_pad_objects": 291,
+      "assigned_pad_objects": 0,
+      "front": 1,
+      "rear": 0
+    },
+    "BOOT_PWR": {
+      "footprints": 11,
+      "native_pad_objects": 32,
+      "assigned_pad_objects": 0,
+      "front": 2,
+      "rear": 9
+    },
+    "BUCK_SENSE": {
+      "footprints": 1,
+      "native_pad_objects": 2,
+      "assigned_pad_objects": 2,
+      "front": 1,
+      "rear": 0
+    },
+    "BULK": {
+      "footprints": 8,
+      "native_pad_objects": 16,
+      "assigned_pad_objects": 8,
+      "front": 8,
+      "rear": 0
+    },
+    "CHARGE": {
+      "footprints": 18,
+      "native_pad_objects": 127,
+      "assigned_pad_objects": 74,
+      "front": 18,
+      "rear": 0
+    },
+    "CHARGE_CONTROL": {
+      "footprints": 15,
+      "native_pad_objects": 30,
+      "assigned_pad_objects": 30,
+      "front": 3,
+      "rear": 12
+    },
+    "CHG_ISO": {
+      "footprints": 3,
+      "native_pad_objects": 48,
+      "assigned_pad_objects": 0,
+      "front": 3,
+      "rear": 0
+    },
+    "CLK_POWER_A31": {
+      "footprints": 23,
+      "native_pad_objects": 76,
+      "assigned_pad_objects": 67,
+      "front": 10,
+      "rear": 13
+    },
+    "CLOCK_A30": {
+      "footprints": 40,
+      "native_pad_objects": 192,
+      "assigned_pad_objects": 114,
+      "front": 2,
+      "rear": 38
+    },
+    "CONTROL": {
+      "footprints": 30,
+      "native_pad_objects": 132,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 26
+    },
+    "CPU": {
+      "footprints": 67,
+      "native_pad_objects": 1402,
+      "assigned_pad_objects": 0,
+      "front": 13,
+      "rear": 54
+    },
+    "CPU_VRM": {
+      "footprints": 17,
+      "native_pad_objects": 376,
+      "assigned_pad_objects": 0,
+      "front": 17,
+      "rear": 0
+    },
+    "DRIVER": {
+      "footprints": 2,
+      "native_pad_objects": 12,
+      "assigned_pad_objects": 0,
+      "front": 2,
+      "rear": 0
+    },
+    "EPR": {
+      "footprints": 11,
+      "native_pad_objects": 129,
+      "assigned_pad_objects": 0,
+      "front": 6,
+      "rear": 5
+    },
+    "EPR_FILTER": {
+      "footprints": 1,
+      "native_pad_objects": 2,
+      "assigned_pad_objects": 0,
+      "front": 1,
+      "rear": 0
+    },
+    "INTERLOCK": {
+      "footprints": 42,
+      "native_pad_objects": 148,
+      "assigned_pad_objects": 40,
+      "front": 0,
+      "rear": 42
+    },
+    "MECH": {
+      "footprints": 4,
+      "native_pad_objects": 4,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 0
+    },
+    "MEM": {
+      "footprints": 22,
+      "native_pad_objects": 1296,
+      "assigned_pad_objects": 0,
+      "front": 14,
+      "rear": 8
+    },
+    "MEM_LOCAL": {
+      "footprints": 24,
+      "native_pad_objects": 48,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 24
+    },
+    "MEM_PWR": {
+      "footprints": 6,
+      "native_pad_objects": 57,
+      "assigned_pad_objects": 0,
+      "front": 6,
+      "rear": 0
+    },
+    "PCIE": {
+      "footprints": 3,
+      "native_pad_objects": 360,
+      "assigned_pad_objects": 0,
+      "front": 3,
+      "rear": 0
+    },
+    "PD_BIAS": {
+      "footprints": 4,
+      "native_pad_objects": 8,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 4
+    },
+    "PHASE_BYPASS": {
+      "footprints": 30,
+      "native_pad_objects": 60,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 30
+    },
+    "PLACEMENT_A33_APU33": {
+      "footprints": 9,
+      "native_pad_objects": 25,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 5
+    },
+    "PLACEMENT_A33_BOOT11": {
+      "footprints": 9,
+      "native_pad_objects": 25,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 5
+    },
+    "PLACEMENT_A33_BOOT18": {
+      "footprints": 9,
+      "native_pad_objects": 25,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 5
+    },
+    "PLACEMENT_A33_BOOT33": {
+      "footprints": 7,
+      "native_pad_objects": 14,
+      "assigned_pad_objects": 0,
+      "front": 2,
+      "rear": 5
+    },
+    "PLACEMENT_A33_PACK_WINDOW": {
+      "footprints": 15,
+      "native_pad_objects": 38,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 15
+    },
+    "PLACEMENT_A33_PD_WINDOW": {
+      "footprints": 15,
+      "native_pad_objects": 38,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 15
+    },
+    "PLACEMENT_A33_SOURCE_WINDOW": {
+      "footprints": 15,
+      "native_pad_objects": 38,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 15
+    },
+    "SOURCE_B": {
+      "footprints": 9,
+      "native_pad_objects": 45,
+      "assigned_pad_objects": 0,
+      "front": 3,
+      "rear": 6
+    },
+    "SOURCE_P": {
+      "footprints": 9,
+      "native_pad_objects": 45,
+      "assigned_pad_objects": 0,
+      "front": 3,
+      "rear": 6
+    },
+    "STBY": {
+      "footprints": 2,
+      "native_pad_objects": 17,
+      "assigned_pad_objects": 0,
+      "front": 2,
+      "rear": 0
+    },
+    "STBY_FILTER": {
+      "footprints": 3,
+      "native_pad_objects": 6,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 3
+    },
+    "TRAY_A": {
+      "footprints": 11,
+      "native_pad_objects": 53,
+      "assigned_pad_objects": 23,
+      "front": 1,
+      "rear": 10
+    },
+    "TRAY_B": {
+      "footprints": 11,
+      "native_pad_objects": 53,
+      "assigned_pad_objects": 23,
+      "front": 1,
+      "rear": 10
+    },
+    "TRAY_C": {
+      "footprints": 9,
+      "native_pad_objects": 48,
+      "assigned_pad_objects": 25,
+      "front": 2,
+      "rear": 7
+    },
+    "USB4_DP": {
+      "footprints": 8,
+      "native_pad_objects": 177,
+      "assigned_pad_objects": 0,
+      "front": 5,
+      "rear": 3
+    },
+    "USB_AUX": {
+      "footprints": 4,
+      "native_pad_objects": 31,
+      "assigned_pad_objects": 0,
+      "front": 4,
+      "rear": 0
+    },
+    "USB_BIAS": {
+      "footprints": 4,
+      "native_pad_objects": 8,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 4
+    },
+    "USB_LOCAL": {
+      "footprints": 6,
+      "native_pad_objects": 12,
+      "assigned_pad_objects": 0,
+      "front": 0,
+      "rear": 6
+    }
+  },
+  "named_blockers": {
+    "U1": {
+      "native_value": "AMD Ryzen AI 9 HX 470 / FP8 1270 trial - DNP, provisional XY, NO PINOUT",
+      "pads": 1270,
+      "assigned": 0,
+      "attrs": 78,
+      "side": "F.Cu"
+    },
+    "U21": {
+      "native_value": "MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",
+      "pads": 315,
+      "assigned": 0,
+      "attrs": 14,
+      "side": "F.Cu"
+    },
+    "U22": {
+      "native_value": "MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",
+      "pads": 315,
+      "assigned": 0,
+      "attrs": 14,
+      "side": "F.Cu"
+    },
+    "U23": {
+      "native_value": "MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",
+      "pads": 315,
+      "assigned": 0,
+      "attrs": 14,
+      "side": "F.Cu"
+    },
+    "U24": {
+      "native_value": "MT62F6G32D8DV-020D:B target / DV 315 trial, SKU ballout pending",
+      "pads": 315,
+      "assigned": 0,
+      "attrs": 14,
+      "side": "F.Cu"
+    },
+    "U26": {
+      "native_value": "Samsung PM971 KUS040202M-B000TMV / Gen3 x2 trial, 3 rails required",
+      "pads": 291,
+      "assigned": 0,
+      "attrs": 14,
+      "side": "F.Cu"
+    },
+    "J1": {
+      "native_value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
+      "pads": 120,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "J2": {
+      "native_value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
+      "pads": 120,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "J8": {
+      "native_value": "PCIe flex / pair map and channel unqualified / Hirose DF40C-120DS-0.4V(51) / P2 trial",
+      "pads": 120,
+      "assigned": 0,
+      "attrs": 66,
+      "side": "F.Cu"
+    },
+    "U18": {
+      "native_value": "signal ESD, channel loss TBD / TPD4E02B04DQAR / P2 trial",
+      "pads": 10,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U51": {
+      "native_value": "signal ESD, channel loss TBD / TPD4E02B04DQAR / P2 trial",
+      "pads": 10,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U6": {
+      "native_value": "TI TPS26750ASRSMR",
+      "pads": 37,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U7": {
+      "native_value": "TI TPD4S480RUKR",
+      "pads": 22,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "D3": {
+      "native_value": "EPR TVS / clamp unqualified / Vishay SMAJ54A-E3/61 / P2 trial",
+      "pads": 2,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U8": {
+      "native_value": "PI2DPX2020FLAEX / DNP: linear redriver option only, NOT PS8835",
+      "pads": 39,
+      "assigned": 0,
+      "attrs": 78,
+      "side": "F.Cu"
+    },
+    "U15": {
+      "native_value": "LPDDR auxiliary / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U36": {
+      "native_value": "VDD2 / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U37": {
+      "native_value": "VDDQ / settings and startup TBD / TPS62870Z0WRXSR / P2 trial",
+      "pads": 33,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U49": {
+      "native_value": "retimer 0V9 / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U33": {
+      "native_value": "memory IO / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U34": {
+      "native_value": "0V75 / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    },
+    "U35": {
+      "native_value": "1V8 only, separate 3V3 required / low voltage buck / TPS62867RQYR / P2 trial",
+      "pads": 9,
+      "assigned": 0,
+      "attrs": 2,
+      "side": "F.Cu"
+    }
+  },
+  "local_supply_candidate_coverage": [
+    {
+      "target": "U16",
+      "pin": 5,
+      "placed_candidate": "C210",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 2.61008,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 23,
+      "placed_candidate": "C433",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 2.31138,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 29,
+      "placed_candidate": "C434",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 1.23491,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 36,
+      "placed_candidate": "C431",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 1.09202,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 41,
+      "placed_candidate": "C430",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 0.75,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 42,
+      "placed_candidate": "C432",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 1.05119,
+      "assigned": 0
+    },
+    {
+      "target": "U16",
+      "pin": 43,
+      "placed_candidate": "C860",
+      "side": "F.Cu",
+      "nominal_pin_projection_mm": 1.80069,
+      "assigned": 0
+    },
+    {
+      "target": "U12",
+      "pin": 6,
+      "placed_candidate": "C861",
+      "side": "B.Cu",
+      "nominal_pin_projection_mm": 3.56285,
+      "assigned": 0
+    },
+    {
+      "target": "U17",
+      "pin": 5,
+      "placed_candidate": "C862",
+      "side": "F.Cu",
+      "nominal_pin_projection_mm": 2.60192,
+      "assigned": 0
+    },
+    {
+      "target": "U17",
+      "pin": 6,
+      "placed_candidate": "C863",
+      "side": "F.Cu",
+      "nominal_pin_projection_mm": 2.35213,
+      "assigned": 0
+    }
+  ]
+}
